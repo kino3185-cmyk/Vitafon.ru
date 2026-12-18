@@ -1,0 +1,102 @@
+/* Language link — only the other language (EN / РУ), next to theme + search */
+.imm-lang-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  height: 44px;
+  padding: 0 4px;
+  border: 0;
+  background: transparent;
+  color: #28323e;
+  font-family: TildaSans, Arial, sans-serif;
+  font-size: 20px; /* match theme/search icon size */
+  font-weight: 700;
+  letter-spacing: .04em;
+  line-height: 1;
+  text-decoration: none;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: color .18s ease;
+}
+
+.imm-lang-link:hover,
+.imm-lang-link:focus-visible {
+  color: #28323e;
+  text-decoration: none;
+  outline: none;
+}
+
+html[data-theme="dark"] .imm-lang-link {
+  color: #f1f0ed;
+}
+
+html[data-theme="dark"] .imm-lang-link:hover,
+html[data-theme="dark"] .imm-lang-link:focus-visible {
+  color: #fff;
+}
+
+.imm-lang-desktop {
+  display: none;
+  flex: 0 0 auto;
+  align-items: center;
+  margin: 0;
+}
+
+.mmr-mobile-lang {
+  display: none;
+  list-style: none;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.imm-lang-mobile-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 58px;
+  margin: 0;
+  padding: 15px 52px;
+  border: 0;
+  background: transparent;
+  box-sizing: border-box;
+}
+
+.imm-lang-mobile-row .imm-lang-link {
+  min-width: 0;
+  height: auto;
+  font-size: 18px;
+  letter-spacing: .06em;
+}
+
+@media (min-width: 1180px) {
+  .imm-lang-desktop {
+    display: inline-flex;
+  }
+
+  .mmr-mobile-lang {
+    display: none !important;
+  }
+}
+
+@media (max-width: 1179px) {
+  .imm-lang-desktop {
+    display: none !important;
+  }
+
+  #menu .navbar-nav > li.mmr-mobile-lang,
+  .mmr-head-row > #menu .navbar-nav > li.mmr-mobile-lang {
+    display: block !important;
+    width: 100%;
+    border: 0 !important;
+    margin-top: auto;
+  }
+
+  .imm-lang-link {
+    min-width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+}

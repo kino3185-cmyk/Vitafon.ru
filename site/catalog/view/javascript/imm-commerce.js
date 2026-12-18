@@ -1,0 +1,304 @@
+(function () {
+  'use strict';
+  function language() { return document.documentElement.dataset.language || 'ru-ru'; }
+  async function refreshCount() {
+    try {
+      const r = await fetch('index.php?route=common/cart.count&language=' + encodeURIComponent(language()), {credentials: 'same-origin', cache: 'no-store'});
+      if (!r.ok) return;
+      const json = await r.json();
+      document.querySelectorAll('[data-imm-cart-count]').forEach(el => { el.textContent = json.count; el.hidden = !json.count; });
+    } catch (_) { /* The basket remains accessible even when a badge refresh fails. */ }
+  }
+  document.addEventListener('DOMContentLoaded', function () {
+    function updateStepper(stepper) {
+      const input = stepper.querySelector('input');
+      const value = Number(input.value);
+      const locked = Boolean(stepper.closest('[aria-busy="true"]'));
+      stepper.querySelector('[data-imm-step="-1"]').disabled = locked || value <= Number(input.min || 1);
+      stepper.querySelector('[data-imm-step="1"]').disabled = locked || value >= Number(input.max || 999);
+    }
+    document.querySelectorAll('[data-imm-stepper]').forEach(updateStepper);
+    async function cartMutation(form, removeUrl) {
+      const cart = document.getElementById('shopping-cart');
+      if (!cart || cart.dataset.busy) return;
+      const input = form && form.querySelector('[name=quantity]');
+      if (input && !input.reportValidity()) return;
+      const body = form ? new URLSearchParams(new FormData(form)) : null;
+      cart.dataset.busy = '1';
+      cart.setAttribute('aria-busy', 'true');
+      cart.querySelectorAll('button,input').forEach(el => el.disabled = true);
+      try {
+        const response = await fetch(removeUrl || form.action, {credentials: 'same-origin', method: removeUrl ? 'GET' : 'POST', ...(removeUrl ? {} : {body})});
+        if (!response.ok) throw new Error('http');
+        const json = await response.json();
+        if (json.error) throw new Error('cart');
+        const list = await fetch('index.php?route=checkout/cart.list&language=' + encodeURIComponent(language()), {credentials: 'same-origin', cache: 'no-store'});
+        if (!list.ok) throw new Error('http');
+        cart.innerHTML = await list.text();
+        cart.querySelectorAll('[data-imm-stepper]').forEach(updateStepper);
+        await refreshCount();
+      } catch (_) {
+        const error = cart.querySelector('[data-imm-cart-error]');
+        if (error) error.textContent = language() === 'en-gb' ? 'Could not update your cart. Reload and try again.' : 'Не удалось обновить корзину. Обновите страницу и попробуйте ещё раз.';
+      } finally {
+        delete cart.dataset.busy;
+        cart.removeAttribute('aria-busy');
+        cart.querySelectorAll('button,input').forEach(el => el.disabled = false);
+        cart.querySelectorAll('[data-imm-stepper]').forEach(updateStepper);
+      }
+    }
+    document.addEventListener('click', function (event) {
+      const step = event.target.closest('[data-imm-step]');
+      if (step && !step.disabled) {
+        const stepper = step.closest('[data-imm-stepper]');
+        const input = stepper.querySelector('input');
+        let next = Math.min(Number(input.max || 999), Math.max(Number(input.min || 1), (Number(input.value) || Number(input.min || 1)) + Number(step.dataset.immStep)));
+        const purchaseMinimum = Number(input.dataset.immPurchaseMinimum || 0);
+        if (next > 0 && next < purchaseMinimum) next = Number(step.dataset.immStep) < 0 ? 0 : purchaseMinimum;
+        input.value = next;
+        updateStepper(stepper);
+        const form = step.closest('[data-imm-cart-edit]');
+        if (form) cartMutation(form);
+        else input.dispatchEvent(new Event('change', {bubbles:true}));
+      }
+      const remove = event.target.closest('[data-imm-remove]');
+      if (remove && !remove.disabled) cartMutation(null, remove.dataset.immRemove);
+    });
+    document.addEventListener('change', function (event) {
+      const stepper = event.target.closest('[data-imm-stepper]');
+      if (!stepper) return;
+      updateStepper(stepper);
+      const form = stepper.closest('[data-imm-cart-edit]');
+      if (form) cartMutation(form);
+    });
+    document.addEventListener('submit', function (event) {
+      if (event.target.matches('[data-imm-cart-edit]')) { event.preventDefault(); cartMutation(event.target); }
+    });
+    const contact = document.getElementById('imm-contact-form');
+    if (contact) {
+      const english = language() === 'en-gb';
+      const status = contact.querySelector('[data-imm-contact-status]');
+      const retry = contact.querySelector('[data-imm-contact-retry]');
+      let revision = 0, timer, saving = false, savedBody = '';
+      function disablePayment() {
+        document.querySelectorAll('#checkout-payment button,#checkout-payment input[type=submit]').forEach(el => el.disabled = true);
+        const hint = document.querySelector('[data-imm-payment-hint]');
+        if (hint) hint.textContent = english ? 'Fill in your contacts and accept the required consents.' : 'Заполните контакты и отметьте обязательные согласия.';
+        status.classList.remove('is-ready');
+      }
+      function ready() {
+        const phone = contact.elements.namedItem('telephone');
+        const digits = phone.value.replace(/\D/g, '');
+        phone.setCustomValidity(digits.length >= 10 && digits.length <= 15 && /^[0-9+()\s.\-]+$/.test(phone.value) ? '' : (english ? 'Enter a phone number with country code.' : 'Введите телефон с кодом страны.'));
+        return [...contact.querySelectorAll('input[required],textarea')].every(input => input.validity.valid);
+      }
+      contact.addEventListener('focusout', function (event) {
+        const input = event.target;
+        if (!['firstname','lastname','email','telephone','comment'].includes(input.name)) return;
+        ready();
+        const messages = english ? {firstname:'Enter your first name.',lastname:'Enter your last name.',email:'Enter a valid email.',telephone:'Enter a phone number with country code.',comment:'Use no more than 2,000 characters.'} : {firstname:'Введите имя.',lastname:'Введите фамилию.',email:'Введите корректную электронную почту.',telephone:'Введите телефон с кодом страны.',comment:'Не более 2000 символов.'};
+        const error = contact.querySelector('[data-imm-error="' + input.name + '"]');
+        if (error) error.textContent = input.validity.valid ? '' : messages[input.name];
+        if (input.validity.valid) input.removeAttribute('aria-invalid'); else input.setAttribute('aria-invalid','true');
+      });
+      function markDirty() {
+        revision++; savedBody = ''; clearTimeout(timer); disablePayment();
+        status.textContent = ''; retry.hidden = true;
+        timer = setTimeout(verify, 650);
+      }
+      contact.addEventListener('input', markDirty);
+      contact.addEventListener('change', markDirty);
+      contact.addEventListener('submit', function (event) { event.preventDefault(); clearTimeout(timer); verify(); });
+      retry.addEventListener('click', function () { savedBody = ''; verify(); });
+      async function verify() {
+        if (saving || !ready()) { disablePayment(); return; }
+        const body = new URLSearchParams(new FormData(contact));
+        if (body.toString() === savedBody) return;
+        saving = true; retry.hidden = true;
+        const sentRevision = revision;
+        contact.setAttribute('aria-busy', 'true');
+        contact.querySelectorAll('[data-imm-error]').forEach(el => el.textContent = '');
+        contact.querySelectorAll('[aria-invalid]').forEach(el => el.removeAttribute('aria-invalid'));
+        status.textContent = english ? 'Checking details…' : 'Проверяем данные…';
+        disablePayment();
+        try {
+          const response = await fetch(contact.action, {method:'POST', credentials:'same-origin', body,cache:'no-store'});
+          const json = await response.json();
+          if (sentRevision !== revision) return;
+          if (json.error) {
+            Object.entries(json.error).forEach(([key, text]) => {
+              const error = contact.querySelector('[data-imm-error="' + key + '"]');
+              if (error) error.textContent = text;
+              const input = contact.elements.namedItem(key);
+              if (input) input.setAttribute('aria-invalid','true');
+            });
+            status.textContent = '';
+            return;
+          }
+          if (!json.success || !response.ok) throw new Error('response');
+          const summary = document.getElementById('checkout-confirm');
+          const refreshed = await fetch(summary.dataset.confirmUrl.replace(/&amp;/g, '&'), {credentials:'same-origin',cache:'no-store'});
+          if (!refreshed.ok) throw new Error('http');
+          const html = await refreshed.text();
+          if (sentRevision !== revision) return;
+          summary.innerHTML = html;
+          const token = summary.querySelector('[name=imm_ozonpay_token]');
+          if (!token) throw new Error('not-ready');
+          savedBody = body.toString();
+          status.textContent = english ? 'Details verified' : 'Данные проверены';
+          status.classList.add('is-ready');
+        } catch (_) {
+          if (sentRevision !== revision) return;
+          disablePayment(); retry.hidden = false;
+          status.textContent = '';
+          contact.querySelector('[data-imm-error=warning]').textContent = english ? 'Could not verify details. Please try again.' : 'Не удалось проверить данные. Повторите проверку.';
+        } finally {
+          saving = false; contact.removeAttribute('aria-busy');
+          if (sentRevision !== revision) {clearTimeout(timer);timer=setTimeout(verify, 250);}
+        }
+      }
+      disablePayment(); timer = setTimeout(verify, 100);
+    }
+    const button = document.querySelector('[data-imm-add-to-cart]');
+    if (button) {
+      const form = button.closest('form');
+      const feedback = form.querySelector('[data-imm-cart-feedback]');
+      const purchase = button.closest('.imm-product-purchase');
+      const controls = purchase.querySelector('.imm-product-purchase__controls');
+      const quantity = purchase.querySelector('[name=quantity]');
+      const stepper = quantity.closest('[data-imm-stepper]');
+      const label = button.querySelector('[data-imm-purchase-label]');
+      const english = language() === 'en-gb';
+      let cartKey = 0, savedQuantity = 0, busy = false;
+      const minimum = Math.max(1, Number(quantity.min) || 1);
+      quantity.dataset.immPurchaseMinimum = String(minimum);
+      quantity.min = '0';
+      quantity.required = true;
+      function validateQuantity() {
+        quantity.setCustomValidity('');
+        const value = Number(quantity.value);
+        if (value > 0 && value < minimum) {
+          quantity.setCustomValidity(english ? 'Minimum quantity: ' + minimum : 'Минимальное количество: ' + minimum);
+        }
+        return quantity.validity.valid;
+      }
+      function updatePurchaseControls() {
+        const valid = validateQuantity();
+        updateStepper(stepper);
+        if (busy) stepper.querySelectorAll('button').forEach(el => el.disabled = true);
+        button.disabled = busy || (!cartKey && (!valid || Number(quantity.value) < minimum));
+      }
+      async function request(url, body) {
+        const r = await fetch(url.replace(/&amp;/g, '&'), {method:'POST',credentials:'same-origin',cache:'no-store',body});
+        if (!r.ok) throw new Error('http');
+        const json = await r.json();
+        if (body.has('product_id') && Number(json.product_id) !== Number(body.get('product_id'))) throw new Error('selection');
+        return json;
+      }
+      function applyState(cart) {
+        cartKey = Number(cart && cart.key) || 0;
+        savedQuantity = Number(cart && cart.quantity) || 0;
+        const added = cartKey > 0 && savedQuantity > 0;
+        purchase.classList.toggle('is-in-cart', added);
+        label.textContent = added ? button.dataset.cartLabel : button.dataset.addLabel;
+        stepper.hidden = !added;
+        quantity.value = added ? savedQuantity : minimum;
+        button.setAttribute('aria-label', added ? (english ? 'Open shopping cart' : 'Перейти в корзину') : button.dataset.addLabel);
+        updatePurchaseControls();
+      }
+      function lock() {
+        busy = true; controls.setAttribute('aria-busy','true');
+        const states = [...form.querySelectorAll('input,button,select,textarea')].map(el => [el,el.disabled]);
+        states.forEach(([el]) => el.disabled = true);
+        return function () {states.forEach(([el,disabled]) => el.disabled = disabled);busy = false;controls.removeAttribute('aria-busy');updatePurchaseControls();};
+      }
+      async function syncSelection() {
+        if (busy) return;
+        const body = new URLSearchParams(new FormData(form));
+        const unlock = lock();
+        try { applyState((await request(button.dataset.stateUrl, body)).cart); }
+        catch (_) { /* Keep the last known state; the add action rechecks it before writing. */ }
+        finally { unlock(); }
+      }
+      async function updateQuantity() {
+        if (busy || !cartKey) return;
+        validateQuantity();
+        if (!quantity.reportValidity()) return;
+        const wanted = Number(quantity.value);
+        const key = cartKey;
+        const unlock = lock();
+        feedback.textContent = '';
+        try {
+          const json = await request(button.dataset.editUrl, new URLSearchParams({key:String(key),quantity:String(wanted)}));
+          if (json.error) throw new Error('cart');
+          applyState(json.cart);
+          feedback.textContent = '';
+          await refreshCount();
+        } catch (_) {
+          quantity.value = savedQuantity;
+          feedback.textContent = english ? 'Could not update quantity. Please try again.' : 'Не удалось изменить количество. Попробуйте ещё раз.';
+        }
+        finally { unlock(); if (!cartKey) button.focus({preventScroll:true}); }
+      }
+      quantity.addEventListener('input', function () {
+        feedback.textContent = '';
+        updatePurchaseControls();
+      });
+      form.addEventListener('change', function (event) {
+        if (event.target === quantity) {
+          feedback.textContent = '';
+          updatePurchaseControls();
+          updateQuantity();
+        }
+        else if (event.target.name && (event.target.name.startsWith('option[') || event.target.name === 'subscription_plan_id')) {
+          feedback.textContent = ''; syncSelection();
+        }
+      });
+      button.addEventListener('click', async function () {
+        if (busy || button.disabled) return;
+        if (cartKey && Number(quantity.value) !== savedQuantity) {
+          if (!quantity.reportValidity()) return;
+          const wanted = Number(quantity.value);
+          await updateQuantity();
+          if (!cartKey || savedQuantity !== wanted) return;
+        }
+        if (cartKey) { window.location.assign(button.dataset.cartUrl.replace(/&amp;/g, '&')); return; }
+        if (!form.reportValidity()) return;
+        const body = new URLSearchParams(new FormData(form));
+        const unlock = lock();
+        feedback.textContent = '';
+        form.querySelectorAll('.imm-product__error').forEach(el => { el.textContent = ''; });
+        try {
+          const current = (await request(button.dataset.stateUrl, body)).cart;
+          if (current && Number(current.key)) { applyState(current); feedback.textContent = ''; return; }
+          const json = await request(button.dataset.url, body);
+          if (json.error) {
+            if (typeof json.error === 'object') Object.entries(json.error).forEach(([key,text]) => {
+              const el = document.getElementById('error-' + key.replace(/_/g,'-')); if (el) el.textContent = text;
+            });
+            feedback.textContent = (typeof json.error === 'string' ? [json.error] : Object.values(json.error)).join(' '); return;
+          }
+          if (!json.success) throw new Error('response');
+          applyState(json.cart);
+          feedback.textContent = '';
+          await refreshCount();
+        } catch (_) {
+          feedback.textContent = english ? 'Could not add the item. Please try again.' : 'Не удалось добавить товар. Попробуйте ещё раз.';
+        } finally { unlock(); }
+      });
+      form.addEventListener('submit', function (event) { event.preventDefault(); button.click(); });
+      window.addEventListener('pageshow', syncSelection);
+      window.addEventListener('focus', syncSelection);
+      document.addEventListener('visibilitychange', function () { if (!document.hidden) syncSelection(); });
+      syncSelection();
+    }
+    if (window.jQuery) {
+      let countTimer;
+      jQuery(document).on('ajaxComplete.immCommerce', function (_, xhr, options) {
+        if (xhr.status === 200 && /route=checkout(?:\/|%2F)cart\.(?:add|edit|remove|list)/.test(options.url || '')) {
+          clearTimeout(countTimer); countTimer = setTimeout(refreshCount, 80);
+        }
+      });
+    }
+  });
+})();

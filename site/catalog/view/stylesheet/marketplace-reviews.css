@@ -1,0 +1,100 @@
+.imm-market-reviews {
+  width:min(100%,1100px);
+  margin:64px auto 52px;
+  padding-top:28px;
+  border-top:1px solid #d8d2c8;
+}
+.imm-market-reviews__head {
+  display:flex;
+  align-items:end;
+  justify-content:space-between;
+  gap:24px;
+  margin-bottom:26px;
+}
+.imm-market-reviews__eyebrow {
+  display:block;
+  margin-bottom:7px;
+  color:#b62532;
+  font:800 11px/1.2 "TildaSans","Segoe UI",sans-serif;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+}
+.imm-market-reviews h2 {
+  margin:0;
+  color:#171a1f;
+  font-family:"Cormorant Garamond",Georgia,serif;
+  font-size:clamp(38px,5vw,64px);
+  font-weight:600;
+  line-height:.95;
+}
+.imm-market-reviews__count { color:#77716a; font-size:13px; }
+.imm-market-reviews__grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+.imm-market-review {
+  display:flex;
+  min-width:0;
+  flex-direction:column;
+  padding:24px;
+  border:1px solid #ded9d1;
+  border-radius:6px;
+  background:#fff;
+}
+.imm-market-review__top { display:flex; align-items:center; justify-content:space-between; gap:16px; }
+.imm-market-review__source {
+  display:inline-flex;
+  align-items:center;
+  min-height:28px;
+  padding:5px 10px;
+  border-radius:999px;
+  color:#fff;
+  font:800 11px/1 "TildaSans","Segoe UI",sans-serif;
+  letter-spacing:.06em;
+}
+.imm-market-review__source--wb { background:#7b2cbf; }
+.imm-market-review__source--ozon { background:#005bff; }
+.imm-market-review__stars { color:#b62532; letter-spacing:2px; white-space:nowrap; }
+.imm-market-review__author { margin:20px 0 0; color:#171a1f; font-size:17px; font-weight:800; }
+.imm-market-review__date { margin-left:8px; color:#8a837a; font-size:12px; font-weight:400; }
+.imm-market-review__text {
+  margin:14px 0 0;
+  color:#393633;
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:16px;
+  line-height:1.62;
+}
+.imm-market-review__detail { margin:13px 0 0; color:#5c5651; font-size:14px; line-height:1.5; }
+.imm-market-review__detail strong { color:#25211e; }
+.imm-market-review__link {
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  align-self:flex-start;
+  margin-top:auto;
+  padding-top:20px;
+  color:#b62532;
+  font-size:12px;
+  font-weight:800;
+  text-decoration:none;
+  text-transform:uppercase;
+}
+.imm-market-review__link:hover { color:#861b24; text-decoration:underline; text-underline-offset:3px; }
+html[data-theme="dark"] .imm-market-reviews { border-color:#343a42; }
+html[data-theme="dark"] .imm-market-reviews h2,
+html[data-theme="dark"] .imm-market-review__author { color:#f2f0eb; }
+html[data-theme="dark"] .imm-market-review { border-color:#343a42; background:#1b1e22; }
+html[data-theme="dark"] .imm-market-review__text { color:#d3cfc8; }
+html[data-theme="dark"] .imm-market-review__detail { color:#b8bdc3; }
+html[data-theme="dark"] .imm-market-review__detail strong { color:#f2f0eb; }
+html[data-theme="dark"] .imm-market-reviews__eyebrow,
+html[data-theme="dark"] .imm-market-review__stars,
+html[data-theme="dark"] .imm-market-review__link {
+  color: var(--imm-red, #ff8b90);
+}
+html[data-theme="dark"] .imm-market-review__link:hover {
+  color: var(--imm-red-hover, #ffb0b3);
+}
+@media(max-width:700px) {
+  .imm-market-reviews { width:calc(100% - 28px); margin-top:46px; }
+  .imm-market-reviews__head { align-items:start; flex-direction:column; gap:8px; }
+  .imm-market-reviews__grid { grid-template-columns:1fr; }
+  .imm-market-review { padding:20px; border-radius:0; }
+}
