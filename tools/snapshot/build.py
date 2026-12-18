@@ -74,6 +74,9 @@ def link_target(raw, base, cur_file, kind):
     path = unquote(urlsplit(url).path).lstrip("/")
     if (ASSETS / path).is_file():
         return rel_from(path, cur_file) + frag
+    # файл лежит только на боевом immunitet.org (как в оригинале): оставляем ссылку туда
+    if re.search(r"//(www\.)?immunitet\.org/", raw) and re.search(r"\.(jpe?g|png|webp|gif|svg|pdf|docx?)$", path, re.I):
+        return "https://immunitet.org/" + quote(path, safe="/.-_~%") + frag
     # страницы нет в снимке (корзина, кабинет, 404): ведём на относительный путь, чтобы не уходить на тестовый домен
     q = urlsplit(url).query
     return rel_from(path + "/" if kind == "page" else path, cur_file) + (f"?{q}" if q else "") + frag

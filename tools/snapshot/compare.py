@@ -61,7 +61,10 @@ async def shot(ctx, url, path, errors=None, failed=None):
         except Exception as e:  # страница сама ушла на другой адрес
             if errors is not None:
                 errors.append(f"navigated to {page.url}: {str(e)[:80]}")
-            await page.wait_for_load_state("networkidle")
+            try:
+                await page.wait_for_load_state("networkidle", timeout=20000)
+            except Exception:
+                pass
     try:
         await page.wait_for_function("Array.from(document.images).every(i => i.complete)", timeout=8000)
     except Exception:
@@ -91,6 +94,12 @@ def diff(a, b):
 async def main():
     OUT.mkdir(parents=True, exist_ok=True)
     res = {}
+    global done
+    done = set()
+    jl = OUT / "results.jsonl"
+    if jl.exists():
+        for line in jl.read_text(encoding="utf-8").splitlines():
+            r = json.loads(line); done.add(r.pop("path"))
     async with async_playwright() as pw:
         br = await pw.chromium.launch(args=["--host-resolver-rules=MAP testing.vitafon.ru 212.92.101.71, MAP vasil.crazytest.ru 87.236.16.91"])
         mobile = WIDTH < 768
@@ -101,15 +110,28 @@ async def main():
 
         async def one(i, item):
             path, o, s = item
-            key = path.strip("/").replace("/", "__").replace("?", "_") or "home"
+            if path in done:
+                return
+            key = (path.strip("/").replace("/", "__").replace("?", "_") or "home") + f".{i}"
             a, b = OUT / f"{key}.orig.png", OUT / f"{key}.static.png"
             errors, failed = [], []
             async with sem:
+              try:
                 await shot(c1, o, a)
                 final = await shot(c2, s, b, errors, failed)
                 if final.rstrip("/") != s.rstrip("/"):
                     errors.append(f"final url {final}")
-            pct, ha, hb = diff(a, b)
+              except Exception as e:
+                errors.append(f"shot: {e}"[:200])
+                for f in (a, b):
+                    if not f.exists():
+                        Image.new("RGB", (WIDTH, 10), "white").save(f)
+                    if not f.with_suffix(".txt").exists():
+                        f.with_suffix(".txt").write_text("", encoding="utf-8")
+            try:
+                pct, ha, hb = diff(a, b)
+            except Exception as e:
+                errors.append(f"diff: {e}"[:200]); pct, ha, hb = -1, 0, 0
             import difflib
             ta = a.with_suffix(".txt").read_text(encoding="utf-8").split()
             tb = b.with_suffix(".txt").read_text(encoding="utf-8").split()
@@ -118,11 +140,16 @@ async def main():
             res[path] = {"text_sim": text_sim, "diff_pct": pct, "h_orig": ha, "h_static": hb, "errors": errors[:10], "failed": sorted(set(failed))[:20]}
             if pct < 1 and abs(ha - hb) < 5:  # совпало: снимки не храним
                 a.unlink(); b.unlink()
+            with open(OUT / "results.jsonl", "a", encoding="utf-8") as fh:
+                fh.write(json.dumps({"path": path, **res[path]}, ensure_ascii=False) + "\n")
             print(f"{i+1}/{len(pages)} text {text_sim:5.1f}% px {pct:5.2f}% h {ha}/{hb} err {len(errors)} fail {len(set(failed))} {path}", flush=True)
 
         await asyncio.gather(*(one(i, p) for i, p in enumerate(pages)))
         await br.close()
-    (OUT / "report.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
+    allres = {}
+    for line in (OUT / "results.jsonl").read_text(encoding="utf-8").splitlines():
+        r = json.loads(line); allres[r.pop("path")] = r
+    (OUT / "report.json").write_text(json.dumps(allres, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 asyncio.run(main())
