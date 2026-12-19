@@ -61,6 +61,37 @@ def rel_from(target_file, cur_file):
     return quote(r, safe="/.-_~%#?=&")
 
 
+_listing = {}
+CASE_FIXES = set()
+
+
+def real_case(path):
+    """Путь с тем регистром букв, как файл реально лежит на диске.
+
+    Windows не различает регистр, а Linux-сервер различает: ссылка на korset.jpg
+    при файле Korset.jpg на стенде даст 404. Поэтому ссылку подгоняем под файл.
+    """
+    # файл, чьё имя совпало с другим с точностью до регистра, лежит рядом с суффиксом --case2
+    stem, dot, ext = path.rpartition(".")
+    alt = f"{stem}--case2.{ext}"
+    if (ASSETS / alt).is_file():
+        listing = {n for n in os.listdir((ASSETS / path).parent)}
+        if path.rsplit("/", 1)[-1] not in listing:
+            CASE_FIXES.add((path, alt))
+            return alt
+    cur, out = ASSETS, []
+    for part in path.split("/"):
+        if cur not in _listing:
+            _listing[cur] = {n.lower(): n for n in os.listdir(cur)} if cur.is_dir() else {}
+        name = _listing[cur].get(part.lower(), part)
+        out.append(name)
+        cur = cur / name
+    fixed = "/".join(out)
+    if fixed != path:
+        CASE_FIXES.add((path, fixed))
+    return fixed
+
+
 def link_target(raw, base, cur_file, kind):
     if not raw or raw.startswith(("#", "mailto:", "tel:", "javascript:", "data:")):
         return raw
@@ -73,7 +104,7 @@ def link_target(raw, base, cur_file, kind):
         return rel_from(pages[url], cur_file) + frag
     path = unquote(urlsplit(url).path).lstrip("/")
     if (ASSETS / path).is_file():
-        return rel_from(path, cur_file) + frag
+        return rel_from(real_case(path), cur_file) + frag
     # файл лежит только на боевом immunitet.org (как в оригинале): оставляем ссылку туда
     if re.search(r"//(www\.)?immunitet\.org/", raw) and re.search(r"\.(jpe?g|png|webp|gif|svg|pdf|docx?)$", path, re.I):
         return "https://immunitet.org/" + quote(path, safe="/.-_~%") + frag
@@ -159,6 +190,8 @@ def main():
             shutil.copy2(f, out)
     for url, rel in pages.items():
         build_page(url, rel)
+    (ROOT / "case_fixes.txt").write_text("\n".join(f"{a} -> {b}" for a, b in sorted(CASE_FIXES)), encoding="utf-8")
+    print("case fixes:", len(CASE_FIXES))
     print("pages:", len(pages), "files:", sum(1 for _ in SITE.rglob("*") if _.is_file()))
 
 
