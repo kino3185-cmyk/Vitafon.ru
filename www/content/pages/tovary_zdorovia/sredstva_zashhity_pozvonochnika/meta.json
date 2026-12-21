@@ -3,5 +3,43 @@
  "title": "Средства защиты позвоночника",
  "body_class": "",
  "meta": "<meta content=\"Средства защиты позвоночника: товары, характеристики, цены и практическая информация на сайте Иммунитет.орг.\" name=\"description\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"website\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Средства защиты позвоночника\" property=\"og:title\"/>\n<meta content=\"Средства защиты позвоночника: товары, характеристики, цены и практическая информация на сайте Иммунитет.орг.\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/tovary_zdorovia/sredstva_zashhity_pozvonochnika\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Средства защиты позвоночника\" name=\"twitter:title\"/>\n<meta content=\"Средства защиты позвоночника: товары, характеристики, цены и практическая информация на сайте Иммунитет.орг.\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/tovary_zdorovia/sredstva_zashhity_pozvonochnika#webpage\",\"url\":\"https://immunitet.org/tovary_zdorovia/sredstva_zashhity_pozvonochnika\",\"name\":\"Средства защиты позвоночника\",\"description\":\"Средства защиты позвоночника: товары, характеристики, цены и практическая информация на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/tovary_zdorovia/sredstva_zashhity_pozvonochnika#webpage\",\"url\":\"https://immunitet.org/tovary_zdorovia/sredstva_zashhity_pozvonochnika\",\"name\":\"Средства защиты позвоночника\",\"description\":\"Средства защиты позвоночника: товары, характеристики, цены и практическая информация на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/tovary_zdorovia/sredstva_zashhity_pozvonochnika/%D0%BF%D0%BE%D0%B4%D1%83%D1%88%D0%BA%D0%B0",
+   "name": "Сиденье накладка-тренажер Дина М01 (цвет кофейный, велюр)",
+   "image": "{{B}}/image/cache/catalog/products-transparant/grizzly_bear-250x250.webp",
+   "text": "Сиденье накладка Дина М01 – это изобретение российских ученых биофизиков (патент РФ), не имеющее ана..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "4 990₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/tovary_dlya_zdorovya/tovary_dlya_zdorovya_pozvonochnika/nakladka_dina_m01_sidene_tsvet_kofeynyy/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/sredstva_zashhity_pozvonochnika/sidene-nakladka-dina-m01-old",
+   "name": "Сиденье накладка-тренажер Дина М01 (цвет серый, велюр)",
+   "image": "{{B}}/image/cache/catalog/products-transparant/wolf-250x250.webp",
+   "text": "Сиденье накладка Дина М01 – это изобретение российских ученых биофизиков (патент РФ), не имеющее ана..",
+   "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+   "price": "4 990₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/tovary_dlya_zdorovya/tovary_dlya_zdorovya_pozvonochnika/nakladka_dina_m01_sidene_seryy/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/sredstva_zashhity_pozvonochnika/sidene-nakladka-dina-m01",
+   "name": "Сиденье накладка Дина М01 (цвет черный)",
+   "image": "{{B}}/image/cache/catalog/products-transparant/pillow-250x250.webp",
+   "text": "Сиденье накладка Дина М01 – это изобретение российских ученых биофизиков (патент РФ), не имеющее ана..",
+   "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+   "price": "4 990₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/tovary_dlya_zdorovya/tovary_dlya_zdorovya_pozvonochnika/nakladka_dina_m01_sidene_tsvet_chernyy/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/sredstva_zashhity_pozvonochnika/nakladka-dina-m01-spinka",
+   "name": "Накладка на спинку Дина-М01",
+   "image": "{{B}}/image/cache/catalog/products-transparant/deformed_memory2-250x250.png",
+   "text": "В основе конструкции комплекта – изобретение биофизиков (патент РФ №2229227). Эффект антигиподинамии..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "2 820₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/index.php?route=product/search&search=%D0%9D%D0%B0%D0%BA%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0%20%D0%BD%D0%B0%20%D1%81%D0%BF%D0%B8%D0%BD%D0%BA%D1%83%20%D0%94%D0%B8%D0%BD%D0%B0-%D0%9C01"
+  }
+ ]
 }

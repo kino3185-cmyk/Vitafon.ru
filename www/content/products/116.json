@@ -1,0 +1,184 @@
+{
+ "id": 116,
+ "name": "Виброакустический корсет с блоком управления Витафон-5",
+ "category": {
+  "name": "Дополнения к медицинским аппаратам Витафон",
+  "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon"
+ },
+ "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"imm-product__stars imm-product__stars--empty\">\n<span>Пока нет оценок</span>\n</div>",
+ "options_html": "<div class=\"imm-product__options\">\n<h2 class=\"imm-product__options-title\">Доступные варианты</h2>\n<div class=\"imm-product__option required\">\n<label for=\"input-option-237\">Размер</label>\n<select class=\"imm-product__select\" id=\"input-option-237\" name=\"option[237]\">\n<option value=\"\">Выберите вариант</option>\n<option value=\"49\">XL</option>\n<option value=\"47\">M</option>\n<option value=\"48\">L</option>\n</select>\n<div class=\"imm-product__error\" id=\"error-option-237\"></div>\n</div>\n</div>",
+ "market_reviews": "",
+ "reviews_link": "0 отзывов",
+ "price": "17 500₽",
+ "price_block": "<span class=\"imm-product__price\">17 500₽</span>",
+ "intro": "<p>Блок управления аппарата Витафон-5 + виброакустический корсет – это комплект для тех, кто хочет выполнять процедуры в любом положении тела, а не только лёжа! Использование корсета с 12 встроенными виброфонами позволяет в автоматическом режиме воздействовать на жизненно важные органы (почки, печень и пояснично-крестцовый отдел позвоночник). Эти органы испы…</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
+ "gallery": {
+  "main": {
+   "href": "{{B}}/image/cache/catalog/products-transparant/vitafon-stripe-800x800.png",
+   "src": "{{B}}/image/cache/catalog/products-transparant/vitafon-stripe-500x500.png",
+   "title": "Виброакустический корсет с блоком управления Витафон-5"
+  },
+  "thumbs": [
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-01-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-01-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-02-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-02-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-03-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-03-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-04-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-04-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-05-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-05-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-06-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-06-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-07-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-07-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-08-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-08-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-09-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-09-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-10-800x800.png",
+    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-10-74x74.png"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-11-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-11-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-12-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-12-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-13-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-13-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-14-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-14-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-15-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-15-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-16-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-16-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-17-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-17-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-18-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-18-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-19-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-19-74x74.jpg"
+   }
+  ]
+ },
+ "order_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vibroakusticheskiy_korset_s_blokom_upravleniya_vitafon_5/",
+ "details": [
+  {
+   "title": "Обзор",
+   "open": true,
+   "html": "<dl>\n<div><dt>Модель:</dt><dd>Виброакустический корсет с блоком управления Витафон-5</dd></div> <div><dt>Производитель:</dt><dd>ООО \"Витафон\"</dd></div> <div><dt>Наличие:</dt><dd>Предзаказ</dd></div> </dl>"
+  },
+  {
+   "title": "Характеристики",
+   "open": false,
+   "html": "<div class=\"imm-product__side-specs\">\n<div class=\"imm-product__side-spec-group\">\n<h3>Основные параметры</h3> <dl>\n<div><dt>Количество режимов</dt><dd>9</dd></div>\n<div><dt>Количество одновременно подключаемых виброфонов</dt><dd>12</dd></div>\n<div><dt>Наличие аккумулятора</dt><dd>Да</dd></div>\n<div><dt>Наличие электронного экрана</dt><dd>Да</dd></div>\n<div><dt>Наличие таймера</dt><dd>Да</dd></div>\n<div><dt>Функция запоминания параметров последней процедуры</dt><dd>Да</dd></div>\n<div><dt>Наличие инфракрасного излучателя</dt><dd>Нет</dd></div>\n<div><dt>Наличие виброакустического матраца в доп. комплектации</dt><dd>Да</dd></div>\n<div><dt>Автоматические режимы работы</dt><dd>Да</dd></div>\n<div><dt>Вид реализации блока питания и блока управления</dt><dd>Отдельно</dd></div>\n</dl>\n</div>\n</div>"
+  },
+  {
+   "title": "Комплектация",
+   "open": false,
+   "html": "<div class=\"imm-product__side-extra\"><p>\n<strong>Комплектация:</strong></p>\n<ul>\n<li>\n\n\t\tблок управления аппарата Витафон-5,</li>\n<li>\n\n\t\tВиброакустический корсет с 12 виброфонами.</li>\n</ul>\n<p>\n<strong>Дополнительная комплектация (приобретается дополнительно):</strong></p>\n<ul>\n<li style=\"text-align: justify;\">\n<a href=\"{{B}}/tovary_zdorovia/dopolnenia_vitafon/blok_pitaniya_dlya_vitafon-5\" target=\"_blank\" title=\"Блок питания - зарядное устройство\">Блок питания-зарядное устройство</a>.</li>\n<li style=\"text-align: justify;\">\n<a href=\"{{B}}/tovary_zdorovia/dopolnenia_vitafon/matrac-orpo\" target=\"_blank\" title=\"Матрац ОРПО для Витафон-5\"><strong>Матрац ОРПО с 20 виброфонами</strong></a>. Виброфоны объединены по 4 штуки в модули и зафиксированы в матраце в области почек, печени, шейного, грудного и поясничного отделов позвоночника. Применяется совместно с блоком управления, входящим в основной комплект.</li>\n<li style=\"text-align: justify;\">\n\n\t\tДополнительные виброфоны <a href=\"{{B}}/tovary_zdorovia/dopolnenia_vitafon/vibrofony-v1\" target=\"_blank\" title=\"Виброфоны В1\">В1</a>, <a href=\"{{B}}/tovary_zdorovia/dopolnenia_vitafon/vibrofony-v2\" target=\"_blank\" title=\"Виброфоны В2\">В2</a>, <a href=\"{{B}}/tovary_zdorovia/dopolnenia_vitafon/vibrofony-v3\" target=\"_blank\" title=\"Виброфоны В3\">В3</a> (счетверенные виброфоны), <a href=\"{{B}}/tovary_zdorovia/dopolnenia_vitafon/vibrofony_v1-v1\" target=\"_blank\" title=\"Дополнительные виброфоны В1+В1\">В1+В1</a> (счетверенные виброфоны), <a href=\"{{B}}/tovary_zdorovia/dopolnenia_vitafon/vibrofony_v2-v2\" target=\"_blank\" title=\"Дополнительные виброфоны В2+В2\">В2+В2</a> (счетверенные виброфоны).</li>\n<li style=\"text-align: justify;\">\n<a href=\"{{B}}/tovary_zdorovia/dopolnenia_vitafon/razvetvitel_dlya_vibrofonov\" target=\"_blank\" title=\"Дополнительный разветвитель для виброфонов\">Дополнительный разветвитель для виброфонов</a>.</li>\n<li style=\"text-align: justify;\">\n<a href=\"{{B}}/tovary_zdorovia/dopolnenia_vitafon/manzheta_fiksiruyushhaya_kombinirovannaya\" target=\"_blank\" title=\"Манжета фиксирующая комбинированная (урологическая)\">Манжета фиксирующая комбинированная (урологическая).</a></li>\n<li>\n<a href=\"{{B}}/tovary_zdorovia/dopolnenia_vitafon/manzheta_fiksiruyushhaya_poyasnaya\" target=\"_blank\" title=\"Манжета фиксирующая поясная\">Манжета фиксирующая поясная.</a></li>\n</ul>\n</div>"
+  },
+  {
+   "title": "Параметры",
+   "open": false,
+   "html": "<div class=\"imm-product__side-extra\"><ul>\n<li>\n\n\t\tЧастоты в точках перегиба циклограммы изменения частоты микровибрации в диапазоне:</li>\n</ul>\n<p>\n\n\t             - нижняя частота первого поддиапазона (Fн1) - 30±10 Гц;</p>\n<p>\n\n\t             - верхняя частота первого поддиапазона (Fв1) - 1000±200 Гц;</p>\n<p>\n\n\t             - нижняя частота второго поддиапазона (Fн2) - 240±80 Гц;</p>\n<p>\n\n\t             - верхняя частота второго поддиапазона (Fв2) - 8500±1500 Гц.</p>\n<ul>\n<li>\n\n\t\tАмплитуда микровибрации мембраны каждого виброакустического преобразователя (виброфона) на самой нижней частоте Fн1 в пределах:</li>\n</ul>\n<p>\n\n\t             - виброфон сдвоенного типа В1 - 4±2 мкм; - виброфон сдвоенного типа В2 - 10±2 мкм.</p>\n<ul>\n<li>\n\n\t\tЧастота модуляции Fm в зависимости от режима находится в пределах:</li>\n</ul>\n<div id=\"im2\">\n<style scoped=\"scoped\" type=\"text/css\">\n\n#im2 TABLE { \n\nborder: 2px solid #e7e7e7; \n\nwidth: 100%; \n\nborder-collapse: collapse;\n\n}\n\n#im2 TH { \n\ntext-align: center; \n\nbackground: #428bca; \n\nborder: 2px solid #e7e7e7; \n\ncolor: white; \n\n} \n\n#im2 TD {\n\npadding: 5px; \n\ntext-align: center; \n\nborder: 2px solid #e7e7e7; \n\n}\t</style>\n<table>\n<tbody>\n<tr>\n<th>\n\n\t\t\t\t\tРЕЖИМ</th>\n<th>\n\n\t\t\t\t\t0</th>\n<th>\n\n\t\t\t\t\t1</th>\n<th>\n\n\t\t\t\t\t2</th>\n<th>\n\n\t\t\t\t\t3</th>\n<th>\n\n\t\t\t\t\t4</th>\n<th>\n\n\t\t\t\t\t5</th>\n<th>\n\n\t\t\t\t\t6</th>\n<th>\n\n\t\t\t\t\t7</th>\n<th>\n\n\t\t\t\t\t8</th>\n<th>\n\n\t\t\t\t\t9</th>\n</tr>\n<tr>\n<td>\n\n\t\t\t\t\tFm, Гц</td>\n<td>\n\n\t\t\t\t\t-</td>\n<td>\n\n\t\t\t\t\t0,25-0,33</td>\n<td>\n\n\t\t\t\t\t0,35-0,46</td>\n<td>\n\n\t\t\t\t\t0,52-0,69</td>\n<td>\n\n\t\t\t\t\t0,69-0,92</td>\n<td>\n\n\t\t\t\t\t1,04-1,38</td>\n<td>\n\n\t\t\t\t\t1,48-1,96</td>\n<td>\n\n\t\t\t\t\t2,17-2,88</td>\n<td>\n\n\t\t\t\t\t3,04-4,03</td>\n<td>\n\n\t\t\t\t\t4,35-5,75</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p>\n\n\t </p>\n<ul>\n<li>\n\n\t\tДлительность одного цикла изменения частоты: 60±10 сек.</li>\n</ul>\n</div>"
+  },
+  {
+   "title": "Заказ и доставка",
+   "open": true,
+   "html": "<p>Заказ оформляется у производителя или через оператора. Срок и способ доставки уточняются при подтверждении.</p>"
+  }
+ ],
+ "tabs": [
+  [
+   "tab-description",
+   "Описание"
+  ],
+  [
+   "tab-review",
+   "Отзывы (0)"
+  ]
+ ],
+ "description": "<p style=\"text-align: justify;\"><span style=\"font-size:18px;\">Блок управления аппарата Витафон-5 + виброакустический корсет – это комплект для тех, кто хочет выполнять процедуры в любом положении тела, а не только лёжа!</span></p>\n<p style=\"text-align: justify;\">Использование корсета с 12 встроенными виброфонами позволяет в автоматическом режиме воздействовать на жизненно важные органы (почки, печень и пояснично-крестцовый отдел позвоночник). Эти органы испытывают наибольший дефицит в мышечной микровибрации в пожилом возрасте, а также при низкой двигательной активности.</p>\n<p style=\"text-align: justify;\"><strong>Витафон-5 + корсет - это эффективность и новый уровень удобства использования. Может использоваться в профессиональной деятельности.</strong></p>\n<p style=\"text-align: justify;\">Также аппарат имеется встроенный таймер и электронный экран. Простота использования делает комплект доступным каждому.</p>\n<p style=\"text-align: justify;\">Корсет одевается на область поясницы (однако он не имеет ребер жесткости и не предназначен для фиксации спины).</p>\n<p><img alt=\"Виброакустический корсет Витафон\" src=\"{{B}}/image/data/products/korset/Korset-i-oblasti-na-tele.jpg\" style=\"width: 1024px; height: 255px;\" title=\"Виброакустический корсет Витафон\"/></p>\n<p style=\"text-align: justify;\">Корсет рекомендуется использовать при длительной статической нагрузке (сидение за компьютером), или напротив во время или сразу после перенапряжения мышц поясницы (наклоны, подъем тяжестей). Корсет также прекрасно подойдет для восстановления сил в условиях ограниченного времени, а также профилактики гипертонии, подагры и других заболеваний, которые развиваются при слабой функции почек и проблемах пояснично-крестцового отдела позвоночника.</p>\n<p style=\"text-align: justify;\">В течение одной процедуры нет необходимости переставлять вручную и держать виброфоны. Пользователь задает только общее время процедуры. Далее блок управления в автоматическом режиме попеременно включая и выключая виброфоны на различных областях организма выполнит программу фонирования. Время воздействия на каждую область распределяется оптимально с учетом общего времени фонирования согласно отработанным методикам.</p>\n<p style=\"text-align: justify;\"><strong>Виброакустический корсет является дополнением к аппарату Витафон-5, так как использует блок управления аппарата.</strong></p>\n<p style=\"text-align: justify;\">Корсет является эффективным средством лечения, улучшения результатов лечения, повышения работоспособности, улучшения самочувствия и качества жизни. Используется при лечении различных заболеваний и для выполнения программы по методике ОРПО, которая реализована в программном обеспечении аппарата Витафон-5.</p>\n<p style=\"text-align: justify;\">В корсет встроены 12 виброфонов (рис 1). Виброфоны зафиксированы и расположены внутри матраца таким образом, чтобы воздействовать на области почек (точки К), печени (точки М) поясничного (точки Е3) и крестцового (точки Е4) отделов позвоночника. <strong>В данном варианте исключена область желчного пузыря, что позволяет его использовать при желчно-каменной болезни.</strong> Применение корсета может быть рекомендовано при урологических заболеваниях, заболеваниях позвоночника и суставов, для улучшения здоровья мужчин и женщин, при заболеваниях желудочно-кишечного тракта и для быстрого восстановления организма после физических нагрузок.</p>\n<p style=\"text-align: justify;\">Рис. 1. Области воздействия</p>\n<p style=\"text-align: justify;\"><img alt=\"Корсет\" src=\"{{B}}/image/data/products/korset/korset.jpg\" style=\"width: 852px; height: 331px;\" title=\"Корсет\"/></p>\n<p style=\"text-align: justify;\">Рис.2 Корсет на манекене</p>\n<p style=\"text-align: justify;\"><img alt=\"Корсет на манекене\" src=\"{{B}}/image/data/products/korset/korset-maneken-200x283-web.jpg\" style=\"width: 200px; height: 283px; float: left; margin-right: 20px;\" title=\"Корсет на манекене\"/>В течение одной процедуры нет необходимости переставлять и держать виброфоны. Пользователь задает только общее время процедуры. Далее блок управления в автоматическом режиме попеременно включая и выключая виброфоны на различных областях организма выполнит программу фонирования. Время воздействия на каждую область распределяется оптимально с учетом общего времени фонирования согласно отработанным методикам.</p>\n<p style=\"text-align: justify;\">Корсет для большего комфорта одевается поверх нижнего тонкого белья, при этом виброфоны в корсете выбраны таким образом, чтобы воздействие осуществлялось с оптимальной амплитудой микровибрации.</p>\n<p> </p>\n<p style=\"text-align: center;\"><strong>Чтобы выбрать размер корсета необходимо воспользоваться следующей таблицей:</strong></p>\n<div id=\"im\">\n<style scoped=\"scoped\" type=\"text/css\">#im TABLE { \n\nborder: 2px solid #e7e7e7; \n\nwidth: 100%; \n\nborder-collapse: collapse;\n\n}\n\n#im TH { \n\ntext-align: center; \n\nbackground: #428bca; \n\nborder: 2px solid #e7e7e7; \n\ncolor: white; \n\n} \n\n#im TD {\n\npadding: 5px; \n\ntext-align: justify; \n\nborder: 2px solid #e7e7e7; \n\n}\n\n</style>\n<table>\n<tbody>\n<tr>\n<th>\n<p>Обхват под грудью на уровне солнечного сплетения или</p>\n<p>обхват посредине живота (наибольшее из значений)</p>\n</th>\n<th>Размер корсета</th>\n</tr>\n<tr>\n<td style=\"text-align: center;\">78-93 см</td>\n<td style=\"text-align: center;\">M</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">90-105 см</td>\n<td style=\"text-align: center;\">L</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">100-122 см</td>\n<td style=\"text-align: center;\">XL</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p> </p>\n<p style=\"text-align: justify;\">Перед покупкой ознакомьтесь с <a href=\"{{B}}/nauchnaya_osnova/pribor-vitafon-protivopokazaniya\" target=\"_blank\" title=\"Противопоказания\">противопоказаниями к применению</a>.</p>\n<p style=\"text-align: justify;\"><strong>ВНИМАНИЕ! </strong>Виброакустический корсет работает только от блока управления Витафон-5, с версией программы <strong>Pro3.6</strong>, которая появилась осенью 2020 года.</p>\n<p style=\"text-align: justify;\">Чтобы проверить будет ли виброакустический корсет работать с блоком управления Витафон-5, который у Вас уже есть, необходимо сделать следующее:</p>\n<p style=\"text-align: justify;\"><strong>1 ВАРИАНТ.</strong> Взять тонкую иголку и выполнить операцию “Сброс” согласно руководству по эксплуатации к аппарату: через 2-3 сек на 1 секунду появляется версия программы, которая зашита в блок управления.</p>\n<p style=\"text-align: justify;\"><img alt=\"Определение версии программы блока управления аппарата Витафон-5\" src=\"{{B}}/image/data/products/vitafon-5/Versiya-programmy.jpg\" style=\"width: 242px; height: 398px;\" title=\"Определение версии программы блока управления аппарата Витафон-5\"/></p>\n<p style=\"text-align: justify;\"><strong>2 ВАРИАНТ.</strong> Определить по уникальному заводскому номеру аппарата, который указан с обратной стороны блока управления и имеет следующий вид:</p>\n<p><strong>В20434715</strong></p>\n<p style=\"text-align: justify;\">Если первая пара цифр, меньше 20 после буквы \"В\" (например, 19), то в блоке управления нет дополнительной программы для виброакустического корсета. Блок необходимо перепрограммировать.</p>\n<p><strong>В<span style=\"color:#ff0000;\">20</span>434715</strong></p>\n<p style=\"text-align: justify;\">Если первая пара равна или больше цифр 20, но вторая пара цифр меньше 43, то в блоке управления также нет дополнительной программы для корсета. Блок необходимо перепрограммировать.</p>\n<p><strong>В20<span style=\"color:#ff0000;\">43</span>4715</strong></p>\n<p style=\"text-align: justify;\">Для того, чтобы перепрограммировать аппарат, необходимо отправить блок управления через курьерскую службу СДЭК. Пересылка блока управления и его перепрограммирование <strong>осуществляется за счет ООО «Витафон»</strong>.</p>\n<p style=\"text-align: justify;\">Для отправки блока управления аппарата «Витафон-5» на перепрограммирование (а также одновременно оформления заказа на виброакустический корсет) необходимо позвонить по телефону 8-800-100-19-45 (звонок по России бесплатный, время работы - ежедневно с 9 до 20 по московскому времении) и сообщить:</p>\n<ul>\n<li>фамилию, имя и отчество;</li>\n<li>контактный телефон и e-mail получателя;</li>\n<li>адрес получателя;</li>\n<li>серийный номер аппарата «Витафон-5».</li>\n</ul>\n<p style=\"text-align: justify;\">Перепрограммирование блока управления аппарата «Витафон-5» и обратная отправка покупателю осуществляется в течение 3-х дней с момента получения блока управления ООО «Витафон».</p>\n<p style=\"text-align: justify;\"> </p>\n<div id=\"hr2\">\n<style scoped=\"scoped\" type=\"text/css\">#hr2 hr {\n\n    border: 0;\n\n    height: 1px;\n\n    background-image: -webkit-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:    -moz-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:     -ms-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:      -o-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n}\n\n</style>\n<hr/>\n<p style=\"text-align: center;\"><span style=\"font-size: 16px;\">Гарантийный срок - 1 год</span><span style=\"font-size: 16px;\">.</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size:16px;\">Срок службы - не менее 5 лет.</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size:18px;\"><a href=\"{{B}}/download/instrukcii/korset.pdf\" target=\"_blank\" title=\"Посмотреть и скачать - Руководство по эксплуатации корсета\">Посмотреть и скачать Руководство по эксплуатации корсета</a>.</span></p>\n<hr/>\n<p> </p>\n</div>\n<table border=\"0\" cellpadding=\"1\" cellspacing=\"1\" style=\"width: 700px;\">\n<tbody>\n<tr>\n<td><strong><img alt=\"Перезвоните мне!\" class=\"lazy_inst\" data-=\"\" src=\"{{B}}/image/data/Posts/%20%D1%81%20%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D0%BE%D0%BC.jpg\" style=\"width: 200px; height: 179px; float: left;\" title=\"Перезвоните мне!\"/></strong><br/>\n\n\t\t\t </td>\n<td>\n<p style=\"text-align: center;\"><strong>Если у Вас возникли вопросы</strong></p>\n<p style=\"text-align: center;\"><strong>     оставьте заявку на обратный звонок</strong></p>\n<p style=\"text-align: center;\"> </p>\n<div id=\"callback\">\n<div style=\"text-align: center;\"><strong><strong><button class=\"btn-callback mmr-callback-trigger\" type=\"button\">Перезвоните мне!</button></strong></strong></div>\n</div>\n<p style=\"text-align: center;\"> </p>\n<p style=\"text-align: center;\"><strong>      и мы обязательно перезвоним Вам!</strong></p>\n<div> </div>\n</td>\n</tr>\n</tbody>\n</table>\n<p> </p>\n",
+ "related": [
+  {
+   "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-5-bazovyj-matrac-orpo",
+   "name": "Витафон-5 (стандартная комплектация) + Матрац ОРПО",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-5-standart-ORPO-250x250.webp",
+   "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
+   "rating_html": "<div aria-label=\"Рейтинг 4.8 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>4.8</span>\n</div>",
+   "price": "29 500₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_5_standartnaya_komplektatsiya_matrats_orpo/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-5-rasshir-matrac-orpo",
+   "name": "Витафон-5 (расширенная комплектация) + Матрац ОРПО",
+   "image": "{{B}}/image/cache/catalog/products-transparant/mr_vitafon-250x250.png",
+   "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
+   "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+   "price": "31 540₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_5_rasshirennaya_komplektatsiya_matrats_orpo/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-5-standart-polumatrac-orpo",
+   "name": "Витафон-5 (стандартная комплектация) + виброакустический корсет",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon5-vibroacoustic-corset-250x250.webp",
+   "text": "О том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице: \"Как в..",
+   "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+   "price": "23 650₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_5_standartnaya_komplektatsiya_vibroakusticheskiy_korset_/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-5-gryzha",
+   "name": "Комплект Витафон-5 для межпозвонковой грыжи",
+   "image": "{{B}}/image/cache/catalog/products-transparant/complekt-vitafon5-gryzha-250x250.webp",
+   "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
+   "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+   "price": "18 990₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/komplekt_vitafon_5_dlya_pozvonochnika_mezhpozvonkovaya_gryzha_osteokhondroz_gryzhi/"
+  }
+ ],
+ "related_title": "С этим товаром также смотрят",
+ "modal_image": "{{B}}/image/cache/catalog/products-transparant/vitafon-stripe-500x500.png",
+ "modal_price_html": "<p class=\"imm-product-order-dialog__price\">17 500₽</p>",
+ "reviews_pages": {
+  "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",
+  "2": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n"
+ }
+}

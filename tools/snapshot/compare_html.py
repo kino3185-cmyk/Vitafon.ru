@@ -8,8 +8,9 @@ import aiohttp
 from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).parent
-OLD = "http://vasil.crazytest.ru/vitafon.ru/"
-NEW = "http://vasil.crazytest.ru/vitafon-next"
+OLD = "http://vasil.crazytest.ru/vitafon-static/"
+NEW = "http://vasil.crazytest.ru/vitafon.ru"
+ONLY = sys.argv[1] if len(sys.argv) > 1 else ""  # часть адреса: сверить только такие страницы
 pages = []
 for rel in sorted(p.relative_to(ROOT.parent / "site").as_posix() for p in (ROOT.parent / "site").rglob("*.html")):
     if rel.startswith("en/"):
@@ -17,7 +18,8 @@ for rel in sorted(p.relative_to(ROOT.parent / "site").as_posix() for p in (ROOT.
     m = re.match(r"(.*?)/?index(?:\.page-(\d+))?\.html$", rel)
     old = OLD + (rel[: -len("index.html")] if rel.endswith("index.html") else rel)
     new = NEW + ("/" + m.group(1) if m.group(1) else "/") + (f"?page={m.group(2)}" if m.group(2) else "")
-    pages.append((rel, old, new))
+    if ONLY in rel:
+        pages.append((rel, old, new))
 
 
 def norm_url(u, base):
@@ -27,7 +29,7 @@ def norm_url(u, base):
     if a.netloc != "vasil.crazytest.ru":
         return u
     path = unquote(a.path)
-    for pre in ("/vitafon.ru", "/vitafon-next"):
+    for pre in ("/vitafon.ru", "/vitafon-next", "/vitafon-static"):
         if path.startswith(pre):
             path = path[len(pre):]
     path = re.sub(r"/index\.page-(\d+)\.html$", r"?page=\1", path)

@@ -3,5 +3,97 @@
  "title": "ООО \"Витафон\"",
  "body_class": "",
  "meta": "<meta content=\"ООО \" name=\"description\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"website\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content='ООО \"Витафон\"' property=\"og:title\"/>\n<meta content=\"ООО \" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/ooo_vitafon?page=3\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content='ООО \"Витафон\"' name=\"twitter:title\"/>\n<meta content=\"ООО \" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/ooo_vitafon?page=3#webpage\",\"url\":\"https://immunitet.org/ooo_vitafon?page=3\",\"name\":\"ООО \\u0026quot;Витафон\\u0026quot;\",\"description\":\"ООО \\u0022Витафон\\u0022 — понятная и основанная на источниках информация на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/ooo_vitafon?page=3#webpage\",\"url\":\"https://immunitet.org/ooo_vitafon?page=3\",\"name\":\"ООО \\u0026quot;Витафон\\u0026quot;\",\"description\":\"ООО \\u0022Витафон\\u0022 — понятная и основанная на источниках информация на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/ooo_vitafon/manzheta_fiksiruyushhaya_poyasnaya?page=3",
+   "name": "Манжета фиксирующая поясная",
+   "image": "{{B}}/image/cache/catalog/products-transparant/strap-250x250.png",
+   "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей.\n\n\n\nМанжета состоит из ремня..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "850₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/manzheta_fiksiruyushchaya_poyasnaya/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/ooo_vitafon/manzheta-fiksiruyushchaya-pozvonochnaya?page=3",
+   "name": "Манжета позвоночная (для позвоночника и области почек)",
+   "image": "{{B}}/image/cache/catalog/products-transparant/shield-like-thingy-250x250.png",
+   "text": "Манжета для позвоночника и области почек повышает удобство фиксации виброфонов аппаратов серии «Вита..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "850₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/manzheta_pozvonochnaya_dlya_pozvonochnika_i_oblasti_pochek_/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/ooo_vitafon/manzheta_fiksiruyushhaya_kombinirovannaya?page=3",
+   "name": "Манжета урологическая",
+   "image": "{{B}}/image/cache/catalog/products-transparant/butt-250x250.png",
+   "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей.\n\n\n\nМанжета состоит из трех ..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "850₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/manzheta_urologicheskaya/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/ooo_vitafon/manzheta-plechevaya?page=3",
+   "name": "Манжета фиксирующая плечевая",
+   "image": "{{B}}/image/cache/catalog/products-transparant/armmmmmmhmhmhm-250x250.png",
+   "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей.\n\n\n\nДля удобства применения ..",
+   "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+   "price": "850₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/manzheta_plechevaya/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/ooo_vitafon/nabor_fiksiruyushhih_manzhet_dlya_ruk_i_nog?page=3",
+   "name": "Набор фиксирующих манжет для рук и ног",
+   "image": "{{B}}/image/cache/catalog/products-transparant/many_straps-250x250.png",
+   "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей.\n\n\n\nКомплект состоит:\n\n\n\n\n\n\t..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "850₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/manzhety_fiksiruyushchie_nabor_dlya_ruk_i_nog/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/ooo_vitafon/mnogofunkcionalnyj-komplekt-manzhet?page=3",
+   "name": "Многофункциональный комплект фиксирующих манжет: для рук, ног и пояса",
+   "image": "{{B}}/image/cache/catalog/products-transparant/lotta-straps-250x250.png",
+   "text": "Комплект манжет подойдет для фиксации преобразователей на руках, ногах, а также над такими точками, ..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "950₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/komplekt_fiksiruyushchikh_manzhet_mnogofunktsionalnyy_dlya_ruk_nog_i_poyasa/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/ooo_vitafon/manzheta-dlya-kolennogo-sustava?page=3",
+   "name": "Манжета фиксирующая для коленного сустава",
+   "image": "{{B}}/image/cache/catalog/products-transparant/knee_pad_que_question_mark-250x250.png",
+   "text": "Установка 4 виброфонов применяется при больших размерах сустава или при недостаточности эффекта от 2..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "850₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/manzhety_fiksiruyushchie_dlya_kolennogo_sustava_obkhvat_32_54sm/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/ooo_vitafon/mini-manzheta?page=3",
+   "name": "Мини-манжета",
+   "image": "{{B}}/image/cache/catalog/products-transparant/manzheta-250x250.png",
+   "text": "Мини-манжета состоит из двух съемных небольших карманов, в которые вставляются виброфоны, а также эл..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "430₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/mini_manzheta/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/ooo_vitafon/komplekt-manzhet-dlya-nog?page=3",
+   "name": "Комплект манжет для ног",
+   "image": "{{B}}/image/cache/catalog/products-transparant/nozhnaya-manzheta-250x250.webp",
+   "text": "Данный комплект в наибольшей степени подходит для фиксации виброфонов при фонировании голеней сразу ..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "850₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/komplekt_manzhet_dlya_nog/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/ooo_vitafon/vibrofony-v1?page=3",
+   "name": "Виброфоны В1",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vibrofon-v1-250x250.png",
+   "text": "#hr2 hr {\n\n    border: 0;\n\n    height: 1px;\n\n    background-image: -webkit-linear-gradient(left, rgb..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "890₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vibrofony_v1/"
+  }
+ ]
 }

@@ -1,0 +1,113 @@
+{
+ "id": 76,
+ "name": "Манжета фиксирующая поясная",
+ "category": {
+  "name": "Дополнения к медицинским аппаратам Витафон",
+  "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon"
+ },
+ "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"imm-product__stars imm-product__stars--empty\">\n<span>Пока нет оценок</span>\n</div>",
+ "options_html": "<div class=\"imm-product__options\">\n<h2 class=\"imm-product__options-title\">Доступные варианты</h2>\n<div class=\"imm-product__option required\">\n<label for=\"input-option-228\">Размер</label>\n<select class=\"imm-product__select\" id=\"input-option-228\" name=\"option[228]\">\n<option value=\"\">Выберите вариант</option>\n<option value=\"20\">S-M</option>\n<option value=\"21\">L-XL</option>\n</select>\n<div class=\"imm-product__error\" id=\"error-option-228\"></div>\n</div>\n</div>",
+ "market_reviews": "",
+ "reviews_link": "0 отзывов",
+ "price": "850₽",
+ "price_block": "<span class=\"imm-product__price\">850₽</span>",
+ "intro": "<p>Манжета одевается на тело под одежду или поверх одежды из тонких тканей. Манжета состоит из ремня и двух кармашков для преобразователей. Длина ремня легко регулируется с помощью двух рамок, а кармашки легко перемещаются вдоль него. Для использования манжеты следует: В соответствии с выбранными областями воздействия вложить преобразователи в кармашки. Наде…</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
+ "gallery": {
+  "main": {
+   "href": "{{B}}/image/cache/catalog/products-transparant/strap-800x800.png",
+   "src": "{{B}}/image/cache/catalog/products-transparant/strap-500x500.png",
+   "title": "Манжета фиксирующая поясная"
+  },
+  "thumbs": [
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/76/product-76-01-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/76/product-76-01-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/76/product-76-02-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/76/product-76-02-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/76/product-76-03-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/76/product-76-03-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/76/product-76-04-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/76/product-76-04-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/76/product-76-05-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/76/product-76-05-74x74.jpg"
+   }
+  ]
+ },
+ "order_url": "https://www.vitafon-market.ru/catalog/manzhety/manzheta_fiksiruyushchaya_poyasnaya/",
+ "details": [
+  {
+   "title": "Обзор",
+   "open": true,
+   "html": "<dl>\n<div><dt>Модель:</dt><dd>Манжета фиксирующая поясная</dd></div> <div><dt>Производитель:</dt><dd>ООО \"Витафон\"</dd></div> <div><dt>Наличие:</dt><dd>Предзаказ</dd></div> </dl>"
+  },
+  {
+   "title": "Заказ и доставка",
+   "open": true,
+   "html": "<p>Заказ оформляется у производителя или через оператора. Срок и способ доставки уточняются при подтверждении.</p>"
+  }
+ ],
+ "tabs": [
+  [
+   "tab-description",
+   "Описание"
+  ],
+  [
+   "tab-review",
+   "Отзывы (0)"
+  ]
+ ],
+ "description": "<p style=\"text-align: justify;\">Манжета одевается на тело под одежду или поверх одежды из тонких тканей.</p>\n<p style=\"text-align: justify;\">Манжета состоит из ремня и двух кармашков для преобразователей. Длина ремня легко регулируется с помощью двух рамок, а кармашки легко перемещаются вдоль него.</p>\n<p style=\"text-align: justify;\">Для использования манжеты следует:</p>\n<ul>\n<li style=\"text-align: justify;\">В соответствии с выбранными областями воздействия вложить преобразователи в кармашки.</li>\n<li style=\"text-align: justify;\">Надеть манжету и переместить фиксирующие части по ремням так, чтобы преобразователи оказались над выбранными областями воздействия.</li>\n</ul>\n<p>Чтобы определить размер манжеты необходимо воспользоваться нижеуказанной таблицей:</p>\n<div id=\"im\">\n<style scoped=\"scoped\" type=\"text/css\">#im TABLE { \n\nborder: 2px solid #e7e7e7; \n\nwidth: 100%; \n\nborder-collapse: collapse;\n\n}\n\n#im TH { \n\ntext-align: center; \n\nbackground: #428bca; \n\nborder: 2px solid #e7e7e7; \n\ncolor: white; \n\n} \n\n#im TD {\n\npadding: 5px; \n\ntext-align: center; \n\nborder: 2px solid #e7e7e7; \n\n}\n\n</style>\n<table>\n<tbody>\n<tr>\n<th>Обхват тела на уровне пупка</th>\n<th>Размер манжеты</th>\n</tr>\n<tr>\n<td>68-92 см</td>\n<td>S-M</td>\n</tr>\n<tr>\n<td>92-140 см</td>\n<td>L-XL</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p> </p>\n<p><strong>Для удобства применения</strong> рекомендуется приобрести <a href=\"{{B}}/tovary_zdorovia/dopolnenia_vitafon/vibrofony-v1\" target=\"_blank\" title=\"Виброфоны В1\">дополнительно виброфоны В1</a> (для области поясницы) или <a href=\"{{B}}/tovary_zdorovia/dopolnenia_vitafon/vibrofony-v2\" target=\"_blank\" title=\"Виброфоны В2\">В2</a> (для области почек) <strong>чтобы использовать их только в манжете</strong> (если манжета используется вместе с аппаратом <a href=\"{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-5\" target=\"_blank\" title=\"Витафон-5\">Витафон-5</a>).</p>\n<p>Аналогично дополнительно можно приобрести <a href=\"{{B}}/tovary_zdorovia/dopolnenia_vitafon/sdvoennye_vibrofony\" target=\"_blank\" title=\"Сдвоенные виброфоны для аппарата Витафон-2\">сдвоенные виброфоны</a>, если манжета будет использоваться с аппаратом <a href=\"{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-2\" target=\"_blank\" title=\"Аппарат Витафон-2\">Витафон-2</a>.</p>\n<div id=\"hr2\">\n<style scoped=\"scoped\" type=\"text/css\">#hr2 hr {\n\n    border: 0;\n\n    height: 1px;\n\n    background-image: -webkit-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:    -moz-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:     -ms-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:      -o-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n}\n\n</style>\n<hr/>\n<p style=\"text-align: center;\"><span style=\"font-size:18px;\">Гарантийный срок эксплуатации - 6 месяцев (<a href=\"{{B}}/garantia_remont\" target=\"_blank\" title=\"Гарантия и ремонт\">подробнее о гарантийном обслуживании</a>).</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size:18px;\">Срок службы - не менее 1 года.</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size:18px;\"><a href=\"{{B}}/download/instrukcii/manzheta_poiasnaia_instrukciya.pdf\" target=\"_blank\" title=\"Посмотреть и скачать - Руководство по эксплуатации - Манжета фиксирующая поясная\">Посмотреть и скачать Руководство по эксплуатации</a>.</span></p>\n<hr/></div>\n<p> </p>\n",
+ "related": [
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/matrac-orpo",
+   "name": "Матрац ОРПО",
+   "image": "{{B}}/image/cache/catalog/products-transparant/orpo_matras-250x250.png",
+   "text": "Матрац ОРПО является дополнением к аппарату Витафон-5, так как использует блок управления аппарата.\n..",
+   "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+   "price": "15 250₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/dopolnitelnaya_komplektatsiya/dopolnitelnaya_komplektatsiya_k_apparatu_vitafon_5/matrats_orpo_dlya_vitafon_5/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/manzheta_poyasnichno-grudnaya_s_vibrofonami-v1",
+   "name": "Манжета для межпозвонковой грыжи c виброфонами В1+В1 к Витафону-5",
+   "image": "{{B}}/image/cache/catalog/products-transparant/different-sizes-250x250.png",
+   "text": "Пояснично-грудная манжета предназначена для фиксации виброфонов при лечении грыжи межпозвонкового ди..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "1 300₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/index.php?route=product/search&search=%D0%9C%D0%B0%D0%BD%D0%B6%D0%B5%D1%82%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BC%D0%B5%D0%B6%D0%BF%D0%BE%D0%B7%D0%B2%D0%BE%D0%BD%D0%BA%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%B3%D1%80%D1%8B%D0%B6%D0%B8%20c%20%D0%B2%D0%B8%D0%B1%D1%80%D0%BE%D1%84%D0%BE%D0%BD%D0%B0%D0%BC%D0%B8%20%D0%921%2B%D0%921%20%D0%BA%20%D0%92%D0%B8%D1%82%D0%B0%D1%84%D0%BE%D0%BD%D1%83-5"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/nabor_fiksiruyushhih_manzhet_dlya_ruk_i_nog",
+   "name": "Набор фиксирующих манжет для рук и ног",
+   "image": "{{B}}/image/cache/catalog/products-transparant/many_straps-250x250.png",
+   "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей.\n\n\n\nКомплект состоит:\n\n\n\n\n\n\t..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "850₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/manzhety_fiksiruyushchie_nabor_dlya_ruk_i_nog/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/manzheta_fiksiruyushhaya_kombinirovannaya",
+   "name": "Манжета урологическая",
+   "image": "{{B}}/image/cache/catalog/products-transparant/butt-250x250.png",
+   "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей.\n\n\n\nМанжета состоит из трех ..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "850₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/manzheta_urologicheskaya/"
+  }
+ ],
+ "related_title": "С этим товаром также смотрят",
+ "modal_image": "{{B}}/image/cache/catalog/products-transparant/strap-500x500.png",
+ "modal_price_html": "<p class=\"imm-product-order-dialog__price\">850₽</p>",
+ "reviews_pages": {
+  "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",
+  "3": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n"
+ }
+}

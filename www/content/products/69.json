@@ -1,0 +1,158 @@
+{
+ "id": 69,
+ "name": "Матрац ОРПО",
+ "category": {
+  "name": "Дополнения к медицинским аппаратам Витафон",
+  "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon"
+ },
+ "rating_html": "<div aria-label=\"Рейтинг 5 из 5\" class=\"imm-product__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+ "options_html": "<div class=\"imm-product__options\">\n<h2 class=\"imm-product__options-title\">Доступные варианты</h2>\n<div class=\"imm-product__option required\">\n<label for=\"input-option-227\">Размер</label>\n<select class=\"imm-product__select\" id=\"input-option-227\" name=\"option[227]\">\n<option value=\"\">Выберите вариант</option>\n<option value=\"17\">S-M</option>\n<option value=\"18\">M-L</option>\n<option value=\"19\">L-XL</option>\n</select>\n<div class=\"imm-product__error\" id=\"error-option-227\"></div>\n</div>\n</div>",
+ "market_reviews": "",
+ "reviews_link": "1 отзыв",
+ "price": "15 250₽",
+ "price_block": "<span class=\"imm-product__price\">15 250₽</span>",
+ "intro": "<p>Матрац ОРПО является дополнением к аппарату Витафон-5, так как использует блок управления аппарата. Матрац является эффективным средством поддержания здоровья, повышения работоспособности, улучшения самочувствия и качества жизни. Используется для выполнения программы по методике ОРПО (Общая ресурсная поддержка организма) - основной части большинства метод…</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
+ "gallery": {
+  "main": {
+   "href": "{{B}}/image/cache/catalog/products-transparant/orpo_matras-800x800.png",
+   "src": "{{B}}/image/cache/catalog/products-transparant/orpo_matras-500x500.png",
+   "title": "Матрац ОРПО"
+  },
+  "thumbs": [
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/69/product-69-01-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/69/product-69-01-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/69/product-69-02-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/69/product-69-02-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/69/product-69-03-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/69/product-69-03-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/69/product-69-04-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/69/product-69-04-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/69/product-69-05-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/69/product-69-05-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/69/product-69-06-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/69/product-69-06-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/69/product-69-07-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/69/product-69-07-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/69/product-69-08-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/69/product-69-08-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/69/product-69-09-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/69/product-69-09-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/69/product-69-10-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/69/product-69-10-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/69/product-69-11-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/69/product-69-11-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/69/product-69-12-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/69/product-69-12-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/69/product-69-13-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/69/product-69-13-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/69/product-69-14-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/69/product-69-14-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/69/product-69-15-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/69/product-69-15-74x74.jpg"
+   }
+  ]
+ },
+ "order_url": "https://www.vitafon-market.ru/catalog/dopolnitelnaya_komplektatsiya/dopolnitelnaya_komplektatsiya_k_apparatu_vitafon_5/matrats_orpo_dlya_vitafon_5/",
+ "details": [
+  {
+   "title": "Обзор",
+   "open": true,
+   "html": "<dl>\n<div><dt>Модель:</dt><dd>Матрац ОРПО</dd></div> <div><dt>Производитель:</dt><dd>ООО \"Витафон\"</dd></div> <div><dt>Наличие:</dt><dd>Предзаказ</dd></div> </dl>"
+  },
+  {
+   "title": "Характеристики",
+   "open": false,
+   "html": "<div class=\"imm-product__side-specs\">\n<div class=\"imm-product__side-spec-group\">\n<h3>Основные параметры</h3> <dl>\n<div><dt>Количество одновременно подключаемых виброфонов</dt><dd>20</dd></div>\n</dl>\n</div>\n</div>"
+  },
+  {
+   "title": "Заказ и доставка",
+   "open": true,
+   "html": "<p>Заказ оформляется у производителя или через оператора. Срок и способ доставки уточняются при подтверждении.</p>"
+  }
+ ],
+ "tabs": [
+  [
+   "tab-description",
+   "Описание"
+  ],
+  [
+   "tab-review",
+   "Отзывы (1)"
+  ]
+ ],
+ "description": "<p style=\"text-align: justify;\"><strong>Матрац ОРПО </strong>является дополнением к аппарату Витафон-5, так как использует блок управления аппарата.</p>\n<p style=\"text-align: justify;\">Матрац является эффективным средством поддержания здоровья, повышения работоспособности, улучшения самочувствия и качества жизни. Используется для выполнения программы по методике ОРПО (Общая ресурсная поддержка организма) - основной части большинства методик фонирования.</p>\n<p style=\"text-align: justify;\">В матрац встроены 20 виброфонов. Виброфоны зафиксированы и расположены внутри матраца таким образом, чтобы воздействовать на области организма, испытывающие наибольший дефицит  в мышечной микровибрации: шейный, грудной и поясничный отделы позвоночника, почки и печень. Воздействие на эти области рекомендуется как при лечении большинства заболеваний, так и для поддержания ресурсов организма здорового человека (профилактике заболеваний, повышению иммунитета, работоспособности и тонуса организма).</p>\n<p style=\"text-align: justify;\">Матрац ОРПО позволяет фонировать почки, печень и весь позвоночник в течение одной процедуры без необходимости переставлять и держать виброфоны. Пользователь задает только общее время процедуры и далее отдыхает, лежа на матраце. Независимо от общей длительности процедуры, задаваемой пользователем (но не менее 5 минут), время воздействия на каждую область распределяется оптимально с учетом общего времени фонирования согласно отработанным методикам. При этом виброфоны в матраце ОРПО уже зафиксированы так, что воздействие осуществляется с оптимальной амплитудой для соответствующей области.</p>\n<p style=\"text-align: justify;\">Пользователю всего лишь необходимо лечь на матрац, зафиксировать пояс, указать время процедуры на блоке управления аппарата Витафон-5 и нажать кнопку старт. Далее медицинский комплекс в автоматическом режиме попеременно включая и выключая виброфоны на различных областях организма выполнит все предусмотренные программой лечебные процедуры.</p>\n<p style=\"text-align: justify;\">Матрац ОРПО и Витафон-5 по количеству виброфонов заменяет 10 аппаратов Витафон или Витафон-Т.</p>\n<h3 style=\"text-align: justify;\">Преимущества матраца ОРПО:</h3>\n<h4>Простота в использовании.</h4>\n<p>Матрац ОРПО позволяет воздействовать на почки, печень и весь позвоночник в течение одной процедуры без необходимости переставлять и держать виброфоны. Пользователь только задает время процедуры и далее отдыхает, лежа на матраце, или спит. Независимо от общей длительности процедуры, задаваемой пользователем, время воздействия на каждую область распределяется оптимально с учетом общего времени воздействия согласно разработанным методикам. При этом виброфоны в матраце ОРПО уже зафиксированы так, что воздействие осуществляется с необходимой амплитудой для соответствующей области организма.</p>\n<p style=\"text-align: justify;\">Матрац имеет съемный чехол, что позволяет легко чистить матрац, в том числе в стиральной машине.</p>\n<h4>Полезно каждому.</h4>\n<p style=\"text-align: justify;\">Воздействие микровибрации (фонирование) на позвоночник, почки и печень дает организму в дополнение к пище и воздуху жизненно важный ресурс мышечной микровибрации. Фонирование этих областей рекомендуется как при лечении большинства заболеваний, так и для поддержания здоровья человека.</p>\n<h4>Увеличение эффекта за счет периодичности воздействия.</h4>\n<p style=\"text-align: justify;\">Виброфоны воздействуют на области организма попеременно и сменяют друг друга несколько раз в течение заданного цикла проведения процедуры. Это обусловлено тем, что периодическое воздействие более эффективно, чем непрерывное. Например, эффективность воздействия в течение 15 минут с перерывами в одну минуту примерно соответствует эффективности непрерывного воздействия в течение 20-30 минут. Периодичность воздействия позволяет также экономнее расходовать заряд аккумулятора.</p>\n<p style=\"text-align: center;\">Рис. 1</p>\n<p style=\"text-align: center;\"><img alt=\"Схема расположения виброфонов в Матраце ОРПО\" src=\"{{B}}/image/data/products/matrac-orpo/raspolozhenie_vibrofonov_matrac_orpo_541x357.jpg\" style=\"width: 541px; height: 357px;\" title=\"skhema raspolozheniya vibrofonov matrac orpo\"/></p>\n<p> </p>\n<p style=\"text-align: justify;\">Чтобы выбрать размер матраца необходимо воспользоваться следующей таблицей:</p>\n<div id=\"im\">\n<style scoped=\"scoped\" type=\"text/css\">#im TABLE { \n\nborder: 2px solid #e7e7e7; \n\nwidth: 100%; \n\nborder-collapse: collapse;\n\n}\n\n#im TH { \n\ntext-align: center; \n\nbackground: #428bca; \n\nborder: 2px solid #e7e7e7; \n\ncolor: white; \n\n} \n\n#im TD {\n\npadding: 5px; \n\ntext-align: justify; \n\nborder: 2px solid #e7e7e7; \n\n}\n\n</style>\n<table>\n<tbody>\n<tr>\n<th>\n<p>Обхват под грудью на уровне солнечного сплетения или</p>\n<p>обхват посредине живота (наибольшее из значений)</p>\n</th>\n<th>Размер матраца ОРПО</th>\n</tr>\n<tr>\n<td style=\"text-align: center;\">55-76 см</td>\n<td style=\"text-align: center;\">S-M</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">74-98 см</td>\n<td style=\"text-align: center;\">M-L</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">96-128 см</td>\n<td style=\"text-align: center;\">L-XL</td>\n</tr>\n</tbody>\n</table>\n</div>\n<h3>Применение матраца ОРПО</h3>\n<p style=\"text-align: justify;\">Использование матраца выполняется лежа на спине в раздетом виде (матрац должен плотно прилегать к телу). Перед выполнением процедур необходимо отрегулировать расположение виброфонов с учетом индивидуальных особенностей пользователя. Регулировка осуществляется с учетом длины туловища взрослого человека или подростка: при этом увеличивается расстояние между виброфонами в области шейного отдела позвоночника и в области поясничного отдела позвоночника.</p>\n<p style=\"text-align: justify;\">Регулировку достаточно выполнить только один раз перед первым применением при условии, что матрац будет использоваться только одним человеком. Если матрац будет использоваться несколькими людьми, то регулировку для конкретного пользователя необходимо осуществлять каждый раз перед сменой пользователя. Более подробно о применении и регулировке матраца ОРПО смотрите инструкцию.</p>\n<p style=\"text-align: center;\">Рис. 2</p>\n<p style=\"text-align: center;\"><img alt=\"Индивидуальная регулировка матраца ОРПО\" src=\"{{B}}/image/data/products/matrac-orpo/individualnaia_regulirovka_matraca_orpo_727x366px.jpg\" style=\"width: 727px; height: 366px;\" title=\"Индивидуальная регулировка матраца ОРПО\"/></p>\n<div id=\"hr2\">\n<style scoped=\"scoped\" type=\"text/css\">#hr2 hr {\n\n    border: 0;\n\n    height: 1px;\n\n    background-image: -webkit-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:    -moz-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:     -ms-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:      -o-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n}\n\n</style>\n<hr/>\n<p style=\"text-align: center;\"><span style=\"font-size:16px;\">Подробная информация об использовании Матраца ОРПО изложена в <a href=\"{{B}}/nauchnaya_osnova/vitafon_instrukciya_po_primeneniyu\" target=\"_blank\" title=\"Матрац ОРПО инструкция по применению\">инструкции</a>.</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size:16px;\">Гарантийный срок - 1 год (<a href=\"{{B}}/garantia_remont\" target=\"_blank\" title=\"Гарантия и ремонт\">подробнее о гарантийном обслуживании</a>).</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size:16px;\">Срок службы - не менее 5 лет.</span></p>\n</div>\n",
+ "related": [
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/manzheta_poyasnichno-grudnaya_s_vibrofonami-v1",
+   "name": "Манжета для межпозвонковой грыжи c виброфонами В1+В1 к Витафону-5",
+   "image": "{{B}}/image/cache/catalog/products-transparant/different-sizes-250x250.png",
+   "text": "Пояснично-грудная манжета предназначена для фиксации виброфонов при лечении грыжи межпозвонкового ди..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "1 300₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/index.php?route=product/search&search=%D0%9C%D0%B0%D0%BD%D0%B6%D0%B5%D1%82%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BC%D0%B5%D0%B6%D0%BF%D0%BE%D0%B7%D0%B2%D0%BE%D0%BD%D0%BA%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%B3%D1%80%D1%8B%D0%B6%D0%B8%20c%20%D0%B2%D0%B8%D0%B1%D1%80%D0%BE%D1%84%D0%BE%D0%BD%D0%B0%D0%BC%D0%B8%20%D0%921%2B%D0%921%20%D0%BA%20%D0%92%D0%B8%D1%82%D0%B0%D1%84%D0%BE%D0%BD%D1%83-5"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/nabor_fiksiruyushhih_manzhet_dlya_ruk_i_nog",
+   "name": "Набор фиксирующих манжет для рук и ног",
+   "image": "{{B}}/image/cache/catalog/products-transparant/many_straps-250x250.png",
+   "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей.\n\n\n\nКомплект состоит:\n\n\n\n\n\n\t..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "850₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/manzhety_fiksiruyushchie_nabor_dlya_ruk_i_nog/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/manzheta_fiksiruyushhaya_poyasnaya",
+   "name": "Манжета фиксирующая поясная",
+   "image": "{{B}}/image/cache/catalog/products-transparant/strap-250x250.png",
+   "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей.\n\n\n\nМанжета состоит из ремня..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "850₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/manzheta_fiksiruyushchaya_poyasnaya/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/manzheta_fiksiruyushhaya_kombinirovannaya",
+   "name": "Манжета урологическая",
+   "image": "{{B}}/image/cache/catalog/products-transparant/butt-250x250.png",
+   "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей.\n\n\n\nМанжета состоит из трех ..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "850₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/manzheta_urologicheskaya/"
+  }
+ ],
+ "related_title": "С этим товаром также смотрят",
+ "modal_image": "{{B}}/image/cache/catalog/products-transparant/orpo_matras-500x500.png",
+ "modal_price_html": "<p class=\"imm-product-order-dialog__price\">15 250₽</p>",
+ "reviews_pages": {
+  "0": " <div class=\"imm-product-review-list\">\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">М</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Мария</span>\n<time class=\"imm-product-review__date\" datetime=\"28.03.2021\">28.03.2021</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Отличный матрац, помог справится с моей проблемой</div>\n</article>\n</div>\n",
+  "2": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n"
+ }
+}

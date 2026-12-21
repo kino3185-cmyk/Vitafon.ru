@@ -1,0 +1,97 @@
+{
+ "id": 83,
+ "name": "Виброфоны В2+В2",
+ "category": {
+  "name": "Дополнения к медицинским аппаратам Витафон",
+  "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon"
+ },
+ "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"imm-product__stars imm-product__stars--empty\">\n<span>Пока нет оценок</span>\n</div>",
+ "options_html": "",
+ "market_reviews": "",
+ "reviews_link": "0 отзывов",
+ "price": "1 120₽",
+ "price_block": "<span class=\"imm-product__price\">1 120₽</span>",
+ "intro": "<p>Гарантийный срок - 1 год. Срок службы - не менее 5 лет.</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
+ "gallery": {
+  "main": {
+   "href": "{{B}}/image/cache/catalog/products-transparant/vibrofon-v2-parochka-800x800.webp",
+   "src": "{{B}}/image/cache/catalog/products-transparant/vibrofon-v2-parochka-500x500.webp",
+   "title": "Виброфоны В2+В2"
+  },
+  "thumbs": [
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/83/product-83-01-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/83/product-83-01-74x74.jpg"
+   }
+  ]
+ },
+ "order_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vibrofony_v2_v2/",
+ "details": [
+  {
+   "title": "Обзор",
+   "open": true,
+   "html": "<dl>\n<div><dt>Модель:</dt><dd>Виброфоны В2+В2</dd></div> <div><dt>Производитель:</dt><dd>ООО \"Витафон\"</dd></div> <div><dt>Наличие:</dt><dd>Предзаказ</dd></div> </dl>"
+  },
+  {
+   "title": "Заказ и доставка",
+   "open": true,
+   "html": "<p>Заказ оформляется у производителя или через оператора. Срок и способ доставки уточняются при подтверждении.</p>"
+  }
+ ],
+ "tabs": [
+  [
+   "tab-description",
+   "Описание"
+  ],
+  [
+   "tab-review",
+   "Отзывы (0)"
+  ]
+ ],
+ "description": "<div id=\"hr2\">\n<style scoped=\"scoped\" type=\"text/css\">#hr2 hr {\n\n    border: 0;\n\n    height: 1px;\n\n    background-image: -webkit-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:    -moz-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:     -ms-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:      -o-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n}\n\n</style>\n<hr/>\n<p style=\"text-align: center;\"><span style=\"font-size:18px;\">Гарантийный срок - 1 год.</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size:18px;\">Срок службы - не менее 5 лет.</span></p>\n<hr/></div>\n<p> </p>\n",
+ "related": [
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/vibrofony-v3",
+   "name": "Виброфоны В3",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vibrofon-v3-250x250.webp",
+   "text": "#hr2 hr {\n\n    border: 0;\n\n    height: 1px;\n\n    background-image: -webkit-linear-gradient(left, rgb..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "1 120₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vibrofony_v3/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/vibrofony-v2",
+   "name": "Виброфоны В2",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vibrofon-v2-250x250.png",
+   "text": "#hr2 hr {\n\n    border: 0;\n\n    height: 1px;\n\n    background-image: -webkit-linear-gradient(left, rgb..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "890₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vibrofony_v2/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/vibrofony-v1",
+   "name": "Виброфоны В1",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vibrofon-v1-250x250.png",
+   "text": "#hr2 hr {\n\n    border: 0;\n\n    height: 1px;\n\n    background-image: -webkit-linear-gradient(left, rgb..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "890₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vibrofony_v1/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/vibrofony_v1-v1",
+   "name": "Виброфоны В1+В1",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vibrofoni-para-v1-250x250.webp",
+   "text": "#hr2 hr {\n\n    border: 0;\n\n    height: 1px;\n\n    background-image: -webkit-linear-gradient(left, rgb..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "1 120₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vibrofony_v1_v1/"
+  }
+ ],
+ "related_title": "С этим товаром также смотрят",
+ "modal_image": "{{B}}/image/cache/catalog/products-transparant/vibrofon-v2-parochka-500x500.webp",
+ "modal_price_html": "<p class=\"imm-product-order-dialog__price\">1 120₽</p>",
+ "reviews_pages": {
+  "4": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",
+  "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n"
+ }
+}

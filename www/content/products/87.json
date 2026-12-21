@@ -1,0 +1,97 @@
+{
+ "id": 87,
+ "name": "Разветвитель для виброфонов",
+ "category": {
+  "name": "Дополнения к медицинским аппаратам Витафон",
+  "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon"
+ },
+ "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"imm-product__stars imm-product__stars--empty\">\n<span>Пока нет оценок</span>\n</div>",
+ "options_html": "",
+ "market_reviews": "",
+ "reviews_link": "0 отзывов",
+ "price": "890₽",
+ "price_block": "<span class=\"imm-product__price\">890₽</span>",
+ "intro": "<p>Гарантийный срок - 1 год (подробнее о гарантийном обслуживании). Срок службы - не менее 5 лет.</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
+ "gallery": {
+  "main": {
+   "href": "{{B}}/image/cache/catalog/products-transparant/twig-800x800.webp",
+   "src": "{{B}}/image/cache/catalog/products-transparant/twig-500x500.webp",
+   "title": "Разветвитель для виброфонов"
+  },
+  "thumbs": [
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/87/product-87-01-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/87/product-87-01-74x74.jpg"
+   }
+  ]
+ },
+ "order_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/razvetvitel_vibrofonov_dlya_apparata_vitafon_5/",
+ "details": [
+  {
+   "title": "Обзор",
+   "open": true,
+   "html": "<dl>\n<div><dt>Модель:</dt><dd>Разветвитель для виброфонов</dd></div> <div><dt>Производитель:</dt><dd>ООО \"Витафон\"</dd></div> <div><dt>Наличие:</dt><dd>Предзаказ</dd></div> </dl>"
+  },
+  {
+   "title": "Заказ и доставка",
+   "open": true,
+   "html": "<p>Заказ оформляется у производителя или через оператора. Срок и способ доставки уточняются при подтверждении.</p>"
+  }
+ ],
+ "tabs": [
+  [
+   "tab-description",
+   "Описание"
+  ],
+  [
+   "tab-review",
+   "Отзывы (0)"
+  ]
+ ],
+ "description": "<div id=\"hr2\">\n<style scoped=\"scoped\" type=\"text/css\">#hr2 hr {\n\n    border: 0;\n\n    height: 1px;\n\n    background-image: -webkit-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:    -moz-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:     -ms-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:      -o-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n}\n\n</style>\n<hr/>\n<p style=\"text-align: center;\"><span style=\"font-size:18px;\">Гарантийный срок - 1 год (<a href=\"{{B}}/garantia_remont\" target=\"_blank\" title=\"Гарантия и ремонт\">подробнее о гарантийном обслуживании</a>).</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size:18px;\">Срок службы - не менее 5 лет.</span></p>\n<hr/></div>\n",
+ "related": [
+  {
+   "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon",
+   "name": "Витафон",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-product-68-01-800x800-250x250.webp",
+   "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
+   "rating_html": "<div aria-label=\"Рейтинг 4.9 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>4.9</span>\n</div>",
+   "price": "7 200₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-t",
+   "name": "Витафон-Т",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-t-250x250.webp",
+   "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
+   "rating_html": "<div aria-label=\"Рейтинг 4.8 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>4.8</span>\n</div>",
+   "price": "7 990₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_t/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-ik",
+   "name": "Витафон-ИК",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-ik-250x250.webp",
+   "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
+   "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+   "price": "7 400₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_ik/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-5",
+   "name": "Витафон-5 (стандартная комплектация)",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-5-250x250.webp",
+   "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
+   "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+   "price": "16 750₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_5_kod_2588/"
+  }
+ ],
+ "related_title": "С этим товаром также смотрят",
+ "modal_image": "{{B}}/image/cache/catalog/products-transparant/twig-500x500.webp",
+ "modal_price_html": "<p class=\"imm-product-order-dialog__price\">890₽</p>",
+ "reviews_pages": {
+  "4": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",
+  "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n"
+ }
+}

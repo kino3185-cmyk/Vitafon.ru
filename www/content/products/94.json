@@ -1,0 +1,92 @@
+{
+ "id": 94,
+ "name": "Книга Витафон - лечение и профилактика заболеваний",
+ "category": {
+  "name": "Литература",
+  "href": "{{B}}/tovary_zdorovia/literatura"
+ },
+ "rating_html": "<div aria-label=\"Рейтинг 5 из 5\" class=\"imm-product__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+ "options_html": "",
+ "market_reviews": "",
+ "reviews_link": "1 отзыв",
+ "price": "100₽",
+ "price_block": "<span class=\"imm-product__price\">100₽</span>",
+ "intro": "<p>Вы также можете посмотреть и скачать эту книгу в электронном формате бесплатно.</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
+ "gallery": {
+  "main": {
+   "href": "{{B}}/image/cache/catalog/products-transparant/self-made-800x800.webp",
+   "src": "{{B}}/image/cache/catalog/products-transparant/self-made-500x500.webp",
+   "title": "Книга Витафон - лечение и профилактика заболеваний"
+  },
+  "thumbs": []
+ },
+ "order_url": "https://www.vitafon-market.ru/index.php?route=product/search&search=%D0%9A%D0%BD%D0%B8%D0%B3%D0%B0%20%D0%92%D0%B8%D1%82%D0%B0%D1%84%D0%BE%D0%BD%20-%20%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%20%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0%20%D0%B7%D0%B0%D0%B1%D0%BE%D0%BB%D0%B5%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9",
+ "details": [
+  {
+   "title": "Обзор",
+   "open": true,
+   "html": "<dl>\n<div><dt>Модель:</dt><dd>Книга \"Витафон - лечение и профилактика заболеваний\"</dd></div> <div><dt>Производитель:</dt><dd>ООО \"Витафон\"</dd></div> <div><dt>Наличие:</dt><dd>Нет в наличии</dd></div> </dl>"
+  },
+  {
+   "title": "Заказ и доставка",
+   "open": true,
+   "html": "<p>Заказ оформляется у производителя или через оператора. Срок и способ доставки уточняются при подтверждении.</p>"
+  }
+ ],
+ "tabs": [
+  [
+   "tab-description",
+   "Описание"
+  ],
+  [
+   "tab-review",
+   "Отзывы (1)"
+  ]
+ ],
+ "description": "<p style=\"text-align: justify;\"><strong>Вы также можете <a href=\"https://immunitet.org/download/literatura/Fedorov-Vitafon.pdf\" target=\"_blank\" title='Посмотреть и скачать книгу \"Ресурсы организма\"'>посмотреть и скачать</a> эту книгу в электронном формате бесплатно.</strong></p>\n",
+ "related": [
+  {
+   "href": "{{B}}/tovary_zdorovia/literatura/kniga-resursi-organizma",
+   "name": "Книга Ресурсы организма - иммунитет, здоровье, долголетие",
+   "image": "{{B}}/image/cache/catalog/products-transparant/resursi-vtoraya-chast-250x250.webp",
+   "text": "В качестве описания о чем книга \"Ресурсы организма\" лучше всего привести выдержку из введения книги:..",
+   "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+   "price": "300₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/knigi_i_posobiya/resursy_organizma_immunitet_zdorove_dolgoletie/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/literatura/kniga-resursy-organizma-novyj-podhod",
+   "name": "Книга Ресурсы организма - новый подход к выявлению причин заболеваний и методам их лечения",
+   "image": "{{B}}/image/cache/catalog/products-transparant/resursi-250x250.webp",
+   "text": "Причиной, побудившей написать эту работу, пересмотреть некоторые медицинские доктрины и попытаться о..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "100₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/index.php?route=product/search&search=%D0%9A%D0%BD%D0%B8%D0%B3%D0%B0%20%D0%A0%D0%B5%D1%81%D1%83%D1%80%D1%81%D1%8B%20%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B8%D0%B7%D0%BC%D0%B0%20-%20%D0%BD%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D0%BE%D0%B4%D1%85%D0%BE%D0%B4%20%D0%BA%20%D0%B2%D1%8B%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8E%20%D0%BF%D1%80%D0%B8%D1%87%D0%B8%D0%BD%20%D0%B7%D0%B0%D0%B1%D0%BE%D0%BB%D0%B5%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9%20%D0%B8%20%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D0%B0%D0%BC%20%D0%B8%D1%85%20%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon",
+   "name": "Витафон",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-product-68-01-800x800-250x250.webp",
+   "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
+   "rating_html": "<div aria-label=\"Рейтинг 4.9 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>4.9</span>\n</div>",
+   "price": "7 200₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-t",
+   "name": "Витафон-Т",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-t-250x250.webp",
+   "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
+   "rating_html": "<div aria-label=\"Рейтинг 4.8 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>4.8</span>\n</div>",
+   "price": "7 990₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_t/"
+  }
+ ],
+ "related_title": "С этим товаром также смотрят",
+ "modal_image": "{{B}}/image/cache/catalog/products-transparant/self-made-500x500.webp",
+ "modal_price_html": "<p class=\"imm-product-order-dialog__price\">100₽</p>",
+ "reviews_pages": {
+  "0": " <div class=\"imm-product-review-list\">\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">В</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Валентина</span>\n<time class=\"imm-product-review__date\" datetime=\"20.02.2020\">20.02.2020</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Отзыв был в предыдущем заказе  Оценка: \"хорошо\"! Разъяснено профессионально, надеюсь на успешное лечение.</div>\n</article>\n</div>\n",
+  "5": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n"
+ }
+}

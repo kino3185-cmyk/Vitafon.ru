@@ -19,6 +19,14 @@ $canonical = SITE_URL . ($path === '/' ? '/' : $path);
 </head>
 <body<?= $page['body_class'] !== '' ? ' class="' . e($page['body_class']) . '"' : '' ?>>
 <?php render('partials/header'); ?>
-<?= with_base($page['main']) ?>
+<?php
+if (isset($page['template'])) {
+    ob_start();
+    render($page['template'], $page['vars'] + array('path' => $path));
+    echo with_base(ob_get_clean());
+} else {
+    echo with_base($page['main']);
+}
+?>
 <?php render('partials/footer'); ?>
 </body></html>

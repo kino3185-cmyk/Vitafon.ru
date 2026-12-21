@@ -1,0 +1,138 @@
+{
+ "id": 88,
+ "name": "Блок управления медицинского аппарата Витафон-5",
+ "category": {
+  "name": "Дополнения к медицинским аппаратам Витафон",
+  "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon"
+ },
+ "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"imm-product__stars imm-product__stars--empty\">\n<span>Пока нет оценок</span>\n</div>",
+ "options_html": "",
+ "market_reviews": "",
+ "reviews_link": "0 отзывов",
+ "price": "10 600₽",
+ "price_block": "<span class=\"imm-product__price\">10 600₽</span>",
+ "intro": "<p>Подробная информация об использовании аппарата Витафон-5 изложена в инструкции и методиках фонирования. Гарантийный срок - 1 год. Срок службы - не менее 5 лет. Если у Вас возникли вопросы оставьте заявку на обратный звонок Перезвоните мне! и мы обязательно перезвоним Вам!</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
+ "gallery": {
+  "main": {
+   "href": "{{B}}/image/cache/catalog/products-transparant/vitafon5-block-800x800.png",
+   "src": "{{B}}/image/cache/catalog/products-transparant/vitafon5-block-500x500.png",
+   "title": "Блок управления медицинского аппарата Витафон-5"
+  },
+  "thumbs": [
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/88/product-88-02-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/88/product-88-02-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/88/product-88-03-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/88/product-88-03-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/88/product-88-04-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/88/product-88-04-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/88/product-88-05-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/88/product-88-05-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/88/product-88-06-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/88/product-88-06-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/88/product-88-07-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/88/product-88-07-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/88/product-88-08-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/88/product-88-08-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/88/product-88-09-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/88/product-88-09-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/88/product-88-10-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/88/product-88-10-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/88/product-88-11-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/88/product-88-11-74x74.jpg"
+   }
+  ]
+ },
+ "order_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_5_blok_upravleniya/",
+ "details": [
+  {
+   "title": "Обзор",
+   "open": true,
+   "html": "<dl>\n<div><dt>Модель:</dt><dd>Блок управления Витафон-5</dd></div> <div><dt>Производитель:</dt><dd>ООО \"Витафон\"</dd></div> <div><dt>Наличие:</dt><dd>Предзаказ</dd></div> </dl>"
+  },
+  {
+   "title": "Характеристики",
+   "open": false,
+   "html": "<div class=\"imm-product__side-specs\">\n<div class=\"imm-product__side-spec-group\">\n<h3>Основные параметры</h3> <dl>\n<div><dt>Количество режимов</dt><dd>9</dd></div>\n<div><dt>Количество одновременно подключаемых виброфонов</dt><dd>6</dd></div>\n<div><dt>Количество подключаемых виброфонов в дополнительной комплектации</dt><dd>20</dd></div>\n<div><dt>Наличие аккумулятора</dt><dd>Да</dd></div>\n<div><dt>Наличие электронного экрана</dt><dd>Да</dd></div>\n<div><dt>Наличие таймера</dt><dd>Да</dd></div>\n<div><dt>Функция запоминания параметров последней процедуры</dt><dd>Да</dd></div>\n<div><dt>Автоматические режимы работы</dt><dd>Да</dd></div>\n<div><dt>Вид реализации блока питания и блока управления</dt><dd>Отдельно</dd></div>\n</dl>\n</div>\n</div>"
+  },
+  {
+   "title": "Заказ и доставка",
+   "open": true,
+   "html": "<p>Заказ оформляется у производителя или через оператора. Срок и способ доставки уточняются при подтверждении.</p>"
+  }
+ ],
+ "tabs": [
+  [
+   "tab-description",
+   "Описание"
+  ],
+  [
+   "tab-review",
+   "Отзывы (0)"
+  ]
+ ],
+ "description": "<div id=\"hr2\">\n<style scoped=\"scoped\" type=\"text/css\">#hr2 hr {\n\n    border: 0;\n\n    height: 1px;\n\n    background-image: -webkit-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:    -moz-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:     -ms-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:      -o-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n}\n\n</style>\n<hr/>\n<p style=\"text-align: center;\"><span style=\"font-size:18px;\">Подробная информация об использовании аппарата Витафон-5 изложена в <a href=\"{{B}}/nauchnaya_osnova/vitafon_instrukciya_po_primeneniyu\" target=\"_blank\" title=\"Витафон-5 инструкция по применению\">инструкции и методиках фонирования</a>.</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size:18px;\">Гарантийный срок - 1 год.</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size:18px;\">Срок службы - не менее 5 лет.</span></p>\n<hr/>\n<p> </p>\n<p><span style=\"font-size:18px;\"><strong><img alt=\"Перезвоните мне!\" src=\"{{B}}/image/data/Posts/%20%D1%81%20%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D0%BE%D0%BC.jpg\" style=\"width: 200px; height: 179px; float: left;\" title=\"Перезвоните мне!\"/>          Если у Вас возникли вопросы</strong></span></p>\n<p><span style=\"font-size:18px;\"><strong>     оставьте заявку на обратный звонок</strong></span></p>\n<p> </p>\n<div id=\"callback\">\n<div><strong><strong><button class=\"btn-callback mmr-callback-trigger\" type=\"button\">Перезвоните мне!</button></strong></strong></div>\n</div>\n<p> </p>\n<p><span style=\"font-size:18px;\"><strong>      и мы обязательно перезвоним Вам!</strong></span></p>\n<p> </p>\n<hr/>\n<p> </p>\n</div>\n<p> </p>\n",
+ "related": [
+  {
+   "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon",
+   "name": "Витафон",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-product-68-01-800x800-250x250.webp",
+   "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
+   "rating_html": "<div aria-label=\"Рейтинг 4.9 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>4.9</span>\n</div>",
+   "price": "7 200₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-t",
+   "name": "Витафон-Т",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-t-250x250.webp",
+   "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
+   "rating_html": "<div aria-label=\"Рейтинг 4.8 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>4.8</span>\n</div>",
+   "price": "7 990₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_t/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-ik",
+   "name": "Витафон-ИК",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-ik-250x250.webp",
+   "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
+   "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+   "price": "7 400₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_ik/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-5",
+   "name": "Витафон-5 (стандартная комплектация)",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-5-250x250.webp",
+   "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
+   "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+   "price": "16 750₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_5_kod_2588/"
+  }
+ ],
+ "related_title": "С этим товаром также смотрят",
+ "modal_image": "{{B}}/image/cache/catalog/products-transparant/vitafon5-block-500x500.png",
+ "modal_price_html": "<p class=\"imm-product-order-dialog__price\">10 600₽</p>",
+ "reviews_pages": {
+  "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",
+  "2": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n"
+ }
+}

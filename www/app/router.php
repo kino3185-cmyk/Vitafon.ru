@@ -59,7 +59,29 @@ function load_page($path, $page_no)
         return null;
     }
     $page = json_decode(file_get_contents($meta_file), true);
-    $page['main'] = file_get_contents($dir . '/main' . $suffix . '.html');
+    if (isset($page['product'])) {
+        // страница товара: середину собирает шаблон из данных товара
+        $p = json_decode(file_get_contents(ROOT . '/content/products/' . (int) $page['product'] . '.json'), true);
+        if (isset($page['product_override'])) {
+            $p = array_merge($p, $page['product_override']);
+        }
+        $page['template'] = 'product/page';
+        $page['vars'] = array(
+            'p' => $p,
+            'reviews_html' => $p['reviews_pages'][(string) $page['review_page']],
+        );
+    } else {
+        $page['main'] = file_get_contents($dir . '/main' . $suffix . '.html');
+        if (!empty($page['cards'])) {
+            // {{card:N}} — карточка товара из общего шаблона product/card
+            $cards = $page['cards'];
+            $page['main'] = preg_replace_callback('/\{\{card:(\d+)\}\}/', function ($m) use ($cards) {
+                ob_start();
+                render('product/card', array('card' => $cards[(int) $m[1]]));
+                return ob_get_clean();
+            }, $page['main']);
+        }
+    }
     return $page;
 }
 

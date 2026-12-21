@@ -3,5 +3,34 @@
  "title": "Литература",
  "body_class": "",
  "meta": "<meta content=\"Литература: товары, характеристики, цены и практическая информация на сайте Иммунитет.орг.\" name=\"description\"/> <meta content=\"литература фонирование витафон лечение профилактика заболеваний ресурсы организма\" name=\"keywords\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"website\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Литература\" property=\"og:title\"/>\n<meta content=\"Литература: товары, характеристики, цены и практическая информация на сайте Иммунитет.орг.\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/tovary_zdorovia/literatura\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Литература\" name=\"twitter:title\"/>\n<meta content=\"Литература: товары, характеристики, цены и практическая информация на сайте Иммунитет.орг.\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/tovary_zdorovia/literatura#webpage\",\"url\":\"https://immunitet.org/tovary_zdorovia/literatura\",\"name\":\"Литература\",\"description\":\"Литература: товары, характеристики, цены и практическая информация на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/tovary_zdorovia/literatura#webpage\",\"url\":\"https://immunitet.org/tovary_zdorovia/literatura\",\"name\":\"Литература\",\"description\":\"Литература: товары, характеристики, цены и практическая информация на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/tovary_zdorovia/literatura/kniga-resursi-organizma",
+   "name": "Книга Ресурсы организма - иммунитет, здоровье, долголетие",
+   "image": "{{B}}/image/cache/catalog/products-transparant/resursi-vtoraya-chast-250x250.webp",
+   "text": "В качестве описания о чем книга \"Ресурсы организма\" лучше всего привести выдержку из введения книги:..",
+   "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+   "price": "300₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/knigi_i_posobiya/resursy_organizma_immunitet_zdorove_dolgoletie/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/literatura/kniga-resursy-organizma-novyj-podhod",
+   "name": "Книга Ресурсы организма - новый подход к выявлению причин заболеваний и методам их лечения",
+   "image": "{{B}}/image/cache/catalog/products-transparant/resursi-250x250.webp",
+   "text": "Причиной, побудившей написать эту работу, пересмотреть некоторые медицинские доктрины и попытаться о..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "100₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/index.php?route=product/search&search=%D0%9A%D0%BD%D0%B8%D0%B3%D0%B0%20%D0%A0%D0%B5%D1%81%D1%83%D1%80%D1%81%D1%8B%20%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B8%D0%B7%D0%BC%D0%B0%20-%20%D0%BD%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D0%BE%D0%B4%D1%85%D0%BE%D0%B4%20%D0%BA%20%D0%B2%D1%8B%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8E%20%D0%BF%D1%80%D0%B8%D1%87%D0%B8%D0%BD%20%D0%B7%D0%B0%D0%B1%D0%BE%D0%BB%D0%B5%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9%20%D0%B8%20%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D0%B0%D0%BC%20%D0%B8%D1%85%20%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/literatura/kniga-vitafon-lechenie-i-profilaktika-zabolevanij",
+   "name": "Книга Витафон - лечение и профилактика заболеваний",
+   "image": "{{B}}/image/cache/catalog/products-transparant/self-made-250x250.webp",
+   "text": "Вы также можете посмотреть и скачать эту книгу в электронном формате бесплатно.",
+   "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+   "price": "100₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/index.php?route=product/search&search=%D0%9A%D0%BD%D0%B8%D0%B3%D0%B0%20%D0%92%D0%B8%D1%82%D0%B0%D1%84%D0%BE%D0%BD%20-%20%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%20%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0%20%D0%B7%D0%B0%D0%B1%D0%BE%D0%BB%D0%B5%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9"
+  }
+ ]
 }

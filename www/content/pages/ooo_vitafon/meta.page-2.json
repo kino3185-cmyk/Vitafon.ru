@@ -3,5 +3,97 @@
  "title": "ООО \"Витафон\"",
  "body_class": "",
  "meta": "<meta content=\"ООО \" name=\"description\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"website\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content='ООО \"Витафон\"' property=\"og:title\"/>\n<meta content=\"ООО \" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/ooo_vitafon?page=2\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content='ООО \"Витафон\"' name=\"twitter:title\"/>\n<meta content=\"ООО \" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/ooo_vitafon?page=2#webpage\",\"url\":\"https://immunitet.org/ooo_vitafon?page=2\",\"name\":\"ООО \\u0026quot;Витафон\\u0026quot;\",\"description\":\"ООО \\u0022Витафон\\u0022 — понятная и основанная на источниках информация на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/ooo_vitafon?page=2#webpage\",\"url\":\"https://immunitet.org/ooo_vitafon?page=2\",\"name\":\"ООО \\u0026quot;Витафон\\u0026quot;\",\"description\":\"ООО \\u0022Витафон\\u0022 — понятная и основанная на источниках информация на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/ooo_vitafon/vitafon-5-standart-polumatrac-orpo?page=2",
+   "name": "Витафон-5 (стандартная комплектация) + виброакустический корсет",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon5-vibroacoustic-corset-250x250.webp",
+   "text": "О том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице: \"Как в..",
+   "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+   "price": "23 650₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_5_standartnaya_komplektatsiya_vibroakusticheskiy_korset_/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/ooo_vitafon/vitafon-5-full-polumatrac-orpo?page=2",
+   "name": "Витафон-5 (расширенная комплектация) + виброакустический корсет",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-5-extended-with-vibroacoustic-corset-250x250.webp",
+   "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "25 690₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_5_rasshirennaya_komplektatsiya_vibroakusticheskiy_korset/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/ooo_vitafon/vitafon-5-bazovyj-matrac-orpo?page=2",
+   "name": "Витафон-5 (стандартная комплектация) + Матрац ОРПО",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-5-standart-ORPO-250x250.webp",
+   "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
+   "rating_html": "<div aria-label=\"Рейтинг 4.8 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>4.8</span>\n</div>",
+   "price": "29 500₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_5_standartnaya_komplektatsiya_matrats_orpo/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/ooo_vitafon/vitafon-5-rasshir-matrac-orpo?page=2",
+   "name": "Витафон-5 (расширенная комплектация) + Матрац ОРПО",
+   "image": "{{B}}/image/cache/catalog/products-transparant/mr_vitafon-250x250.png",
+   "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
+   "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+   "price": "31 540₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_5_rasshirennaya_komplektatsiya_matrats_orpo/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/ooo_vitafon/matrac-orpo?page=2",
+   "name": "Матрац ОРПО",
+   "image": "{{B}}/image/cache/catalog/products-transparant/orpo_matras-250x250.png",
+   "text": "Матрац ОРПО является дополнением к аппарату Витафон-5, так как использует блок управления аппарата.\n..",
+   "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+   "price": "15 250₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/dopolnitelnaya_komplektatsiya/dopolnitelnaya_komplektatsiya_k_apparatu_vitafon_5/matrats_orpo_dlya_vitafon_5/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/ooo_vitafon/polumatrac-orpo?page=2",
+   "name": "Виброакустический корсет",
+   "image": "{{B}}/image/cache/catalog/products-transparant/mc_korset-250x250.png",
+   "text": "Виброакустический корсет является дополнением к аппарату Витафон-5, так как использует блок управлен..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "9 400₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/dopolnitelnaya_komplektatsiya/dopolnitelnaya_komplektatsiya_k_apparatu_vitafon_5/vibroakusticheskiy_korset_dlya_vitafona_5/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/ooo_vitafon/blok_upravleniya_vitafon-5?page=2",
+   "name": "Блок управления медицинского аппарата Витафон-5",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon5-block-250x250.png",
+   "text": "#hr2 hr {\n\n    border: 0;\n\n    height: 1px;\n\n    background-image: -webkit-linear-gradient(left, rgb..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "10 600₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_5_blok_upravleniya/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/ooo_vitafon/korset-i-blok-vitafon-5?page=2",
+   "name": "Виброакустический корсет с блоком управления Витафон-5",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-stripe-250x250.png",
+   "text": "Блок управления аппарата Витафон-5 + виброакустический корсет – это комплект для тех, кто хочет выпо..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "17 500₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vibroakusticheskiy_korset_s_blokom_upravleniya_vitafon_5/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/ooo_vitafon/vibroakusticheskij_matrac_dlya_vitafon-2?page=2",
+   "name": "Виброакустический матрац для Витафон-2",
+   "image": "{{B}}/image/cache/catalog/products-transparant/weird-case-250x250.png",
+   "text": "#hr2 hr {\n\n    border: 0;\n\n    height: 1px;\n\n    background-image: -webkit-linear-gradient(left, rgb..",
+   "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+   "price": "2 300₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vibrofon_tipa_matrats_dlya_apparata_vitafon_2/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/ooo_vitafon/manzheta_poyasnichno-grudnaya_s_vibrofonami-v1?page=2",
+   "name": "Манжета для межпозвонковой грыжи c виброфонами В1+В1 к Витафону-5",
+   "image": "{{B}}/image/cache/catalog/products-transparant/different-sizes-250x250.png",
+   "text": "Пояснично-грудная манжета предназначена для фиксации виброфонов при лечении грыжи межпозвонкового ди..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "1 300₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/index.php?route=product/search&search=%D0%9C%D0%B0%D0%BD%D0%B6%D0%B5%D1%82%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BC%D0%B5%D0%B6%D0%BF%D0%BE%D0%B7%D0%B2%D0%BE%D0%BD%D0%BA%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%B3%D1%80%D1%8B%D0%B6%D0%B8%20c%20%D0%B2%D0%B8%D0%B1%D1%80%D0%BE%D1%84%D0%BE%D0%BD%D0%B0%D0%BC%D0%B8%20%D0%921%2B%D0%921%20%D0%BA%20%D0%92%D0%B8%D1%82%D0%B0%D1%84%D0%BE%D0%BD%D1%83-5"
+  }
+ ]
 }

@@ -1,0 +1,105 @@
+{
+ "id": 114,
+ "name": "Мини-манжета",
+ "category": {
+  "name": "Дополнения к медицинским аппаратам Витафон",
+  "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon"
+ },
+ "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"imm-product__stars imm-product__stars--empty\">\n<span>Пока нет оценок</span>\n</div>",
+ "options_html": "",
+ "market_reviews": "",
+ "reviews_link": "0 отзывов",
+ "price": "430₽",
+ "price_block": "<span class=\"imm-product__price\">430₽</span>",
+ "intro": "<p>Мини-манжета состоит из двух съемных небольших карманов, в которые вставляются виброфоны, а также элемента, который позволяет зафиксировать карманы. Благодаря такой фиксации виброфоны внутри мини-манжеты располагаются на расстоянии 2 см друг от друга. Съемные карманы можно использовать отдельно от фиксирующего элемента: виброфон в таком кармане можно прик…</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
+ "gallery": {
+  "main": {
+   "href": "{{B}}/image/cache/catalog/products-transparant/manzheta-800x800.png",
+   "src": "{{B}}/image/cache/catalog/products-transparant/manzheta-500x500.png",
+   "title": "Мини-манжета"
+  },
+  "thumbs": [
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/114/product-114-01-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/114/product-114-01-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/114/product-114-02-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/114/product-114-02-74x74.jpg"
+   },
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/114/product-114-03-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/114/product-114-03-74x74.jpg"
+   }
+  ]
+ },
+ "order_url": "https://www.vitafon-market.ru/catalog/manzhety/mini_manzheta/",
+ "details": [
+  {
+   "title": "Обзор",
+   "open": true,
+   "html": "<dl>\n<div><dt>Модель:</dt><dd>Мини-манжета</dd></div> <div><dt>Производитель:</dt><dd>ООО \"Витафон\"</dd></div> <div><dt>Наличие:</dt><dd>Предзаказ</dd></div> </dl>"
+  },
+  {
+   "title": "Заказ и доставка",
+   "open": true,
+   "html": "<p>Заказ оформляется у производителя или через оператора. Срок и способ доставки уточняются при подтверждении.</p>"
+  }
+ ],
+ "tabs": [
+  [
+   "tab-description",
+   "Описание"
+  ],
+  [
+   "tab-review",
+   "Отзывы (0)"
+  ]
+ ],
+ "description": "<p style=\"text-align: justify;\">Мини-манжета состоит из двух съемных небольших карманов, в которые вставляются виброфоны, а также элемента, который позволяет зафиксировать карманы. Благодаря такой фиксации виброфоны внутри мини-манжеты располагаются на расстоянии 2 см друг от друга. Съемные карманы можно использовать отдельно от фиксирующего элемента: виброфон в таком кармане можно прикладывать непосредственно к телу. Эти карманы можно также надеть на ремни комплекта многофункционального или поясной манжеты.</p>\n<div id=\"hr2\">\n<style scoped=\"scoped\" type=\"text/css\">#hr2 hr {\n\n    border: 0;\n\n    height: 1px;\n\n    background-image: -webkit-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:    -moz-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:     -ms-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:      -o-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n}\n\n</style>\n<hr/>\n<p style=\"text-align: center;\"><span style=\"font-size:18px;\">Гарантийный срок эксплуатации - 6 месяцев (<a href=\"{{B}}/garantia_remont\" target=\"_blank\" title=\"Гарантия и ремонт\">подробнее о гарантийном обслуживании</a>).</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size:18px;\">Срок службы - не менее 1 года.</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size:18px;\"><a href=\"{{B}}/download/instrukcii/mini-manzheta.pdf\" target=\"_blank\" title=\"Мини-манжета - Руководство по эксплуатации\">Посмотреть и скачать Руководство по эксплуатации</a>.</span></p>\n<hr/></div>\n<p> </p>\n",
+ "related": [
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/matrac-orpo",
+   "name": "Матрац ОРПО",
+   "image": "{{B}}/image/cache/catalog/products-transparant/orpo_matras-250x250.png",
+   "text": "Матрац ОРПО является дополнением к аппарату Витафон-5, так как использует блок управления аппарата.\n..",
+   "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+   "price": "15 250₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/dopolnitelnaya_komplektatsiya/dopolnitelnaya_komplektatsiya_k_apparatu_vitafon_5/matrats_orpo_dlya_vitafon_5/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/nabor_fiksiruyushhih_manzhet_dlya_ruk_i_nog",
+   "name": "Набор фиксирующих манжет для рук и ног",
+   "image": "{{B}}/image/cache/catalog/products-transparant/many_straps-250x250.png",
+   "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей.\n\n\n\nКомплект состоит:\n\n\n\n\n\n\t..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "850₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/manzhety_fiksiruyushchie_nabor_dlya_ruk_i_nog/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/manzheta_fiksiruyushhaya_kombinirovannaya",
+   "name": "Манжета урологическая",
+   "image": "{{B}}/image/cache/catalog/products-transparant/butt-250x250.png",
+   "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей.\n\n\n\nМанжета состоит из трех ..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "850₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/manzheta_urologicheskaya/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/vibroakusticheskij_matrac_dlya_vitafon-2",
+   "name": "Виброакустический матрац для Витафон-2",
+   "image": "{{B}}/image/cache/catalog/products-transparant/weird-case-250x250.png",
+   "text": "#hr2 hr {\n\n    border: 0;\n\n    height: 1px;\n\n    background-image: -webkit-linear-gradient(left, rgb..",
+   "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+   "price": "2 300₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vibrofon_tipa_matrats_dlya_apparata_vitafon_2/"
+  }
+ ],
+ "related_title": "С этим товаром также смотрят",
+ "modal_image": "{{B}}/image/cache/catalog/products-transparant/manzheta-500x500.png",
+ "modal_price_html": "<p class=\"imm-product-order-dialog__price\">430₽</p>",
+ "reviews_pages": {
+  "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",
+  "3": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n"
+ }
+}

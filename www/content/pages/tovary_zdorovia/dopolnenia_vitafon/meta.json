@@ -3,5 +3,250 @@
  "title": "Дополнения к медицинским аппаратам серии Витафон",
  "body_class": "",
  "meta": "<meta content=\"Дополнения к медицинским аппаратам серии Витафон: товары, характеристики, цены и практическая информация на сайте Иммунитет.орг.\" name=\"description\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"website\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Дополнения к медицинским аппаратам серии Витафон\" property=\"og:title\"/>\n<meta content=\"Дополнения к медицинским аппаратам серии Витафон: товары, характеристики, цены и практическая информация на сайте Иммунитет.орг.\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/tovary_zdorovia/dopolnenia_vitafon\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Дополнения к медицинским аппаратам серии Витафон\" name=\"twitter:title\"/>\n<meta content=\"Дополнения к медицинским аппаратам серии Витафон: товары, характеристики, цены и практическая информация на сайте Иммунитет.орг.\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/tovary_zdorovia/dopolnenia_vitafon#webpage\",\"url\":\"https://immunitet.org/tovary_zdorovia/dopolnenia_vitafon\",\"name\":\"Дополнения к медицинским аппаратам серии Витафон\",\"description\":\"Дополнения к медицинским аппаратам серии Витафон: товары, характеристики, цены и практическая информация на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/tovary_zdorovia/dopolnenia_vitafon#webpage\",\"url\":\"https://immunitet.org/tovary_zdorovia/dopolnenia_vitafon\",\"name\":\"Дополнения к медицинским аппаратам серии Витафон\",\"description\":\"Дополнения к медицинским аппаратам серии Витафон: товары, характеристики, цены и практическая информация на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/matrac-orpo",
+   "name": "Матрац ОРПО",
+   "image": "{{B}}/image/cache/catalog/products-transparant/orpo_matras-250x250.png",
+   "text": "Матрац ОРПО является дополнением к аппарату Витафон-5, так как использует блок управления аппарата. ..",
+   "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+   "price": "15 250₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/dopolnitelnaya_komplektatsiya/dopolnitelnaya_komplektatsiya_k_apparatu_vitafon_5/matrats_orpo_dlya_vitafon_5/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/polumatrac-orpo",
+   "name": "Виброакустический корсет",
+   "image": "{{B}}/image/cache/catalog/products-transparant/mc_korset-250x250.png",
+   "text": "Виброакустический корсет является дополнением к аппарату Витафон-5, так как использует блок управлен..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "9 400₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/dopolnitelnaya_komplektatsiya/dopolnitelnaya_komplektatsiya_k_apparatu_vitafon_5/vibroakusticheskiy_korset_dlya_vitafona_5/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/blok_upravleniya_vitafon-5",
+   "name": "Блок управления медицинского аппарата Витафон-5",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon5-block-250x250.png",
+   "text": "Подробная информация об использовании аппарата Витафон-5 изложена в инструкции и методиках фонирован..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "10 600₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_5_blok_upravleniya/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/korset-i-blok-vitafon-5",
+   "name": "Виброакустический корсет с блоком управления Витафон-5",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-stripe-250x250.png",
+   "text": "Блок управления аппарата Витафон-5 + виброакустический корсет – это комплект для тех, кто хочет выпо..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "17 500₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vibroakusticheskiy_korset_s_blokom_upravleniya_vitafon_5/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/vibroakusticheskij_matrac_dlya_vitafon-2",
+   "name": "Виброакустический матрац для Витафон-2",
+   "image": "{{B}}/image/cache/catalog/products-transparant/weird-case-250x250.png",
+   "text": "Подробная информация об использовании аппарата Витафон-2 изложена в инструкции и методиках фонирован..",
+   "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+   "price": "2 300₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vibrofon_tipa_matrats_dlya_apparata_vitafon_2/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/manzheta_poyasnichno-grudnaya_s_vibrofonami-v1",
+   "name": "Манжета для межпозвонковой грыжи c виброфонами В1+В1 к Витафону-5",
+   "image": "{{B}}/image/cache/catalog/products-transparant/different-sizes-250x250.png",
+   "text": "Пояснично-грудная манжета предназначена для фиксации виброфонов при лечении грыжи межпозвонкового ди..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "1 300₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/index.php?route=product/search&search=%D0%9C%D0%B0%D0%BD%D0%B6%D0%B5%D1%82%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BC%D0%B5%D0%B6%D0%BF%D0%BE%D0%B7%D0%B2%D0%BE%D0%BD%D0%BA%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%B3%D1%80%D1%8B%D0%B6%D0%B8%20c%20%D0%B2%D0%B8%D0%B1%D1%80%D0%BE%D1%84%D0%BE%D0%BD%D0%B0%D0%BC%D0%B8%20%D0%921%2B%D0%921%20%D0%BA%20%D0%92%D0%B8%D1%82%D0%B0%D1%84%D0%BE%D0%BD%D1%83-5"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/manzheta_fiksiruyushhaya_poyasnaya",
+   "name": "Манжета фиксирующая поясная",
+   "image": "{{B}}/image/cache/catalog/products-transparant/strap-250x250.png",
+   "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей. Манжета состоит из ремня и ..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "850₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/manzheta_fiksiruyushchaya_poyasnaya/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/manzheta-fiksiruyushchaya-pozvonochnaya",
+   "name": "Манжета позвоночная (для позвоночника и области почек)",
+   "image": "{{B}}/image/cache/catalog/products-transparant/shield-like-thingy-250x250.png",
+   "text": "Манжета для позвоночника и области почек повышает удобство фиксации виброфонов аппаратов серии «Вита..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "850₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/manzheta_pozvonochnaya_dlya_pozvonochnika_i_oblasti_pochek_/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/manzheta_fiksiruyushhaya_kombinirovannaya",
+   "name": "Манжета урологическая",
+   "image": "{{B}}/image/cache/catalog/products-transparant/butt-250x250.png",
+   "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей. Манжета состоит из трех фик..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "850₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/manzheta_urologicheskaya/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/manzheta-plechevaya",
+   "name": "Манжета фиксирующая плечевая",
+   "image": "{{B}}/image/cache/catalog/products-transparant/armmmmmmhmhmhm-250x250.png",
+   "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей. Для удобства применения рек..",
+   "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+   "price": "850₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/manzheta_plechevaya/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/nabor_fiksiruyushhih_manzhet_dlya_ruk_i_nog",
+   "name": "Набор фиксирующих манжет для рук и ног",
+   "image": "{{B}}/image/cache/catalog/products-transparant/many_straps-250x250.png",
+   "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей. Комплект состоит: из одной ..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "850₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/manzhety_fiksiruyushchie_nabor_dlya_ruk_i_nog/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/mnogofunkcionalnyj-komplekt-manzhet",
+   "name": "Многофункциональный комплект фиксирующих манжет: для рук, ног и пояса",
+   "image": "{{B}}/image/cache/catalog/products-transparant/lotta-straps-250x250.png",
+   "text": "Комплект манжет подойдет для фиксации преобразователей на руках, ногах, а также над такими точками, ..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "950₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/komplekt_fiksiruyushchikh_manzhet_mnogofunktsionalnyy_dlya_ruk_nog_i_poyasa/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/manzheta-dlya-kolennogo-sustava",
+   "name": "Манжета фиксирующая для коленного сустава",
+   "image": "{{B}}/image/cache/catalog/products-transparant/knee_pad_que_question_mark-250x250.png",
+   "text": "Установка 4 виброфонов применяется при больших размерах сустава или при недостаточности эффекта от 2..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "850₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/manzhety_fiksiruyushchie_dlya_kolennogo_sustava_obkhvat_32_54sm/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/mini-manzheta",
+   "name": "Мини-манжета",
+   "image": "{{B}}/image/cache/catalog/products-transparant/manzheta-250x250.png",
+   "text": "Мини-манжета состоит из двух съемных небольших карманов, в которые вставляются виброфоны, а также эл..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "430₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/mini_manzheta/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/komplekt-manzhet-dlya-nog",
+   "name": "Комплект манжет для ног",
+   "image": "{{B}}/image/cache/catalog/products-transparant/nozhnaya-manzheta-900x900.webp",
+   "text": "Данный комплект в наибольшей степени подходит для фиксации виброфонов при фонировании голеней сразу ..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "850₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/komplekt_manzhet_dlya_nog/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/vibrofony-v1",
+   "name": "Виброфоны В1",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vibrofon-v1-250x250.png",
+   "text": "Гарантийный срок - 1 год. Срок службы - не менее 5 лет.",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "890₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vibrofony_v1/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/vibrofony-v2",
+   "name": "Виброфоны В2",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vibrofon-v2-250x250.png",
+   "text": "Гарантийный срок - 1 год. Срок службы - не менее 5 лет.",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "890₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vibrofony_v2/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/vibrofony-v3",
+   "name": "Виброфоны В3",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vibrofon-v3-250x250.webp",
+   "text": "Гарантийный срок - 1 год. Срок службы - не менее 5 лет.",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "1 120₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vibrofony_v3/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/vibrofony_v1-v1",
+   "name": "Виброфоны В1+В1",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vibrofoni-para-v1-250x250.webp",
+   "text": "Гарантийный срок - 1 год. Срок службы - не менее 5 лет.",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "1 120₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vibrofony_v1_v1/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/vibrofony_v2-v2",
+   "name": "Виброфоны В2+В2",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vibrofon-v2-parochka-250x250.webp",
+   "text": "Гарантийный срок - 1 год. Срок службы - не менее 5 лет.",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "1 120₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vibrofony_v2_v2/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/razvetvitel_dlya_vibrofonov",
+   "name": "Разветвитель для виброфонов",
+   "image": "{{B}}/image/cache/catalog/products-transparant/twig-250x250.webp",
+   "text": "Гарантийный срок - 1 год (подробнее о гарантийном обслуживании). Срок службы - не менее 5 лет.",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "890₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/razvetvitel_vibrofonov_dlya_apparata_vitafon_5/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/sdvoennye_vibrofony",
+   "name": "Сдвоенные виброфоны",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vortex-250x250.webp",
+   "text": "Гарантийный срок - 1 год (подробнее о гарантийном обслуживании). Срок службы - не менее 5 лет.",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "890₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vibrofon_sdvoennyy_k_apparatu_vitafon_2/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/odinochnyj_vibrofon_s_povyshennoj_amplitudoj_mikrovibracii",
+   "name": "Одиночный виброфон с повышенной амплитудой микровибрации",
+   "image": "{{B}}/image/cache/catalog/products-transparant/nosferatu-250x250.png",
+   "text": "Гарантийный срок - 1 год. Срок службы - не менее 5 лет.",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "390₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/index.php?route=product/search&search=%D0%9E%D0%B4%D0%B8%D0%BD%D0%BE%D1%87%D0%BD%D1%8B%D0%B9%20%D0%B2%D0%B8%D0%B1%D1%80%D0%BE%D1%84%D0%BE%D0%BD%20%D1%81%20%D0%BF%D0%BE%D0%B2%D1%8B%D1%88%D0%B5%D0%BD%D0%BD%D0%BE%D0%B9%20%D0%B0%D0%BC%D0%BF%D0%BB%D0%B8%D1%82%D1%83%D0%B4%D0%BE%D0%B9%20%D0%BC%D0%B8%D0%BA%D1%80%D0%BE%D0%B2%D0%B8%D0%B1%D1%80%D0%B0%D1%86%D0%B8%D0%B8"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/termofon",
+   "name": "Термофон инфракрасный одиночный",
+   "image": "{{B}}/image/cache/catalog/products-transparant/red-vibrofon-IR-que-question-mark-250x250.png",
+   "text": "Гарантийный срок - 1 год (подробнее о гарантийном обслуживании). Срок службы - не менее 5 лет.",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "990₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/termofon_ik_odinochnyy_dlya_apparata_vitafon_2/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/sumka_dlya_hraneniya_apparata_vitafon-t",
+   "name": "Сумка для хранения медицинского аппарата Витафон-Т",
+   "image": "{{B}}/image/cache/catalog/products-transparant/case-closed-250x250.webp",
+   "text": "Гарантийный срок - 1 год (подробнее о гарантийном обслуживании). Срок службы - не менее 5 лет.",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "920₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/dopolnitelnaya_komplektatsiya/sumka_dlya_khraneniya_apparata_vitafon_t/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/blok_pitaniya_dlya_vitafon-5",
+   "name": "Блок питания для медицинского аппарата Витафон-5",
+   "image": "{{B}}/image/cache/catalog/products-transparant/yeti-footage-250x250.webp",
+   "text": "Гарантийный срок - 1 год. Срок службы - не менее 5 лет.",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "1 100₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/blok_pitaniya_dlya_apparata_vitafon_5/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/blok_pitaniya_dlya_vitafon-t",
+   "name": "Блок питания для медицинского аппарата Витафон-Т",
+   "image": "{{B}}/image/cache/catalog/products-transparant/asphalt-250x250.webp",
+   "text": "Внимание! При заказе блока питания для аппарата Витафон-Т необходимо учитывать, что блок питания под..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "390₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/blok_pitaniya_dlya_apparata_vitafon_t/"
+  }
+ ]
 }

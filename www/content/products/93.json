@@ -1,0 +1,97 @@
+{
+ "id": 93,
+ "name": "Книга Ресурсы организма - иммунитет, здоровье, долголетие",
+ "category": {
+  "name": "Товары для здоровья",
+  "href": "{{B}}/tovary_zdorovia"
+ },
+ "rating_html": "<div aria-label=\"Рейтинг 5 из 5\" class=\"imm-product__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+ "options_html": "",
+ "market_reviews": "",
+ "reviews_link": "2 отзыва",
+ "price": "300₽",
+ "price_block": "<span class=\"imm-product__price\">300₽</span>",
+ "intro": "<p>В качестве описания о чем книга \"Ресурсы организма\" лучше всего привести выдержку из введения книги: \"Удивительная и страшная штука время. В детстве оно тянется медленно: мы с нетерпением ждали, когда пойдем в школу, потом торопили его, чтобы закончить ее, чтобы наступило желанное совершеннолетие — пора свободы и справедливости. Но и дальше мы полны нетер…</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
+ "gallery": {
+  "main": {
+   "href": "{{B}}/image/cache/catalog/products-transparant/resursi-vtoraya-chast-800x800.webp",
+   "src": "{{B}}/image/cache/catalog/products-transparant/resursi-vtoraya-chast-500x500.webp",
+   "title": "Книга Ресурсы организма - иммунитет, здоровье, долголетие"
+  },
+  "thumbs": [
+   {
+    "href": "{{B}}/image/cache/catalog/product-market-full/93/product-93-01-800x800.jpg",
+    "src": "{{B}}/image/cache/catalog/product-market-full/93/product-93-01-74x74.jpg"
+   }
+  ]
+ },
+ "order_url": "https://www.vitafon-market.ru/catalog/knigi_i_posobiya/resursy_organizma_immunitet_zdorove_dolgoletie/",
+ "details": [
+  {
+   "title": "Обзор",
+   "open": true,
+   "html": "<dl>\n<div><dt>Модель:</dt><dd>Книга \"Ресурсы организма\"</dd></div> <div><dt>Производитель:</dt><dd>ООО \"Витафон\"</dd></div> <div><dt>Наличие:</dt><dd>Предзаказ</dd></div> </dl>"
+  },
+  {
+   "title": "Заказ и доставка",
+   "open": true,
+   "html": "<p>Заказ оформляется у производителя или через оператора. Срок и способ доставки уточняются при подтверждении.</p>"
+  }
+ ],
+ "tabs": [
+  [
+   "tab-description",
+   "Описание"
+  ],
+  [
+   "tab-review",
+   "Отзывы (2)"
+  ]
+ ],
+ "description": "<h3>В качестве описания о чем книга \"Ресурсы организма\" лучше всего привести выдержку из введения книги:</h3>\n<p style=\"text-align: justify;\"><img alt=\"Ресурсы организма - Федоров В.А.\" src=\"{{B}}/image/data/Posts/Fedorov_V_A_268x328px.jpg\" style=\"width: 268px; height: 328px; float: left; margin-right: 20px;\" title=\"Федоров В.А.\"/>\"Удивительная и страшная штука время. В детстве оно тянется медленно: мы с нетерпением ждали, когда пойдем в школу, потом торопили его, чтобы закончить ее, чтобы наступило желанное совершеннолетие — пора свободы и справедливости. Но и дальше мы полны нетерпения — жизнь только начинается: скорее бы наступил желанный день свадьбы, демобилизации, защиты диплома, рождения ребенка.</p>\n<p style=\"text-align: justify;\">Мы без конца мечтаем, строим планы — например, поехать в отпуск, купить машину, выдать дочь замуж,сменить квартиру. Нам хочется, чтобы скорее выросли яблони, которые мы посадили, чтобы скорее наступила пора гордиться сыновьями, чтобы мы уже наконец заняли место, которого давно достойны. Мы терпим, работаем и надеемся, что еще чуть-чуть — и наша жизнь наконец изменится — станет легче, комфортней, душевней, что пройдут болезни, забудутся обиды, минуют материальные трудности.</p>\n<p style=\"text-align: justify;\">И жизнь меняется. Но чаще всего не так, как нам хотелось, потому что меняется мир и меняемся мы. Мир с каждым годом становится все сложнее, стремительнее, жестче. А мы с каждым годом становимся старше, уязвимей, подверженней, беспомощней, неудовлетворенней. И мы к такому повороту событий совершенно не готовы. Наши желания еще не иссякли. Нам по-прежнему хочется быть здоровыми, красивыми, сильными, умными, счастливыми, не болеть и прочее, прочее, прочее.</p>\n<p style=\"text-align: justify;\">От чего зависит качество ощущения жизни, можно ли замедлить старение, справиться с неизлечимыми пока заболеваниями, иметь долгую и активную старость, быть глубоко удовлетворенным жизнью?</p>\n<p style=\"text-align: justify;\">В этой книге сделана попытка ответить на все эти вопросы системно, рассматривая человека и как совершенный высокоорганизованный биологический организм, и как члена семьи, и как члена общества.</p>\n<p style=\"text-align: justify;\">Причиной, побудившей пересмотреть медицинские доктрины и попытаться обобщить разрозненные знания в единую концепцию, стали <strong>результаты многолетних исследований механизма лечебного действия микровибрации</strong>. Удивительно высокая эффективность виброакустической терапии, которую нельзя было объяснить только улучшением кровоснабжения, не давала нам покоя. Возникало ощущение, что микровибрация включает в организме какой-то новый уровень взаимодействий. Пытаясь понять, что происходит в организме при насыщении его микровибрацией, мы испробовали множество разных методов, но жизнеспособным и многообещающим стал ресурсный подход. Само понятие ресурсов организма было углублено и расширено.</p>\n<p style=\"text-align: center;\"><iframe allowfullscreen=\"\" class=\"lazy_inst\" data-src=\"https://player.vimeo.com/video/139520840\" frameborder=\"0\" height=\"375\" style=\"overflow:hidden\" title=\"Целительная микровибрация - Елена Малышева\" width=\"500\"></iframe></p>\n<p style=\"text-align: justify;\">Для объяснения различных парадоксальных явлений в человеческом организме пришлось одновременно использовать не только физиологию, микробиологию, патологическую анатомию, но и физику, микробиомеханику, общую теорию систем и изучить специфику поведения сложных систем с обратными связями. В ходе исследований усложнилось описание физиологических процессов, но в механизмах развития патологий и старения выявилась общая закономерность и они получили простое и логичное объяснение.</p>\n<p style=\"text-align: justify;\">Ресурсный подход к здоровью стал применяться в разработке новых методов лечения и профилактики, и это сразу же дало свои плоды. Многое уже проверено в клинических исследованиях, но гораздо больше предстоит проверить, с тем чтобы полнее использовать открывшиеся возможности.</p>\n<p style=\"text-align: justify;\">К сожалению, общество поставило врача в такие условия, что он получает доход от процесса лечения больного, то есть когда его клиенты здоровы, доктор сидит без зарплаты. Разве может он быть заинтересован в разработке и использовании недорогих и эффективных методов и средств, думать о профилактике заболеваний в частности и о здоровье населения в целом? Разве общество вправе, поставив врача в такие условия, потребовать от него иной позиции, ведь ему тоже надо кормить семью. Лишь клятва Гиппократа спасает от тотальной коммерциализации медицины. Это будет продолжаться до тех пор, пока медицинская отрасль не начнет получать доход от здоровья пациентов, а не от их лечения. Неизвестно, когда этот счастливый момент настанет, поэтому книга содержит раздел о пока еще не исследованных, но предположительно эффективных областях применения ресурсного подхода к лечению заболеваний.</p>\n<p style=\"text-align: justify;\">Книга рассчитана на широкий круг читателей, лишь отдельные главы требуют для восприятия специальных знаний, но их можно пропустить.\"</p>\n<p style=\"text-align: justify;\"><strong>Вы также можете <a href=\"https://immunitet.org/download/literatura/resursy_organizma.pdf\" target=\"_blank\" title='Посмотреть и скачать книгу \"Ресурсы организма\"'>посмотреть и скачать</a> эту книгу в электронном формате бесплатно.</strong></p>\n<h3>Авторы книги:</h3>\n<p style=\"text-align: justify;\"><strong>Федоров Вячеслав Алексеевич</strong> - физик, инженер-исследователь, специалист в области микробиомеханики, автор более 10 научных работ, 8 внедренных патентов, в том числе 4 - в области медицины.</p>\n<p style=\"text-align: justify;\"><strong>Рябчук Фаина Николаевна</strong> - кандидат медицинских наук, доцент кафедры педиатрии СЗГМУ им. И.И. Мечникова (МАПО), педиатр-гастроэнтеролог с многолетним стажем, автор более 185 научных работ.</p>\n<p style=\"text-align: justify;\"><strong>Ковлен Денис Викторович</strong> - адъюнкт кафедры курортологии и физиотерапии (с курсом медицинской реабилитации) Военно-медицинской академии им. Кирова, секретарь Санкт-Петербургской ассоциации врачей-терапевтов, специалист по виброакустической терапии сердечно-сосудистых заболеваний, автор более 40 научных работ в области кардиологии, физиотерапии и восстановительной медицины.</p>\n<p style=\"text-align: justify;\"><strong>Ковеленов Алексей Юрьевич</strong> - доктор медицинских наук, полковник медицинской службы, заместитель начальника кафедры инфекционных болезней Военно-медицинской академии им. Кирова, автор более 70 научных работ.</p>\n<p style=\"text-align: justify;\"><strong>Васильев Александр Эдуардович</strong> - кандидат медицинских наук, специалист в области сосудистой хирургии, заведующий отделения рентгенохирургии Владимирской областной больницы, автор более 40 научных работ.</p>\n<p style=\"text-align: center;\">Издание: Вита Нова, Санкт-Петербург, 2004 г., 416 с.</p>\n",
+ "related": [
+  {
+   "href": "{{B}}/tovary_zdorovia/literatura/kniga-vitafon-lechenie-i-profilaktika-zabolevanij",
+   "name": "Книга Витафон - лечение и профилактика заболеваний",
+   "image": "{{B}}/image/cache/catalog/products-transparant/self-made-250x250.webp",
+   "text": "Вы также можете посмотреть и скачать эту книгу в электронном формате бесплатно.",
+   "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+   "price": "100₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/index.php?route=product/search&search=%D0%9A%D0%BD%D0%B8%D0%B3%D0%B0%20%D0%92%D0%B8%D1%82%D0%B0%D1%84%D0%BE%D0%BD%20-%20%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%20%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0%20%D0%B7%D0%B0%D0%B1%D0%BE%D0%BB%D0%B5%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/literatura/kniga-resursy-organizma-novyj-podhod",
+   "name": "Книга Ресурсы организма - новый подход к выявлению причин заболеваний и методам их лечения",
+   "image": "{{B}}/image/cache/catalog/products-transparant/resursi-250x250.webp",
+   "text": "Причиной, побудившей написать эту работу, пересмотреть некоторые медицинские доктрины и попытаться о..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "100₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/index.php?route=product/search&search=%D0%9A%D0%BD%D0%B8%D0%B3%D0%B0%20%D0%A0%D0%B5%D1%81%D1%83%D1%80%D1%81%D1%8B%20%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B8%D0%B7%D0%BC%D0%B0%20-%20%D0%BD%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D0%BE%D0%B4%D1%85%D0%BE%D0%B4%20%D0%BA%20%D0%B2%D1%8B%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8E%20%D0%BF%D1%80%D0%B8%D1%87%D0%B8%D0%BD%20%D0%B7%D0%B0%D0%B1%D0%BE%D0%BB%D0%B5%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9%20%D0%B8%20%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D0%B0%D0%BC%20%D0%B8%D1%85%20%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon",
+   "name": "Витафон",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-product-68-01-800x800-250x250.webp",
+   "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
+   "rating_html": "<div aria-label=\"Рейтинг 4.9 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>4.9</span>\n</div>",
+   "price": "7 200₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-t",
+   "name": "Витафон-Т",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-t-250x250.webp",
+   "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
+   "rating_html": "<div aria-label=\"Рейтинг 4.8 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>4.8</span>\n</div>",
+   "price": "7 990₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_t/"
+  }
+ ],
+ "related_title": "С этим товаром также смотрят",
+ "modal_image": "{{B}}/image/cache/catalog/products-transparant/resursi-vtoraya-chast-500x500.webp",
+ "modal_price_html": "<p class=\"imm-product-order-dialog__price\">300₽</p>",
+ "reviews_pages": {
+  "0": " <div class=\"imm-product-review-list\">\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">А</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Александр </span>\n<time class=\"imm-product-review__date\" datetime=\"12.03.2026\">12.03.2026</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Жизнь- движение.<br/>\n\nА эти умнейшие головы на практике доказали,как реально жить долго и быть здоровым !!!!<br/>\n\nИ не надо никакой химии !!! ВИБРАЦИЯ ВОТ ОН ИСТОЧНИК НАШЕГО ДОЛГОЛЕТИЯ !!!!<br/>\n\n Применяйте, живите долго счастливо благодаря этим светлым головушкам!<br/>\n\nБлагодарю вас ! </div>\n</article>\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">Г</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Георгий</span>\n<time class=\"imm-product-review__date\" datetime=\"11.09.2023\">11.09.2023</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Умнейшие специалисты писали</div>\n</article>\n</div>\n",
+  "5": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n"
+ }
+}

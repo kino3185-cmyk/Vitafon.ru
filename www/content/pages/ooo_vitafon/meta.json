@@ -3,5 +3,97 @@
  "title": "ООО \"Витафон\"",
  "body_class": "",
  "meta": "<meta content=\"ООО \" name=\"description\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"website\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content='ООО \"Витафон\"' property=\"og:title\"/>\n<meta content=\"ООО \" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/ooo_vitafon\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content='ООО \"Витафон\"' name=\"twitter:title\"/>\n<meta content=\"ООО \" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/ooo_vitafon#webpage\",\"url\":\"https://immunitet.org/ooo_vitafon\",\"name\":\"ООО \\u0026quot;Витафон\\u0026quot;\",\"description\":\"ООО \\u0022Витафон\\u0022 — понятная и основанная на источниках информация на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/ooo_vitafon#webpage\",\"url\":\"https://immunitet.org/ooo_vitafon\",\"name\":\"ООО \\u0026quot;Витафон\\u0026quot;\",\"description\":\"ООО \\u0022Витафон\\u0022 — понятная и основанная на источниках информация на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/ooo_vitafon/vitafon",
+   "name": "Витафон",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-product-68-01-800x800-250x250.webp",
+   "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
+   "rating_html": "<div aria-label=\"Рейтинг 4.9 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>4.9</span>\n</div>",
+   "price": "7 200₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/ooo_vitafon/vitafon-t",
+   "name": "Витафон-Т",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-t-250x250.webp",
+   "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
+   "rating_html": "<div aria-label=\"Рейтинг 4.8 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>4.8</span>\n</div>",
+   "price": "7 990₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_t/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/ooo_vitafon/vitafon-ik",
+   "name": "Витафон-ИК",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-ik-250x250.webp",
+   "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
+   "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+   "price": "7 400₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_ik/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/ooo_vitafon/vitafon-5",
+   "name": "Витафон-5 (стандартная комплектация)",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-5-250x250.webp",
+   "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
+   "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+   "price": "16 750₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_5_kod_2588/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/ooo_vitafon/vitafon-5-gryzha",
+   "name": "Комплект Витафон-5 для межпозвонковой грыжи",
+   "image": "{{B}}/image/cache/catalog/products-transparant/complekt-vitafon5-gryzha-250x250.webp",
+   "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
+   "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+   "price": "18 990₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/komplekt_vitafon_5_dlya_pozvonochnika_mezhpozvonkovaya_gryzha_osteokhondroz_gryzhi/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/ooo_vitafon/vitafon-5-koleno",
+   "name": "Комплект Витафон-5 для коленного сустава",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon5-koleno-250x250.webp",
+   "text": "Преимущества комплекта Витафон-5 для коленного сустава:\n\n\n\n\n\n\tориентирован на фонирование коленного ..",
+   "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+   "price": "19 700₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/komplekt_vitafon_5_dlya_kolennogo_sustava/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/ooo_vitafon/vitafon-5-full",
+   "name": "Витафон-5 (расширенная комплектация)",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon5-extended-250x250.webp",
+   "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
+   "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+   "price": "18 790₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_5_rasshirennaya_komplektatsiya/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/ooo_vitafon/vitafon-2-vibro",
+   "name": "Витафон-2 (виброакустический комплект)",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon2-vibroacoustic-complekt-250x250.webp",
+   "text": "О том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице: \"Как в..",
+   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "price": "16 340₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_2_vibroakusticheskiy_komplekt/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/ooo_vitafon/vitafon-2",
+   "name": "Витафон-2 (стандартная комплектация)",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon2-250x250.webp",
+   "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
+   "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+   "price": "18 150₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_2_kod_tovara_2587/"
+  },
+  {
+   "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/ooo_vitafon/vitafon-2-full",
+   "name": "Витафон-2 (расширенная комплектация)",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon2-extended-250x250.webp",
+   "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
+   "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
+   "price": "20 100₽",
+   "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_2_rasshirennaya_komplektatsiya/"
+  }
+ ]
 }
