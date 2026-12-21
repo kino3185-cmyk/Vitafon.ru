@@ -149,32 +149,18 @@
 <div class="imm-mega-editorial__inner">
 <div class="imm-mega-editorial__col imm-mega-editorial__col--topics">
 <span class="imm-mega-editorial__label">Разделы</span>
-<ul class="imm-mega-editorial__topics">
-<li><a href="<?= B ?>/lechenie-zabolevanij/metodika-lecheniya-aritmii-vitafonom">Аритмия</a></li>
-<li><a href="<?= B ?>/artrit-artroz">Артрит / артроз</a></li>
-<li><a href="<?= B ?>/bol-v-spine">Боль в спине</a></li>
-<li><a href="<?= B ?>/lechenie-zabolevanij/metodika-lecheniya-hronicheskogo-gastrita-vitafonom">Гастрит</a></li>
-<li><a href="<?= B ?>/lechenie-zabolevanij/lechenie-gingivita-parodontita-parodontoza-vitafonom">Гингивит, пародонтит и пародонтоз</a></li>
-<li><a href="<?= B ?>/gipertonija">Гипертония</a></li>
-<li><a href="<?= B ?>/dgpzh-adenoma-prostaty">ДГПЖ (аденома простаты)</a></li>
-<li><a href="<?= B ?>/lechenie-zabolevanij/dementia-simptomy-i-lechenie">Деменция</a></li>
-<li><a href="<?= B ?>/laktostaz-zastoj-moloka">Лактостаз (застой молока)</a></li>
-<li><a href="<?= B ?>/mezhpozvonochnye-gryzhi">Межпозвонковые грыжи</a></li>
+<ul class="imm-mega-editorial__topics imm-mega-editorial__topics--all">
+<li><a href="<?= B ?>/oporno-dvigatelnyy-apparat">Опорно-двигательный аппарат</a></li>
+<li><a href="<?= B ?>/serdce-i-sosudy">Сердце и сосуды</a></li>
+<li><a href="<?= B ?>/lor-organy">ЛОР-органы</a></li>
+<li><a href="<?= B ?>/pishchevaritelnaya-sistema">Пищеварительная система</a></li>
+<li><a href="<?= B ?>/muzhskoe-zdorove">Мужское здоровье</a></li>
+<li><a href="<?= B ?>/zhenskoe-zdorove">Женское здоровье</a></li>
+<li><a href="<?= B ?>/travmy-i-vosstanovlenie">Травмы и восстановление</a></li>
+<li><a href="<?= B ?>/zuby-i-desny">Зубы и десны</a></li>
+<li><a href="<?= B ?>/nervnaya-sistema">Нервная система</a></li>
 <li><a href="<?= B ?>/diabet">Сахарный диабет</a></li>
-<li><a href="<?= B ?>/osteohondroz">Остеохондроз, радикулит, ишиас</a></li>
-<li><a href="<?= B ?>/lechenie-zabolevanij/metodika-lecheniya-otita-vitafonom">Отит (воспаление уха)</a></li>
-<li><a href="<?= B ?>/lechenie-zabolevanij/posleoperatsionnye-shvy">Послеоперационные швы</a></li>
-<li><a href="<?= B ?>/prolezhni">Пролежни</a></li>
-<li><a href="<?= B ?>/prostatit">Простатит</a></li>
-<li><a href="<?= B ?>/pjatochnaja-shpora">Пяточная шпора</a></li>
-<li><a href="<?= B ?>/lechenie-zabolevanij/effektivnoe-lechenie-ran">Раны</a></li>
-<li><a href="<?= B ?>/rinit-nasmork">Ринит (насморк)</a></li>
-<li><a href="<?= B ?>/seroznyj-mastit">Серозный мастит</a></li>
-<li><a href="<?= B ?>/gajmorit">Синусит (гайморит)</a></li>
-<li><a href="<?= B ?>/tonzillit-angina">Тонзиллит (ангина)</a></li>
-<li><a href="<?= B ?>/uvelichenie-laktatsii">Увеличение лактации</a></li>
-<li><a href="<?= B ?>/lechenie-zabolevanij/effektivnoe-lechenie-hronicheskih-virusnyh-gepatitov">Хронический гепатит</a></li>
-<li><a href="<?= B ?>/lechenie-zabolevanij/effektivnoe-lechenie-gemorroja">Геморрой</a></li>
+<li><a href="<?= B ?>/gepatit">Гепатит</a></li>
 </ul>
 <a class="imm-intro-hero__button imm-intro-hero__button--primary imm-mega-editorial__all" href="<?= B ?>/lechenie-zabolevanij">
 <span class="imm-intro-hero__button-body">

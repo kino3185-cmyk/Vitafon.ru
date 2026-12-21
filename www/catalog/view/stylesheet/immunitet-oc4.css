@@ -4761,3 +4761,10 @@ html[data-theme="dark"] .mmr-head-right > .mmr-callback:focus-visible {
     outline-color: var(--imm-red) !important;
   }
 }
+
+/* Меню "Лечение заболеваний": все 11 групп раздела, на компьютере без обрезки списка. */
+@media (min-width: 768px) {
+  #menu .imm-mega-editorial__topics.imm-mega-editorial__topics--all li:nth-child(n) { display: list-item; list-style: none; }
+  #menu .imm-mega-editorial__topics.imm-mega-editorial__topics--all { max-height: none; overflow: visible; }
+  #menu .imm-mega-editorial__topics.imm-mega-editorial__topics--all a { padding: 4px 0; font-size: 15px; line-height: 1.3; }
+}

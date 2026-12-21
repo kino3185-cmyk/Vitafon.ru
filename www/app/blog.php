@@ -184,9 +184,21 @@ function blog_links($items)
     return $html . '</ul>';
 }
 
+/** Значок группы (Healthicons, CC0): SVG из catalog/view/image/blog-icons, цвет от текста. */
+function blog_icon($href)
+{
+    $file = ROOT . '/catalog/view/image/blog-icons/' . basename($href) . '.svg';
+    if (!is_file($file)) {
+        return '';
+    }
+    $svg = preg_replace('#\s(width|height)="1em"#', '', file_get_contents($file));
+    return str_replace('<svg ', '<svg aria-hidden="true" focusable="false" ', $svg);
+}
+
 /**
  * Одна группа корневого раздела: плашка-кнопка и панель со статьями.
  * Панель стоит сразу за плашкой и раскрывается во всю ширину под ее строкой (п. 13).
+ * Группа из одной статьи раскрывать нечего: плашка сразу ведет на статью.
  */
 function blog_group_html($g, $n)
 {
@@ -197,7 +209,7 @@ function blog_group_html($g, $n)
         if (blog_is_category($c['href'])) {
             $cards = blog_cards($c['href']);
             $all += $cards;
-            $blocks .= '<div class="imm-blog-acc__block"><p class="imm-blog-acc__sub"><a href="{{B}}' . e($c['href']) . '">'
+            $blocks .= '<div class="imm-blog-acc__block' . (count($cards) > 6 ? ' imm-blog-acc__block--wide' : '') . '"><p class="imm-blog-acc__sub"><a href="{{B}}' . e($c['href']) . '">'
                 . e($c['title']) . '</a></p>' . blog_links($cards) . '</div>';
             foreach ($cards as $href => $_) {
                 $seen[$href] = true;
@@ -207,8 +219,13 @@ function blog_group_html($g, $n)
             $all[$c['href']] = array($c['href'], $c['title']);
         }
     }
-    if (!$all) {
-        return '<a class="imm-blog-acc__tile" href="{{B}}' . e($g['href']) . '"><span class="imm-blog-acc__name">' . e($g['title']) . '</span></a>';
+    $icon = '<span class="imm-blog-acc__icon">' . blog_icon($g['href']) . '</span>';
+    $name = '<span class="imm-blog-acc__text"><span class="imm-blog-acc__name">' . e($g['title']) . '</span>';
+    if (count($all) <= 1) {
+        $first = $all ? reset($all) : array($g['href'], '');
+        return '<a class="imm-blog-acc__tile imm-blog-acc__tile--link" href="{{B}}' . e($first[0]) . '">' . $icon . $name
+            . ($first[1] !== '' ? '<span class="imm-blog-acc__hint">' . e($first[1]) . '</span>' : '') . '</span>'
+            . '<span aria-hidden="true" class="imm-blog-acc__arrow"></span></a>';
     }
     $own = array();
     foreach ($all as $href => $a) {
@@ -217,16 +234,31 @@ function blog_group_html($g, $n)
         }
     }
     if ($own) {
-        $blocks = '<div class="imm-blog-acc__block">' . ($blocks !== '' ? '<p class="imm-blog-acc__sub">Общие статьи</p>' : '')
+        $blocks = '<div class="imm-blog-acc__block' . (count($own) > 6 ? ' imm-blog-acc__block--wide' : '') . '">' . ($blocks !== '' ? '<p class="imm-blog-acc__sub">Общие статьи</p>' : '')
             . blog_links($own) . '</div>' . $blocks;
     }
     $all_link = blog_is_category($g['href'])
         ? '<a class="imm-blog-acc__all" href="{{B}}' . e($g['href']) . '">Все статьи раздела</a>' : '';
     $id = 'imm-acc-' . $n;
+    $words = blog_plural(count($all), 'статья', 'статьи', 'статей');
     return '<button aria-controls="' . $id . '" aria-expanded="false" class="imm-blog-acc__tile" data-acc-tile type="button">'
-        . '<span class="imm-blog-acc__name">' . e($g['title']) . '</span><span class="imm-blog-acc__count">' . count($all) . '</span>'
+        . $icon . $name . '<span class="imm-blog-acc__hint">' . count($all) . ' ' . $words . '</span></span>'
         . '<span aria-hidden="true" class="imm-blog-acc__chevron"></span></button>'
-        . '<div class="imm-blog-acc__panel" hidden id="' . $id . '"><div class="imm-blog-acc__blocks">' . $blocks . '</div>' . $all_link . '</div>';
+        . '<div class="imm-blog-acc__panel" hidden id="' . $id . '"><div class="imm-blog-acc__inner"><div class="imm-blog-acc__blocks">'
+        . $blocks . '</div>' . $all_link . '</div></div>';
+}
+
+function blog_plural($n, $one, $few, $many)
+{
+    $n10 = $n % 10;
+    $n100 = $n % 100;
+    if ($n10 === 1 && $n100 !== 11) {
+        return $one;
+    }
+    if ($n10 >= 2 && $n10 <= 4 && ($n100 < 12 || $n100 > 14)) {
+        return $few;
+    }
+    return $many;
 }
 
 /** Сколько статей в группе (сам раздел и его подразделы, без повторов). */
@@ -258,7 +290,7 @@ function blog_tree_html($path)
                 . count(blog_cards($root)) . '</span></a></div><ul class="imm-blog-dir__grid">';
             foreach (blog_groups($root) as $g) {
                 $n = blog_group_count($g);
-                $html .= '<li><a class="imm-blog-dir__chip" href="{{B}}' . e($g['href']) . '"><span>' . e($g['title']) . '</span>'
+                $html .= '<li><a class="imm-blog-dir__chip" href="{{B}}' . e($g['href']) . '"><span class="imm-blog-dir__icon">' . blog_icon($g['href']) . '</span><span>' . e($g['title']) . '</span>'
                     . ($n ? '<span class="imm-blog-dir__count">' . $n . '</span>' : '') . '</a></li>';
             }
             $html .= '</ul></div>';

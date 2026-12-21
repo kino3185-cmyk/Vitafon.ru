@@ -698,30 +698,48 @@ html[data-theme="dark"] #imm-catalog { --imm-cat-panel: #1a1e23; --imm-cat-tile:
 #imm-catalog .imm-blog-dir__count { color: var(--imm-cat-soft); font-size: 13px; font-variant-numeric: tabular-nums; }
 #imm-catalog .imm-blog-dir__all .imm-blog-dir__count { font-weight: 400; }
 
-/* Корневой раздел: белые плашки в две колонки на той же подложке.
+/* Корневой раздел: белые плашки со значком в две колонки на той же подложке.
    Панель со статьями идет сразу за плашкой и занимает всю строку под ней
-   (grid-auto-flow: dense подтягивает соседнюю плашку в ту же строку). */
-#imm-catalog .imm-blog-acc { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-flow: row dense; gap: 8px; padding: 16px; border-radius: 24px; background: var(--imm-cat-panel); }
-#imm-catalog .imm-blog-acc__tile { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 56px; margin: 0; padding: 10px 18px 10px 20px; border: 0; border-radius: 14px; background: var(--imm-cat-tile); color: var(--imm-cat-ink); font: inherit; font-size: 16px; line-height: 1.3; text-align: left; text-decoration: none; cursor: pointer; transition: color .15s, box-shadow .15s; }
-#imm-catalog .imm-blog-acc__tile:hover { color: var(--imm-cat-accent); }
+   (grid-auto-flow: dense подтягивает соседнюю плашку в ту же строку).
+   Уголок панели указывает на открытую плашку (--caret-x ставит скрипт). */
+#imm-catalog .imm-blog-acc { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-flow: row dense; gap: 10px; padding: 16px; border-radius: 24px; background: var(--imm-cat-panel); }
+#imm-catalog .imm-blog-acc__tile { display: flex; align-items: center; gap: 14px; width: 100%; min-height: 68px; margin: 0; padding: 12px 20px 12px 12px; border: 0; border-radius: 16px; background: var(--imm-cat-tile); color: var(--imm-cat-ink); font: inherit; text-align: left; text-decoration: none; cursor: pointer; transition: color .15s; }
 #imm-catalog .imm-blog-acc__tile:focus-visible { outline: 2px solid var(--imm-cat-accent); outline-offset: 2px; }
-#imm-catalog .imm-blog-acc__tile[aria-expanded="true"] { color: var(--imm-cat-accent); box-shadow: inset 0 0 0 1px var(--imm-cat-accent); }
-#imm-catalog .imm-blog-acc__name { flex: 1; }
-#imm-catalog .imm-blog-acc__count { flex: none; color: var(--imm-cat-soft); font-size: 13px; font-variant-numeric: tabular-nums; }
-#imm-catalog .imm-blog-acc__chevron { flex: none; width: 12px; height: 12px; background: currentColor; opacity: .6; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 4.25l4 4 4-4' fill='none' stroke='%23000' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 4.25l4 4 4-4' fill='none' stroke='%23000' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat; transition: transform .2s; }
-#imm-catalog .imm-blog-acc__tile[aria-expanded="true"] .imm-blog-acc__chevron { opacity: 1; transform: rotate(180deg); }
-#imm-catalog .imm-blog-acc__panel { grid-column: 1 / -1; padding: 24px 28px 26px; border-radius: 18px; background: var(--imm-cat-tile); }
+#imm-catalog .imm-blog-acc__icon { display: grid; flex: none; place-items: center; width: 44px; height: 44px; border-radius: 12px; background: var(--imm-cat-panel); color: var(--imm-cat-ink); transition: background-color .15s, color .15s; }
+#imm-catalog .imm-blog-acc__icon svg { display: block; width: 28px; height: 28px; }
+#imm-catalog .imm-blog-acc__text { display: grid; flex: 1; gap: 2px; min-width: 0; }
+#imm-catalog .imm-blog-acc__name { font-size: 16px; font-weight: 500; line-height: 1.3; }
+#imm-catalog .imm-blog-acc__hint { overflow: hidden; color: var(--imm-cat-soft); font-size: 13px; line-height: 1.3; text-overflow: ellipsis; white-space: nowrap; }
+#imm-catalog .imm-blog-acc__tile:hover .imm-blog-acc__name, #imm-catalog .imm-blog-acc__tile[aria-expanded="true"] .imm-blog-acc__name { color: var(--imm-cat-accent); }
+#imm-catalog .imm-blog-acc__tile:hover .imm-blog-acc__icon { color: var(--imm-cat-accent); }
+#imm-catalog .imm-blog-acc__tile[aria-expanded="true"] .imm-blog-acc__icon { background: var(--imm-cat-accent); color: #fff; }
+#imm-catalog .imm-blog-acc__chevron, #imm-catalog .imm-blog-acc__arrow { flex: none; width: 12px; height: 12px; background: var(--imm-cat-soft); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 4.25l4 4 4-4' fill='none' stroke='%23000' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 4.25l4 4 4-4' fill='none' stroke='%23000' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat; transition: transform .2s, background-color .15s; }
+#imm-catalog .imm-blog-acc__arrow { transform: rotate(-90deg); }
+#imm-catalog .imm-blog-acc__tile:hover .imm-blog-acc__arrow { transform: rotate(-90deg) translateY(2px); background: var(--imm-cat-accent); }
+#imm-catalog .imm-blog-acc__tile[aria-expanded="true"] .imm-blog-acc__chevron { background: var(--imm-cat-accent); transform: rotate(180deg); }
+#imm-catalog .imm-blog-acc__panel { position: relative; grid-column: 1 / -1; border-radius: 18px; background: var(--imm-cat-tile); }
 #imm-catalog .imm-blog-acc__panel[hidden] { display: none; }
-#imm-catalog .imm-blog-acc__blocks { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px 48px; }
+#imm-catalog .imm-blog-acc__panel::before { content: ""; position: absolute; top: -6px; left: var(--caret-x, 50%); width: 14px; height: 14px; margin-left: -7px; border-radius: 3px; background: inherit; transform: rotate(45deg); }
+#imm-catalog .imm-blog-acc__inner { padding: 26px 28px 26px 70px; }
+#imm-catalog .imm-blog-acc__blocks { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 26px 48px; }
+/* длинный список (больше 6 статей) занимает две колонки и делится внутри на две */
+#imm-catalog .imm-blog-acc__block--wide { grid-column: span 2; }
+#imm-catalog .imm-blog-acc__block--wide .imm-blog-tree__list { columns: 2; column-gap: 48px; }
+#imm-catalog .imm-blog-acc__block--wide .imm-blog-tree__list li { break-inside: avoid; }
 #imm-catalog .imm-blog-acc__sub { margin: 0 0 8px; color: var(--imm-cat-ink); font-size: 15px; font-weight: 600; line-height: 1.35; }
 #imm-catalog .imm-blog-acc__sub a { color: inherit; text-decoration: none; }
 #imm-catalog .imm-blog-acc__sub a:hover, #imm-catalog .imm-blog-acc__sub a:focus-visible { color: var(--imm-cat-accent); }
 #imm-catalog .imm-blog-acc__block .imm-blog-tree__list { margin: 0; padding: 0; list-style: none; }
 #imm-catalog .imm-blog-acc__block .imm-blog-tree__list a { display: block; padding: 4px 0; color: var(--imm-cat-muted); font-size: 15px; line-height: 1.4; text-decoration: none; }
 #imm-catalog .imm-blog-acc__block .imm-blog-tree__list a:hover, #imm-catalog .imm-blog-acc__block .imm-blog-tree__list a:focus-visible { color: var(--imm-cat-accent); }
-#imm-catalog .imm-blog-acc__all { display: inline-block; margin-top: 20px; color: var(--imm-cat-accent); font-size: 14px; font-weight: 600; text-decoration: none; }
+#imm-catalog .imm-blog-acc__all { display: inline-block; margin-top: 22px; color: var(--imm-cat-accent); font-size: 14px; font-weight: 600; text-decoration: none; }
 #imm-catalog .imm-blog-acc__all:hover, #imm-catalog .imm-blog-acc__all:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
-@media (prefers-reduced-motion: reduce) { #imm-catalog .imm-blog-acc__tile, #imm-catalog .imm-blog-acc__chevron { transition: none; } }
+/* значки в тегах на "Статьях" */
+#imm-catalog .imm-blog-dir__icon { display: inline-grid; flex: none; place-items: center; width: 22px; height: 22px; margin-left: -4px; color: var(--imm-cat-soft); transition: color .15s; }
+#imm-catalog .imm-blog-dir__icon:empty { display: none; }
+#imm-catalog .imm-blog-dir__icon svg { width: 22px; height: 22px; }
+#imm-catalog .imm-blog-dir__chip:hover .imm-blog-dir__icon, #imm-catalog .imm-blog-dir__chip:focus-visible .imm-blog-dir__icon { color: var(--imm-cat-accent); }
+@media (prefers-reduced-motion: reduce) { #imm-catalog .imm-blog-acc__tile, #imm-catalog .imm-blog-acc__icon, #imm-catalog .imm-blog-acc__chevron, #imm-catalog .imm-blog-acc__arrow, #imm-catalog .imm-blog-dir__icon { transition: none; } }
 @media (max-width: 991px) {
   #imm-catalog .imm-blog-dir__row { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   #imm-catalog .imm-blog-dir__head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
@@ -733,7 +751,20 @@ html[data-theme="dark"] #imm-catalog { --imm-cat-panel: #1a1e23; --imm-cat-tile:
   #imm-catalog .imm-blog-dir__title { font-size: 20px; }
   #imm-catalog .imm-blog-dir__chip { min-height: 40px; padding: 8px 14px; font-size: 14px; }
   #imm-catalog .imm-blog-acc { grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 8px; border-radius: 20px; }
-  #imm-catalog .imm-blog-acc__tile { min-height: 52px; padding: 10px 14px 10px 16px; font-size: 15px; }
-  #imm-catalog .imm-blog-acc__panel { padding: 16px 16px 18px; border-radius: 14px; }
+  #imm-catalog .imm-blog-acc__tile { min-height: 60px; padding: 8px 16px 8px 8px; gap: 12px; }
+  #imm-catalog .imm-blog-acc__icon { width: 40px; height: 40px; border-radius: 10px; }
+  #imm-catalog .imm-blog-acc__icon svg { width: 26px; height: 26px; }
+  #imm-catalog .imm-blog-acc__name { font-size: 15px; }
+  #imm-catalog .imm-blog-acc__panel { border-radius: 14px; }
+  #imm-catalog .imm-blog-acc__inner { padding: 18px 16px 20px; }
+  #imm-catalog .imm-blog-acc__block--wide { grid-column: auto; }
+  #imm-catalog .imm-blog-acc__block--wide .imm-blog-tree__list { columns: 1; }
   #imm-catalog .imm-blog-acc__blocks { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+}
+@media (max-width: 991px) {
+  #imm-catalog .imm-blog-acc__block--wide { grid-column: auto; }
+  #imm-catalog .imm-blog-acc__block--wide .imm-blog-tree__list { columns: 1; }
+}
+@media (min-width: 768px) and (max-width: 991px) {
+  #imm-catalog .imm-blog-acc__inner { padding-left: 28px; }
 }

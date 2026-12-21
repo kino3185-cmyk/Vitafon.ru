@@ -73,30 +73,65 @@
 /**
  * Корневой раздел блога: по клику на плашку раскрывается список ее статей
  * во всю ширину под строкой (ТЗ, п. 13). Открыт один пункт за раз.
+ * Уголок панели встает под центр нажатой плашки, раскрытие плавное.
  */
 (function () {
   'use strict';
   var box = document.querySelector('[data-blog-acc]');
   if (!box) return;
   var tiles = Array.prototype.slice.call(box.querySelectorAll('[data-acc-tile]'));
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function panelOf(tile) { return document.getElementById(tile.getAttribute('aria-controls')); }
+  function placeCaret(tile) {
+    var panel = panelOf(tile);
+    if (!panel || panel.hidden) return;
+    var t = tile.getBoundingClientRect();
+    var p = panel.getBoundingClientRect();
+    panel.style.setProperty('--caret-x', Math.round(t.left + t.width / 2 - p.left) + 'px');
+  }
+  function animate(panel, open, done) {
+    if (reduce.matches || !panel.animate) { done(); return; }
+    var h = panel.offsetHeight;
+    var frames = open
+      ? [{ height: '0px', opacity: 0 }, { height: h + 'px', opacity: 1 }]
+      : [{ height: h + 'px', opacity: 1 }, { height: '0px', opacity: 0 }];
+    panel.style.overflow = 'hidden';
+    var run = panel.animate(frames, { duration: open ? 260 : 180, easing: 'cubic-bezier(.2,.7,.2,1)' });
+    run.onfinish = function () { panel.style.overflow = ''; done(); };
+  }
   function set(tile, open) {
-    var panel = document.getElementById(tile.getAttribute('aria-controls'));
+    var panel = panelOf(tile);
+    if (!panel || (tile.getAttribute('aria-expanded') === 'true') === open) return;
     tile.setAttribute('aria-expanded', open ? 'true' : 'false');
-    if (panel) panel.hidden = !open;
+    if (open) {
+      panel.hidden = false;
+      placeCaret(tile);
+      animate(panel, true, function () {});
+    } else {
+      animate(panel, false, function () { if (tile.getAttribute('aria-expanded') !== 'true') panel.hidden = true; });
+    }
   }
   tiles.forEach(function (tile) {
     tile.addEventListener('click', function () {
       var open = tile.getAttribute('aria-expanded') !== 'true';
-      tiles.forEach(function (other) { if (other !== tile) set(other, false); });
+      tiles.forEach(function (other) {
+        if (other !== tile && other.getAttribute('aria-expanded') === 'true') {
+          // соседний открытый пункт закрываем сразу, без анимации: иначе строки прыгают
+          other.setAttribute('aria-expanded', 'false');
+          panelOf(other).hidden = true;
+        }
+      });
       set(tile, open);
       if (open) {
-        var panel = document.getElementById(tile.getAttribute('aria-controls'));
-        var r = panel.getBoundingClientRect();
-        if (r.bottom > window.innerHeight) {
-          var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-          window.scrollBy({ top: Math.min(r.bottom - window.innerHeight + 24, tile.getBoundingClientRect().top - 110), behavior: reduce ? 'auto' : 'smooth' });
+        var panel = panelOf(tile);
+        var bottom = tile.getBoundingClientRect().top + panel.scrollHeight + tile.offsetHeight + 24;
+        if (bottom > window.innerHeight) {
+          window.scrollBy({ top: Math.min(bottom - window.innerHeight, tile.getBoundingClientRect().top - 110), behavior: reduce.matches ? 'auto' : 'smooth' });
         }
       }
     });
   });
+  window.addEventListener('resize', function () {
+    tiles.forEach(function (tile) { if (tile.getAttribute('aria-expanded') === 'true') placeCaret(tile); });
+  }, { passive: true });
 })();
