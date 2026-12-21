@@ -23,7 +23,7 @@ $gaps = shop_delivery_gaps($items);
         <p class="imm-co-item__option"><?= e($o) ?></p>
 <?php endforeach; ?>
         <p class="imm-co-item__unit"><?= shop_money($i['price']) ?> за шт.</p>
-        <p class="imm-co-badge<?= $ozon ? '' : ' imm-co-badge--manual' ?>"><?= co_icon('truck', 16) ?><span><?= $ozon ? 'Доставка Ozon' : 'Доставку согласуем по телефону' ?></span></p>
+        <p class="imm-co-badge<?= $ozon ? '' : ' imm-co-badge--manual' ?>"><?= co_icon('truck', 16) ?><span><?= $ozon ? 'Доставка Ozon' : 'Доставку согласуем' ?></span></p>
       </div>
       <form class="imm-co-item__qty" data-imm-cart-edit action="<?= B ?>/?route=checkout/cart.edit" method="post">
         <div class="imm-stepper" data-imm-stepper>
@@ -50,7 +50,7 @@ $gaps = shop_delivery_gaps($items);
 <?php endif; ?>
     <a class="imm-commerce-button imm-co-cta" href="<?= B ?>/?route=checkout/checkout"><span>Оформить заказ</span><?= co_icon('next', 20) ?></a>
     <ul class="imm-co-trust">
-      <li><?= co_icon('lock', 18) ?><span>Оплата на защищенной странице Ozon Pay</span></li>
+      <li><?= co_icon('lock', 18) ?><span>Оплата на защищенной странице Ozon&nbsp;Pay</span></li>
       <li><?= co_icon('pin', 18) ?><span>Пункт выдачи Ozon выбираете при оплате</span></li>
     </ul>
   </aside>

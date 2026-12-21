@@ -27,7 +27,7 @@ foreach ($items as $i) {
 </div>
 <p class="imm-co-hint" data-imm-payment-hint><?= $ready ? ($gaps ? 'После оплаты свяжемся с вами и согласуем доставку.' : 'На странице Ozon выберете пункт выдачи и оплатите заказ.') : 'Заполните поля со звездочкой, и кнопка станет активной.' ?></p>
 <ul class="imm-co-trust">
-  <li><?= co_icon('lock', 18) ?><span>Оплата на защищенной странице Ozon Pay</span></li>
+  <li><?= co_icon('lock', 18) ?><span>Оплата на защищенной странице Ozon&nbsp;Pay</span></li>
 <?php if (!$gaps): ?>
   <li><?= co_icon('pin', 18) ?><span>Пункт выдачи Ozon выбираете при оплате</span></li>
 <?php endif; ?>
