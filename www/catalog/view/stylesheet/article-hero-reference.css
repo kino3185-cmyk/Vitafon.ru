@@ -182,6 +182,8 @@ html[data-theme="dark"] #cms-blog .imm-article-audio--card .imm-article-audio__p
     justify-content: center !important;
     width: min(calc(100% - 48px), 1280px) !important;
     margin: 0 auto !important;
+    /* отступ от шапки: и заголовок, и закрепленное содержание не липнут к ней */
+    padding-top: 32px !important;
   }
   #cms-blog .imm-article-reading-layout .imm-article-hero {
     grid-area: 1 / 1 !important;

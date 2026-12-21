@@ -3141,7 +3141,7 @@ html[data-theme="dark"] .imm-comment-captcha__input::placeholder {
 /* Desktop mega menu is hover/focus driven from the one-line header. */
 @media (min-width: 1180px) {
   html body #container #menu.navbar .nav.navbar-nav > li.dropdown:hover > .dropdown-menu.mmr-mega-panel,
-  html body #container #menu.navbar .nav.navbar-nav > li.dropdown:focus-within > .dropdown-menu.mmr-mega-panel {
+  html body #container #menu.navbar .nav.navbar-nav > li.dropdown:has(:focus-visible) > .dropdown-menu.mmr-mega-panel {
     visibility: visible !important;
     opacity: 1 !important;
     pointer-events: auto !important;
@@ -3150,7 +3150,7 @@ html[data-theme="dark"] .imm-comment-captcha__input::placeholder {
   }
 
   html body #container #menu.navbar .nav.navbar-nav > li.dropdown:hover > .dropdown-menu.mmr-mega-panel *,
-  html body #container #menu.navbar .nav.navbar-nav > li.dropdown:focus-within > .dropdown-menu.mmr-mega-panel * {
+  html body #container #menu.navbar .nav.navbar-nav > li.dropdown:has(:focus-visible) > .dropdown-menu.mmr-mega-panel * {
     pointer-events: auto !important;
   }
 }
@@ -4207,7 +4207,7 @@ html[data-theme="dark"] .imm-cookie__button:focus-visible {
   }
 
   html body #container .mmr-head-row > #menu.navbar .nav.navbar-nav > li.dropdown:hover > .dropdown-menu.mmr-mega-panel,
-  html body #container .mmr-head-row > #menu.navbar .nav.navbar-nav > li.dropdown:focus-within > .dropdown-menu.mmr-mega-panel {
+  html body #container .mmr-head-row > #menu.navbar .nav.navbar-nav > li.dropdown:has(:focus-visible) > .dropdown-menu.mmr-mega-panel {
     display: block !important;
     visibility: visible !important;
     opacity: 1 !important;
@@ -4489,7 +4489,7 @@ html[data-theme="dark"] .imm-cookie__button:focus-visible {
 /* 2026-07-28: final desktop/tablet header corrections. */
 @media (min-width: 1080px) {
   body #container .mmr-head-row > #menu.navbar .nav.navbar-nav > li.dropdown:hover > .dropdown-menu.mmr-mega-panel,
-  body #container .mmr-head-row > #menu.navbar .nav.navbar-nav > li.dropdown:focus-within > .dropdown-menu.mmr-mega-panel {
+  body #container .mmr-head-row > #menu.navbar .nav.navbar-nav > li.dropdown:has(:focus-visible) > .dropdown-menu.mmr-mega-panel {
     display: block !important;
     visibility: visible !important;
     opacity: 1 !important;

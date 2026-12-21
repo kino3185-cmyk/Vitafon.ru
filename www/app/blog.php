@@ -199,9 +199,8 @@ function blog_group_html($g)
                 $seen[$href] = true;
             }
         } else {
+            // ссылка прямо на статью: идет в общий список статей группы
             $all[$c['href']] = array($c['href'], $c['title']);
-            $body .= '<p class="imm-blog-tree__sub"><a href="{{B}}' . e($c['href']) . '">' . e($c['title']) . '</a></p>';
-            $seen[$c['href']] = true;
         }
     }
     $own = array();
@@ -211,7 +210,7 @@ function blog_group_html($g)
         }
     }
     if ($own) {
-        $body = ($g['children'] ? '<p class="imm-blog-tree__sub">Общие статьи</p>' : '') . blog_links($own) . $body;
+        $body = ($body !== '' ? '<p class="imm-blog-tree__sub">Общие статьи</p>' : '') . blog_links($own) . $body;
     }
     if (!$all) {
         return '<div class="imm-blog-tree__group imm-blog-tree__group--link"><a href="{{B}}' . e($g['href']) . '">' . e($g['title']) . '</a></div>';
@@ -224,29 +223,51 @@ function blog_group_html($g)
         . '<div class="imm-blog-tree__body">' . $body . '</div></details>';
 }
 
-/** Блок структуры: на /stati оба корневых раздела, на корневом разделе его группы в две колонки. */
+/** Сколько статей в группе (сам раздел и его подразделы, без повторов). */
+function blog_group_count($g)
+{
+    $all = blog_is_category($g['href']) ? blog_cards($g['href']) : array();
+    foreach ($g['children'] as $c) {
+        if (blog_is_category($c['href'])) {
+            $all += blog_cards($c['href']);
+        } else {
+            $all[$c['href']] = true;
+        }
+    }
+    return count($all);
+}
+
+/**
+ * Блок структуры. На /stati: оба корневых раздела строками, подразделы плитками-ссылками.
+ * На корневом разделе: подразделы карточками в две колонки, по клику список статей (п. 13).
+ */
 function blog_tree_html($path)
 {
-    $roots = array('/nauchnaya_osnova' => 'Научная основа', '/lechenie-zabolevanij' => 'Лечение заболеваний');
-    $html = '<section aria-label="Разделы статей" class="imm-blog-tree container">';
     if ($path === '/stati') {
+        $roots = array('/nauchnaya_osnova' => 'Научная основа', '/lechenie-zabolevanij' => 'Лечение заболеваний');
+        $html = '<section aria-label="Разделы статей" class="imm-blog-dir container">';
         foreach ($roots as $root => $title) {
-            $html .= '<div class="imm-blog-tree__col"><h2 class="imm-blog-tree__title"><a href="{{B}}' . $root . '">' . $title . '</a></h2>';
+            $html .= '<div class="imm-blog-dir__row"><div class="imm-blog-dir__head"><h2 class="imm-blog-dir__title">' . $title . '</h2>'
+                . '<a class="imm-blog-dir__all" href="{{B}}' . $root . '">Все статьи раздела<span class="imm-blog-dir__count">'
+                . count(blog_cards($root)) . '</span></a></div><ul class="imm-blog-dir__grid">';
             foreach (blog_groups($root) as $g) {
-                $html .= blog_group_html($g);
+                $n = blog_group_count($g);
+                $html .= '<li><a class="imm-blog-dir__chip" href="{{B}}' . e($g['href']) . '"><span>' . e($g['title']) . '</span>'
+                    . ($n ? '<span class="imm-blog-dir__count">' . $n . '</span>' : '') . '</a></li>';
             }
-            $html .= '</div>';
+            $html .= '</ul></div>';
         }
-    } else {
-        $groups = blog_groups($path);
-        $half = (int) ceil(count($groups) / 2);
-        foreach (array(array_slice($groups, 0, $half), array_slice($groups, $half)) as $col) {
-            $html .= '<div class="imm-blog-tree__col">';
-            foreach ($col as $g) {
-                $html .= blog_group_html($g);
-            }
-            $html .= '</div>';
+        return $html . '</section>';
+    }
+    $groups = blog_groups($path);
+    $half = (int) ceil(count($groups) / 2);
+    $html = '<section aria-label="Подразделы" class="imm-blog-tree container">';
+    foreach (array(array_slice($groups, 0, $half), array_slice($groups, $half)) as $col) {
+        $html .= '<div class="imm-blog-tree__col">';
+        foreach ($col as $g) {
+            $html .= blog_group_html($g);
         }
+        $html .= '</div>';
     }
     return $html . '</section>';
 }

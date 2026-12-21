@@ -81,7 +81,10 @@ function route_request()
         not_found();
         return;
     }
-    if (not_modified(max($page['mtime'], templates_mtime()))) {
+    // страницы разделов блога собираются из чужих страниц, у них 304 не отдаем
+    $is_blog = $page['type'] === 'blog-category';
+    header('Cache-Control: no-cache');
+    if (!$is_blog && not_modified(max($page['mtime'], templates_mtime()))) {
         return;
     }
     render('layout', array('page' => $page, 'path' => $clean));
@@ -93,6 +96,8 @@ function route_request()
  */
 function not_modified($time)
 {
+    // браузер каждый раз сверяется с сервером, иначе посетитель видит старую страницу
+    header('Cache-Control: no-cache');
     header('Last-Modified: ' . gmdate('D, d M Y H:i:s', $time) . ' GMT');
     if (isset($_SERVER['HTTP_IF_MODIFIED_SINCE'])) {
         $since = strtotime($_SERVER['HTTP_IF_MODIFIED_SINCE']);
@@ -111,6 +116,10 @@ function templates_mtime()
     $it = new RecursiveIteratorIterator(new RecursiveDirectoryIterator(ROOT . '/templates', FilesystemIterator::SKIP_DOTS));
     foreach ($it as $file) {
         $time = max($time, $file->getMTime());
+    }
+    // код и стили тоже меняют страницу (в ней ссылки на стили с меткой версии)
+    foreach (array_merge(glob(ROOT . '/app/*.php'), glob(ROOT . '/catalog/view/stylesheet/*.css'), glob(ROOT . '/catalog/view/javascript/*.js')) as $file) {
+        $time = max($time, filemtime($file));
     }
     return $time;
 }
