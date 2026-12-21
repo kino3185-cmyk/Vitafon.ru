@@ -12,7 +12,7 @@
 <ul>
 <li><a href="<?= B ?>/o_nas">О нас</a></li>
 <li><a href="<?= B ?>/documents">Документы и реквизиты</a></li>
-<li><a href="<?= B ?>/policy">Политика обработки персональных данных</a></li><li><a href="<?= B ?>/purchase-terms">Условия покупки, доставки и возврата</a></li><li><a href="<?= B ?>/order-consent">Согласие на обработку данных для заказа</a></li><li><a href="<?= B ?>/soglasie-na-obrabotku-personalnyh-dannyh">Согласие на обработку персональных данных</a></li><li><a href="<?= B ?>/plavila-ispolzovaniya-cookie">Политика использования cookie</a></li><li><a href="<?= B ?>/licenses">Лицензии и атрибуция</a></li><li><a href="<?= B ?>/?route=information/sitemap">Карта сайта</a></li> </ul>
+<li><a href="<?= B ?>/policy">Политика обработки персональных данных</a></li><li><a href="<?= B ?>/purchase-terms">Условия покупки, доставки и возврата</a></li><li><a href="<?= B ?>/garantia_remont">Гарантия и ремонт</a></li><li><a href="<?= B ?>/order-consent">Согласие на обработку данных для заказа</a></li><li><a href="<?= B ?>/soglasie-na-obrabotku-personalnyh-dannyh">Согласие на обработку персональных данных</a></li><li><a href="<?= B ?>/plavila-ispolzovaniya-cookie">Политика использования cookie</a></li><li><a href="<?= B ?>/licenses">Лицензии и атрибуция</a></li><li><a href="<?= B ?>/?route=information/sitemap">Карта сайта</a></li> </ul>
 </section>
 <section aria-labelledby="footer-sections" class="imm-footer__column">
 <h2 id="footer-sections">Разделы</h2>

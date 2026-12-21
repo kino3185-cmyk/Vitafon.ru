@@ -6,6 +6,14 @@ Options -Indexes
 
 <IfModule mod_rewrite.c>
 RewriteEngine On
+# Рабочий домен: http и www одним 301 на https://immunitet.org (ТЗ, п. 48).
+# На стенде правила не срабатывают, там другой домен.
+RewriteCond %{HTTP_HOST} ^www\.immunitet\.org$ [NC]
+RewriteRule ^ https://immunitet.org%{REQUEST_URI} [R=301,L]
+RewriteCond %{HTTP_HOST} ^immunitet\.org$ [NC]
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteRule ^ https://immunitet.org%{REQUEST_URI} [R=301,L]
 # служебные папки снаружи не открываются
 RewriteRule ^(app|templates|content)(/|$) - [F,L]
 RewriteCond %{REQUEST_FILENAME} -f

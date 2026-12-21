@@ -2860,10 +2860,6 @@ html[data-theme="dark"] #product-category .product-thumb h4 a.is-title-clamped::
 #product-category .product-thumb .rating i { color: var(--imm-store-accent); }
 #product-category .product-thumb .rating--empty { font-weight: 500; }
 
-/* Catalog cards: no CTA buttons */
-#product-category .imm-store-card__actions {
-  display: none !important;
-}
 #product-category .imm-store-card__details,
 #product-category .imm-store-card__manufacturer {
   position: relative;
@@ -3169,8 +3165,6 @@ html[data-theme="dark"] #product-category .imm-store__grid-item--tall .product-t
   margin-top: 0 !important;
 }
 
-/* Hide long blurbs in the catalog — they create uneven empty bands. */
-#product-category .product-thumb .description > p { display: none; }
 #product-category .imm-store-card__note { display: none; }
 
 #product-category .imm-store-card__eyebrow {
@@ -5349,4 +5343,123 @@ html[data-theme="dark"] #product-info.imm-product--editorial .imm-product__side-
 #cms-blog .imm-article-body :is(h2,h3,h4,h5,h6) + :is(h2,h3,h4,h5,h6),
 #product-info .imm-product__description :is(h2,h3,h4,h5,h6) + :is(h2,h3,h4,h5,h6) {
   margin-top: .55em !important;
+}
+
+/* Подкатегории картинками в корне каталога (ТЗ, п. 18) */
+.imm-store-subcats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin: 28px 0 36px;
+}
+.imm-store-subcats__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 20px 16px 22px;
+  border: 1px solid var(--imm-store-line, #e4ded5);
+  border-radius: 14px;
+  color: var(--imm-store-ink, #1d2228);
+  text-align: center;
+  text-decoration: none;
+  transition: border-color .2s, transform .2s;
+}
+.imm-store-subcats__item:hover,
+.imm-store-subcats__item:focus-visible {
+  border-color: var(--imm-store-accent, #c92335);
+  color: var(--imm-store-ink, #1d2228);
+}
+.imm-store-subcats__item:focus-visible {
+  outline: 2px solid var(--imm-store-accent, #c92335);
+  outline-offset: 2px;
+}
+.imm-store-subcats__media {
+  display: block;
+  width: 100%;
+  max-width: 180px;
+  aspect-ratio: 1;
+}
+.imm-store-subcats__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.imm-store-subcats__name {
+  font-family: var(--imm-font-heading);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+@media (max-width: 991px) {
+  .imm-store-subcats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 420px) {
+  .imm-store-subcats { gap: 10px; }
+  .imm-store-subcats__item { padding: 14px 10px 16px; }
+  .imm-store-subcats__name { font-size: 15px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .imm-store-subcats__item { transition: none; }
+}
+/* Подзаголовок каталога крупнее (ТЗ, п. 20) */
+#product-category .imm-store__description p {
+  font-size: 18px;
+  line-height: 1.5;
+}
+/* Пустой результат поиска и фильтра в браузере */
+.imm-store__empty-local {
+  margin: 24px 0;
+  font-size: 16px;
+  color: var(--imm-store-muted, #5f646b);
+}
+
+/* Карточка товара как на текущем immunitet.org (ТЗ, п. 19): короткое описание
+   в две строки и кнопка "Заказать"; все карточки одной высоты. */
+#product-category .product-thumb .description > p,
+#product-info .imm-product-related .product-thumb .description > p {
+  display: -webkit-box;
+  min-height: calc(2 * 1.45em);
+  margin: 8px 0 10px;
+  overflow: hidden;
+  color: var(--imm-store-muted, #5f646b);
+  font-size: 14px;
+  line-height: 1.45;
+  text-align: center;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+#product-category .imm-store-card__actions,
+#product-info .imm-product-related .imm-store-card__actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 14px !important;
+}
+#product-category .imm-store-card__order,
+#product-info .imm-product-related .imm-store-card__order {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  min-height: 44px !important;
+  padding: 0 28px !important;
+  border: 1px solid var(--imm-store-ink, #1d2228) !important;
+  border-radius: 999px !important;
+  color: var(--imm-store-ink, #1d2228);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  transition: background-color .2s, color .2s;
+}
+#product-category .imm-store-card__order:hover,
+#product-category .imm-store-card__order:focus-visible,
+#product-info .imm-product-related .imm-store-card__order:hover,
+#product-info .imm-product-related .imm-store-card__order:focus-visible {
+  background: var(--imm-store-ink, #1d2228) !important;
+  color: #fff;
+}
+.imm-store-subcats__name { color: var(--imm-store-ink, #1d2228); }
+@media (prefers-reduced-motion: reduce) {
+  #product-category .imm-store-card__order { transition: none; }
 }

@@ -91,46 +91,16 @@
       return url;
     };
 
+    // Фильтр работает в браузере (store-local.js), без запроса на сервер
     const updateProducts = () => {
-      const url = buildUrl();
-
-      if (request) request.abort();
-      const activeRequest = new AbortController();
-      request = activeRequest;
-      form.classList.add('is-loading');
-      if (status) status.textContent = 'Обновляем товары…';
-
-      fetch(url.toString(), {
-        credentials: 'same-origin',
-        signal: activeRequest.signal,
-        headers: { 'X-Requested-With': 'XMLHttpRequest' }
-      })
-        .then((response) => {
-          if (!response.ok) throw new Error('Unable to load filtered products');
-          return response.text();
-        })
-        .then((html) => {
-          const page = new DOMParser().parseFromString(html, 'text/html');
-          const current = document.querySelector('.imm-store__products');
-          const next = page.querySelector('.imm-store__products');
-          const results = document.querySelector('.imm-store__results');
-          const nextResults = page.querySelector('.imm-store__results');
-
-          if (current && next) current.replaceWith(document.importNode(next, true));
-          if (results && nextResults) results.textContent = nextResults.textContent;
-
-          window.history.replaceState({}, '', `${url.pathname}${url.search}${url.hash}`);
-          if (typeof window.ImmStoreInitInfinite === 'function') window.ImmStoreInitInfinite(document);
-          if (status) status.textContent = '';
-        })
-        .catch((error) => {
-          if (error.name !== 'AbortError' && status) status.textContent = 'Не удалось обновить товары. Повторите попытку.';
-        })
-        .finally(() => {
-          if (request !== activeRequest) return;
-          form.classList.remove('is-loading');
-          request = null;
+      const min = read(inputMin, lowerBound);
+      const max = read(inputMax, upperBound);
+      if (typeof window.ImmStoreApply === 'function') {
+        window.ImmStoreApply({
+          min: min !== lowerBound ? min : null,
+          max: max !== upperBound ? max : null
         });
+      }
     };
 
     const scheduleUpdate = (delay = 220) => {

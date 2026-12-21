@@ -122,7 +122,8 @@
   line-height: 1.1;
   text-align: center;
 }
-.imm-newsletter-modal h2 {
+.imm-newsletter-modal h2,
+.imm-newsletter-modal__title {
   font-size: clamp(28px, 3.4vw, 38px);
 }
 .imm-newsletter-modal__lead,

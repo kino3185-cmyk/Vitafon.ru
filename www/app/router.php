@@ -18,6 +18,18 @@ function route_request()
         $path = '/';
     }
 
+    // Дубли главной: /index.php и ?route=common/home ведут на главную (ТЗ, п. 49).
+    if ($path === '/index.php' || (isset($_GET['route']) && $_GET['route'] === 'common/home')) {
+        redirect(B . '/');
+        return;
+    }
+
+    // Один адрес контактов (ТЗ, п. 50).
+    if (rtrim($path, '/') === '/contact-us') {
+        redirect(B . '/contacts');
+        return;
+    }
+
     // Запросы к старому движку (корзина, капча, поиск OpenCart) пока не обслуживаются.
     if (isset($_GET['route'])) {
         not_found();
@@ -38,12 +50,59 @@ function route_request()
         return;
     }
 
+    // Старые адреса-дубли ведут на один основной адрес (content/redirects.json, ТЗ п. 2, 50-51).
+    $redirects = json_decode(file_get_contents(ROOT . '/content/redirects.json'), true);
+    if (isset($redirects[$clean])) {
+        redirect(B . $redirects[$clean] . (isset($uri['query']) ? '?' . $uri['query'] : ''));
+        return;
+    }
+
+    if ($clean === '/sitemap.xml') {
+        sitemap();
+        return;
+    }
+    if ($clean === '/robots.txt') {
+        robots();
+        return;
+    }
+
     $page = load_page($clean, isset($_GET['page']) ? (int) $_GET['page'] : 0);
     if ($page === null) {
         not_found();
         return;
     }
+    if (not_modified(max($page['mtime'], templates_mtime()))) {
+        return;
+    }
     render('layout', array('page' => $page, 'path' => $clean));
+}
+
+/**
+ * Last-Modified по дате изменения содержимого и шаблонов, ответ 304 на
+ * If-Modified-Since (ТЗ, п. 57). Возвращает true, если отдан 304.
+ */
+function not_modified($time)
+{
+    header('Last-Modified: ' . gmdate('D, d M Y H:i:s', $time) . ' GMT');
+    if (isset($_SERVER['HTTP_IF_MODIFIED_SINCE'])) {
+        $since = strtotime($_SERVER['HTTP_IF_MODIFIED_SINCE']);
+        if ($since !== false && $since >= $time) {
+            http_response_code(304);
+            return true;
+        }
+    }
+    return false;
+}
+
+/** Самая поздняя дата изменения шаблонов: правка шаблона меняет все страницы. */
+function templates_mtime()
+{
+    $time = 0;
+    $it = new RecursiveIteratorIterator(new RecursiveDirectoryIterator(ROOT . '/templates', FilesystemIterator::SKIP_DOTS));
+    foreach ($it as $file) {
+        $time = max($time, $file->getMTime());
+    }
+    return $time;
 }
 
 /** Читает страницу из content/pages. Возвращает null, если такой нет. */
@@ -59,12 +118,14 @@ function load_page($path, $page_no)
         return null;
     }
     $page = json_decode(file_get_contents($meta_file), true);
+    $page['mtime'] = filemtime($meta_file);
     if (isset($page['product'])) {
         // страница товара: середину собирает шаблон из данных товара
         $p = json_decode(file_get_contents(ROOT . '/content/products/' . (int) $page['product'] . '.json'), true);
         if (isset($page['product_override'])) {
             $p = array_merge($p, $page['product_override']);
         }
+        $page['mtime'] = max($page['mtime'], filemtime(ROOT . '/content/products/' . (int) $page['product'] . '.json'));
         $page['template'] = 'product/page';
         $page['vars'] = array(
             'p' => $p,
@@ -72,6 +133,7 @@ function load_page($path, $page_no)
         );
     } else {
         $page['main'] = file_get_contents($dir . '/main' . $suffix . '.html');
+        $page['mtime'] = max($page['mtime'], filemtime($dir . '/main' . $suffix . '.html'));
         // {{part:тип/имя}} — кусок, одинаковый у всех страниц этого типа (templates/parts)
         $page['main'] = preg_replace_callback('/\{\{part:([a-z0-9\/-]+)\}\}\n?/', function ($m) {
             return file_get_contents(ROOT . '/templates/parts/' . $m[1] . '.html');
@@ -104,4 +166,62 @@ function not_found()
         return;
     }
     render('layout', array('page' => $page, 'path' => '/404'));
+}
+
+/**
+ * Карта сайта (ТЗ, п. 45): все страницы с кодом 200, без 404 и страниц ?page=N,
+ * адреса https://immunitet.org без слеша на конце, lastmod — дата изменения файлов
+ * страницы. Собирается из content/pages при каждом запросе, обновлять руками не нужно.
+ */
+function sitemap()
+{
+    $root = ROOT . '/content/pages';
+    $urls = array();
+    $it = new RecursiveIteratorIterator(new RecursiveDirectoryIterator($root, FilesystemIterator::SKIP_DOTS));
+    foreach ($it as $file) {
+        if ($file->getFilename() !== 'meta.json') {
+            continue;
+        }
+        $dir = substr($file->getPath(), strlen($root));
+        $dir = str_replace('\\', '/', $dir);
+        if ($dir === '/404') {
+            continue;
+        }
+        $path = ($dir === '' || $dir === '/index') ? '/' : $dir;
+        $time = max($file->getMTime(), is_file($file->getPath() . '/main.html') ? filemtime($file->getPath() . '/main.html') : 0);
+        $meta = json_decode(file_get_contents($file->getPathname()), true);
+        if (!empty($meta['product'])) {
+            $json = ROOT . '/content/products/' . $meta['product'] . '.json';
+            if (is_file($json)) {
+                $time = max($time, filemtime($json));
+            }
+        }
+        $urls[$path] = $time;
+    }
+    ksort($urls);
+    header('Content-Type: application/xml; charset=utf-8');
+    echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
+    echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' . "\n";
+    foreach ($urls as $path => $time) {
+        echo '<url><loc>' . e(SITE_URL . ($path === '/' ? '/' : $path)) . '</loc><lastmod>' . date('Y-m-d', $time) . "</lastmod></url>\n";
+    }
+    echo "</urlset>\n";
+}
+
+/**
+ * robots.txt (ТЗ, п. 44). На рабочем домене открывает сайт для поиска, на любом
+ * другом адресе (стенд) закрывает целиком, чтобы копия не попала в поиск.
+ */
+function robots()
+{
+    header('Content-Type: text/plain; charset=utf-8');
+    $host = isset($_SERVER['HTTP_HOST']) ? strtolower($_SERVER['HTTP_HOST']) : '';
+    if ($host !== 'immunitet.org') {
+        echo "User-agent: *\nDisallow: /\n";
+        return;
+    }
+    $closed = "Disallow: /index.php\nDisallow: /*?route=\nDisallow: /*?sort=\nDisallow: /*&sort=\nDisallow: /*?search=\nDisallow: /*?price_min=\nDisallow: /*?price_max=\n";
+    echo "User-agent: *\n" . $closed . "\n";
+    echo "User-agent: Yandex\n" . $closed . "Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&gclid&yclid&fbclid\n\n";
+    echo "Sitemap: " . SITE_URL . "/sitemap.xml\n";
 }

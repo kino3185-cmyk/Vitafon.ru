@@ -60,16 +60,11 @@
 </div>
 <label class="imm-store__sort" for="input-sort">
 <span>Сортировка</span>
-<select id="input-sort" onchange="location = this.value;">
-<option selected="" value="../../tovary_zdorovia/sredstva_zashhity_pozvonochnika?sort=p.sort_order&amp;order=ASC">По умолчанию</option>
-<option value="../../tovary_zdorovia/sredstva_zashhity_pozvonochnika?sort=pd.name&amp;order=ASC">Название: А–Я</option>
-<option value="../../tovary_zdorovia/sredstva_zashhity_pozvonochnika?sort=pd.name&amp;order=DESC">Название: Я–А</option>
-<option value="../../tovary_zdorovia/sredstva_zashhity_pozvonochnika?sort=p.price&amp;order=ASC">Сначала дешевле</option>
-<option value="../../tovary_zdorovia/sredstva_zashhity_pozvonochnika?sort=p.price&amp;order=DESC">Сначала дороже</option>
-<option value="../../tovary_zdorovia/sredstva_zashhity_pozvonochnika?sort=rating&amp;order=DESC">Сначала с высокой оценкой</option>
-<option value="../../tovary_zdorovia/sredstva_zashhity_pozvonochnika?sort=rating&amp;order=ASC">Сначала с низкой оценкой</option>
-<option value="../../tovary_zdorovia/sredstva_zashhity_pozvonochnika?sort=p.model&amp;order=ASC">Модель: А–Я</option>
-<option value="../../tovary_zdorovia/sredstva_zashhity_pozvonochnika?sort=p.model&amp;order=DESC">Модель: Я–А</option>
+<select id="input-sort">
+<option selected="" value="default">По умолчанию</option>
+<option value="price-asc">Сначала дешевле</option>
+<option value="price-desc">Сначала дороже</option>
+<option value="rating">С высокой оценкой</option>
 </select>
 </label>
 </div>

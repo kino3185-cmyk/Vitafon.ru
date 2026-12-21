@@ -7,48 +7,24 @@
 <h1>Товары для здоровья</h1>
 <div class="imm-store__description"><p>Аппараты и аксессуары для домашнего применения по инструкциям производителя.</p></div>
 </header>
-<section aria-label="Категории товаров" class="imm-section-index container imm-section-index--open">
-<h2 class="imm-section-index__title">Навигация по каталогу</h2>
-<div class="imm-section-index__body">
-<nav aria-label="Категории товаров" class="imm-section-index__list">
-<a class="imm-section-index__item" href="{{B}}/tovary_zdorovia/apparaty_vitafon">
-<span>Медицинские аппараты Витафон</span>
+<section aria-label="Подкатегории каталога" class="imm-store-subcats">
+<a class="imm-store-subcats__item" href="{{B}}/tovary_zdorovia/apparaty_vitafon">
+<span class="imm-store-subcats__media"><img alt="Медицинские аппараты Витафон" decoding="async" height="400" loading="lazy" src="{{B}}/image/catalog/categories/vibroakusticheskie-apparaty.webp" width="400"/></span>
+<span class="imm-store-subcats__name">Медицинские аппараты Витафон</span>
 </a>
-<a class="imm-section-index__item" href="{{B}}/tovary_zdorovia/dopolnenia_vitafon">
-<span>Дополнения к медицинским аппаратам Витафон</span>
+<a class="imm-store-subcats__item" href="{{B}}/tovary_zdorovia/dopolnenia_vitafon">
+<span class="imm-store-subcats__media"><img alt="Дополнения к медицинским аппаратам Витафон" decoding="async" height="400" loading="lazy" src="{{B}}/image/catalog/categories/plechevaya-manzheta-vitafon.webp" width="400"/></span>
+<span class="imm-store-subcats__name">Дополнения к медицинским аппаратам Витафон</span>
 </a>
-<a class="imm-section-index__item" href="{{B}}/tovary_zdorovia/sredstva_zashhity_pozvonochnika">
-<span>Средства защиты позвоночника</span>
+<a class="imm-store-subcats__item" href="{{B}}/tovary_zdorovia/sredstva_zashhity_pozvonochnika">
+<span class="imm-store-subcats__media"><img alt="Средства защиты позвоночника" decoding="async" height="400" loading="lazy" src="{{B}}/image/catalog/categories/sidenie-dina.webp" width="400"/></span>
+<span class="imm-store-subcats__name">Средства защиты позвоночника</span>
 </a>
-<a class="imm-section-index__item" href="{{B}}/tovary_zdorovia/literatura">
-<span>Литература</span>
+<a class="imm-store-subcats__item" href="{{B}}/tovary_zdorovia/literatura">
+<span class="imm-store-subcats__media"><img alt="Литература" decoding="async" height="400" loading="lazy" src="{{B}}/image/catalog/categories/vitafon-lechenie-i-profilaktika-zabolevanij.webp" width="400"/></span>
+<span class="imm-store-subcats__name">Литература</span>
 </a>
-</nav>
-</div>
 </section>
-<form action="{{B}}/tovary_zdorovia" class="imm-store-filter imm-store-filter--price-only" data-store-filter="" method="get">
-<input name="sort" type="hidden" value="p.sort_order"/>
-<input name="order" type="hidden" value="ASC"/>
-<input name="limit" type="hidden" value="48"/>
-<input name="search" type="hidden" value=""/>
-<div class="imm-store-filter__body">
-<div class="imm-store-filter__group imm-store-filter__group--price">
-<span class="imm-store-filter__label">Цена</span>
-<div class="imm-store-filter__numbers">
-<label><span class="visually-hidden">Цена от</span><input autocomplete="off" data-price-input="min" inputmode="numeric" max="31540" min="100" name="price_min" pattern="[0-9]*" step="1" type="number" value="100"/></label>
-<span aria-hidden="true">—</span>
-<label><span class="visually-hidden">Цена до</span><input autocomplete="off" data-price-input="max" inputmode="numeric" max="31540" min="100" name="price_max" pattern="[0-9]*" step="1" type="number" value="31540"/></label>
-</div>
-<div class="imm-store-filter__ranges" data-price-ranges="">
-<span aria-hidden="true" class="imm-store-filter__range-track" data-price-track=""></span>
-<input aria-label="Минимальная цена" data-price-range="min" max="31540" min="100" step="1" type="range" value="100"/>
-<input aria-label="Максимальная цена" data-price-range="max" max="31540" min="100" step="1" type="range" value="31540"/>
-</div>
-</div>
-<div class="imm-store-filter__actions"><a class="imm-store-filter__reset" href="{{B}}/tovary_zdorovia">Сбросить</a></div>
-</div>
-<span aria-live="polite" class="imm-store-filter__status" data-store-filter-status=""></span>
-</form>
 <div class="imm-store__controls">
 <div class="imm-store__search">
 <input autocomplete="off" id="input-store-search" name="search" placeholder="Поиск по товарам" type="text" value=""/>
@@ -56,16 +32,11 @@
 </div>
 <label class="imm-store__sort" for="input-sort">
 <span>Сортировка</span>
-<select id="input-sort" onchange="location = this.value;">
-<option selected="" value="../tovary_zdorovia?sort=p.sort_order&amp;order=ASC">По умолчанию</option>
-<option value="../tovary_zdorovia?sort=pd.name&amp;order=ASC">Название: А–Я</option>
-<option value="../tovary_zdorovia?sort=pd.name&amp;order=DESC">Название: Я–А</option>
-<option value="../tovary_zdorovia?sort=p.price&amp;order=ASC">Сначала дешевле</option>
-<option value="../tovary_zdorovia?sort=p.price&amp;order=DESC">Сначала дороже</option>
-<option value="../tovary_zdorovia?sort=rating&amp;order=DESC">Сначала с высокой оценкой</option>
-<option value="../tovary_zdorovia?sort=rating&amp;order=ASC">Сначала с низкой оценкой</option>
-<option value="../tovary_zdorovia?sort=p.model&amp;order=ASC">Модель: А–Я</option>
-<option value="../tovary_zdorovia?sort=p.model&amp;order=DESC">Модель: Я–А</option>
+<select id="input-sort">
+<option selected="" value="default">По умолчанию</option>
+<option value="price-asc">Сначала дешевле</option>
+<option value="price-desc">Сначала дороже</option>
+<option value="rating">С высокой оценкой</option>
 </select>
 </label>
 </div>
@@ -79,7 +50,7 @@
 </div>
 <div class="imm-store__grid-item" data-featured="0">{{card:3}}
 </div>
-<div class="imm-store__grid-item imm-store__grid-item--wide imm-store__grid-item--feat-start" data-featured="1">{{card:4}}
+<div class="imm-store__grid-item" data-featured="0">{{card:4}}
 </div>
 <div class="imm-store__grid-item" data-featured="0">{{card:5}}
 </div>
@@ -87,7 +58,7 @@
 </div>
 <div class="imm-store__grid-item" data-featured="0">{{card:7}}
 </div>
-<div class="imm-store__grid-item imm-store__grid-item--wide imm-store__grid-item--feat-end" data-featured="1">{{card:8}}
+<div class="imm-store__grid-item" data-featured="0">{{card:8}}
 </div>
 <div class="imm-store__grid-item" data-featured="0">{{card:9}}
 </div>
@@ -127,7 +98,7 @@
 </div>
 <div class="imm-store__grid-item" data-featured="0">{{card:27}}
 </div>
-<div class="imm-store__grid-item imm-store__grid-item--wide imm-store__grid-item--feat-start" data-featured="1">{{card:28}}
+<div class="imm-store__grid-item" data-featured="0">{{card:28}}
 </div>
 <div class="imm-store__grid-item" data-featured="0">{{card:29}}
 </div>
@@ -159,7 +130,7 @@
 </div>
 <div class="imm-store__grid-item" data-featured="0">{{card:43}}
 </div>
-<div class="imm-store__grid-item imm-store__grid-item--wide imm-store__grid-item--feat-end" data-featured="1">{{card:44}}
+<div class="imm-store__grid-item" data-featured="0">{{card:44}}
 </div>
 <div class="imm-store__grid-item" data-featured="0">{{card:45}}
 </div>

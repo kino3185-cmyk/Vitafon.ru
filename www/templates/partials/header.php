@@ -106,7 +106,7 @@
 <img alt="Противопоказания для фонирования аппаратом Витафон" loading="lazy" src="<?= B ?>/image/cache/data/Posts/protivopokazania-300x220-cover.webp"/> </span>
 <span class="imm-mega-editorial__card-title">Противопоказания для фонирования аппаратом Витафон</span>
 </a>
-<a class="imm-mega-editorial__card" href="<?= B ?>/licenses-and-certificates">
+<a class="imm-mega-editorial__card" href="<?= B ?>/licenses">
 <span class="imm-mega-editorial__thumb">
 <img alt="Разрешительная документация на продукцию ООО Витафон" loading="lazy" src="<?= B ?>/image/cache/catalog/articles/immunitet-dokumentacia-300x220-cover.webp"/> </span>
 <span class="imm-mega-editorial__card-title">Разрешительная документация на продукцию ООО Витафон</span>
@@ -346,7 +346,7 @@
 <button aria-label="Закрыть окно подписки" class="imm-newsletter-modal__backdrop" type="button"></button>
 <section aria-labelledby="imm-newsletter-title" aria-modal="true" class="imm-newsletter-modal__dialog" role="dialog">
 <button aria-label="Закрыть" class="imm-newsletter-modal__close" type="button"><i aria-hidden="true" class="fa-solid fa-xmark"></i></button>
-<h2 id="imm-newsletter-title">Читайте важное первыми</h2>
+<p class="imm-newsletter-modal__title" id="imm-newsletter-title">Читайте важное первыми</p>
 <p class="imm-newsletter-modal__lead">Отправим оповещение о выходе новой статьи — это бесплатно.</p>
 <form action="<?= B ?>/?route=common/newsletter.subscribe" class="imm-newsletter-form" method="post">
 <label class="imm-newsletter-field">
