@@ -245,7 +245,7 @@ function blog_tree_html($path)
 {
     if ($path === '/stati') {
         $roots = array('/nauchnaya_osnova' => 'Научная основа', '/lechenie-zabolevanij' => 'Лечение заболеваний');
-        $html = '<section aria-label="Разделы статей" class="imm-blog-dir container">';
+        $html = '<section aria-label="Разделы статей" class="imm-blog-dir container"><div class="imm-blog-dir__panel">';
         foreach ($roots as $root => $title) {
             $html .= '<div class="imm-blog-dir__row"><div class="imm-blog-dir__head"><h2 class="imm-blog-dir__title">' . $title . '</h2>'
                 . '<a class="imm-blog-dir__all" href="{{B}}' . $root . '">Все статьи раздела<span class="imm-blog-dir__count">'
@@ -257,11 +257,11 @@ function blog_tree_html($path)
             }
             $html .= '</ul></div>';
         }
-        return $html . '</section>';
+        return $html . '</div></section>';
     }
     $groups = blog_groups($path);
     $half = (int) ceil(count($groups) / 2);
-    $html = '<section aria-label="Подразделы" class="imm-blog-tree container">';
+    $html = '<section aria-label="Подразделы" class="imm-blog-tree container"><div class="imm-blog-tree__panel">';
     foreach (array(array_slice($groups, 0, $half), array_slice($groups, $half)) as $col) {
         $html .= '<div class="imm-blog-tree__col">';
         foreach ($col as $g) {
@@ -269,5 +269,5 @@ function blog_tree_html($path)
         }
         $html .= '</div>';
     }
-    return $html . '</section>';
+    return $html . '</div></section>';
 }
