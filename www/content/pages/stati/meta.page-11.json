@@ -3,5 +3,117 @@
  "title": "Каталог статей",
  "body_class": "",
  "meta": "<meta content=\"Каталог статей Иммунитет.орг: материалы о заболеваниях, иммунитете, профилактике, научных исследованиях и методах восстановления здоровья.\" name=\"description\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"website\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Каталог статей\" property=\"og:title\"/>\n<meta content=\"Каталог статей Иммунитет.орг: материалы о заболеваниях, иммунитете, профилактике, научных исследованиях и методах восстановления здоровья.\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/stati?page=11\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Каталог статей\" name=\"twitter:title\"/>\n<meta content=\"Каталог статей Иммунитет.орг: материалы о заболеваниях, иммунитете, профилактике, научных исследованиях и методах восстановления здоровья.\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/stati?page=11#webpage\",\"url\":\"https://immunitet.org/stati?page=11\",\"name\":\"Каталог статей\",\"description\":\"Каталог статей Иммунитет.орг: материалы о заболеваниях, иммунитете, профилактике, научных исследованиях и методах восстановления здоровья.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/stati?page=11#webpage\",\"url\":\"https://immunitet.org/stati?page=11\",\"name\":\"Каталог статей\",\"description\":\"Каталог статей Иммунитет.орг: материалы о заболеваниях, иммунитете, профилактике, научных исследованиях и методах восстановления здоровья.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/stadii-stepeni-vidy-klassifikaciya-prolezhnej",
+   "section_id": "2",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Пролежни",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/prolezhni/article-prolegni-klassifikacia-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/prolezhni/article-prolegni-klassifikacia-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Стадии, степени, виды и классификация пролежней\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/prolezhni/article-prolegni-klassifikacia-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Стадии, степени, виды и классификация пролежней",
+   "excerpt": "Тема статьи – классификация пролежней, как вовремя распознать различные стадии пролежней, какие существуют виды и степени пролежней. Эта информация поможет своевременно среагировать на опасность и обратиться к специалисту для грамотного решения проблемы",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/chto-ehto-takoe-osteohondroz",
+   "section_id": "2",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Остеохондроз, радикулит, ишиас",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/osteohondroz/article-chto-takoe-osteohondroz-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/osteohondroz/article-chto-takoe-osteohondroz-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Что такое остеохондроз?\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/osteohondroz/article-chto-takoe-osteohondroz-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Что такое остеохондроз?",
+   "excerpt": "Не всегда боль в спине или шее – это остеохондроз. И не всегда остеохондроз – это боль. Как это возможно? Чтобы в этом разобраться, необходимо рассмотреть, что это за болезнь, как и почему она развивается",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/ehffektivnoe-lechenie-adenomy-prostaty",
+   "section_id": "2",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "ДГПЖ (аденома простаты)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/adenoma/article-adenoma-prostati-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/adenoma/article-adenoma-prostati-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное лечение аденомы простаты (ДГПЖ) в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/adenoma/article-adenoma-prostati-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Эффективное лечение аденомы простаты (ДГПЖ) в домашних условиях",
+   "excerpt": "Аденома простаты коварна тем, что опухоль может длительное время, иногда 10 лет, незаметно для человека расти, медленно ухудшая качество жизни, в частности, затрудняя мочеиспускание",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/chto-delat-pri-boli-v-spine-v-domashnih-usloviyah",
+   "section_id": "2",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Боль в спине",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/bol-v-spine/bol-v-spine-lechenie-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/bol-v-spine/bol-v-spine-lechenie-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное лечение боли в спине\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/bol-v-spine/bol-v-spine-lechenie-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Эффективное лечение боли в спине",
+   "excerpt": "В данной статье мы рассмотрим наиболее частые причины возникновения болей в спине, а также современные возможности их эффективного лечения.",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/ehffektivnoe-lechenie-gipertonii",
+   "section_id": "2",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Гипертония",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/gipertoniya/effective-treatment-hypertension-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/gipertoniya/effective-treatment-hypertension-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное лечение гипертонии в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/gipertoniya/effective-treatment-hypertension-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Эффективное лечение гипертонии в домашних условиях",
+   "excerpt": "Гипертония – это «ласковый убийца», болезнь, которая во многих случаях является причиной преждевременной смерти - ежегодно в мире от неё умирает 9 миллионов человек!",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/effektivnoe-lechenie-mezhpozvonochnoj-gryzhi",
+   "section_id": "2",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Межпозвонковые грыжи",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/gryzha/griga-diska-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/gryzha/griga-diska-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное лечение межпозвонковой грыжи\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/gryzha/griga-diska-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Эффективное лечение межпозвонковой грыжи",
+   "excerpt": "Межпозвонковая грыжа не всегда требует операции. Узнайте о современных методах лечения, причинах боли, восстановлении позвоночника, упражнениях и возможностях комплексной терапии.",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/chto-delat-pri-osteohondroze-v-domashnih-usloviyah",
+   "section_id": "2",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Остеохондроз, радикулит, ишиас",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/osteohondroz/article-effectivnoe-lechenie-osteohondroza-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/osteohondroz/article-effectivnoe-lechenie-osteohondroza-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное лечение остеохондроза, спондилеза, радикулита и ишиаса\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/osteohondroz/article-effectivnoe-lechenie-osteohondroza-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Эффективное лечение остеохондроза, спондилеза, радикулита и ишиаса",
+   "excerpt": "Эффективных методов лечения, позволяющих не просто убирать симптомы, но помогающих восстановить разрушенные участки позвонков, в традиционной медицине почти нет",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/chto-delat-pri-prostatite-v-domashnih-usloviyah",
+   "section_id": "2",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Простатит",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/prostatit/prostatitis-kak-lechit-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/prostatit/prostatitis-kak-lechit-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное лечение простатита в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/prostatit/prostatitis-kak-lechit-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Эффективное лечение простатита в домашних условиях",
+   "excerpt": "Лечение простатита – одна из труднейших задач современной урологии. Несмотря на достижения диагностики и своевременного выявления заболевания, лишь в 30 % случаев можно добиться полного излечения",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit",
+   "section_id": "2",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Пяточная шпора",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/shpora/pyatochnaya-shpora-article-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/shpora/pyatochnaya-shpora-article-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное лечение пяточной шпоры\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/shpora/pyatochnaya-shpora-article-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Эффективное лечение пяточной шпоры",
+   "excerpt": "Пяточная шпора – заболевание, которое может доставить серьезные проблемы, но есть способ вылечить пяточную шпору в домашних условиях и без медикаментов",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/chto-delat-pri-saharnom-diabete-v-domashnih-usloviyah",
+   "section_id": "2",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Сахарный диабет",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/diabet/diabetis-militus-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/diabet/diabetis-militus-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное лечение сахарного диабета в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/diabet/diabetis-militus-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Эффективное лечение сахарного диабета в домашних условиях",
+   "excerpt": "Лечение сахарного диабета в домашних условиях: контроль сахара, питание, физическая активность, препараты, инсулин и применение Витафона как вспомогательного метода.",
+   "_tpl": "article/card"
+  }
+ ]
 }

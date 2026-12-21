@@ -3,5 +3,55 @@
  "title": "Эффективное лечение межпозвонковой грыжи без операции",
  "body_class": "",
  "meta": "<meta content=\"Межпозвонковая грыжа не всегда требует операции. Узнайте о современных методах лечения, причинах боли, восстановлении позвоночника, упражнениях и возможностях…\" name=\"description\"/> <meta content=\"лечение межпозвонковой грыжи\" name=\"keywords\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"article\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Эффективное лечение межпозвонковой грыжи без операции\" property=\"og:title\"/>\n<meta content=\"Межпозвонковая грыжа не всегда требует операции. Узнайте о современных методах лечения, причинах боли, восстановлении позвоночника, упражнениях и возможностях…\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/lechenie-zabolevanij/effektivnoe-lechenie-mezhpozvonochnoj-gryzhi\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Эффективное лечение межпозвонковой грыжи без операции\" name=\"twitter:title\"/>\n<meta content=\"Межпозвонковая грыжа не всегда требует операции. Узнайте о современных методах лечения, причинах боли, восстановлении позвоночника, упражнениях и возможностях…\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/lechenie-zabolevanij/effektivnoe-lechenie-mezhpozvonochnoj-gryzhi#webpage\",\"url\":\"https://immunitet.org/lechenie-zabolevanij/effektivnoe-lechenie-mezhpozvonochnoj-gryzhi\",\"name\":\"Эффективное лечение межпозвонковой грыжи без операции\",\"description\":\"Межпозвонковая грыжа не всегда требует операции. Узнайте о современных методах лечения, причинах боли, восстановлении позвоночника, упражнениях и возможностях…\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/lechenie-zabolevanij/effektivnoe-lechenie-mezhpozvonochnoj-gryzhi#webpage\",\"url\":\"https://immunitet.org/lechenie-zabolevanij/effektivnoe-lechenie-mezhpozvonochnoj-gryzhi\",\"name\":\"Эффективное лечение межпозвонковой грыжи без операции\",\"description\":\"Межпозвонковая грыжа не всегда требует операции. Узнайте о современных методах лечения, причинах боли, восстановлении позвоночника, упражнениях и возможностях…\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/ehffektivnoe-lechenie-artrita-artroza",
+   "image": {
+    "alt": "Эффективное лечение суставов, синовита, артрита и артроза",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/artrit/article-arthritis-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Эффективное лечение суставов, синовита, артрита и артроза",
+   "text": "Боль в суставах при артрите и артрозе: симптомы, причины, лечение без операции, фонировани…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom",
+   "image": {
+    "alt": "Методика лечения межпозвонковой грыжи Витафоном",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/gryzha/article-method-of-treatment-grizha-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Методика лечения межпозвонковой грыжи Витафоном",
+   "text": "Представляем официальную методику нехирургического лечения межпозвонковой грыжи при помощи…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/chto-delat-pri-osteohondroze-v-domashnih-usloviyah",
+   "image": {
+    "alt": "Эффективное лечение остеохондроза, спондилеза, радикулита и ишиаса",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/osteohondroz/article-effectivnoe-lechenie-osteohondroza-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Эффективное лечение остеохондроза, спондилеза, радикулита и ишиаса",
+   "text": "Эффективных методов лечения, позволяющих не просто убирать симптомы, но помогающих восстан…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit",
+   "image": {
+    "alt": "Эффективное лечение пяточной шпоры",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/shpora/pyatochnaya-shpora-article-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Эффективное лечение пяточной шпоры",
+   "text": "Пяточная шпора – заболевание, которое может доставить серьезные проблемы, но есть способ в…",
+   "_tpl": "article/related-card"
+  }
+ ]
 }

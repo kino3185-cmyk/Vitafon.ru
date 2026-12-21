@@ -3,5 +3,55 @@
  "title": "Витафон - лечение и профилактика заболеваний",
  "body_class": "",
  "meta": "<meta content=\"\" name=\"description\"/> <meta content=\"витафон лечение и профилактика заболеваний\" name=\"keywords\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"article\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Витафон - лечение и профилактика заболеваний\" property=\"og:title\"/>\n<meta content=\"\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/nauchnaya_osnova/apparati_vitafon\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Витафон - лечение и профилактика заболеваний\" name=\"twitter:title\"/>\n<meta content=\"\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/nauchnaya_osnova/apparati_vitafon#webpage\",\"url\":\"https://immunitet.org/nauchnaya_osnova/apparati_vitafon\",\"name\":\"Витафон - лечение и профилактика заболеваний\",\"description\":\"\\u0022Витафон\\u0022 воздействует на причину болезни и повышает иммунитет, а не борется со следствиями, как это часто бывает при использовании лекарственных препаратов\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/nauchnaya_osnova/apparati_vitafon#webpage\",\"url\":\"https://immunitet.org/nauchnaya_osnova/apparati_vitafon\",\"name\":\"Витафон - лечение и профилактика заболеваний\",\"description\":\"\\u0022Витафон\\u0022 воздействует на причину болезни и повышает иммунитет, а не борется со следствиями, как это часто бывает при использовании лекарственных препаратов\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/nauchnaya_osnova/vitafon_otzyvy_vrachej",
+   "image": {
+    "alt": "Видео отзывы врачей и пользователей о Витафоне",
+    "height": "288",
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-reviews-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Видео отзывы врачей и пользователей о Витафоне",
+   "text": "Витафон видео отзывы врачей и пользователей, а также ссылки на сайты с отзывами пользовате…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/pribor-vitafon-protivopokazaniya",
+   "image": {
+    "alt": "Противопоказания для фонирования аппаратом Витафон",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/protivopokazania-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Противопоказания для фонирования аппаратом Витафон",
+   "text": "Противопоказано ли кому-либо говорить? Этот вопрос звучит также странно, как и противопока…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/vitafon-fonirovanie",
+   "image": {
+    "alt": "Что такое фонирование?",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/phonirovanie-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Что такое фонирование?",
+   "text": "Фонирование приборами Витафон: физиотерапевтические процедуры для улучшения лимфотока и кр…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/issledovaniya-po-vibroakusticheskoj-terapii",
+   "image": {
+    "alt": "Исследования и литература по виброакустической терапии (фонированию)",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/issledovania-po-vibroacousctic-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Исследования и литература по виброакустической терапии (фонированию)",
+   "text": "Данные издания могут быть полезны медицинским работниками, студентам медицинских вузов, а …",
+   "_tpl": "article/related-card"
+  }
+ ]
 }

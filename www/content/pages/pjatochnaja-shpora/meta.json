@@ -3,5 +3,40 @@
  "title": "Пяточная шпора",
  "body_class": "",
  "meta": "<meta content=\"Статьи раздела «Пяточная шпора»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" name=\"description\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"website\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Пяточная шпора\" property=\"og:title\"/>\n<meta content=\"Статьи раздела «Пяточная шпора»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/pjatochnaja-shpora\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Пяточная шпора\" name=\"twitter:title\"/>\n<meta content=\"Статьи раздела «Пяточная шпора»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/pjatochnaja-shpora#webpage\",\"url\":\"https://immunitet.org/pjatochnaja-shpora\",\"name\":\"Пяточная шпора\",\"description\":\"Статьи раздела «Пяточная шпора»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/pjatochnaja-shpora#webpage\",\"url\":\"https://immunitet.org/pjatochnaja-shpora\",\"name\":\"Пяточная шпора\",\"description\":\"Статьи раздела «Пяточная шпора»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/lechenie-pyatochnoj-shpory-vitafonom",
+   "section_id": "15",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Пяточная шпора",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/shpora/article-pyatochnaya-shpora-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/shpora/article-pyatochnaya-shpora-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения Витафоном пяточной шпоры\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/shpora/article-pyatochnaya-shpora-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Методика лечения Витафоном пяточной шпоры",
+   "excerpt": "Представляем официальную методику лечения пяточной шпоры при помощи медицинских аппаратов Витафон",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/pyatochnaya-shpora-plantarnyj-fasciit-prichiny-simptomy",
+   "section_id": "15",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Пяточная шпора",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/shpora/lechenie-pyatochnoy-shpori-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/shpora/lechenie-pyatochnoy-shpori-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Пяточная шпора (плантарный фасциит): причины, симптомы и последствия\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/shpora/lechenie-pyatochnoy-shpori-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Пяточная шпора (плантарный фасциит): причины, симптомы и последствия",
+   "excerpt": "Одной из самых частых причин появления болей в стопе является пяточная шпора, а это заболевание может грозить потерей трудоспособности. Знание же причины возникновения пяточной шпоры позволяет определить наиболее эффективный метод лечения",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit",
+   "section_id": "15",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Пяточная шпора",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/shpora/pyatochnaya-shpora-article-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/shpora/pyatochnaya-shpora-article-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное лечение пяточной шпоры\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/shpora/pyatochnaya-shpora-article-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Эффективное лечение пяточной шпоры",
+   "excerpt": "Пяточная шпора – заболевание, которое может доставить серьезные проблемы, но есть способ вылечить пяточную шпору в домашних условиях и без медикаментов",
+   "_tpl": "article/card"
+  }
+ ]
 }

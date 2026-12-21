@@ -3,5 +3,55 @@
  "title": "Лечение гайморита - все эффективные способы",
  "body_class": "",
  "meta": "<meta content=\"Заболевание само по себе не пройдет, поэтому лечение гайморита является обязательным! Вылечить его без осложнений можно только применяя эффективные способы\" name=\"description\"/> <meta content=\"лечение гайморита\" name=\"keywords\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"article\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Лечение гайморита - все эффективные способы\" property=\"og:title\"/>\n<meta content=\"Заболевание само по себе не пройдет, поэтому лечение гайморита является обязательным! Вылечить его без осложнений можно только применяя эффективные способы\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/lechenie-zabolevanij/lechenie-gajmorita\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Лечение гайморита - все эффективные способы\" name=\"twitter:title\"/>\n<meta content=\"Заболевание само по себе не пройдет, поэтому лечение гайморита является обязательным! Вылечить его без осложнений можно только применяя эффективные способы\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/lechenie-zabolevanij/lechenie-gajmorita#webpage\",\"url\":\"https://immunitet.org/lechenie-zabolevanij/lechenie-gajmorita\",\"name\":\"Лечение гайморита - все эффективные способы\",\"description\":\"Заболевание само по себе не пройдет, поэтому лечение гайморита является обязательным! Вылечить его без осложнений можно только применяя эффективные способы\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/lechenie-zabolevanij/lechenie-gajmorita#webpage\",\"url\":\"https://immunitet.org/lechenie-zabolevanij/lechenie-gajmorita\",\"name\":\"Лечение гайморита - все эффективные способы\",\"description\":\"Заболевание само по себе не пройдет, поэтому лечение гайморита является обязательным! Вылечить его без осложнений можно только применяя эффективные способы\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/lechenie-gajmorita-narodnymi-sredstvami-samye-ehffektivnye",
+   "image": {
+    "alt": "Самые эффективные народные средства лечения гайморита",
+    "height": "288",
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-gaimorit-narod-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Самые эффективные народные средства лечения гайморита",
+   "text": "Лечение гайморита даже самыми эффективными народными методами в домашних условиях без обра…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/hronicheskij-gajmorit",
+   "image": {
+    "alt": "Современные эффективные способы лечения хронического гайморита",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/rinit/haimoritis-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Современные эффективные способы лечения хронического гайморита",
+   "text": "Что такое хронический гайморит? Узнаем о симптомах, причинах, диагностике и способах лечен…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/gajmorit-simptomy-i-lechenie-u-detej",
+   "image": {
+    "alt": "Симптомы и эффективное лечение гайморита у детей",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/rinit/article-gaimorit-u-detey-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Симптомы и эффективное лечение гайморита у детей",
+   "text": "Гайморит у детей – проблема достаточно распространенная. Нередко родители боятся этого диа…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/gajmorit-simptomy-priznaki",
+   "image": {
+    "alt": "Гайморит: симптомы, признаки и причины",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/article-sinusitis-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Гайморит: симптомы, признаки и причины",
+   "text": "Гайморит – заболевание коварное тем, что первые симптомы и признаки гайморита очень похожи…",
+   "_tpl": "article/related-card"
+  }
+ ]
 }

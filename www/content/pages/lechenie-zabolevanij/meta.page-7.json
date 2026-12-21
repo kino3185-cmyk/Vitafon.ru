@@ -3,5 +3,117 @@
  "title": "Лечение заболеваний",
  "body_class": "",
  "meta": "<meta content=\"Статьи о симптомах, диагностике, профилактике и лечении заболеваний. Материалы врачей и исследователей на сайте Иммунитет.орг.\" name=\"description\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"website\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Лечение заболеваний\" property=\"og:title\"/>\n<meta content=\"Статьи о симптомах, диагностике, профилактике и лечении заболеваний. Материалы врачей и исследователей на сайте Иммунитет.орг.\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/lechenie-zabolevanij?page=7\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Лечение заболеваний\" name=\"twitter:title\"/>\n<meta content=\"Статьи о симптомах, диагностике, профилактике и лечении заболеваний. Материалы врачей и исследователей на сайте Иммунитет.орг.\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/lechenie-zabolevanij?page=7#webpage\",\"url\":\"https://immunitet.org/lechenie-zabolevanij?page=7\",\"name\":\"Лечение заболеваний\",\"description\":\"Статьи о симптомах, диагностике, профилактике и лечении заболеваний. Материалы врачей и исследователей на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/lechenie-zabolevanij?page=7#webpage\",\"url\":\"https://immunitet.org/lechenie-zabolevanij?page=7\",\"name\":\"Лечение заболеваний\",\"description\":\"Статьи о симптомах, диагностике, профилактике и лечении заболеваний. Материалы врачей и исследователей на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/ehffektivnoe-lechenie-adenomy-prostaty",
+   "section_id": "55",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "ДГПЖ (аденома простаты)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/adenoma/article-adenoma-prostati-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/adenoma/article-adenoma-prostati-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное лечение аденомы простаты (ДГПЖ) в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/adenoma/article-adenoma-prostati-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Эффективное лечение аденомы простаты (ДГПЖ) в домашних условиях",
+   "excerpt": "Аденома простаты коварна тем, что опухоль может длительное время, иногда 10 лет, незаметно для человека расти, медленно ухудшая качество жизни, в частности, затрудняя мочеиспускание",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/chto-delat-pri-prostatite-v-domashnih-usloviyah",
+   "section_id": "55",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Простатит",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/prostatit/prostatitis-kak-lechit-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/prostatit/prostatitis-kak-lechit-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное лечение простатита в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/prostatit/prostatitis-kak-lechit-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Эффективное лечение простатита в домашних условиях",
+   "excerpt": "Лечение простатита – одна из труднейших задач современной урологии. Несмотря на достижения диагностики и своевременного выявления заболевания, лишь в 30 % случаев можно добиться полного излечения",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/kak-ponyat-chto-rebenku-ne-hvataet-grudnogo-moloka",
+   "section_id": "56",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Увеличение лактации",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/article-breeding-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/article-breeding-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Как определить, хватает ли ребенку грудного молока?\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/article-breeding-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Как определить, хватает ли ребенку грудного молока?",
+   "excerpt": "Постоянное беспокойство кормящей матери, переживающей, не голодает ли ребенок, нередко приводит к тому, что она начинает докармливать его и допаивать. В результате того, что грудничка начинают реже прикладывать у груди, снижается стимуляция нервных оконча",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/kak-uvelichit-laktaciyu-grudnogo-moloka",
+   "section_id": "56",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Увеличение лактации",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/laktaciya/grudnoe-vskarmlivanie-1-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/laktaciya/grudnoe-vskarmlivanie-1-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Как увеличить лактацию при грудном вскармливании?\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/laktaciya/grudnoe-vskarmlivanie-1-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Как увеличить лактацию при грудном вскармливании?",
+   "excerpt": "Как увеличить лактацию после родов и сохранить её надолго? Обязательно ли нужно ли кормить ребенка грудью? Какие существуют средства, повышающие лактацию, и какие способы увеличения количества грудного молока сегодня считаются самыми эффективными?",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-laktostaza-vitafonom",
+   "section_id": "56",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Лактостаз (застой молока)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-zshenzchina-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-zshenzchina-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения лактостаза Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-zshenzchina-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Методика лечения лактостаза Витафоном",
+   "excerpt": "Представляем официальную методику лечения лактостаза (застоя молока) у кормящей матери при помощи медицинских аппаратов Витафон",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-seroznogo-mastita-vitafonom",
+   "section_id": "56",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Серозный мастит",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/Mastit/lechenie-mastita-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Mastit/lechenie-mastita-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения серозного мастита Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/Mastit/lechenie-mastita-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Методика лечения серозного мастита Витафоном",
+   "excerpt": "Представляем официальную методику лечения серозного мастита при помощи медицинских аппаратов Витафон, Витафон-Т, Витафон-2 и Витафон-5.",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-uvelicheniya-laktacii-vitafonom",
+   "section_id": "56",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Увеличение лактации",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/laktaciya/lactation-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/laktaciya/lactation-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика увеличения лактации Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/laktaciya/lactation-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Методика увеличения лактации Витафоном",
+   "excerpt": "Представляем официальную методику увеличения лактации грудного молока и профилактики лактостаза при грудном вскармливании у кормящей матери при помощи медицинских аппаратов Витафон",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/pochemu-malo-moloka-u-kormyashchej-mamy",
+   "section_id": "56",
+   "date": "обновлено 03.09.2026",
+   "datetime": "",
+   "tag": "Увеличение лактации",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-moloka-net-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-moloka-net-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Почему мало молока у кормящей женщины? \" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-moloka-net-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Почему мало молока у кормящей женщины? ",
+   "excerpt": "Недостаточная выработка молока называется гипогалактией. Здесь же мы поговорим о самых распространенных причинах, вызывающих снижение лактации. Нередко встречается мнение, что наличие грудного молока и его количество зависит, прежде всего, от генетики",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/laktostaz-u-kormyashchej-materi-simptomy-i-lechenie",
+   "section_id": "56",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Лактостаз (застой молока)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-laktozz-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-laktozz-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Симптомы и лечение лактостаза у кормящей матери в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-laktozz-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Симптомы и лечение лактостаза у кормящей матери в домашних условиях",
+   "excerpt": "Радость грудного вскармливания может омрачиться лактостазом. Если срочно не предпринять эффективных мер, то можно лишить ребенка молока",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/simptomy-i-lechenie-seroznogo-mastita",
+   "section_id": "56",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Серозный мастит",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/Mastit/lechenie-mastita-serosnogo-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Mastit/lechenie-mastita-serosnogo-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Симптомы и лечение серозного мастита\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/Mastit/lechenie-mastita-serosnogo-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Симптомы и лечение серозного мастита",
+   "excerpt": "Серозный мастит – послеродовое воспаление молочной железы у женщин, возникающее с частотой до 20% от общего числа родов по данным профессора Л.Н. Бисенкова",
+   "_tpl": "article/card"
+  }
+ ]
 }

@@ -3,5 +3,55 @@
  "title": "Официальная методика лечения ангины Витафоном",
  "body_class": "",
  "meta": "<meta content=\"Представляем официальную (исправленную) методику лечения тонзиллита (ангины) при помощи медицинских аппаратов Витафон\" name=\"description\"/> <meta content=\"лечения тонзиллита ангины витафоном\" name=\"keywords\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"article\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Официальная методика лечения ангины Витафоном\" property=\"og:title\"/>\n<meta content=\"Представляем официальную (исправленную) методику лечения тонзиллита (ангины) при помощи медицинских аппаратов Витафон\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/lechenie-zabolevanij/metodika-lecheniya-tonzillita-anginy-vitafonom\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Официальная методика лечения ангины Витафоном\" name=\"twitter:title\"/>\n<meta content=\"Представляем официальную (исправленную) методику лечения тонзиллита (ангины) при помощи медицинских аппаратов Витафон\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/lechenie-zabolevanij/metodika-lecheniya-tonzillita-anginy-vitafonom#webpage\",\"url\":\"https://immunitet.org/lechenie-zabolevanij/metodika-lecheniya-tonzillita-anginy-vitafonom\",\"name\":\"Официальная методика лечения ангины Витафоном\",\"description\":\"Представляем официальную (исправленную) методику лечения тонзиллита (ангины) при помощи медицинских аппаратов Витафон\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/lechenie-zabolevanij/metodika-lecheniya-tonzillita-anginy-vitafonom#webpage\",\"url\":\"https://immunitet.org/lechenie-zabolevanij/metodika-lecheniya-tonzillita-anginy-vitafonom\",\"name\":\"Официальная методика лечения ангины Витафоном\",\"description\":\"Представляем официальную (исправленную) методику лечения тонзиллита (ангины) при помощи медицинских аппаратов Витафон\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/vidy-anginy-simptomy-lechenie",
+   "image": {
+    "alt": "Виды ангин и их лечение",
+    "height": "288",
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-angina2-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Виды ангин и их лечение",
+   "text": "Ангина может погубить Ваше здоровье на всю жизнь своими последствиями, если ее не лечить и…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/angina-lechenie-v-domashnih-usloviyah-bystro",
+   "image": {
+    "alt": "Быстрое и безопасное лечение ангины в домашних условиях",
+    "height": "288",
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-angina8-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Быстрое и безопасное лечение ангины в домашних условиях",
+   "text": "Как лечить ангину в домашних условиях? Могут ли помочь полоскания, ингаляции, компрессы и …",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/kak-lechit-anginu-u-vzroslyh",
+   "image": {
+    "alt": "Медицинские способы лечения ангины у взрослых",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/Angina/angina-u-vsroslih-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Медицинские способы лечения ангины у взрослых",
+   "text": "Боль в суставах и в сердце. Неприятные ощущения в области почек. Это не признаки старости,…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/angina-u-rebenka-simptomy-lechenie-oslozhneniya",
+   "image": {
+    "alt": "Ангина у ребенка - стоит задуматься!",
+    "height": "288",
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-angina-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Ангина у ребенка - стоит задуматься!",
+   "text": "У ребенка болит горло, и мы думаем – опять ангина! Иногда даже начинаем самостоятельно леч…",
+   "_tpl": "article/related-card"
+  }
+ ]
 }

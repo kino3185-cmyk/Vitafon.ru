@@ -3,5 +3,55 @@
  "title": "Простатит - как лечить и вылечить?",
  "body_class": "",
  "meta": "<meta content=\"Лечение простатита – одна из труднейших задач современной урологии. Несмотря на достижения диагностики и своевременного выявления заболевания, лишь в 30 % случаев можно…\" name=\"description\"/> <meta content=\"эффективное лечение простатита в домашних условиях\" name=\"keywords\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"article\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Простатит - как лечить и вылечить?\" property=\"og:title\"/>\n<meta content=\"Лечение простатита – одна из труднейших задач современной урологии. Несмотря на достижения диагностики и своевременного выявления заболевания, лишь в 30 % случаев можно…\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/lechenie-zabolevanij/chto-delat-pri-prostatite-v-domashnih-usloviyah\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Простатит - как лечить и вылечить?\" name=\"twitter:title\"/>\n<meta content=\"Лечение простатита – одна из труднейших задач современной урологии. Несмотря на достижения диагностики и своевременного выявления заболевания, лишь в 30 % случаев можно…\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/lechenie-zabolevanij/chto-delat-pri-prostatite-v-domashnih-usloviyah#webpage\",\"url\":\"https://immunitet.org/lechenie-zabolevanij/chto-delat-pri-prostatite-v-domashnih-usloviyah\",\"name\":\"Простатит - как лечить и вылечить?\",\"description\":\"Лечение простатита – одна из труднейших задач современной урологии. Несмотря на достижения диагностики и своевременного выявления заболевания, лишь в 30 % случаев можно…\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/lechenie-zabolevanij/chto-delat-pri-prostatite-v-domashnih-usloviyah#webpage\",\"url\":\"https://immunitet.org/lechenie-zabolevanij/chto-delat-pri-prostatite-v-domashnih-usloviyah\",\"name\":\"Простатит - как лечить и вылечить?\",\"description\":\"Лечение простатита – одна из труднейших задач современной урологии. Несмотря на достижения диагностики и своевременного выявления заболевания, лишь в 30 % случаев можно…\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-prostatita-vitafonom",
+   "image": {
+    "alt": "Методика лечения простатита Витафоном",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/prostatit/article-lechenie-prostatita-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Методика лечения простатита Витафоном",
+   "text": "Представляем официальную методику нехирургического лечения простатита при помощи медицинск…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/ehffektivnoe-lechenie-adenomy-prostaty",
+   "image": {
+    "alt": "Эффективное лечение аденомы простаты (ДГПЖ) в домашних условиях",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/adenoma/article-adenoma-prostati-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Эффективное лечение аденомы простаты (ДГПЖ) в домашних условиях",
+   "text": "Аденома простаты коварна тем, что опухоль может длительное время, иногда 10 лет,  незаметн…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom",
+   "image": {
+    "alt": "Методика лечения аденомы простаты Витафоном",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/adenoma/article-lechenie-ademoni-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Методика лечения аденомы простаты Витафоном",
+   "text": "Представляем официальную методику лечения аденомы простаты (доброкачественной гиперплазии …",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/ehffektivnoe-lechenie-artrita-artroza",
+   "image": {
+    "alt": "Эффективное лечение суставов, синовита, артрита и артроза",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/artrit/article-arthritis-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Эффективное лечение суставов, синовита, артрита и артроза",
+   "text": "Боль в суставах при артрите и артрозе: симптомы, причины, лечение без операции, фонировани…",
+   "_tpl": "article/related-card"
+  }
+ ]
 }

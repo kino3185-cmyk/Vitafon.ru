@@ -3,5 +3,84 @@
  "title": "Об иммунитете",
  "body_class": "",
  "meta": "<meta content=\"Статьи об иммунитете, профилактике заболеваний, восстановлении организма и поддержании здоровья понятным языком.\" name=\"description\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"website\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Об иммунитете\" property=\"og:title\"/>\n<meta content=\"Статьи об иммунитете, профилактике заболеваний, восстановлении организма и поддержании здоровья понятным языком.\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/ob_immunitete\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Об иммунитете\" name=\"twitter:title\"/>\n<meta content=\"Статьи об иммунитете, профилактике заболеваний, восстановлении организма и поддержании здоровья понятным языком.\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/ob_immunitete#webpage\",\"url\":\"https://immunitet.org/ob_immunitete\",\"name\":\"Об иммунитете\",\"description\":\"Статьи об иммунитете, профилактике заболеваний, восстановлении организма и поддержании здоровья понятным языком.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/ob_immunitete#webpage\",\"url\":\"https://immunitet.org/ob_immunitete\",\"name\":\"Об иммунитете\",\"description\":\"Статьи об иммунитете, профилактике заболеваний, восстановлении организма и поддержании здоровья понятным языком.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/nauchnaya_osnova/kak_podnjat_immunitet_rebenku",
+   "section_id": "10",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Об иммунитете",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-child-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-child-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Безопасные способы поднять иммунитет ребенку\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-child-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Безопасные способы поднять иммунитет ребенку",
+   "excerpt": "Как поднять иммунитет ребенку? Когда и с чего начинать? Что эффективно? Что нужно учитывать и что мы часто упускаем из виду при повышении иммунитета ребенка?",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/kak_povysit_immunitet_narodnymi_sredstvami",
+   "section_id": "10",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Об иммунитете",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-narodnie-sredstva-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-narodnie-sredstva-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Повышение иммунитета народными средствами\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-narodnie-sredstva-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Повышение иммунитета народными средствами",
+   "excerpt": "Как повысить иммунитет народными средствами? Для этого надо вспомнить, как жили наши предки и как они решали проблемы со здоровьем до появления лекарств",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/kak_povysit_immunitet",
+   "section_id": "10",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Об иммунитете",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-immunitet-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-immunitet-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Повышение иммунитета организма\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-immunitet-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Повышение иммунитета организма",
+   "excerpt": "Повышение иммунитета не терпит бездумных экспериментов. Чтобы грамотно ответить на вопрос, как повысить иммунитет, важно знать, как устроен организм",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/kak_povysit_immunitet_v_domashnikh_usloviyakh",
+   "section_id": "10",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Об иммунитете",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/virusy/immunitet-doma-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/virusy/immunitet-doma-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Простые способы повысить иммунитет в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/virusy/immunitet-doma-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Простые способы повысить иммунитет в домашних условиях",
+   "excerpt": "7 способов как повысить иммунитет в домашних условиях. Только комплексный подход на основе всех методов даст гарантированный результат",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/chto-takoe-immunitet",
+   "section_id": "10",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Об иммунитете",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-bakterii-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-bakterii-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Что важно знать про иммунитет\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-bakterii-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Что важно знать про иммунитет",
+   "excerpt": "Что важно знать об иммунитете: функции иммунной системы, факторы снижения защиты организма и способы поддержать здоровье.",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/immunitet2",
+   "section_id": "10",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Об иммунитете",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet2-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet2-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное лечение вирусных инфекций в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet2-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Эффективное лечение вирусных инфекций в домашних условиях",
+   "excerpt": "Смертность от вирусных заболеваний превышает смертность от всех войн и тоталитарных режимов вместе взятых за всю историю человечества. Только испанский грипп в начале 20 века унес около 100 млн. жизней.",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/kak_podnyat_immunitet_vzroslomu",
+   "section_id": "10",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Об иммунитете",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/article-immunity-adults-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/article-immunity-adults-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективные способы поднять иммунитет взрослому\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/article-immunity-adults-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Эффективные способы поднять иммунитет взрослому",
+   "excerpt": "Как поднять иммунитет взрослому? Такой вопрос возникает при постоянном ухудшении здоровья. Определенно можно сказать, что поднимать необходимо без таблеток",
+   "_tpl": "article/card"
+  }
+ ]
 }

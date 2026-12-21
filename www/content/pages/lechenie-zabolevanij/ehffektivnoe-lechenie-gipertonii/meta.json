@@ -3,5 +3,55 @@
  "title": "Самое эффективное лечение гипертонии дома",
  "body_class": "",
  "meta": "<meta content=\"Гипертония – это «ласковый убийца», болезнь, которая во многих случаях является причиной преждевременной смерти - ежегодно в мире от неё умирает 9 миллионов человек!\" name=\"description\"/> <meta content=\"эффективное лечение гипертонии\" name=\"keywords\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"article\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Самое эффективное лечение гипертонии дома\" property=\"og:title\"/>\n<meta content=\"Гипертония – это «ласковый убийца», болезнь, которая во многих случаях является причиной преждевременной смерти - ежегодно в мире от неё умирает 9 миллионов человек!\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/lechenie-zabolevanij/ehffektivnoe-lechenie-gipertonii\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Самое эффективное лечение гипертонии дома\" name=\"twitter:title\"/>\n<meta content=\"Гипертония – это «ласковый убийца», болезнь, которая во многих случаях является причиной преждевременной смерти - ежегодно в мире от неё умирает 9 миллионов человек!\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/lechenie-zabolevanij/ehffektivnoe-lechenie-gipertonii#webpage\",\"url\":\"https://immunitet.org/lechenie-zabolevanij/ehffektivnoe-lechenie-gipertonii\",\"name\":\"Самое эффективное лечение гипертонии дома\",\"description\":\"Гипертония – это «ласковый убийца», болезнь, которая во многих случаях является причиной преждевременной смерти - ежегодно в мире от неё умирает 9 миллионов человек!\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/lechenie-zabolevanij/ehffektivnoe-lechenie-gipertonii#webpage\",\"url\":\"https://immunitet.org/lechenie-zabolevanij/ehffektivnoe-lechenie-gipertonii\",\"name\":\"Самое эффективное лечение гипертонии дома\",\"description\":\"Гипертония – это «ласковый убийца», болезнь, которая во многих случаях является причиной преждевременной смерти - ежегодно в мире от неё умирает 9 миллионов человек!\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/lfk-pri-gipertonicheskoj-bolezni-kompleks-uprazhnenij",
+   "image": {
+    "alt": "ЛФК при гипертонии (гипертонической болезни)",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/gipertoniya/article-lfk-hypertension-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "ЛФК при гипертонии (гипертонической болезни)",
+   "text": "Физические упражнения – важная составляющая программы немедикаментозного лечения гипертони…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/massazh-pri-gipertonii",
+   "image": {
+    "alt": "Все виды массажа при гипертонии",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/gipertoniya/massage-pri-gipertonii-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Все виды массажа при гипертонии",
+   "text": "Массаж при гипертонии – хорошая помощь сосудам, если его выполнять правильно. Тогда движен…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/joga-pri-gipertonii",
+   "image": {
+    "alt": "Йога при гипертонии",
+    "height": "288",
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-yoga-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Йога при гипертонии",
+   "text": "Мудрость индийского народа, накопленная веками в виде упражнений йоги, помогает мягким и е…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/gipertoniya-lechenie-narodnymi-sredstvami-v-domashnih-usloviyah",
+   "image": {
+    "alt": "Лечение гипертонии народными средствами в домашних условиях",
+    "height": "288",
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-davlenie-naroda-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Лечение гипертонии народными средствами в домашних условиях",
+   "text": "При таком заболевании, как гипертония, лечение народными средствами – это, пускание болезн…",
+   "_tpl": "article/related-card"
+  }
+ ]
 }

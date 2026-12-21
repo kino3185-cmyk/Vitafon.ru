@@ -3,5 +3,29 @@
  "title": "Сахарный диабет",
  "body_class": "",
  "meta": "<meta content=\"Статьи раздела «Сахарный диабет»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" name=\"description\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"website\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Сахарный диабет\" property=\"og:title\"/>\n<meta content=\"Статьи раздела «Сахарный диабет»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/diabet\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Сахарный диабет\" name=\"twitter:title\"/>\n<meta content=\"Статьи раздела «Сахарный диабет»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/diabet#webpage\",\"url\":\"https://immunitet.org/diabet\",\"name\":\"Сахарный диабет\",\"description\":\"Статьи раздела «Сахарный диабет»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/diabet#webpage\",\"url\":\"https://immunitet.org/diabet\",\"name\":\"Сахарный диабет\",\"description\":\"Статьи раздела «Сахарный диабет»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-saharnogo-diabeta-vitafonom",
+   "section_id": "33",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Сахарный диабет",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/diabet/article-diabetis-lechenie-vitafon-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/diabet/article-diabetis-lechenie-vitafon-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения сахарного диабета Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/diabet/article-diabetis-lechenie-vitafon-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Методика лечения сахарного диабета Витафоном",
+   "excerpt": "Представляем официальную методику лечения сахарного диабета при помощи медицинских аппаратов Витафон",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/chto-delat-pri-saharnom-diabete-v-domashnih-usloviyah",
+   "section_id": "33",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Сахарный диабет",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/diabet/diabetis-militus-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/diabet/diabetis-militus-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное лечение сахарного диабета в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/diabet/diabetis-militus-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Эффективное лечение сахарного диабета в домашних условиях",
+   "excerpt": "Лечение сахарного диабета в домашних условиях: контроль сахара, питание, физическая активность, препараты, инсулин и применение Витафона как вспомогательного метода.",
+   "_tpl": "article/card"
+  }
+ ]
 }

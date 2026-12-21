@@ -3,5 +3,95 @@
  "title": "Пролежни",
  "body_class": "",
  "meta": "<meta content=\"Статьи раздела «Пролежни»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" name=\"description\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"website\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Пролежни\" property=\"og:title\"/>\n<meta content=\"Статьи раздела «Пролежни»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/prolezhni\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Пролежни\" name=\"twitter:title\"/>\n<meta content=\"Статьи раздела «Пролежни»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/prolezhni#webpage\",\"url\":\"https://immunitet.org/prolezhni\",\"name\":\"Пролежни\",\"description\":\"Статьи раздела «Пролежни»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/prolezhni#webpage\",\"url\":\"https://immunitet.org/prolezhni\",\"name\":\"Пролежни\",\"description\":\"Статьи раздела «Пролежни»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/kak-chem-lechit-prolezhni-u-lezhachih-bolnyh",
+   "section_id": "25",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Пролежни",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-prolezhni-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-prolezhni-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Как и чем лечить пролежни у лежачих больных в домашних условиях?\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-prolezhni-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Как и чем лечить пролежни у лежачих больных в домашних условиях?",
+   "excerpt": "Как и чем лечить пролежни у лежачих больных в домашних условиях? Как не допустить ситуаций, угрожающих жизни? Пролежни – участки омертвения кожи и мягких тканей, которые возникают у больных с ограниченной подвижностью при неправильном уход",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/kak-i-chem-obrabatyvat-prolezhni",
+   "section_id": "25",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Пролежни",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/prolezhni/article-obrabotka-prolegney-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/prolezhni/article-obrabotka-prolegney-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Как и чем обрабатывать пролежни у лежачих больных в домашних условиях?\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/prolezhni/article-obrabotka-prolegney-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Как и чем обрабатывать пролежни у лежачих больных в домашних условиях?",
+   "excerpt": "Из этой статьи Вы узнаете о том, как и чем обрабатывать пролежни у лежачих больных в домашних условиях, какие местные средства (например, мазь от пролежней для лежачих больных) помогут быстрее",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-prolezhnej-vitafonom",
+   "section_id": "25",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Пролежни",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/prolezhni/article-lechenie-polegney-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/prolezhni/article-lechenie-polegney-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения пролежней Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/prolezhni/article-lechenie-polegney-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Методика лечения пролежней Витафоном",
+   "excerpt": "Представляем официальную методику лечения пролежней (со стороны спины) при помощи медицинского аппарата Витафон",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/lechenie-prolezhnej-narodnymi-sredstvami",
+   "section_id": "25",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Пролежни",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/prolezhni/prolegni-lechenie-narodnimi-sredstvami-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/prolezhni/prolegni-lechenie-narodnimi-sredstvami-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Народные средства от пролежней: мифы и альтернативы\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/prolezhni/prolegni-lechenie-narodnimi-sredstvami-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Народные средства от пролежней: мифы и альтернативы",
+   "excerpt": "Какие народные средства при пролежнях могут навредить, почему не стоит использовать масло, спирт, зеленку и другие домашние методы. Разбираем безопасные альтернативы и современные способы ухода.",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/lechenie-i-profilaktika-prolezhnej",
+   "section_id": "25",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Пролежни",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/prolezhni/article-prolegni-kak-lechit-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/prolezhni/article-prolegni-kak-lechit-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Профилактика пролежней у лежачих больных\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/prolezhni/article-prolegni-kak-lechit-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Профилактика пролежней у лежачих больных",
+   "excerpt": "Что нужно делать, чтобы не было пролежней? Какова профилактика пролежней? Даже небольшие дефекты на коже постепенно превращаются в обширные раны и глубокие язвы, причиняющие больному тяжкие страдания",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/prolezhni-chto-ehto-takoe-foto",
+   "section_id": "25",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Пролежни",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/prolezhni/article-symptomi-prolegney-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/prolezhni/article-symptomi-prolegney-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Симптомы и причины пролежней, а также чем они опасны\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/prolezhni/article-symptomi-prolegney-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Симптомы и причины пролежней, а также чем они опасны",
+   "excerpt": "Пролежни – это участки омертвения тканей у больных, вынужденных вести малоподвижный образ жизни. Их появление может стать причиной гибели человека",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/stadii-stepeni-vidy-klassifikaciya-prolezhnej",
+   "section_id": "25",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Пролежни",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/prolezhni/article-prolegni-klassifikacia-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/prolezhni/article-prolegni-klassifikacia-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Стадии, степени, виды и классификация пролежней\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/prolezhni/article-prolegni-klassifikacia-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Стадии, степени, виды и классификация пролежней",
+   "excerpt": "Тема статьи – классификация пролежней, как вовремя распознать различные стадии пролежней, какие существуют виды и степени пролежней. Эта информация поможет своевременно среагировать на опасность и обратиться к специалисту для грамотного решения проблемы",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/effektivnoe-sredstvo-ot-prolezhnej",
+   "section_id": "25",
+   "date": "обновлено 24.09.2026",
+   "datetime": "",
+   "tag": "Пролежни",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/prolezhni/prolegni-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/prolezhni/prolegni-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное средство от пролежней в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/prolezhni/prolegni-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Эффективное средство от пролежней в домашних условиях",
+   "excerpt": "Когда речь идет о лечении пролежней, часто возникающих на теле у лежачих больных, очень важно вовремя принять эффективные меры. Гораздо проще справиться с поверхностными повреждениями кожи, чем лечить глубокие язвы",
+   "_tpl": "article/card"
+  }
+ ]
 }

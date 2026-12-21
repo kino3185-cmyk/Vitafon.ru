@@ -3,5 +3,55 @@
  "title": "Как восстановиться после перелома: сроки срастания, питание и реабилитация",
  "body_class": "",
  "meta": "<meta content=\"Сроки срастания перелома, этапы восстановления, питание, физическая активность и реабилитация после травмы.\" name=\"description\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"article\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Как восстановиться после перелома: сроки срастания, питание и реабилитация\" property=\"og:title\"/>\n<meta content=\"Сроки срастания перелома, этапы восстановления, питание, физическая активность и реабилитация после травмы.\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/lechenie-zabolevanij/testovaya_statia\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Как восстановиться после перелома: сроки срастания, питание и реабилитация\" name=\"twitter:title\"/>\n<meta content=\"Сроки срастания перелома, этапы восстановления, питание, физическая активность и реабилитация после травмы.\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/lechenie-zabolevanij/testovaya_statia#webpage\",\"url\":\"https://immunitet.org/lechenie-zabolevanij/testovaya_statia\",\"name\":\"Как восстановиться после перелома: сроки срастания, питание и реабилитация\",\"description\":\"Сроки срастания перелома, этапы восстановления, питание, физическая активность и реабилитация после травмы.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/lechenie-zabolevanij/testovaya_statia#webpage\",\"url\":\"https://immunitet.org/lechenie-zabolevanij/testovaya_statia\",\"name\":\"Как восстановиться после перелома: сроки срастания, питание и реабилитация\",\"description\":\"Сроки срастания перелома, этапы восстановления, питание, физическая активность и реабилитация после травмы.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/posleoperatsionnye-shvy",
+   "image": {
+    "alt": "Послеоперационные швы: как ускорить заживление и избежать осложнений",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/Shvy/article-shvy-kak-lechit-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Послеоперационные швы: как ускорить заживление и избежать осложнений",
+   "text": "Послеоперационные швы требуют правильного ухода. Узнайте, чем обрабатывать швы после опера…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/effektivnoe-lechenie-ran",
+   "image": {
+    "alt": "Открытые раны: как обработать, избежать осложнений и ускорить заживление",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/Rany/obrabotka-ran-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Открытые раны: как обработать, избежать осложнений и ускорить заживление",
+   "text": "Как правильно обработать рану, когда обращаться к хирургу, как понять, что началось нагное…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/kak-i-chem-obrabatyvat-prolezhni",
+   "image": {
+    "alt": "Как и чем обрабатывать пролежни у лежачих больных в домашних условиях?",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/prolezhni/article-obrabotka-prolegney-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Как и чем обрабатывать пролежни у лежачих больных в домашних условиях?",
+   "text": "Из этой статьи Вы узнаете о том, как и чем обрабатывать пролежни у лежачих больных в домаш…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/prolezhni-chto-ehto-takoe-foto",
+   "image": {
+    "alt": "Симптомы и причины пролежней, а также чем они опасны",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/prolezhni/article-symptomi-prolegney-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Симптомы и причины пролежней, а также чем они опасны",
+   "text": "Пролежни – это участки омертвения тканей у больных, вынужденных вести малоподвижный образ …",
+   "_tpl": "article/related-card"
+  }
+ ]
 }

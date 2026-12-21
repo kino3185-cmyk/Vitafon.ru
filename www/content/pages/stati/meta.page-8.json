@@ -3,5 +3,117 @@
  "title": "Каталог статей",
  "body_class": "",
  "meta": "<meta content=\"Каталог статей Иммунитет.орг: материалы о заболеваниях, иммунитете, профилактике, научных исследованиях и методах восстановления здоровья.\" name=\"description\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"website\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Каталог статей\" property=\"og:title\"/>\n<meta content=\"Каталог статей Иммунитет.орг: материалы о заболеваниях, иммунитете, профилактике, научных исследованиях и методах восстановления здоровья.\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/stati?page=8\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Каталог статей\" name=\"twitter:title\"/>\n<meta content=\"Каталог статей Иммунитет.орг: материалы о заболеваниях, иммунитете, профилактике, научных исследованиях и методах восстановления здоровья.\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/stati?page=8#webpage\",\"url\":\"https://immunitet.org/stati?page=8\",\"name\":\"Каталог статей\",\"description\":\"Каталог статей Иммунитет.орг: материалы о заболеваниях, иммунитете, профилактике, научных исследованиях и методах восстановления здоровья.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/stati?page=8#webpage\",\"url\":\"https://immunitet.org/stati?page=8\",\"name\":\"Каталог статей\",\"description\":\"Каталог статей Иммунитет.орг: материалы о заболеваниях, иммунитете, профилактике, научных исследованиях и методах восстановления здоровья.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-osteohondroza-vitafonom",
+   "section_id": "2",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Остеохондроз, радикулит, ишиас",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/osteohondroz/article-methodic-osteo-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/osteohondroz/article-methodic-osteo-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения остеохондроза, радикулита и ишиаса Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/osteohondroz/article-methodic-osteo-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Методика лечения остеохондроза, радикулита и ишиаса Витафоном",
+   "excerpt": "Представляем официальную методику нехирургического лечения остеохондроза при помощи медицинских аппаратов Витафон",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-otita-vitafonom",
+   "section_id": "2",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Отит (воспаление уха)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/lechenie/article-otitis-treatment-480x360-cover.webp 480w, {{B}}/image/cache/data/lechenie/article-otitis-treatment-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения отита Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/lechenie/article-otitis-treatment-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Методика лечения отита Витафоном",
+   "excerpt": "Представляем официальную методику лечения отита (воспаления уха) при помощи медицинских аппаратов Витафон",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-prolezhnej-vitafonom",
+   "section_id": "2",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Пролежни",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/prolezhni/article-lechenie-polegney-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/prolezhni/article-lechenie-polegney-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения пролежней Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/prolezhni/article-lechenie-polegney-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Методика лечения пролежней Витафоном",
+   "excerpt": "Представляем официальную методику лечения пролежней (со стороны спины) при помощи медицинского аппарата Витафон",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-prostatita-vitafonom",
+   "section_id": "2",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Простатит",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/prostatit/article-lechenie-prostatita-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/prostatit/article-lechenie-prostatita-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения простатита Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/prostatit/article-lechenie-prostatita-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Методика лечения простатита Витафоном",
+   "excerpt": "Представляем официальную методику нехирургического лечения простатита при помощи медицинских аппаратов Витафон",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-rinita-nasmorka-vitafonom",
+   "section_id": "2",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Ринит (насморк)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/rinit/article-sinusitis-lechenie-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/rinit/article-sinusitis-lechenie-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения ринита (насморка) Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/rinit/article-sinusitis-lechenie-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Методика лечения ринита (насморка) Витафоном",
+   "excerpt": "Официальная методика лечения ринита (насморка) Витафоном. Целью фонирования является помощь организму в создании резерва лимфатической системы",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-saharnogo-diabeta-vitafonom",
+   "section_id": "2",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Сахарный диабет",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/diabet/article-diabetis-lechenie-vitafon-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/diabet/article-diabetis-lechenie-vitafon-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения сахарного диабета Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/diabet/article-diabetis-lechenie-vitafon-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Методика лечения сахарного диабета Витафоном",
+   "excerpt": "Представляем официальную методику лечения сахарного диабета при помощи медицинских аппаратов Витафон",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-seroznogo-mastita-vitafonom",
+   "section_id": "2",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Серозный мастит",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/Mastit/lechenie-mastita-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Mastit/lechenie-mastita-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения серозного мастита Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/Mastit/lechenie-mastita-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Методика лечения серозного мастита Витафоном",
+   "excerpt": "Представляем официальную методику лечения серозного мастита при помощи медицинских аппаратов Витафон, Витафон-Т, Витафон-2 и Витафон-5.",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-tonzillita-anginy-vitafonom",
+   "section_id": "2",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Тонзиллит (ангина)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/Angina/article-tonsilitis-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Angina/article-tonsilitis-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения тонзиллита (ангины) Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/Angina/article-tonsilitis-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Методика лечения тонзиллита (ангины) Витафоном",
+   "excerpt": "Представляем официальную (исправленную) методику лечения тонзиллита (ангины) при помощи медицинских аппаратов Витафон",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-hronicheskogo-gastrita-vitafonom",
+   "section_id": "2",
+   "date": "обновлено 01.09.2026",
+   "datetime": "",
+   "tag": "Гастрит",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/methodica-lechenia-gastrita-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/methodica-lechenia-gastrita-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения хронического гастрита Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/methodica-lechenia-gastrita-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Методика лечения хронического гастрита Витафоном",
+   "excerpt": "Эффективность лечения хронического гастрита при помощи аппаратов Витафон подтверждена исследованиями",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/lechenie-gingivita-parodontita-parodontoza-vitafonom",
+   "section_id": "2",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Гингивит, пародонтит и пародонтоз",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/zubi/article-parodontoz-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/zubi/article-parodontoz-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика применения Витафона при гингивите, пародонтите и пародонтозе\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/zubi/article-parodontoz-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Методика применения Витафона при гингивите, пародонтите и пародонтозе",
+   "excerpt": "Методика Витафон при гингивите, пародонтите и пародонтозе: процедуры для улучшения кровотока, уменьшения боли и кровоточивости десен.",
+   "_tpl": "article/card"
+  }
+ ]
 }

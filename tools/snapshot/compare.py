@@ -17,10 +17,10 @@ WIDTH = int(sys.argv[1]) if len(sys.argv) > 1 else 1440
 LIMIT = int(sys.argv[2]) if len(sys.argv) > 2 else 0
 OUT = ROOT / "compare" / (str(WIDTH) + ("-" + sys.argv[3].strip("/") if len(sys.argv) > 3 else ""))
 ORIG = "https://testing.vitafon.ru"
-STAND = "http://vasil.crazytest.ru/vitafon.ru"
+STAND = "http://vasil.crazytest.ru/vitafon-static" if os.environ.get("COMPARE_NEXT") else "http://vasil.crazytest.ru/vitafon.ru"
 
 # COMPARE_NEXT=1: сравнить статический стенд (vitafon.ru) с каркасом на PHP (vitafon-next)
-NEXT = "http://vasil.crazytest.ru/vitafon-next" if os.environ.get("COMPARE_NEXT") else ""
+NEXT = "http://vasil.crazytest.ru/vitafon.ru" if os.environ.get("COMPARE_NEXT") else ""
 if NEXT:
     OUT = OUT.with_name(OUT.name + "-next")
 report = json.loads((ROOT / "raw/report.json").read_text(encoding="utf-8"))

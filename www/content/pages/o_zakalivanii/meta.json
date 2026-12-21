@@ -3,5 +3,40 @@
  "title": "О закаливании",
  "body_class": "",
  "meta": "<meta content=\"Статьи раздела «О закаливании»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" name=\"description\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"website\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"О закаливании\" property=\"og:title\"/>\n<meta content=\"Статьи раздела «О закаливании»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/o_zakalivanii\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"О закаливании\" name=\"twitter:title\"/>\n<meta content=\"Статьи раздела «О закаливании»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/o_zakalivanii#webpage\",\"url\":\"https://immunitet.org/o_zakalivanii\",\"name\":\"О закаливании\",\"description\":\"Статьи раздела «О закаливании»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/o_zakalivanii#webpage\",\"url\":\"https://immunitet.org/o_zakalivanii\",\"name\":\"О закаливании\",\"description\":\"Статьи раздела «О закаливании»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/nauchnaya_osnova/vidy-zakalivanija",
+   "section_id": "11",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "О закаливании",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-man-n-boy-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-man-n-boy-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Виды и способы закаливания\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-man-n-boy-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Виды и способы закаливания",
+   "excerpt": "Закаливание - это попытка не дать угаснуть адаптационным способностям организма. Лучшие виды и способы закаливания",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/zakalivanie",
+   "section_id": "11",
+   "date": "обновлено 01.09.2026",
+   "datetime": "",
+   "tag": "О закаливании",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/zakalivanie-polza-480x360-cover.webp 480w, {{B}}/image/cache/data/zakalivanie-polza-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Закаливание организма - эффективный способ поднять иммунитет\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/zakalivanie-polza-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Закаливание организма - эффективный способ поднять иммунитет",
+   "excerpt": "Закаливание или по научному холодотерапия. Реакция тела человека на холод весьма интересна, что позволило эффективно использовать закаливание в лечебных целях",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/kak_pravilno_zakalyatsya",
+   "section_id": "11",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "О закаливании",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-morzh-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-morzh-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Принципы и правила закаливания или как правильно закаляться?\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-morzh-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Принципы и правила закаливания или как правильно закаляться?",
+   "excerpt": "Универсальных методик, отвечающих на вопрос - как правильно закаляться, не существует т.к каждый человек индивидуален, но есть ряд общих принципов закаливания",
+   "_tpl": "article/card"
+  }
+ ]
 }

@@ -3,5 +3,55 @@
  "title": "Официальная методика увеличения лактации Витафоном",
  "body_class": "",
  "meta": "<meta content=\"Представляем официальную методику увеличения лактации грудного молока и профилактики лактостаза при грудном вскармливании у кормящей матери при помощи медицинских…\" name=\"description\"/> <meta content=\"методика увеличения лактации витафоном\" name=\"keywords\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"article\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Официальная методика увеличения лактации Витафоном\" property=\"og:title\"/>\n<meta content=\"Представляем официальную методику увеличения лактации грудного молока и профилактики лактостаза при грудном вскармливании у кормящей матери при помощи медицинских…\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/lechenie-zabolevanij/metodika-uvelicheniya-laktacii-vitafonom\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Официальная методика увеличения лактации Витафоном\" name=\"twitter:title\"/>\n<meta content=\"Представляем официальную методику увеличения лактации грудного молока и профилактики лактостаза при грудном вскармливании у кормящей матери при помощи медицинских…\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/lechenie-zabolevanij/metodika-uvelicheniya-laktacii-vitafonom#webpage\",\"url\":\"https://immunitet.org/lechenie-zabolevanij/metodika-uvelicheniya-laktacii-vitafonom\",\"name\":\"Официальная методика увеличения лактации Витафоном\",\"description\":\"Представляем официальную методику увеличения лактации грудного молока и профилактики лактостаза при грудном вскармливании у кормящей матери при помощи медицинских…\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/lechenie-zabolevanij/metodika-uvelicheniya-laktacii-vitafonom#webpage\",\"url\":\"https://immunitet.org/lechenie-zabolevanij/metodika-uvelicheniya-laktacii-vitafonom\",\"name\":\"Официальная методика увеличения лактации Витафоном\",\"description\":\"Представляем официальную методику увеличения лактации грудного молока и профилактики лактостаза при грудном вскармливании у кормящей матери при помощи медицинских…\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/kak-uvelichit-laktaciyu-grudnogo-moloka",
+   "image": {
+    "alt": "Как увеличить лактацию при грудном вскармливании?",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/laktaciya/grudnoe-vskarmlivanie-1-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Как увеличить лактацию при грудном вскармливании?",
+   "text": "Как увеличить лактацию после родов и сохранить её надолго? Обязательно ли нужно ли кормить…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/kak-ponyat-chto-rebenku-ne-hvataet-grudnogo-moloka",
+   "image": {
+    "alt": "Как определить, хватает ли ребенку грудного молока?",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/article-breeding-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Как определить, хватает ли ребенку грудного молока?",
+   "text": "Постоянное беспокойство кормящей матери, переживающей, не голодает ли ребенок, нередко при…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/pochemu-malo-moloka-u-kormyashchej-mamy",
+   "image": {
+    "alt": "Почему мало молока у кормящей женщины? ",
+    "height": "288",
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-moloka-net-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Почему мало молока у кормящей женщины? ",
+   "text": "Недостаточная выработка молока называется гипогалактией. Здесь же мы поговорим о самых рас…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/laktostaz-u-kormyashchej-materi-simptomy-i-lechenie",
+   "image": {
+    "alt": "Симптомы и лечение лактостаза у кормящей матери в домашних условиях",
+    "height": "288",
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-laktozz-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Симптомы и лечение лактостаза у кормящей матери в домашних условиях",
+   "text": "Радость грудного вскармливания может омрачиться лактостазом. Если срочно не предпринять эф…",
+   "_tpl": "article/related-card"
+  }
+ ]
 }

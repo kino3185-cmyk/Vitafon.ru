@@ -3,5 +3,117 @@
  "title": "Каталог статей",
  "body_class": "",
  "meta": "<meta content=\"Каталог статей Иммунитет.орг: материалы о заболеваниях, иммунитете, профилактике, научных исследованиях и методах восстановления здоровья.\" name=\"description\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"website\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Каталог статей\" property=\"og:title\"/>\n<meta content=\"Каталог статей Иммунитет.орг: материалы о заболеваниях, иммунитете, профилактике, научных исследованиях и методах восстановления здоровья.\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/stati?page=4\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Каталог статей\" name=\"twitter:title\"/>\n<meta content=\"Каталог статей Иммунитет.орг: материалы о заболеваниях, иммунитете, профилактике, научных исследованиях и методах восстановления здоровья.\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/stati?page=4#webpage\",\"url\":\"https://immunitet.org/stati?page=4\",\"name\":\"Каталог статей\",\"description\":\"Каталог статей Иммунитет.орг: материалы о заболеваниях, иммунитете, профилактике, научных исследованиях и методах восстановления здоровья.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/stati?page=4#webpage\",\"url\":\"https://immunitet.org/stati?page=4\",\"name\":\"Каталог статей\",\"description\":\"Каталог статей Иммунитет.орг: материалы о заболеваниях, иммунитете, профилактике, научных исследованиях и методах восстановления здоровья.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/vidy-gajmorita-lechenie",
+   "section_id": "2",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Синусит (гайморит)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-sinusitus-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-sinusitus-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Виды гайморита и их лечение\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-sinusitus-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Виды гайморита и их лечение",
+   "excerpt": "Эффективность лечения напрямую зависит от правильной диагностики вида гайморита. Причины и виды заболевания могут быть настолько разные, что и способы лечения могут отличаться принципиально",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/effektivnoe-lechenie-hronicheskih-virusnyh-gepatitov",
+   "section_id": "2",
+   "date": "обновлено 24.09.2026",
+   "datetime": "",
+   "tag": "Хронический гепатит",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/Hepatitis/pechen-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Hepatitis/pechen-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Вирусные гепатиты В и С: симптомы, диагностика и подходы к лечению\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/Hepatitis/pechen-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Вирусные гепатиты В и С: симптомы, диагностика и подходы к лечению",
+   "excerpt": "Хронические вирусные гепатиты В и С могут долго протекать без симптомов и приводить к фиброзу, циррозу и раку печени. Разбираем причины, диагностику, осложнения, современные методы лечения в комплексной поддержке организма.",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/testovaya_statia",
+   "section_id": "2",
+   "date": "обновлено 28.09.2026",
+   "datetime": "",
+   "tag": "Переломы",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/Perelomi/Perelomi-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Perelomi/Perelomi-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Восстановление после перелома: сроки срастания, питание и реабилитация\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/Perelomi/Perelomi-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Восстановление после перелома: сроки срастания, питание и реабилитация",
+   "excerpt": "Сроки срастания перелома, этапы восстановления, питание, физическая активность и реабилитация после травмы.",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/massazh-pri-gipertonii",
+   "section_id": "2",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Гипертония",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/gipertoniya/massage-pri-gipertonii-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/gipertoniya/massage-pri-gipertonii-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Все виды массажа при гипертонии\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/gipertoniya/massage-pri-gipertonii-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Все виды массажа при гипертонии",
+   "excerpt": "Массаж при гипертонии – хорошая помощь сосудам, если его выполнять правильно. Тогда движениями рук или при помощи специальных устройств можно через стимуляцию рецепторов и",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/simptomy-lechenie-gipertonii",
+   "section_id": "2",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Гипертония",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/gipertoniya/article-method-hypertension-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/gipertoniya/article-method-hypertension-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Все медицинские способы лечения гипертонии\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/gipertoniya/article-method-hypertension-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Все медицинские способы лечения гипертонии",
+   "excerpt": "Лечение гипертонии важно начать вовремя, иначе заболевание приводит к развитию инвалидности. Люди с повышенным артериальным давлением в 3-4 раза чаще страдают ишемической болезнью сердца",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/gajmorit-simptomy-priznaki",
+   "section_id": "2",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Синусит (гайморит)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/article-sinusitis-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/article-sinusitis-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Гайморит: симптомы, признаки и причины\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/article-sinusitis-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Гайморит: симптомы, признаки и причины",
+   "excerpt": "Гайморит – заболевание коварное тем, что первые симптомы и признаки гайморита очень похожи на банальную простуду и поэтому часто остаются без должного внимания",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/effektivnoe-lechenie-gemorroja",
+   "section_id": "2",
+   "date": "обновлено 24.09.2026",
+   "datetime": "",
+   "tag": "Геморрой",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/Hemorrhoids/article-hemorroids-lechenie-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Hemorrhoids/article-hemorroids-lechenie-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Геморрой без стеснения: причины, методы самопомощи и лечение\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/Hemorrhoids/article-hemorroids-lechenie-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Геморрой без стеснения: причины, методы самопомощи и лечение",
+   "excerpt": "Геморрой часто начинается с запоров, натуживания и венозного застоя. Разбираем, как снизить риск обострений, облегчить симптомы и не затягивать с лечением.",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/gipertoniya-simptomy-priznaki",
+   "section_id": "2",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Гипертония",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/gipertoniya/article-symproms-of-hypertension-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/gipertoniya/article-symproms-of-hypertension-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Гипертония - симптомы и признаки \" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/gipertoniya/article-symproms-of-hypertension-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Гипертония - симптомы и признаки ",
+   "excerpt": "Гипертоническая болезнь коварна тем, что человек долгое время остается в неведении относительно своего состояния, не зная симптомы гипертонии. Ведь когда человек обращается к врачу?",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/davlenie-140-85-159-99-rekomendacii",
+   "section_id": "2",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Гипертония",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/gipertoniya/article-hypertension-140-80-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/gipertoniya/article-hypertension-140-80-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Давление 140/85 - 159/99 - Основные рекомендации!\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/gipertoniya/article-hypertension-140-80-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Давление 140/85 - 159/99 - Основные рекомендации!",
+   "excerpt": "Вам повезло, так как давление в этих пределах относится к гипертонии 1 степени и еще можно нормализовать давление без применения лекарств. Не спешите самостоятельно назначать себе и принимать лекарства!",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/davlenie-160-100-i-vyshe-rekomendacii",
+   "section_id": "2",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Гипертония",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/gipertoniya/article-hypertension-160-90-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/gipertoniya/article-hypertension-160-90-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Давление 160/100 и выше - Основные рекомендации!\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/gipertoniya/article-hypertension-160-90-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Давление 160/100 и выше - Основные рекомендации!",
+   "excerpt": "Вам необходимо собрать свою волю в кулак и незамедлительно принять меры по изменению образа жизни. Такие показатели давления говорят о том, что у Вас гипертония 2 или 3 степени, а значит необратимые изменения в организме",
+   "_tpl": "article/card"
+  }
+ ]
 }

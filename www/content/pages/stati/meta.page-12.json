@@ -3,5 +3,40 @@
  "title": "Каталог статей",
  "body_class": "",
  "meta": "<meta content=\"Каталог статей Иммунитет.орг: материалы о заболеваниях, иммунитете, профилактике, научных исследованиях и методах восстановления здоровья.\" name=\"description\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"website\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Каталог статей\" property=\"og:title\"/>\n<meta content=\"Каталог статей Иммунитет.орг: материалы о заболеваниях, иммунитете, профилактике, научных исследованиях и методах восстановления здоровья.\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/stati?page=12\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Каталог статей\" name=\"twitter:title\"/>\n<meta content=\"Каталог статей Иммунитет.орг: материалы о заболеваниях, иммунитете, профилактике, научных исследованиях и методах восстановления здоровья.\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/stati?page=12#webpage\",\"url\":\"https://immunitet.org/stati?page=12\",\"name\":\"Каталог статей\",\"description\":\"Каталог статей Иммунитет.орг: материалы о заболеваниях, иммунитете, профилактике, научных исследованиях и методах восстановления здоровья.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/stati?page=12#webpage\",\"url\":\"https://immunitet.org/stati?page=12\",\"name\":\"Каталог статей\",\"description\":\"Каталог статей Иммунитет.орг: материалы о заболеваниях, иммунитете, профилактике, научных исследованиях и методах восстановления здоровья.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/ehffektivnoe-lechenie-artrita-artroza",
+   "section_id": "2",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Артрит / артроз",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/artrit/article-arthritis-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/artrit/article-arthritis-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное лечение суставов, синовита, артрита и артроза\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/artrit/article-arthritis-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Эффективное лечение суставов, синовита, артрита и артроза",
+   "excerpt": "Боль в суставах при артрите и артрозе: симптомы, причины, лечение без операции, фонирование и методы поддержки восстановления суставов.",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/effektivnoe-sredstvo-ot-prolezhnej",
+   "section_id": "2",
+   "date": "обновлено 24.09.2026",
+   "datetime": "",
+   "tag": "Пролежни",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/prolezhni/prolegni-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/prolezhni/prolegni-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное средство от пролежней в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/prolezhni/prolegni-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Эффективное средство от пролежней в домашних условиях",
+   "excerpt": "Когда речь идет о лечении пролежней, часто возникающих на теле у лежачих больных, очень важно вовремя принять эффективные меры. Гораздо проще справиться с поверхностными повреждениями кожи, чем лечить глубокие язвы",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/lechenie-gajmorita",
+   "section_id": "2",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Синусит (гайморит)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/Gajmorit/lechenie-haimoritis-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Gajmorit/lechenie-haimoritis-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективные способы лечения гайморита\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/Gajmorit/lechenie-haimoritis-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Эффективные способы лечения гайморита",
+   "excerpt": "Заболевание само по себе не пройдет, поэтому лечение гайморита является обязательным! Вылечить его без осложнений можно только применяя эффективные способы",
+   "_tpl": "article/card"
+  }
+ ]
 }

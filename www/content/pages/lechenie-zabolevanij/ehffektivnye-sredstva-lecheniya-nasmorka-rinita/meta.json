@@ -3,5 +3,55 @@
  "title": "Все эффективные медицинские средства лечения насморка",
  "body_class": "",
  "meta": "<meta content=\"Насморк и заложенность носа мешает есть, спать, говорить и даже думать? Хотите узнать как быстро вылечить насморк? Ищите самое эффективное средство от насморка?\" name=\"description\"/> <meta content=\"как быстро вылечить насморк эффективное средство\" name=\"keywords\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"article\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Все эффективные медицинские средства лечения насморка\" property=\"og:title\"/>\n<meta content=\"Насморк и заложенность носа мешает есть, спать, говорить и даже думать? Хотите узнать как быстро вылечить насморк? Ищите самое эффективное средство от насморка?\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/lechenie-zabolevanij/ehffektivnye-sredstva-lecheniya-nasmorka-rinita\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Все эффективные медицинские средства лечения насморка\" name=\"twitter:title\"/>\n<meta content=\"Насморк и заложенность носа мешает есть, спать, говорить и даже думать? Хотите узнать как быстро вылечить насморк? Ищите самое эффективное средство от насморка?\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/lechenie-zabolevanij/ehffektivnye-sredstva-lecheniya-nasmorka-rinita#webpage\",\"url\":\"https://immunitet.org/lechenie-zabolevanij/ehffektivnye-sredstva-lecheniya-nasmorka-rinita\",\"name\":\"Все эффективные медицинские средства лечения насморка\",\"description\":\"Насморк и заложенность носа мешает есть, спать, говорить и даже думать? Хотите узнать как быстро вылечить насморк? Ищите самое эффективное средство от насморка?\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/lechenie-zabolevanij/ehffektivnye-sredstva-lecheniya-nasmorka-rinita#webpage\",\"url\":\"https://immunitet.org/lechenie-zabolevanij/ehffektivnye-sredstva-lecheniya-nasmorka-rinita\",\"name\":\"Все эффективные медицинские средства лечения насморка\",\"description\":\"Насморк и заложенность носа мешает есть, спать, говорить и даже думать? Хотите узнать как быстро вылечить насморк? Ищите самое эффективное средство от насморка?\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/kak-vylechit-nasmork-u-rebenka-bystro-i-ehffektivno",
+   "image": {
+    "alt": "Как вылечить насморк у ребенка быстро и эффективно?",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/rinit/article-rhinitis-vitafon-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Как вылечить насморк у ребенка быстро и эффективно?",
+   "text": "Как быстро вылечить ребенку насморк?  С этим вопросом сталкивается каждый родитель. Нередк…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/kak-i-chem-lechit-nasmork-u-grudnichka",
+   "image": {
+    "alt": "Как и чем лечить насморк у грудничка?",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/article-running-nose-infant-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Как и чем лечить насморк у грудничка?",
+   "text": "Чем лечить насморк у грудничков? Пытаясь справиться с болезнью малыша, многие родители «пе…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/narodnye-sredstva-ot-nasmorka-i-zalozhennosti-nosa",
+   "image": {
+    "alt": "Лечение насморка и заложенности носа народными средствами",
+    "height": "288",
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-travi-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Лечение насморка и заложенности носа народными средствами",
+   "text": "Интернет разрывается от информации о народных средствах от насморка. Не все они одинаково …",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/rinit-nasmork-vidy-simptomy-prichiny",
+   "image": {
+    "alt": "Ринит (насморк) - виды, симптомы и причины",
+    "height": "288",
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-rinit-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Ринит (насморк) - виды, симптомы и причины",
+   "text": "Насморк или ринит - это недуг, который при возникновении осложнений может закончиться лета…",
+   "_tpl": "article/related-card"
+  }
+ ]
 }

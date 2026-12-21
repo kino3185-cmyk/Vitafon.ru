@@ -3,5 +3,73 @@
  "title": "Остеохондроз, радикулит, ишиас",
  "body_class": "",
  "meta": "<meta content=\"Статьи раздела «Остеохондроз, радикулит, ишиас»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" name=\"description\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"website\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Остеохондроз, радикулит, ишиас\" property=\"og:title\"/>\n<meta content=\"Статьи раздела «Остеохондроз, радикулит, ишиас»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/osteohondroz\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Остеохондроз, радикулит, ишиас\" name=\"twitter:title\"/>\n<meta content=\"Статьи раздела «Остеохондроз, радикулит, ишиас»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/osteohondroz#webpage\",\"url\":\"https://immunitet.org/osteohondroz\",\"name\":\"Остеохондроз, радикулит, ишиас\",\"description\":\"Статьи раздела «Остеохондроз, радикулит, ишиас»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/osteohondroz#webpage\",\"url\":\"https://immunitet.org/osteohondroz\",\"name\":\"Остеохондроз, радикулит, ишиас\",\"description\":\"Статьи раздела «Остеохондроз, радикулит, ишиас»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/vidy-klassifikaciya-stadii-i-stepeni-osteohondroza",
+   "section_id": "22",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Остеохондроз, радикулит, ишиас",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/osteohondroz/osteohondrosis-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/osteohondroz/osteohondrosis-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Классификация, стадии и степени остеохондроза\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/osteohondroz/osteohondrosis-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Классификация, стадии и степени остеохондроза",
+   "excerpt": "Остеохондроз без лечения не только вызывает постоянные боли в спине или шее, ощущение неполного вдоха или нарушение работы сердца. Он опасен передавливанием нервных корешков, из-за чего могут развиваться параличи, нарушение чувствительности, эректильной ф",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/lechenie-osteohondroza-v-domashnih-usloviyah",
+   "section_id": "22",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Остеохондроз, радикулит, ишиас",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/osteohondroz/article-osteohondroz-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/osteohondroz/article-osteohondroz-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Лечение остеохондроза в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/osteohondroz/article-osteohondroz-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Лечение остеохондроза в домашних условиях",
+   "excerpt": "Существуют ли методы предотвращения развития заболевания и возможно ли лечение остеохондроза в домашних условиях? Развитие научно-технического прогресса значительно облегчило нашу жизнь, но привело и к нежелательным последствиям, основное из которых гипод",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-osteohondroza-vitafonom",
+   "section_id": "22",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Остеохондроз, радикулит, ишиас",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/osteohondroz/article-methodic-osteo-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/osteohondroz/article-methodic-osteo-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения остеохондроза, радикулита и ишиаса Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/osteohondroz/article-methodic-osteo-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Методика лечения остеохондроза, радикулита и ишиаса Витафоном",
+   "excerpt": "Представляем официальную методику нехирургического лечения остеохондроза при помощи медицинских аппаратов Витафон",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/prichiny-osteohondroza",
+   "section_id": "22",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Остеохондроз, радикулит, ишиас",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/gryzha/ofisnaya-rabota-gipodinamia-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/gryzha/ofisnaya-rabota-gipodinamia-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Причины остеохондроза\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/gryzha/ofisnaya-rabota-gipodinamia-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Причины остеохондроза",
+   "excerpt": "Наиболее частой причиной боли в спине является остеохондроз позвоночника. Последняя четверть 20 века ознаменовалась подъемом заболеваемости преимущественно в экономически развитых странах",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/chto-ehto-takoe-osteohondroz",
+   "section_id": "22",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Остеохондроз, радикулит, ишиас",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/osteohondroz/article-chto-takoe-osteohondroz-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/osteohondroz/article-chto-takoe-osteohondroz-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Что такое остеохондроз?\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/osteohondroz/article-chto-takoe-osteohondroz-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Что такое остеохондроз?",
+   "excerpt": "Не всегда боль в спине или шее – это остеохондроз. И не всегда остеохондроз – это боль. Как это возможно? Чтобы в этом разобраться, необходимо рассмотреть, что это за болезнь, как и почему она развивается",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/chto-delat-pri-osteohondroze-v-domashnih-usloviyah",
+   "section_id": "22",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Остеохондроз, радикулит, ишиас",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/osteohondroz/article-effectivnoe-lechenie-osteohondroza-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/osteohondroz/article-effectivnoe-lechenie-osteohondroza-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное лечение остеохондроза, спондилеза, радикулита и ишиаса\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/osteohondroz/article-effectivnoe-lechenie-osteohondroza-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Эффективное лечение остеохондроза, спондилеза, радикулита и ишиаса",
+   "excerpt": "Эффективных методов лечения, позволяющих не просто убирать симптомы, но помогающих восстановить разрушенные участки позвонков, в традиционной медицине почти нет",
+   "_tpl": "article/card"
+  }
+ ]
 }

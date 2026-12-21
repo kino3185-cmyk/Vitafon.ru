@@ -3,5 +3,117 @@
  "title": "Гипертония",
  "body_class": "",
  "meta": "<meta content=\"Статьи раздела «Гипертония»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" name=\"description\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"website\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Гипертония\" property=\"og:title\"/>\n<meta content=\"Статьи раздела «Гипертония»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/gipertonija\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Гипертония\" name=\"twitter:title\"/>\n<meta content=\"Статьи раздела «Гипертония»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/gipertonija#webpage\",\"url\":\"https://immunitet.org/gipertonija\",\"name\":\"Гипертония\",\"description\":\"Статьи раздела «Гипертония»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/gipertonija#webpage\",\"url\":\"https://immunitet.org/gipertonija\",\"name\":\"Гипертония\",\"description\":\"Статьи раздела «Гипертония»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/massazh-pri-gipertonii",
+   "section_id": "29",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Гипертония",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/gipertoniya/massage-pri-gipertonii-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/gipertoniya/massage-pri-gipertonii-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Все виды массажа при гипертонии\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/gipertoniya/massage-pri-gipertonii-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Все виды массажа при гипертонии",
+   "excerpt": "Массаж при гипертонии – хорошая помощь сосудам, если его выполнять правильно. Тогда движениями рук или при помощи специальных устройств можно через стимуляцию рецепторов и",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/simptomy-lechenie-gipertonii",
+   "section_id": "29",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Гипертония",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/gipertoniya/article-method-hypertension-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/gipertoniya/article-method-hypertension-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Все медицинские способы лечения гипертонии\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/gipertoniya/article-method-hypertension-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Все медицинские способы лечения гипертонии",
+   "excerpt": "Лечение гипертонии важно начать вовремя, иначе заболевание приводит к развитию инвалидности. Люди с повышенным артериальным давлением в 3-4 раза чаще страдают ишемической болезнью сердца",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/gipertoniya-simptomy-priznaki",
+   "section_id": "29",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Гипертония",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/gipertoniya/article-symproms-of-hypertension-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/gipertoniya/article-symproms-of-hypertension-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Гипертония - симптомы и признаки \" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/gipertoniya/article-symproms-of-hypertension-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Гипертония - симптомы и признаки ",
+   "excerpt": "Гипертоническая болезнь коварна тем, что человек долгое время остается в неведении относительно своего состояния, не зная симптомы гипертонии. Ведь когда человек обращается к врачу?",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/davlenie-140-85-159-99-rekomendacii",
+   "section_id": "29",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Гипертония",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/gipertoniya/article-hypertension-140-80-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/gipertoniya/article-hypertension-140-80-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Давление 140/85 - 159/99 - Основные рекомендации!\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/gipertoniya/article-hypertension-140-80-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Давление 140/85 - 159/99 - Основные рекомендации!",
+   "excerpt": "Вам повезло, так как давление в этих пределах относится к гипертонии 1 степени и еще можно нормализовать давление без применения лекарств. Не спешите самостоятельно назначать себе и принимать лекарства!",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/davlenie-160-100-i-vyshe-rekomendacii",
+   "section_id": "29",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Гипертония",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/gipertoniya/article-hypertension-160-90-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/gipertoniya/article-hypertension-160-90-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Давление 160/100 и выше - Основные рекомендации!\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/gipertoniya/article-hypertension-160-90-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Давление 160/100 и выше - Основные рекомендации!",
+   "excerpt": "Вам необходимо собрать свою волю в кулак и незамедлительно принять меры по изменению образа жизни. Такие показатели давления говорят о том, что у Вас гипертония 2 или 3 степени, а значит необратимые изменения в организме",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/joga-pri-gipertonii",
+   "section_id": "29",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Гипертония",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-yoga-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-yoga-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Йога при гипертонии\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-yoga-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Йога при гипертонии",
+   "excerpt": "Мудрость индийского народа, накопленная веками в виде упражнений йоги, помогает мягким и естественным путем снижать артериальное давление при гипертонии",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/gipertoniya-stadii-stepeni-risk-klassifikaciya",
+   "section_id": "29",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Гипертония",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/gipertoniya/article-hypertension-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/gipertoniya/article-hypertension-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Классификация гипертонической болезни: стадии, степени и факторы риска\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/gipertoniya/article-hypertension-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Классификация гипертонической болезни: стадии, степени и факторы риска",
+   "excerpt": "Классификация гипертонической болезни (стадии, степени, риск) – это своеобразный шифр, благодаря которому врач может сказать прогноз для конкретного человека, подобрать лечение и оценить его эффективность",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/gipertoniya-lechenie-v-domashnih-usloviyah",
+   "section_id": "29",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Гипертония",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/gipertoniya/article-hyperiension-treatment-at-home-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/gipertoniya/article-hyperiension-treatment-at-home-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Лечение гипертонии в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/gipertoniya/article-hyperiension-treatment-at-home-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Лечение гипертонии в домашних условиях",
+   "excerpt": "Гипертоническая болезнь – состояние, опасное тем, что без лечения может вызвать инсульт, инфаркт миокарда, повреждение почек, слепоту, постепенную утрату способности мыслить и обслуживать себя",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/gipertoniya-lechenie-narodnymi-sredstvami-v-domashnih-usloviyah",
+   "section_id": "29",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Гипертония",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-davlenie-naroda-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-davlenie-naroda-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Лечение гипертонии народными средствами в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-davlenie-naroda-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Лечение гипертонии народными средствами в домашних условиях",
+   "excerpt": "При таком заболевании, как гипертония, лечение народными средствами – это, пускание болезни на самотек. Рассмотрим народные рецепты с точки зрения эффективности и безопасности",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/lfk-pri-gipertonicheskoj-bolezni-kompleks-uprazhnenij",
+   "section_id": "29",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Гипертония",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/gipertoniya/article-lfk-hypertension-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/gipertoniya/article-lfk-hypertension-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"ЛФК при гипертонии (гипертонической болезни)\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/gipertoniya/article-lfk-hypertension-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "ЛФК при гипертонии (гипертонической болезни)",
+   "excerpt": "Физические упражнения – важная составляющая программы немедикаментозного лечения гипертонии. Они увеличивают интенсивность сокращений мышц. В результате уменьшится дефицит микровибрации",
+   "_tpl": "article/card"
+  }
+ ]
 }

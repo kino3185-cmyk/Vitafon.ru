@@ -3,5 +3,55 @@
  "title": "Как повысить иммунитет в домашних условиях?",
  "body_class": "",
  "meta": "<meta content=\"7 способов как повысить иммунитет в домашних условиях. Только комплексный подход на основе всех методов даст гарантированный результат\" name=\"description\"/> <meta content=\"как повысить иммунитет в домашних условиях поднять укрепить\" name=\"keywords\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"article\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Как повысить иммунитет в домашних условиях?\" property=\"og:title\"/>\n<meta content=\"7 способов как повысить иммунитет в домашних условиях. Только комплексный подход на основе всех методов даст гарантированный результат\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/nauchnaya_osnova/kak_povysit_immunitet_v_domashnikh_usloviyakh\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Как повысить иммунитет в домашних условиях?\" name=\"twitter:title\"/>\n<meta content=\"7 способов как повысить иммунитет в домашних условиях. Только комплексный подход на основе всех методов даст гарантированный результат\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/nauchnaya_osnova/kak_povysit_immunitet_v_domashnikh_usloviyakh#webpage\",\"url\":\"https://immunitet.org/nauchnaya_osnova/kak_povysit_immunitet_v_domashnikh_usloviyakh\",\"name\":\"Как повысить иммунитет в домашних условиях?\",\"description\":\"7 способов как повысить иммунитет в домашних условиях. Только комплексный подход на основе всех методов даст гарантированный результат\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/nauchnaya_osnova/kak_povysit_immunitet_v_domashnikh_usloviyakh#webpage\",\"url\":\"https://immunitet.org/nauchnaya_osnova/kak_povysit_immunitet_v_domashnikh_usloviyakh\",\"name\":\"Как повысить иммунитет в домашних условиях?\",\"description\":\"7 способов как повысить иммунитет в домашних условиях. Только комплексный подход на основе всех методов даст гарантированный результат\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/nauchnaya_osnova/kak_povysit_immunitet",
+   "image": {
+    "alt": "Повышение иммунитета организма",
+    "height": "288",
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-immunitet-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Повышение иммунитета организма",
+   "text": "Повышение иммунитета не терпит бездумных экспериментов. Чтобы грамотно ответить на вопрос,…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/kak_podnyat_immunitet_vzroslomu",
+   "image": {
+    "alt": "Эффективные способы поднять иммунитет взрослому",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/article-immunity-adults-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Эффективные способы поднять иммунитет взрослому",
+   "text": "Как поднять иммунитет взрослому? Такой вопрос возникает при постоянном ухудшении здоровья.…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/kak_povysit_immunitet_narodnymi_sredstvami",
+   "image": {
+    "alt": "Повышение иммунитета народными средствами",
+    "height": "288",
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-narodnie-sredstva-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Повышение иммунитета народными средствами",
+   "text": "Как повысить иммунитет народными средствами? Для этого надо вспомнить, как жили наши предк…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/kak_podnjat_immunitet_rebenku",
+   "image": {
+    "alt": "Безопасные способы поднять иммунитет ребенку",
+    "height": "288",
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-child-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Безопасные способы поднять иммунитет ребенку",
+   "text": "Как поднять иммунитет ребенку? Когда и с чего начинать? Что эффективно? Что нужно учитыват…",
+   "_tpl": "article/related-card"
+  }
+ ]
 }

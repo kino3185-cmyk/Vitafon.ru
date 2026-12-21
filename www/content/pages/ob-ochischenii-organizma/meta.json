@@ -3,5 +3,29 @@
  "title": "Об очищении организма",
  "body_class": "",
  "meta": "<meta content=\"Статьи раздела «Об очищении организма»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" name=\"description\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"website\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Об очищении организма\" property=\"og:title\"/>\n<meta content=\"Статьи раздела «Об очищении организма»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/ob-ochischenii-organizma\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Об очищении организма\" name=\"twitter:title\"/>\n<meta content=\"Статьи раздела «Об очищении организма»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/ob-ochischenii-organizma#webpage\",\"url\":\"https://immunitet.org/ob-ochischenii-organizma\",\"name\":\"Об очищении организма\",\"description\":\"Статьи раздела «Об очищении организма»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/ob-ochischenii-organizma#webpage\",\"url\":\"https://immunitet.org/ob-ochischenii-organizma\",\"name\":\"Об очищении организма\",\"description\":\"Статьи раздела «Об очищении организма»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/nauchnaya_osnova/kak-ochistit-organizm",
+   "section_id": "12",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Об очищении организма",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-pinky-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-pinky-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Очищение организма на клеточном уровне\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-pinky-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Очищение организма на клеточном уровне",
+   "excerpt": "Как очистить организм на клеточном уровне? Речь пойдет об эффективных и безопасных способах, подтвержденных медицинскими исследованиями",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/ochischenie-organizma",
+   "section_id": "12",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Об очищении организма",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-cleanse-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-cleanse-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Что важно знать об очищении организма\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-cleanse-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Что важно знать об очищении организма",
+   "excerpt": "Что важно знать про очищение организма? Необходимо понимать, что очищение организма происходит на клеточном уровне. Наша задача помочь организму решить эту не простую проблему",
+   "_tpl": "article/card"
+  }
+ ]
 }

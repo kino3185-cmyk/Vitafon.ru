@@ -3,5 +3,117 @@
  "title": "Научная основа",
  "body_class": "",
  "meta": "<meta content=\"Научные исследования, принципы физиологии и материалы о виброакустической терапии и аппаратах Витафон на сайте Иммунитет.орг.\" name=\"description\"/> <meta content=\"Научная основа\" name=\"keywords\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"website\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Научная основа\" property=\"og:title\"/>\n<meta content=\"Научные исследования, принципы физиологии и материалы о виброакустической терапии и аппаратах Витафон на сайте Иммунитет.орг.\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/nauchnaya_osnova\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Научная основа\" name=\"twitter:title\"/>\n<meta content=\"Научные исследования, принципы физиологии и материалы о виброакустической терапии и аппаратах Витафон на сайте Иммунитет.орг.\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/nauchnaya_osnova#webpage\",\"url\":\"https://immunitet.org/nauchnaya_osnova\",\"name\":\"Научная основа\",\"description\":\"Научные исследования, принципы физиологии и материалы о виброакустической терапии и аппаратах Витафон на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/nauchnaya_osnova#webpage\",\"url\":\"https://immunitet.org/nauchnaya_osnova\",\"name\":\"Научная основа\",\"description\":\"Научные исследования, принципы физиологии и материалы о виброакустической терапии и аппаратах Витафон на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/nauchnaya_osnova/kak_podnjat_immunitet_rebenku",
+   "section_id": "10",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Об иммунитете",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-child-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-child-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Безопасные способы поднять иммунитет ребенку\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-child-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Безопасные способы поднять иммунитет ребенку",
+   "excerpt": "Как поднять иммунитет ребенку? Когда и с чего начинать? Что эффективно? Что нужно учитывать и что мы часто упускаем из виду при повышении иммунитета ребенка?",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/kak_povysit_immunitet_narodnymi_sredstvami",
+   "section_id": "10",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Об иммунитете",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-narodnie-sredstva-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-narodnie-sredstva-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Повышение иммунитета народными средствами\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-narodnie-sredstva-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Повышение иммунитета народными средствами",
+   "excerpt": "Как повысить иммунитет народными средствами? Для этого надо вспомнить, как жили наши предки и как они решали проблемы со здоровьем до появления лекарств",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/kak_povysit_immunitet",
+   "section_id": "10",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Об иммунитете",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-immunitet-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-immunitet-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Повышение иммунитета организма\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-immunitet-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Повышение иммунитета организма",
+   "excerpt": "Повышение иммунитета не терпит бездумных экспериментов. Чтобы грамотно ответить на вопрос, как повысить иммунитет, важно знать, как устроен организм",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/kak_povysit_immunitet_v_domashnikh_usloviyakh",
+   "section_id": "10",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Об иммунитете",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/virusy/immunitet-doma-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/virusy/immunitet-doma-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Простые способы повысить иммунитет в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/virusy/immunitet-doma-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Простые способы повысить иммунитет в домашних условиях",
+   "excerpt": "7 способов как повысить иммунитет в домашних условиях. Только комплексный подход на основе всех методов даст гарантированный результат",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/chto-takoe-immunitet",
+   "section_id": "10",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Об иммунитете",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-bakterii-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-bakterii-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Что важно знать про иммунитет\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-bakterii-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Что важно знать про иммунитет",
+   "excerpt": "Что важно знать об иммунитете: функции иммунной системы, факторы снижения защиты организма и способы поддержать здоровье.",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/immunitet2",
+   "section_id": "10",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Об иммунитете",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet2-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet2-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное лечение вирусных инфекций в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet2-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Эффективное лечение вирусных инфекций в домашних условиях",
+   "excerpt": "Смертность от вирусных заболеваний превышает смертность от всех войн и тоталитарных режимов вместе взятых за всю историю человечества. Только испанский грипп в начале 20 века унес около 100 млн. жизней.",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/kak_podnyat_immunitet_vzroslomu",
+   "section_id": "10",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Об иммунитете",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/article-immunity-adults-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/article-immunity-adults-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективные способы поднять иммунитет взрослому\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/article-immunity-adults-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Эффективные способы поднять иммунитет взрослому",
+   "excerpt": "Как поднять иммунитет взрослому? Такой вопрос возникает при постоянном ухудшении здоровья. Определенно можно сказать, что поднимать необходимо без таблеток",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/vidy-zakalivanija",
+   "section_id": "11",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "О закаливании",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-man-n-boy-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-man-n-boy-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Виды и способы закаливания\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-man-n-boy-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Виды и способы закаливания",
+   "excerpt": "Закаливание - это попытка не дать угаснуть адаптационным способностям организма. Лучшие виды и способы закаливания",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/zakalivanie",
+   "section_id": "11",
+   "date": "обновлено 01.09.2026",
+   "datetime": "",
+   "tag": "О закаливании",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/zakalivanie-polza-480x360-cover.webp 480w, {{B}}/image/cache/data/zakalivanie-polza-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Закаливание организма - эффективный способ поднять иммунитет\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/zakalivanie-polza-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Закаливание организма - эффективный способ поднять иммунитет",
+   "excerpt": "Закаливание или по научному холодотерапия. Реакция тела человека на холод весьма интересна, что позволило эффективно использовать закаливание в лечебных целях",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/kak_pravilno_zakalyatsya",
+   "section_id": "11",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "О закаливании",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-morzh-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-morzh-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Принципы и правила закаливания или как правильно закаляться?\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-morzh-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Принципы и правила закаливания или как правильно закаляться?",
+   "excerpt": "Универсальных методик, отвечающих на вопрос - как правильно закаляться, не существует т.к каждый человек индивидуален, но есть ряд общих принципов закаливания",
+   "_tpl": "article/card"
+  }
+ ]
 }

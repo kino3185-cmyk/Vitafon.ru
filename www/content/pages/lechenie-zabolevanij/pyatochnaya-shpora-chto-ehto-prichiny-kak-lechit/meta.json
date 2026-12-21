@@ -3,5 +3,55 @@
  "title": "Пяточная шпора - как лечить без таблеток и операции?",
  "body_class": "",
  "meta": "<meta content=\"Пяточная шпора – заболевание, которое может доставить серьезные проблемы, но есть способ вылечить пяточную шпору в домашних условиях и без медикаментов\" name=\"description\"/> <meta content=\"пяточная шпора как лечить\" name=\"keywords\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"article\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Пяточная шпора - как лечить без таблеток и операции?\" property=\"og:title\"/>\n<meta content=\"Пяточная шпора – заболевание, которое может доставить серьезные проблемы, но есть способ вылечить пяточную шпору в домашних условиях и без медикаментов\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/lechenie-zabolevanij/pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Пяточная шпора - как лечить без таблеток и операции?\" name=\"twitter:title\"/>\n<meta content=\"Пяточная шпора – заболевание, которое может доставить серьезные проблемы, но есть способ вылечить пяточную шпору в домашних условиях и без медикаментов\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/lechenie-zabolevanij/pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit#webpage\",\"url\":\"https://immunitet.org/lechenie-zabolevanij/pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit\",\"name\":\"Пяточная шпора - как лечить без таблеток и операции?\",\"description\":\"Пяточная шпора – заболевание, которое может доставить серьезные проблемы, но есть способ вылечить пяточную шпору в домашних условиях и без медикаментов\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/lechenie-zabolevanij/pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit#webpage\",\"url\":\"https://immunitet.org/lechenie-zabolevanij/pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit\",\"name\":\"Пяточная шпора - как лечить без таблеток и операции?\",\"description\":\"Пяточная шпора – заболевание, которое может доставить серьезные проблемы, но есть способ вылечить пяточную шпору в домашних условиях и без медикаментов\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/pyatochnaya-shpora-plantarnyj-fasciit-prichiny-simptomy",
+   "image": {
+    "alt": "Пяточная шпора (плантарный фасциит): причины, симптомы и последствия",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/shpora/lechenie-pyatochnoy-shpori-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Пяточная шпора (плантарный фасциит): причины, симптомы и последствия",
+   "text": "Одной из самых частых причин появления болей в стопе является пяточная шпора, а это заболе…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/lechenie-pyatochnoj-shpory-vitafonom",
+   "image": {
+    "alt": "Методика лечения Витафоном пяточной шпоры",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/shpora/article-pyatochnaya-shpora-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Методика лечения Витафоном пяточной шпоры",
+   "text": "Представляем официальную методику лечения пяточной шпоры при помощи медицинских аппаратов …",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/ehffektivnoe-lechenie-artrita-artroza",
+   "image": {
+    "alt": "Эффективное лечение суставов, синовита, артрита и артроза",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/artrit/article-arthritis-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Эффективное лечение суставов, синовита, артрита и артроза",
+   "text": "Боль в суставах при артрите и артрозе: симптомы, причины, лечение без операции, фонировани…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/chto-delat-pri-osteohondroze-v-domashnih-usloviyah",
+   "image": {
+    "alt": "Эффективное лечение остеохондроза, спондилеза, радикулита и ишиаса",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/osteohondroz/article-effectivnoe-lechenie-osteohondroza-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Эффективное лечение остеохондроза, спондилеза, радикулита и ишиаса",
+   "text": "Эффективных методов лечения, позволяющих не просто убирать симптомы, но помогающих восстан…",
+   "_tpl": "article/related-card"
+  }
+ ]
 }

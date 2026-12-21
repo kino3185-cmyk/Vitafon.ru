@@ -3,5 +3,55 @@
  "title": "Виды и способы закаливания для укрепления организма",
  "body_class": "",
  "meta": "<meta content=\"Закаливание - это попытка не дать угаснуть адаптационным способностям организма. Лучшие виды и способы закаливания\" name=\"description\"/> <meta content=\"обливание холодной водой польза или вред виды закаливания закаливание водой воздухом способы\" name=\"keywords\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"article\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Виды и способы закаливания для укрепления организма\" property=\"og:title\"/>\n<meta content=\"Закаливание - это попытка не дать угаснуть адаптационным способностям организма. Лучшие виды и способы закаливания\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/nauchnaya_osnova/vidy-zakalivanija\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Виды и способы закаливания для укрепления организма\" name=\"twitter:title\"/>\n<meta content=\"Закаливание - это попытка не дать угаснуть адаптационным способностям организма. Лучшие виды и способы закаливания\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/nauchnaya_osnova/vidy-zakalivanija#webpage\",\"url\":\"https://immunitet.org/nauchnaya_osnova/vidy-zakalivanija\",\"name\":\"Виды и способы закаливания для укрепления организма\",\"description\":\"Закаливание - это попытка не дать угаснуть адаптационным способностям организма. Лучшие виды и способы закаливания\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/nauchnaya_osnova/vidy-zakalivanija#webpage\",\"url\":\"https://immunitet.org/nauchnaya_osnova/vidy-zakalivanija\",\"name\":\"Виды и способы закаливания для укрепления организма\",\"description\":\"Закаливание - это попытка не дать угаснуть адаптационным способностям организма. Лучшие виды и способы закаливания\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/nauchnaya_osnova/kak_pravilno_zakalyatsya",
+   "image": {
+    "alt": "Принципы и правила закаливания или как правильно закаляться?",
+    "height": "288",
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-morzh-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Принципы и правила закаливания или как правильно закаляться?",
+   "text": "Универсальных методик, отвечающих на вопрос - как правильно закаляться, не существует т.к …",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/zakalivanie",
+   "image": {
+    "alt": "Закаливание организма - эффективный способ поднять иммунитет",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/zakalivanie-polza-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Закаливание организма - эффективный способ поднять иммунитет",
+   "text": "Закаливание или по научному холодотерапия. Реакция тела человека на холод весьма интересна…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/kak_povysit_immunitet",
+   "image": {
+    "alt": "Повышение иммунитета организма",
+    "height": "288",
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-immunitet-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Повышение иммунитета организма",
+   "text": "Повышение иммунитета не терпит бездумных экспериментов. Чтобы грамотно ответить на вопрос,…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/kak_podnyat_immunitet_vzroslomu",
+   "image": {
+    "alt": "Эффективные способы поднять иммунитет взрослому",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/article-immunity-adults-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Эффективные способы поднять иммунитет взрослому",
+   "text": "Как поднять иммунитет взрослому? Такой вопрос возникает при постоянном ухудшении здоровья.…",
+   "_tpl": "article/related-card"
+  }
+ ]
 }

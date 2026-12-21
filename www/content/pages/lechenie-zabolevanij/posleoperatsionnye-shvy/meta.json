@@ -3,5 +3,55 @@
  "title": "Послеоперационные швы: заживление и профилактика осложнений",
  "body_class": "",
  "meta": "<meta content=\"Послеоперационные швы требуют правильного ухода. Узнайте, чем обрабатывать швы после операции, как ускорить заживление и избежать воспаления и осложнений.\" name=\"description\"/> <meta content=\"послеоперационные швы, уход за швами после операции, чем обрабатывать швы, заживление послеоперационных швов, воспаление шва после операции\" name=\"keywords\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"article\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Послеоперационные швы: заживление и профилактика осложнений\" property=\"og:title\"/>\n<meta content=\"Послеоперационные швы требуют правильного ухода. Узнайте, чем обрабатывать швы после операции, как ускорить заживление и избежать воспаления и осложнений.\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/lechenie-zabolevanij/posleoperatsionnye-shvy\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Послеоперационные швы: заживление и профилактика осложнений\" name=\"twitter:title\"/>\n<meta content=\"Послеоперационные швы требуют правильного ухода. Узнайте, чем обрабатывать швы после операции, как ускорить заживление и избежать воспаления и осложнений.\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/lechenie-zabolevanij/posleoperatsionnye-shvy#webpage\",\"url\":\"https://immunitet.org/lechenie-zabolevanij/posleoperatsionnye-shvy\",\"name\":\"Послеоперационные швы: заживление и профилактика осложнений\",\"description\":\"Послеоперационные швы требуют правильного ухода. Узнайте, чем обрабатывать швы после операции, как ускорить заживление и избежать воспаления и осложнений.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/lechenie-zabolevanij/posleoperatsionnye-shvy#webpage\",\"url\":\"https://immunitet.org/lechenie-zabolevanij/posleoperatsionnye-shvy\",\"name\":\"Послеоперационные швы: заживление и профилактика осложнений\",\"description\":\"Послеоперационные швы требуют правильного ухода. Узнайте, чем обрабатывать швы после операции, как ускорить заживление и избежать воспаления и осложнений.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/effektivnoe-lechenie-ran",
+   "image": {
+    "alt": "Открытые раны: как обработать, избежать осложнений и ускорить заживление",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/Rany/obrabotka-ran-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Открытые раны: как обработать, избежать осложнений и ускорить заживление",
+   "text": "Как правильно обработать рану, когда обращаться к хирургу, как понять, что началось нагное…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/kak-i-chem-obrabatyvat-prolezhni",
+   "image": {
+    "alt": "Как и чем обрабатывать пролежни у лежачих больных в домашних условиях?",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/prolezhni/article-obrabotka-prolegney-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Как и чем обрабатывать пролежни у лежачих больных в домашних условиях?",
+   "text": "Из этой статьи Вы узнаете о том, как и чем обрабатывать пролежни у лежачих больных в домаш…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/prolezhni-chto-ehto-takoe-foto",
+   "image": {
+    "alt": "Симптомы и причины пролежней, а также чем они опасны",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/prolezhni/article-symptomi-prolegney-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Симптомы и причины пролежней, а также чем они опасны",
+   "text": "Пролежни – это участки омертвения тканей у больных, вынужденных вести малоподвижный образ …",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/stadii-stepeni-vidy-klassifikaciya-prolezhnej",
+   "image": {
+    "alt": "Стадии, степени, виды и классификация пролежней",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/prolezhni/article-prolegni-klassifikacia-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Стадии, степени, виды и классификация пролежней",
+   "text": "Тема статьи – классификация пролежней, как вовремя распознать различные стадии пролежней, …",
+   "_tpl": "article/related-card"
+  }
+ ]
 }

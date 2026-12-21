@@ -3,5 +3,73 @@
  "title": "Сердце и сосуды",
  "body_class": "",
  "meta": "<meta content=\"Статьи раздела «Сердце и сосуды»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" name=\"description\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"website\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Сердце и сосуды\" property=\"og:title\"/>\n<meta content=\"Статьи раздела «Сердце и сосуды»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/serdce-i-sosudy?page=2\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Сердце и сосуды\" name=\"twitter:title\"/>\n<meta content=\"Статьи раздела «Сердце и сосуды»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/serdce-i-sosudy?page=2#webpage\",\"url\":\"https://immunitet.org/serdce-i-sosudy?page=2\",\"name\":\"Сердце и сосуды\",\"description\":\"Статьи раздела «Сердце и сосуды»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/serdce-i-sosudy?page=2#webpage\",\"url\":\"https://immunitet.org/serdce-i-sosudy?page=2\",\"name\":\"Сердце и сосуды\",\"description\":\"Статьи раздела «Сердце и сосуды»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/lfk-pri-gipertonicheskoj-bolezni-kompleks-uprazhnenij",
+   "section_id": "29",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Гипертония",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/gipertoniya/article-lfk-hypertension-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/gipertoniya/article-lfk-hypertension-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"ЛФК при гипертонии (гипертонической болезни)\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/gipertoniya/article-lfk-hypertension-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "ЛФК при гипертонии (гипертонической болезни)",
+   "excerpt": "Физические упражнения – важная составляющая программы немедикаментозного лечения гипертонии. Они увеличивают интенсивность сокращений мышц. В результате уменьшится дефицит микровибрации",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-gipertonii-vitafonom",
+   "section_id": "29",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Гипертония",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/gipertoniya/gipertonia-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/gipertoniya/gipertonia-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения гипертонии Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/gipertoniya/gipertonia-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Методика лечения гипертонии Витафоном",
+   "excerpt": "Представляем официальную методику немедикаментозного лечения артериальной гипертензии (гипертонии) при помощи медицинских аппаратов Витафон",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/pitanie-i-dieta-pri-gipertonii",
+   "section_id": "29",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Гипертония",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/gipertoniya/pitabie-pri-gypertonii-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/gipertoniya/pitabie-pri-gypertonii-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Питание и диета при гипертонии\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/gipertoniya/pitabie-pri-gypertonii-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Питание и диета при гипертонии",
+   "excerpt": "Достаточно досконального соблюдения правил питания (диеты) при гипертонии и можно полностью избавиться от 1 стадии гипертонической болезни, когда еще не возникло осложнений. Даже если всего лишь не употреблять то, что нельзя есть при гипертонии",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/gipertonicheskaya-bolezn-gipertoniya-chto-ehto-takoe-prichiny",
+   "section_id": "29",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Гипертония",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/gipertoniya/prichini-posledstvia-gipertonii-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/gipertoniya/prichini-posledstvia-gipertonii-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Причины и последствия гипертонии (гипертонической болезни) \" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/gipertoniya/prichini-posledstvia-gipertonii-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Причины и последствия гипертонии (гипертонической болезни) ",
+   "excerpt": "Все слышали об инфарктах и инсультах - это то, чего мы боимся и всеми силами стремимся избежать. И тем не менее, это самые частые причины смерти при гипертонии и гипертонической болезни",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/profilaktika-lechenie-gipertonii",
+   "section_id": "29",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Гипертония",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/gipertoniya/article-hyperiension-prophylaxis-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/gipertoniya/article-hyperiension-prophylaxis-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Профилактика гипертонической болезни \" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/gipertoniya/article-hyperiension-prophylaxis-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Профилактика гипертонической болезни ",
+   "excerpt": "Чтобы понять, почему так важно уделять внимание профилактике повышения артериального давления, необходимо осознать, что такое гипертония и чем она опасна. Среди её последствий - такие опаснейшие заболевания, как инфаркты и инсульты",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/ehffektivnoe-lechenie-gipertonii",
+   "section_id": "29",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Гипертония",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/gipertoniya/effective-treatment-hypertension-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/gipertoniya/effective-treatment-hypertension-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное лечение гипертонии в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/gipertoniya/effective-treatment-hypertension-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Эффективное лечение гипертонии в домашних условиях",
+   "excerpt": "Гипертония – это «ласковый убийца», болезнь, которая во многих случаях является причиной преждевременной смерти - ежегодно в мире от неё умирает 9 миллионов человек!",
+   "_tpl": "article/card"
+  }
+ ]
 }

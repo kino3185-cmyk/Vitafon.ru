@@ -3,5 +3,55 @@
  "title": "Очищение организма – что важно знать",
  "body_class": "",
  "meta": "<meta content=\"Что важно знать про очищение организма? Необходимо понимать, что очищение организма происходит на клеточном уровне. Наша задача помочь организму решить эту не простую…\" name=\"description\"/> <meta content=\"очищение организма\" name=\"keywords\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"article\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Очищение организма – что важно знать\" property=\"og:title\"/>\n<meta content=\"Что важно знать про очищение организма? Необходимо понимать, что очищение организма происходит на клеточном уровне. Наша задача помочь организму решить эту не простую…\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/nauchnaya_osnova/ochischenie-organizma\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Очищение организма – что важно знать\" name=\"twitter:title\"/>\n<meta content=\"Что важно знать про очищение организма? Необходимо понимать, что очищение организма происходит на клеточном уровне. Наша задача помочь организму решить эту не простую…\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/nauchnaya_osnova/ochischenie-organizma#webpage\",\"url\":\"https://immunitet.org/nauchnaya_osnova/ochischenie-organizma\",\"name\":\"Очищение организма – что важно знать\",\"description\":\"Что важно знать про очищение организма? Необходимо понимать, что очищение организма происходит на клеточном уровне. Наша задача помочь организму решить эту не простую…\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/nauchnaya_osnova/ochischenie-organizma#webpage\",\"url\":\"https://immunitet.org/nauchnaya_osnova/ochischenie-organizma\",\"name\":\"Очищение организма – что важно знать\",\"description\":\"Что важно знать про очищение организма? Необходимо понимать, что очищение организма происходит на клеточном уровне. Наша задача помочь организму решить эту не простую…\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/nauchnaya_osnova/kak-ochistit-organizm",
+   "image": {
+    "alt": "Очищение организма на клеточном уровне",
+    "height": "288",
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-pinky-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Очищение организма на клеточном уровне",
+   "text": "Как очистить организм на клеточном уровне? Речь пойдет об эффективных и безопасных способа…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/vidy-zakalivanija",
+   "image": {
+    "alt": "Виды и способы закаливания",
+    "height": "288",
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-man-n-boy-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Виды и способы закаливания",
+   "text": "Закаливание - это попытка не дать угаснуть адаптационным способностям организма. Лучшие ви…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/kak_pravilno_zakalyatsya",
+   "image": {
+    "alt": "Принципы и правила закаливания или как правильно закаляться?",
+    "height": "288",
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-morzh-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Принципы и правила закаливания или как правильно закаляться?",
+   "text": "Универсальных методик, отвечающих на вопрос - как правильно закаляться, не существует т.к …",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/kak_povysit_immunitet",
+   "image": {
+    "alt": "Повышение иммунитета организма",
+    "height": "288",
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-immunitet-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Повышение иммунитета организма",
+   "text": "Повышение иммунитета не терпит бездумных экспериментов. Чтобы грамотно ответить на вопрос,…",
+   "_tpl": "article/related-card"
+  }
+ ]
 }

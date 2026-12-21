@@ -72,12 +72,17 @@ function load_page($path, $page_no)
         );
     } else {
         $page['main'] = file_get_contents($dir . '/main' . $suffix . '.html');
+        // {{part:тип/имя}} — кусок, одинаковый у всех страниц этого типа (templates/parts)
+        $page['main'] = preg_replace_callback('/\{\{part:([a-z0-9\/-]+)\}\}\n?/', function ($m) {
+            return file_get_contents(ROOT . '/templates/parts/' . $m[1] . '.html');
+        }, $page['main']);
         if (!empty($page['cards'])) {
             // {{card:N}} — карточка товара из общего шаблона product/card
             $cards = $page['cards'];
             $page['main'] = preg_replace_callback('/\{\{card:(\d+)\}\}/', function ($m) use ($cards) {
                 ob_start();
-                render('product/card', array('card' => $cards[(int) $m[1]]));
+                $card = $cards[(int) $m[1]];
+                render(isset($card['_tpl']) ? $card['_tpl'] : 'product/card', array('card' => $card));
                 return ob_get_clean();
             }, $page['main']);
         }

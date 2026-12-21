@@ -3,5 +3,55 @@
  "title": "Как очистить организм? Способы очистки на клеточном уровне",
  "body_class": "",
  "meta": "<meta content=\"Как очистить организм на клеточном уровне? Речь пойдет об эффективных и безопасных способах, подтвержденных медицинскими исследованиями\" name=\"description\"/> <meta content=\"как очистить организм\" name=\"keywords\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"article\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Как очистить организм? Способы очистки на клеточном уровне\" property=\"og:title\"/>\n<meta content=\"Как очистить организм на клеточном уровне? Речь пойдет об эффективных и безопасных способах, подтвержденных медицинскими исследованиями\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/nauchnaya_osnova/kak-ochistit-organizm\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Как очистить организм? Способы очистки на клеточном уровне\" name=\"twitter:title\"/>\n<meta content=\"Как очистить организм на клеточном уровне? Речь пойдет об эффективных и безопасных способах, подтвержденных медицинскими исследованиями\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/nauchnaya_osnova/kak-ochistit-organizm#webpage\",\"url\":\"https://immunitet.org/nauchnaya_osnova/kak-ochistit-organizm\",\"name\":\"Как очистить организм? Способы очистки на клеточном уровне\",\"description\":\"Как очистить организм на клеточном уровне? Речь пойдет об эффективных и безопасных способах, подтвержденных медицинскими исследованиями\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/nauchnaya_osnova/kak-ochistit-organizm#webpage\",\"url\":\"https://immunitet.org/nauchnaya_osnova/kak-ochistit-organizm\",\"name\":\"Как очистить организм? Способы очистки на клеточном уровне\",\"description\":\"Как очистить организм на клеточном уровне? Речь пойдет об эффективных и безопасных способах, подтвержденных медицинскими исследованиями\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/nauchnaya_osnova/ochischenie-organizma",
+   "image": {
+    "alt": "Что важно знать об очищении организма",
+    "height": "288",
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-cleanse-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Что важно знать об очищении организма",
+   "text": "Что важно знать про очищение организма? Необходимо понимать, что очищение организма происх…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/vidy-zakalivanija",
+   "image": {
+    "alt": "Виды и способы закаливания",
+    "height": "288",
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-man-n-boy-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Виды и способы закаливания",
+   "text": "Закаливание - это попытка не дать угаснуть адаптационным способностям организма. Лучшие ви…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/kak_pravilno_zakalyatsya",
+   "image": {
+    "alt": "Принципы и правила закаливания или как правильно закаляться?",
+    "height": "288",
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-morzh-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Принципы и правила закаливания или как правильно закаляться?",
+   "text": "Универсальных методик, отвечающих на вопрос - как правильно закаляться, не существует т.к …",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/kak_povysit_immunitet",
+   "image": {
+    "alt": "Повышение иммунитета организма",
+    "height": "288",
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-immunitet-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Повышение иммунитета организма",
+   "text": "Повышение иммунитета не терпит бездумных экспериментов. Чтобы грамотно ответить на вопрос,…",
+   "_tpl": "article/related-card"
+  }
+ ]
 }

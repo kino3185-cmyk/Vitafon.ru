@@ -3,5 +3,84 @@
  "title": "Ринит (насморк)",
  "body_class": "",
  "meta": "<meta content=\"Статьи раздела «Ринит (насморк)»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" name=\"description\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"website\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Ринит (насморк)\" property=\"og:title\"/>\n<meta content=\"Статьи раздела «Ринит (насморк)»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/rinit-nasmork\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Ринит (насморк)\" name=\"twitter:title\"/>\n<meta content=\"Статьи раздела «Ринит (насморк)»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/rinit-nasmork#webpage\",\"url\":\"https://immunitet.org/rinit-nasmork\",\"name\":\"Ринит (насморк)\",\"description\":\"Статьи раздела «Ринит (насморк)»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/rinit-nasmork#webpage\",\"url\":\"https://immunitet.org/rinit-nasmork\",\"name\":\"Ринит (насморк)\",\"description\":\"Статьи раздела «Ринит (насморк)»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/kak-vylechit-nasmork-u-rebenka-bystro-i-ehffektivno",
+   "section_id": "16",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Ринит (насморк)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/rinit/article-rhinitis-vitafon-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/rinit/article-rhinitis-vitafon-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Как вылечить насморк у ребенка быстро и эффективно?\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/rinit/article-rhinitis-vitafon-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Как вылечить насморк у ребенка быстро и эффективно?",
+   "excerpt": "Как быстро вылечить ребенку насморк? С этим вопросом сталкивается каждый родитель. Нередко начинается поиск каких-либо чудодейственных средств",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/ehffektivnye-sredstva-lecheniya-nasmorka-rinita",
+   "section_id": "16",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Ринит (насморк)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/rinit/article-medical-treatment-rinitis-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/rinit/article-medical-treatment-rinitis-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Как вылечить насморк? Все медицинские средства.\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/rinit/article-medical-treatment-rinitis-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Как вылечить насморк? Все медицинские средства.",
+   "excerpt": "Насморк и заложенность носа мешает есть, спать, говорить и даже думать? Хотите узнать как быстро вылечить насморк? Ищите самое эффективное средство от насморка?",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/kak-i-chem-lechit-nasmork-u-grudnichka",
+   "section_id": "16",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Ринит (насморк)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/article-running-nose-infant-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/article-running-nose-infant-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Как и чем лечить насморк у грудничка?\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/article-running-nose-infant-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Как и чем лечить насморк у грудничка?",
+   "excerpt": "Чем лечить насморк у грудничков? Пытаясь справиться с болезнью малыша, многие родители «перебарщивают» с лекарствами. В то время как бывает достаточно изменить условия в комнате",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/kak-bystro-vylechit-nasmork-v-domashnih-usloviyah",
+   "section_id": "16",
+   "date": "обновлено 24.09.2026",
+   "datetime": "",
+   "tag": "Ринит (насморк)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-doma-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-doma-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Лечение насморка в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-doma-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Лечение насморка в домашних условиях",
+   "excerpt": "Организм может в любую минуту поставить нашу жизнь на паузу, даже таким, казалось бы, простым недугом как насморк. Немудрено, что каждый задается вопросом: «как быстро вылечить насморк в домашних условиях?»",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/narodnye-sredstva-ot-nasmorka-i-zalozhennosti-nosa",
+   "section_id": "16",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Ринит (насморк)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-travi-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-travi-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Лечение насморка и заложенности носа народными средствами\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-travi-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Лечение насморка и заложенности носа народными средствами",
+   "excerpt": "Интернет разрывается от информации о народных средствах от насморка. Не все они одинаково полезные, а некоторые могут даже навредить",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-rinita-nasmorka-vitafonom",
+   "section_id": "16",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Ринит (насморк)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/rinit/article-sinusitis-lechenie-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/rinit/article-sinusitis-lechenie-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения ринита (насморка) Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/rinit/article-sinusitis-lechenie-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Методика лечения ринита (насморка) Витафоном",
+   "excerpt": "Официальная методика лечения ринита (насморка) Витафоном. Целью фонирования является помощь организму в создании резерва лимфатической системы",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/rinit-nasmork-vidy-simptomy-prichiny",
+   "section_id": "16",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Ринит (насморк)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-rinit-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-rinit-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Ринит (насморк) - виды, симптомы и причины\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-rinit-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Ринит (насморк) - виды, симптомы и причины",
+   "excerpt": "Насморк или ринит - это недуг, который при возникновении осложнений может закончиться летальным исходом, хотя многие относятся к нему снисходительно",
+   "_tpl": "article/card"
+  }
+ ]
 }

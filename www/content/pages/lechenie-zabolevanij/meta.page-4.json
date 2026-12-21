@@ -3,5 +3,117 @@
  "title": "Лечение заболеваний",
  "body_class": "",
  "meta": "<meta content=\"Статьи о симптомах, диагностике, профилактике и лечении заболеваний. Материалы врачей и исследователей на сайте Иммунитет.орг.\" name=\"description\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"website\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Лечение заболеваний\" property=\"og:title\"/>\n<meta content=\"Статьи о симптомах, диагностике, профилактике и лечении заболеваний. Материалы врачей и исследователей на сайте Иммунитет.орг.\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/lechenie-zabolevanij?page=4\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Лечение заболеваний\" name=\"twitter:title\"/>\n<meta content=\"Статьи о симптомах, диагностике, профилактике и лечении заболеваний. Материалы врачей и исследователей на сайте Иммунитет.орг.\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/lechenie-zabolevanij?page=4#webpage\",\"url\":\"https://immunitet.org/lechenie-zabolevanij?page=4\",\"name\":\"Лечение заболеваний\",\"description\":\"Статьи о симптомах, диагностике, профилактике и лечении заболеваний. Материалы врачей и исследователей на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/lechenie-zabolevanij?page=4#webpage\",\"url\":\"https://immunitet.org/lechenie-zabolevanij?page=4\",\"name\":\"Лечение заболеваний\",\"description\":\"Статьи о симптомах, диагностике, профилактике и лечении заболеваний. Материалы врачей и исследователей на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/profilaktika-lechenie-gipertonii",
+   "section_id": "52",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Гипертония",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/gipertoniya/article-hyperiension-prophylaxis-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/gipertoniya/article-hyperiension-prophylaxis-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Профилактика гипертонической болезни \" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/gipertoniya/article-hyperiension-prophylaxis-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Профилактика гипертонической болезни ",
+   "excerpt": "Чтобы понять, почему так важно уделять внимание профилактике повышения артериального давления, необходимо осознать, что такое гипертония и чем она опасна. Среди её последствий - такие опаснейшие заболевания, как инфаркты и инсульты",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/ehffektivnoe-lechenie-gipertonii",
+   "section_id": "52",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Гипертония",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/gipertoniya/effective-treatment-hypertension-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/gipertoniya/effective-treatment-hypertension-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное лечение гипертонии в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/gipertoniya/effective-treatment-hypertension-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Эффективное лечение гипертонии в домашних условиях",
+   "excerpt": "Гипертония – это «ласковый убийца», болезнь, которая во многих случаях является причиной преждевременной смерти - ежегодно в мире от неё умирает 9 миллионов человек!",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/angina-u-rebenka-simptomy-lechenie-oslozhneniya",
+   "section_id": "53",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Тонзиллит (ангина)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-angina-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-angina-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Ангина у ребенка - стоит задуматься!\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-angina-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Ангина у ребенка - стоит задуматься!",
+   "excerpt": "У ребенка болит горло, и мы думаем – опять ангина! Иногда даже начинаем самостоятельно лечить его антибиотиками, порой несколько раз в год. Хотя в большинстве случаев речь идет о банальной вирусной инфекции, при которой антибиотики не принесут ничего кром",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/angina-lechenie-v-domashnih-usloviyah-bystro",
+   "section_id": "53",
+   "date": "обновлено 24.09.2026",
+   "datetime": "",
+   "tag": "Тонзиллит (ангина)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-angina8-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-angina8-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Быстрое и безопасное лечение ангины в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-angina8-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Быстрое и безопасное лечение ангины в домашних условиях",
+   "excerpt": "Как лечить ангину в домашних условиях? Могут ли помочь полоскания, ингаляции, компрессы и т.п.? Нередко можно читать в Интернет различные советы, благодаря которым люди справились с ангиной без обращения к врачам и назначения лекарств",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/vidy-anginy-simptomy-lechenie",
+   "section_id": "53",
+   "date": "обновлено 16.09.2026",
+   "datetime": "",
+   "tag": "Тонзиллит (ангина)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-angina2-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-angina2-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Виды ангин и их лечение\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-angina2-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Виды ангин и их лечение",
+   "excerpt": "Ангина может погубить Ваше здоровье на всю жизнь своими последствиями, если ее не лечить или лечить недостаточно. Ангина может поразить сердце, разрушить суставы и почки",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/vidy-gajmorita-lechenie",
+   "section_id": "53",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Синусит (гайморит)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-sinusitus-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-sinusitus-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Виды гайморита и их лечение\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-sinusitus-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Виды гайморита и их лечение",
+   "excerpt": "Эффективность лечения напрямую зависит от правильной диагностики вида гайморита. Причины и виды заболевания могут быть настолько разные, что и способы лечения могут отличаться принципиально",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/gajmorit-simptomy-priznaki",
+   "section_id": "53",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Синусит (гайморит)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/article-sinusitis-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/article-sinusitis-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Гайморит: симптомы, признаки и причины\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/article-sinusitis-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Гайморит: симптомы, признаки и причины",
+   "excerpt": "Гайморит – заболевание коварное тем, что первые симптомы и признаки гайморита очень похожи на банальную простуду и поэтому часто остаются без должного внимания",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/kak-vylechit-nasmork-u-rebenka-bystro-i-ehffektivno",
+   "section_id": "53",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Ринит (насморк)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/rinit/article-rhinitis-vitafon-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/rinit/article-rhinitis-vitafon-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Как вылечить насморк у ребенка быстро и эффективно?\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/rinit/article-rhinitis-vitafon-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Как вылечить насморк у ребенка быстро и эффективно?",
+   "excerpt": "Как быстро вылечить ребенку насморк? С этим вопросом сталкивается каждый родитель. Нередко начинается поиск каких-либо чудодейственных средств",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/ehffektivnye-sredstva-lecheniya-nasmorka-rinita",
+   "section_id": "53",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Ринит (насморк)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/rinit/article-medical-treatment-rinitis-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/rinit/article-medical-treatment-rinitis-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Как вылечить насморк? Все медицинские средства.\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/rinit/article-medical-treatment-rinitis-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Как вылечить насморк? Все медицинские средства.",
+   "excerpt": "Насморк и заложенность носа мешает есть, спать, говорить и даже думать? Хотите узнать как быстро вылечить насморк? Ищите самое эффективное средство от насморка?",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/kak-i-chem-lechit-anginu-u-detej",
+   "section_id": "53",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Тонзиллит (ангина)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/Angina/article-angina-u-detey-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Angina/article-angina-u-detey-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Как и чем лечить ангину у детей? Ответы врача на вопросы родителей.\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/Angina/article-angina-u-detey-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Как и чем лечить ангину у детей? Ответы врача на вопросы родителей.",
+   "excerpt": "Ангина у ребенка – заболевание, в отношении которого у родителей возникает множество вопросов. Ведь эта болезнь отличается не только тяжелым течением, но и риском развития опаснейших осложнений",
+   "_tpl": "article/card"
+  }
+ ]
 }

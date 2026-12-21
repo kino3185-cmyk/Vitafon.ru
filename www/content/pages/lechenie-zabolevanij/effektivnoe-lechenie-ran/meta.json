@@ -3,5 +3,55 @@
  "title": "Открытые раны: лечение и профилактика нагноения",
  "body_class": "",
  "meta": "<meta content=\"Как правильно обработать рану, когда обращаться к хирургу, как понять, что началось нагноение, и как Витафон может применяться для поддержки заживления тканей.\" name=\"description\"/> <meta content=\"Эффективное лечение ран, нагноений\" name=\"keywords\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"article\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Открытые раны: лечение и профилактика нагноения\" property=\"og:title\"/>\n<meta content=\"Как правильно обработать рану, когда обращаться к хирургу, как понять, что началось нагноение, и как Витафон может применяться для поддержки заживления тканей.\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/lechenie-zabolevanij/effektivnoe-lechenie-ran\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Открытые раны: лечение и профилактика нагноения\" name=\"twitter:title\"/>\n<meta content=\"Как правильно обработать рану, когда обращаться к хирургу, как понять, что началось нагноение, и как Витафон может применяться для поддержки заживления тканей.\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/lechenie-zabolevanij/effektivnoe-lechenie-ran#webpage\",\"url\":\"https://immunitet.org/lechenie-zabolevanij/effektivnoe-lechenie-ran\",\"name\":\"Открытые раны: лечение и профилактика нагноения\",\"description\":\"Как правильно обработать рану, когда обращаться к хирургу, как понять, что началось нагноение, и как Витафон может применяться для поддержки заживления тканей.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/lechenie-zabolevanij/effektivnoe-lechenie-ran#webpage\",\"url\":\"https://immunitet.org/lechenie-zabolevanij/effektivnoe-lechenie-ran\",\"name\":\"Открытые раны: лечение и профилактика нагноения\",\"description\":\"Как правильно обработать рану, когда обращаться к хирургу, как понять, что началось нагноение, и как Витафон может применяться для поддержки заживления тканей.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/posleoperatsionnye-shvy",
+   "image": {
+    "alt": "Послеоперационные швы: как ускорить заживление и избежать осложнений",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/Shvy/article-shvy-kak-lechit-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Послеоперационные швы: как ускорить заживление и избежать осложнений",
+   "text": "Послеоперационные швы требуют правильного ухода. Узнайте, чем обрабатывать швы после опера…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/kak-i-chem-obrabatyvat-prolezhni",
+   "image": {
+    "alt": "Как и чем обрабатывать пролежни у лежачих больных в домашних условиях?",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/prolezhni/article-obrabotka-prolegney-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Как и чем обрабатывать пролежни у лежачих больных в домашних условиях?",
+   "text": "Из этой статьи Вы узнаете о том, как и чем обрабатывать пролежни у лежачих больных в домаш…",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/prolezhni-chto-ehto-takoe-foto",
+   "image": {
+    "alt": "Симптомы и причины пролежней, а также чем они опасны",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/prolezhni/article-symptomi-prolegney-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Симптомы и причины пролежней, а также чем они опасны",
+   "text": "Пролежни – это участки омертвения тканей у больных, вынужденных вести малоподвижный образ …",
+   "_tpl": "article/related-card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/stadii-stepeni-vidy-klassifikaciya-prolezhnej",
+   "image": {
+    "alt": "Стадии, степени, виды и классификация пролежней",
+    "height": "288",
+    "src": "{{B}}/image/cache/data/Posts/prolezhni/article-prolegni-klassifikacia-360x220-cover.jpg",
+    "width": "360"
+   },
+   "title": "Стадии, степени, виды и классификация пролежней",
+   "text": "Тема статьи – классификация пролежней, как вовремя распознать различные стадии пролежней, …",
+   "_tpl": "article/related-card"
+  }
+ ]
 }

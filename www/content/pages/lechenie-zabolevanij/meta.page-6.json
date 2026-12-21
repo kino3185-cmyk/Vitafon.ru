@@ -3,5 +3,117 @@
  "title": "Лечение заболеваний",
  "body_class": "",
  "meta": "<meta content=\"Статьи о симптомах, диагностике, профилактике и лечении заболеваний. Материалы врачей и исследователей на сайте Иммунитет.орг.\" name=\"description\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"website\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Лечение заболеваний\" property=\"og:title\"/>\n<meta content=\"Статьи о симптомах, диагностике, профилактике и лечении заболеваний. Материалы врачей и исследователей на сайте Иммунитет.орг.\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/lechenie-zabolevanij?page=6\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Лечение заболеваний\" name=\"twitter:title\"/>\n<meta content=\"Статьи о симптомах, диагностике, профилактике и лечении заболеваний. Материалы врачей и исследователей на сайте Иммунитет.орг.\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/lechenie-zabolevanij?page=6#webpage\",\"url\":\"https://immunitet.org/lechenie-zabolevanij?page=6\",\"name\":\"Лечение заболеваний\",\"description\":\"Статьи о симптомах, диагностике, профилактике и лечении заболеваний. Материалы врачей и исследователей на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/lechenie-zabolevanij?page=6#webpage\",\"url\":\"https://immunitet.org/lechenie-zabolevanij?page=6\",\"name\":\"Лечение заболеваний\",\"description\":\"Статьи о симптомах, диагностике, профилактике и лечении заболеваний. Материалы врачей и исследователей на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/lechenie-gajmorita-narodnymi-sredstvami-samye-ehffektivnye",
+   "section_id": "53",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Синусит (гайморит)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-gaimorit-narod-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-gaimorit-narod-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Самые эффективные народные средства лечения гайморита\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-gaimorit-narod-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Самые эффективные народные средства лечения гайморита",
+   "excerpt": "Лечение гайморита даже самыми эффективными народными методами в домашних условиях без обращения к врачу грозить переходом болезни в хроническую форму и развитием серьезных осложнений",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/lechenie-gajmorita-v-domashnih-usloviyah",
+   "section_id": "53",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Синусит (гайморит)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-sopli-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-sopli-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Симптомы и лечение гайморита в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-sopli-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Симптомы и лечение гайморита в домашних условиях",
+   "excerpt": "Многие боятся прокола пазухи носа и выбирают лечение гайморита в домашних условиях, но стоит знать о «подводных камнях» такого лечения и возможных осложнениях",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/sinusit-simptomy-lechenie",
+   "section_id": "53",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Синусит (гайморит)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/rinit/sinusitis-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/rinit/sinusitis-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Симптомы и лечение синусита\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/rinit/sinusitis-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Симптомы и лечение синусита",
+   "excerpt": "Время не стоит на месте, а методы лечения совершенствуются, и такое тяжелейшее заболевание носа, как синусит, можно вылечить, не прибегая к проколу (пункции)",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/gajmorit-simptomy-i-lechenie-u-detej",
+   "section_id": "53",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Синусит (гайморит)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/rinit/article-gaimorit-u-detey-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/rinit/article-gaimorit-u-detey-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Симптомы и эффективное лечение гайморита у детей\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/rinit/article-gaimorit-u-detey-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Симптомы и эффективное лечение гайморита у детей",
+   "excerpt": "Гайморит у детей – проблема достаточно распространенная. Нередко родители боятся этого диагноза, считая заболевание серьезным и даже опасным",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/hronicheskij-gajmorit",
+   "section_id": "53",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Синусит (гайморит)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/rinit/haimoritis-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/rinit/haimoritis-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Современные эффективные способы лечения хронического гайморита\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/rinit/haimoritis-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Современные эффективные способы лечения хронического гайморита",
+   "excerpt": "Что такое хронический гайморит? Узнаем о симптомах, причинах, диагностике и способах лечения хронического гайморита у взрослых. Как распознать обострение и избежать осложнений?",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/lechenie-gajmorita",
+   "section_id": "53",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Синусит (гайморит)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/Gajmorit/lechenie-haimoritis-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Gajmorit/lechenie-haimoritis-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективные способы лечения гайморита\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/Gajmorit/lechenie-haimoritis-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Эффективные способы лечения гайморита",
+   "excerpt": "Заболевание само по себе не пройдет, поэтому лечение гайморита является обязательным! Вылечить его без осложнений можно только применяя эффективные способы",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/effektivnoe-lechenie-gemorroja",
+   "section_id": "54",
+   "date": "обновлено 24.09.2026",
+   "datetime": "",
+   "tag": "Геморрой",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/Hemorrhoids/article-hemorroids-lechenie-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Hemorrhoids/article-hemorroids-lechenie-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Геморрой без стеснения: причины, методы самопомощи и лечение\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/Hemorrhoids/article-hemorroids-lechenie-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Геморрой без стеснения: причины, методы самопомощи и лечение",
+   "excerpt": "Геморрой часто начинается с запоров, натуживания и венозного застоя. Разбираем, как снизить риск обострений, облегчить симптомы и не затягивать с лечением.",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-hronicheskogo-gastrita-vitafonom",
+   "section_id": "54",
+   "date": "обновлено 01.09.2026",
+   "datetime": "",
+   "tag": "Гастрит",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/methodica-lechenia-gastrita-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/methodica-lechenia-gastrita-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения хронического гастрита Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/methodica-lechenia-gastrita-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Методика лечения хронического гастрита Витафоном",
+   "excerpt": "Эффективность лечения хронического гастрита при помощи аппаратов Витафон подтверждена исследованиями",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom",
+   "section_id": "55",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "ДГПЖ (аденома простаты)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/adenoma/article-lechenie-ademoni-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/adenoma/article-lechenie-ademoni-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения аденомы простаты Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/adenoma/article-lechenie-ademoni-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Методика лечения аденомы простаты Витафоном",
+   "excerpt": "Представляем официальную методику лечения аденомы простаты (доброкачественной гиперплазии предстательной железы (ДГПЖ)) при помощи медицинских аппаратов Витафон",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-prostatita-vitafonom",
+   "section_id": "55",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Простатит",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/prostatit/article-lechenie-prostatita-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/prostatit/article-lechenie-prostatita-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения простатита Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/prostatit/article-lechenie-prostatita-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Методика лечения простатита Витафоном",
+   "excerpt": "Представляем официальную методику нехирургического лечения простатита при помощи медицинских аппаратов Витафон",
+   "_tpl": "article/card"
+  }
+ ]
 }

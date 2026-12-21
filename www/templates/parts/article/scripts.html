@@ -1,0 +1,424 @@
+<script id="imm-article-i18n" type="application/json">{"share_suffix":" — Иммунитет.орг","link_copied":"Ссылка скопирована","link_copy_fail":"Не удалось скопировать ссылку","show_all":"Показать все","collapse_list":"Свернуть список","toc_section_1":"глава","toc_section_2":"главы","toc_section_5":"глав"}</script>
+<script>
+(function () {
+  var progress = document.getElementById('imm-reading-progress');
+  var bar = progress ? progress.querySelector('span') : null;
+  var article = document.querySelector('.imm-article-body');
+  if (!bar || !article) return;
+  function updateReadingProgress() {
+    var start = article.getBoundingClientRect().top + window.scrollY;
+    var end = start + article.offsetHeight - window.innerHeight;
+    var value = end <= start ? 0 : (window.scrollY - start) / (end - start);
+    value = Math.max(0, Math.min(1, value));
+    bar.style.transform = 'scaleX(' + value + ')';
+    progress.classList.toggle('is-complete', value >= 0.995);
+  }
+  updateReadingProgress();
+  window.addEventListener('scroll', updateReadingProgress, { passive: true });
+  window.addEventListener('resize', updateReadingProgress);
+})();
+
+(function () {
+  var btn = document.getElementById('imm-scroll-top');
+  if (!btn) return;
+  var threshold = 320;
+  var lastScrollY = Math.max(window.scrollY || 0, 0);
+  function updateScrollTop() {
+    var currentScrollY = Math.max(window.scrollY || 0, 0);
+    var scrollingUp = currentScrollY < lastScrollY;
+    var show = scrollingUp && currentScrollY > threshold;
+    btn.classList.toggle('is-visible', show);
+    btn.setAttribute('aria-hidden', show ? 'false' : 'true');
+    btn.tabIndex = show ? 0 : -1;
+    lastScrollY = currentScrollY;
+  }
+  btn.addEventListener('click', function () {
+    window.scrollTo({
+      top: 0,
+      behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
+    });
+  });
+  updateScrollTop();
+  window.addEventListener('scroll', updateScrollTop, { passive: true });
+})();
+
+(function () {
+  var share = document.querySelector('.imm-article-share');
+  if (!share) return;
+  var pageUrl = window.location.href;
+  var pageTitle = (document.querySelector('#cms-blog h1') || {}).textContent || document.title;
+  var i18n = JSON.parse(document.getElementById('imm-article-i18n').textContent);
+  var shareText = pageTitle.trim() + (i18n.share_suffix || '');
+  var encodedUrl = encodeURIComponent(pageUrl);
+  var encodedText = encodeURIComponent(shareText);
+  var encodedCombo = encodeURIComponent(shareText + ' ' + pageUrl);
+  var links = {
+    vk: 'https://vk.com/share.php?url=' + encodedUrl + '&title=' + encodedText,
+    telegram: 'https://t.me/share/url?url=' + encodedUrl + '&text=' + encodedText,
+    whatsapp: 'https://api.whatsapp.com/send?text=' + encodedCombo,
+    max: 'https://max.ru/:share?text=' + encodedCombo
+  };
+  share.querySelectorAll('[data-share]').forEach(function (button) {
+    var kind = button.getAttribute('data-share');
+    if (kind === 'copy') return;
+    if (links[kind]) button.setAttribute('href', links[kind]);
+  });
+  var status = share.querySelector('.imm-article-share__status');
+  var copyBtn = share.querySelector('[data-share="copy"]');
+  function showStatus(message) {
+    if (!status) return;
+    status.textContent = message;
+    status.hidden = false;
+    window.clearTimeout(showStatus._timer);
+    showStatus._timer = window.setTimeout(function () { status.hidden = true; }, 2600);
+  }
+  copyBtn?.addEventListener('click', function () {
+    function onSuccess() {
+      copyBtn.classList.add('is-copied');
+      showStatus(i18n.link_copied);
+      window.setTimeout(function () { copyBtn.classList.remove('is-copied'); }, 1800);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(pageUrl).then(onSuccess).catch(function () {
+        showStatus(i18n.link_copy_fail);
+      });
+      return;
+    }
+    var input = document.createElement('input');
+    input.value = pageUrl;
+    document.body.appendChild(input);
+    input.select();
+    try {
+      document.execCommand('copy');
+      onSuccess();
+    } catch (e) {
+      showStatus(i18n.link_copy_fail);
+    }
+    input.remove();
+  });
+})();
+</script>
+<script>
+(function () {
+  var article = document.querySelector('.imm-article-body');
+  if (!article) return;
+
+  // Titles may be real headings OR plain <p>/<p><strong>…</strong></p> blocks
+  // (common in older articles: «Список используемой/использованной литературы»).
+  // EN titles vary after MT: "Literature list", "Literature used",
+  // "List of studies and literature used", "List of used medical literature", etc.
+  var sourcePattern = /^(?:источники(?:\s+литературы)?|литература|список(?:\s+[^:]{1,80})?\s+литературы|библиография|использованная\s+литература|list\s*of\s*.{0,60}?(?:literature|sources|references)(?:\s+used)?|literature\s+(?:list|used)|used\s+literature|references|bibliography)\s*[:.!?—-]*$/i;
+  var titleSelector = 'h2, h3, h4, h5, h6, p';
+  var headingLevel = function (node) {
+    if (!node || node.nodeType !== 1) return 99;
+    if (/^H[1-6]$/.test(node.tagName)) return Number(node.tagName.slice(1));
+    return 99; // paragraph titles: stop only on real headings / post-list text
+  };
+  var isHeading = function (node) { return node && node.nodeType === 1 && /^H[1-6]$/.test(node.tagName); };
+  var isList = function (node) { return node && node.nodeType === 1 && /^(OL|UL)$/.test(node.tagName); };
+  var hasText = function (node) { return node && node.textContent && node.textContent.replace(/\s+/g, ' ').trim().length > 0; };
+  var isSourceTitle = function (node) {
+    if (!node || node.nodeType !== 1) return false;
+    if (node.closest('.imm-article-sources')) return false;
+    var title = node.textContent.replace(/\s+/g, ' ').trim();
+    if (!sourcePattern.test(title)) return false;
+    // Paragraph titles must be short label-only blocks, not long body text.
+    if (node.tagName === 'P') {
+      if (title.length > 120) return false;
+      if (node.querySelector('ol, ul, table, img, iframe')) return false;
+    }
+    return true;
+  };
+
+  Array.prototype.slice.call(article.querySelectorAll(titleSelector)).some(function (heading) {
+    if (!isSourceTitle(heading)) return false;
+
+    var parent = heading.parentNode;
+    if (!parent) return false;
+    var title = heading.textContent.replace(/\s+/g, ' ').trim();
+    var level = headingLevel(heading);
+    var firstNode = heading.nextSibling;
+    var sourceId = heading.id || ('imm-article-sources-' + Date.now());
+    var section = document.createElement('section');
+    section.className = 'imm-article-sources';
+    section.id = sourceId;
+    var body = document.createElement('div');
+    body.className = 'imm-article-sources__body';
+    body.id = sourceId + '-body';
+    var content = document.createElement('div');
+    content.className = 'imm-article-sources__content';
+    var controls = document.createElement('div');
+    controls.className = 'imm-article-sources__controls';
+    var showButton = document.createElement('button');
+    var hideButton = document.createElement('button');
+    showButton.type = hideButton.type = 'button';
+    showButton.className = hideButton.className = 'imm-article-sources__control';
+    showButton.setAttribute('aria-expanded', 'false');
+    showButton.setAttribute('aria-controls', body.id);
+    hideButton.setAttribute('aria-expanded', 'true');
+    hideButton.setAttribute('aria-controls', body.id);
+    var i18nSrc = JSON.parse(document.getElementById('imm-article-i18n').textContent);
+    showButton.innerHTML = '<span>' + i18nSrc.show_all + '</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i>';
+    hideButton.innerHTML = '<span>' + i18nSrc.collapse_list + '</span><i class="fa-solid fa-chevron-up" aria-hidden="true"></i>';
+    hideButton.hidden = true;
+    controls.appendChild(showButton);
+    controls.appendChild(hideButton);
+    heading.classList.add('imm-article-sources__title');
+    heading.setAttribute('data-toc-exclude', '');
+    heading.textContent = title.replace(/[:.!?—-]+$/, '').trim();
+    heading.removeAttribute('id');
+    parent.insertBefore(section, heading);
+    section.appendChild(heading);
+    section.appendChild(body);
+    body.appendChild(content);
+    section.appendChild(controls);
+
+    var node = firstNode;
+    var sawList = false;
+    var moved = false;
+    while (node) {
+      var next = node.nextSibling;
+      if (isHeading(node) && headingLevel(node) <= level) break;
+      if (sawList && node.nodeType === 1 && hasText(node) && !isList(node)) break;
+      content.appendChild(node);
+      moved = true;
+      if (isList(node)) sawList = true;
+      node = next;
+    }
+    if (!moved) {
+      parent.insertBefore(heading, firstNode || null);
+      section.remove();
+      return false;
+    }
+    function setExpanded(expanded) {
+      section.classList.toggle('is-expanded', expanded);
+      body.setAttribute('aria-hidden', expanded ? 'false' : 'false');
+      showButton.hidden = expanded;
+      hideButton.hidden = !expanded;
+      showButton.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+      hideButton.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+    }
+    function collapseSources() {
+      var headerOffset = 96;
+      var keepY = window.scrollY + section.getBoundingClientRect().top - headerOffset;
+      setExpanded(false);
+      // Collapsing drops page height; without this, scrollY stays past the new
+      // document end and the viewport jumps to the footer.
+      requestAnimationFrame(function () {
+        var maxY = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+        window.scrollTo(0, Math.min(Math.max(0, keepY), maxY));
+      });
+    }
+    showButton.addEventListener('click', function () { setExpanded(true); });
+    hideButton.addEventListener('click', collapseSources);
+    setExpanded(false);
+    return true;
+  });
+})();
+</script>
+<script>
+(function () {
+  var article = document.querySelector('.imm-article-body');
+  var toc = document.querySelector('.imm-article-toc');
+  var list = toc ? toc.querySelector('.imm-article-toc__list') : null;
+  var toggle = toc ? toc.querySelector('.imm-article-toc__head') : null;
+  if (!article || !toc || !list || !toggle) return;
+
+  var headings = Array.prototype.slice.call(article.querySelectorAll('h2'))
+    .filter(function (heading) {
+      if (heading.hasAttribute('data-toc-exclude')) return false;
+      var text = heading.textContent.trim();
+      if (/^содержание(?:\s+статьи)?\s*[:.!?—-]*$/i.test(text)) {
+        heading.classList.add('imm-article-source-toc-title');
+        return false;
+      }
+      return text.length > 0;
+    });
+  if (!headings.length) return;
+
+  var used = {};
+  function slugify(text) {
+    var slug = text.toLowerCase().trim()
+      .replace(/ё/g, 'е')
+      .replace(/[^a-zа-я0-9]+/gi, '-')
+      .replace(/^-+|-+$/g, '');
+    return slug || 'section';
+  }
+
+  headings.forEach(function (heading, index) {
+    var base = heading.id || slugify(heading.textContent);
+    var id = base;
+    var suffix = 2;
+    while (used[id] || (document.getElementById(id) && document.getElementById(id) !== heading)) {
+      id = base + '-' + suffix++;
+    }
+    used[id] = true;
+    heading.id = id;
+    heading.classList.add('imm-article-anchor');
+
+    var link = document.createElement('a');
+    link.href = window.location.pathname + window.location.search + '#' + encodeURIComponent(id);
+    link.textContent = heading.textContent.trim();
+    link.dataset.target = id;
+    link.dataset.number = String(index + 1);
+    link.addEventListener('click', function (event) {
+      event.preventDefault();
+      list.querySelectorAll('a').forEach(function (a) { a.removeAttribute('aria-current'); });
+      link.setAttribute('aria-current', 'location');
+      heading.scrollIntoView({
+        behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
+        block: 'start'
+      });
+      try {
+        history.replaceState(null, '', window.location.pathname + window.location.search + '#' + encodeURIComponent(id));
+      } catch (e) {}
+      if (window.matchMedia('(max-width: 1023px)').matches) setTocOpen(false);
+    });
+
+    var chapterItem = document.createElement('li');
+    chapterItem.className = 'imm-article-toc__item';
+    chapterItem.appendChild(link);
+    list.appendChild(chapterItem);
+  });
+
+  var count = toc.querySelector('.imm-article-toc__count');
+  var i18nToc = JSON.parse(document.getElementById('imm-article-i18n').textContent);
+  function pluralizeSections(value) {
+    var mod100 = value % 100;
+    var mod10 = value % 10;
+    if (mod100 >= 11 && mod100 <= 14) return i18nToc.toc_section_5;
+    if (mod10 === 1) return i18nToc.toc_section_1;
+    if (mod10 >= 2 && mod10 <= 4) return i18nToc.toc_section_2;
+    return i18nToc.toc_section_5;
+  }
+  if (count) count.textContent = headings.length + ' ' + pluralizeSections(headings.length);
+  toc.hidden = false;
+  var mobileTocVisible = false;
+  var desktopTocSynced = false;
+
+  function updateTocFade() {
+    if (!list) return;
+    var maxScroll = list.scrollHeight - list.clientHeight;
+    var scrollable = maxScroll > 2;
+    list.classList.toggle('is-scrollable', scrollable);
+    if (!scrollable) {
+      list.classList.remove('can-scroll-up', 'can-scroll-down');
+      return;
+    }
+    list.classList.toggle('can-scroll-up', list.scrollTop > 2);
+    list.classList.toggle('can-scroll-down', list.scrollTop < maxScroll - 2);
+  }
+
+  function setTocOpen(open) {
+    toc.classList.toggle('is-open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    window.requestAnimationFrame(updateTocFade);
+  }
+
+  function syncTocMode() {
+    var isMobile = window.matchMedia('(max-width: 1023px)').matches;
+    if (!isMobile) {
+      mobileTocVisible = false;
+      toc.classList.add('is-mobile-ready');
+      toc.setAttribute('aria-hidden', 'false');
+      if (!desktopTocSynced) {
+        setTocOpen(true);
+        desktopTocSynced = true;
+      }
+      return;
+    }
+    desktopTocSynced = false;
+    toc.classList.toggle('is-mobile-ready', mobileTocVisible);
+    toc.setAttribute('aria-hidden', mobileTocVisible ? 'false' : 'true');
+    setTocOpen(false);
+  }
+
+  function updateMobileTocVisibility() {
+    var isMobile = window.matchMedia('(max-width: 1023px)').matches;
+    if (!isMobile) {
+      syncTocMode();
+      return;
+    }
+    var rect = article.getBoundingClientRect();
+    var vh = window.innerHeight || 0;
+    var entered = rect.top < vh * 0.55;
+    // Hide as soon as post-article blocks (quiz / share / related / reviews) enter the upper half.
+    var post = document.querySelector('.imm-article-mobile-quiz')
+      || document.querySelector('.imm-article-share')
+      || document.querySelector('.imm-related-articles')
+      || document.querySelector('#comment-container')
+      || document.querySelector('.imm-comments');
+    var pastArticle = post
+      ? post.getBoundingClientRect().top < vh * 0.45
+      : rect.bottom < Math.max(120, vh * 0.35);
+    var nextVisible = entered && !pastArticle;
+    if (nextVisible === mobileTocVisible) {
+      toc.classList.toggle('is-mobile-ready', mobileTocVisible);
+      toc.setAttribute('aria-hidden', mobileTocVisible ? 'false' : 'true');
+      return;
+    }
+    mobileTocVisible = nextVisible;
+    syncTocMode();
+  }
+
+  toggle.addEventListener('click', function () {
+    if (!window.matchMedia('(max-width: 1023px)').matches) return;
+    if (!mobileTocVisible) return;
+    setTocOpen(!toc.classList.contains('is-open'));
+  });
+  list.addEventListener('scroll', updateTocFade, { passive: true });
+  window.addEventListener('resize', updateTocFade);
+  syncTocMode();
+  window.addEventListener('resize', updateMobileTocVisibility);
+  window.requestAnimationFrame(updateTocFade);
+
+  window.addEventListener('scroll', updateMobileTocVisibility, { passive: true });
+  window.requestAnimationFrame(updateMobileTocVisibility);
+
+  if ('IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        list.querySelectorAll('a').forEach(function (a) { a.removeAttribute('aria-current'); });
+        var active = Array.prototype.find.call(list.querySelectorAll('a'), function (link) {
+          return link.dataset.target === entry.target.id;
+        });
+        if (active) active.setAttribute('aria-current', 'location');
+      });
+    }, { rootMargin: '-170px 0px -65% 0px', threshold: 0 });
+    headings.forEach(function (heading) { observer.observe(heading); });
+  }
+})();
+</script>
+<script>
+(function () {
+  var root = document.getElementById('cms-blog') || document;
+  var activateFacade = function (facade) {
+    if (!facade || facade.classList.contains('mmr-rutube-loaded')) return;
+    var src = facade.getAttribute('data-rutube-src') || facade.getAttribute('data-src');
+    if (!src) return;
+    var join = src.indexOf('?') >= 0 ? '&' : '?';
+    var iframe = document.createElement('iframe');
+    iframe.src = src + join + 'autoplay=1';
+    iframe.title = 'Video';
+    iframe.setAttribute('allow', 'autoplay; encrypted-media; fullscreen; picture-in-picture; clipboard-write');
+    iframe.setAttribute('allowfullscreen', '');
+    iframe.setAttribute('frameborder', '0');
+    iframe.setAttribute('loading', 'eager');
+    facade.innerHTML = '';
+    facade.classList.remove('mmr-rutube-facade');
+    facade.classList.add('mmr-rutube-loaded', 'imm-video-embed');
+    facade.removeAttribute('data-rutube-src');
+    facade.appendChild(iframe);
+  };
+  root.addEventListener('click', function (event) {
+    var btn = event.target.closest('.mmr-rutube-play');
+    if (!btn) return;
+    var facade = btn.closest('.mmr-rutube-facade');
+    if (!facade) return;
+    event.preventDefault();
+    activateFacade(facade);
+  });
+})();
+</script>
+</main>

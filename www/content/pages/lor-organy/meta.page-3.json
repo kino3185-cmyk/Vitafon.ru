@@ -3,5 +3,51 @@
  "title": "ЛОР-органы",
  "body_class": "",
  "meta": "<meta content=\"Статьи раздела «ЛОР-органы»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" name=\"description\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"website\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"ЛОР-органы\" property=\"og:title\"/>\n<meta content=\"Статьи раздела «ЛОР-органы»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/lor-organy?page=3\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"ЛОР-органы\" name=\"twitter:title\"/>\n<meta content=\"Статьи раздела «ЛОР-органы»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/lor-organy?page=3#webpage\",\"url\":\"https://immunitet.org/lor-organy?page=3\",\"name\":\"ЛОР-органы\",\"description\":\"Статьи раздела «ЛОР-органы»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/lor-organy?page=3#webpage\",\"url\":\"https://immunitet.org/lor-organy?page=3\",\"name\":\"ЛОР-органы\",\"description\":\"Статьи раздела «ЛОР-органы»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/kak-i-chem-lechit-anginu-u-detej",
+   "section_id": "17",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Тонзиллит (ангина)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/Angina/article-angina-u-detey-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Angina/article-angina-u-detey-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Как и чем лечить ангину у детей? Ответы врача на вопросы родителей.\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/Angina/article-angina-u-detey-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Как и чем лечить ангину у детей? Ответы врача на вопросы родителей.",
+   "excerpt": "Ангина у ребенка – заболевание, в отношении которого у родителей возникает множество вопросов. Ведь эта болезнь отличается не только тяжелым течением, но и риском развития опаснейших осложнений",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/lechenie-anginy-u-detej-v-domashnih-usloviyah",
+   "section_id": "17",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Тонзиллит (ангина)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/Angina/article-lechenie-detey-angina-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Angina/article-lechenie-detey-angina-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Лечение ангины у детей в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/Angina/article-lechenie-detey-angina-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Лечение ангины у детей в домашних условиях",
+   "excerpt": "Ангина у ребенка – опасное заболевание, требующее принятия незамедлительных мер по её лечению. Ведь ревматизм, пороки сердца, почек (гломерулонефрит) у детей развиваются в результате позднего обнаружения и неправильного лечения этой болезни",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/kak-lechit-anginu-u-vzroslyh",
+   "section_id": "17",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Тонзиллит (ангина)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/Angina/angina-u-vsroslih-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Angina/angina-u-vsroslih-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Медицинские способы лечения ангины у взрослых\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/Angina/angina-u-vsroslih-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Медицинские способы лечения ангины у взрослых",
+   "excerpt": "Боль в суставах и в сердце. Неприятные ощущения в области почек. Это не признаки старости, это проблемы, которые легко могут возникнуть из-за ангины",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-tonzillita-anginy-vitafonom",
+   "section_id": "17",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Тонзиллит (ангина)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/Angina/article-tonsilitis-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Angina/article-tonsilitis-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения тонзиллита (ангины) Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/Angina/article-tonsilitis-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Методика лечения тонзиллита (ангины) Витафоном",
+   "excerpt": "Представляем официальную (исправленную) методику лечения тонзиллита (ангины) при помощи медицинских аппаратов Витафон",
+   "_tpl": "article/card"
+  }
+ ]
 }

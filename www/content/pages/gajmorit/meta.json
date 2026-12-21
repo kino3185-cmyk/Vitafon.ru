@@ -3,5 +3,106 @@
  "title": "Синусит (гайморит)",
  "body_class": "",
  "meta": "<meta content=\"Статьи раздела «Синусит (гайморит)»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" name=\"description\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"website\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Синусит (гайморит)\" property=\"og:title\"/>\n<meta content=\"Статьи раздела «Синусит (гайморит)»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/gajmorit\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Синусит (гайморит)\" name=\"twitter:title\"/>\n<meta content=\"Статьи раздела «Синусит (гайморит)»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
- "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/gajmorit#webpage\",\"url\":\"https://immunitet.org/gajmorit\",\"name\":\"Синусит (гайморит)\",\"description\":\"Статьи раздела «Синусит (гайморит)»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>"
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/gajmorit#webpage\",\"url\":\"https://immunitet.org/gajmorit\",\"name\":\"Синусит (гайморит)\",\"description\":\"Статьи раздела «Синусит (гайморит)»: понятные материалы, профилактика и практические рекомендации на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/vidy-gajmorita-lechenie",
+   "section_id": "14",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Синусит (гайморит)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-sinusitus-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-sinusitus-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Виды гайморита и их лечение\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-sinusitus-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Виды гайморита и их лечение",
+   "excerpt": "Эффективность лечения напрямую зависит от правильной диагностики вида гайморита. Причины и виды заболевания могут быть настолько разные, что и способы лечения могут отличаться принципиально",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/gajmorit-simptomy-priznaki",
+   "section_id": "14",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Синусит (гайморит)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/article-sinusitis-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/article-sinusitis-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Гайморит: симптомы, признаки и причины\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/article-sinusitis-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Гайморит: симптомы, признаки и причины",
+   "excerpt": "Гайморит – заболевание коварное тем, что первые симптомы и признаки гайморита очень похожи на банальную простуду и поэтому часто остаются без должного внимания",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-gajmorita-vitafon",
+   "section_id": "14",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Синусит (гайморит)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/Gajmorit/article-lechenie-gaimorita-vitafon-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Gajmorit/article-lechenie-gaimorita-vitafon-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения гайморита при помощи аппарата Витафон\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/Gajmorit/article-lechenie-gaimorita-vitafon-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Методика лечения гайморита при помощи аппарата Витафон",
+   "excerpt": "Представляем официальную методику лечения гайморита в стадии ремиссии, разработанную компанией ООО «Витафон»",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/lechenie-gajmorita-narodnymi-sredstvami-samye-ehffektivnye",
+   "section_id": "14",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Синусит (гайморит)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-gaimorit-narod-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-gaimorit-narod-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Самые эффективные народные средства лечения гайморита\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-gaimorit-narod-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Самые эффективные народные средства лечения гайморита",
+   "excerpt": "Лечение гайморита даже самыми эффективными народными методами в домашних условиях без обращения к врачу грозить переходом болезни в хроническую форму и развитием серьезных осложнений",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/lechenie-gajmorita-v-domashnih-usloviyah",
+   "section_id": "14",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Синусит (гайморит)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-sopli-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-sopli-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Симптомы и лечение гайморита в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-sopli-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Симптомы и лечение гайморита в домашних условиях",
+   "excerpt": "Многие боятся прокола пазухи носа и выбирают лечение гайморита в домашних условиях, но стоит знать о «подводных камнях» такого лечения и возможных осложнениях",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/sinusit-simptomy-lechenie",
+   "section_id": "14",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Синусит (гайморит)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/rinit/sinusitis-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/rinit/sinusitis-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Симптомы и лечение синусита\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/rinit/sinusitis-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Симптомы и лечение синусита",
+   "excerpt": "Время не стоит на месте, а методы лечения совершенствуются, и такое тяжелейшее заболевание носа, как синусит, можно вылечить, не прибегая к проколу (пункции)",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/gajmorit-simptomy-i-lechenie-u-detej",
+   "section_id": "14",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Синусит (гайморит)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/rinit/article-gaimorit-u-detey-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/rinit/article-gaimorit-u-detey-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Симптомы и эффективное лечение гайморита у детей\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/rinit/article-gaimorit-u-detey-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Симптомы и эффективное лечение гайморита у детей",
+   "excerpt": "Гайморит у детей – проблема достаточно распространенная. Нередко родители боятся этого диагноза, считая заболевание серьезным и даже опасным",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/hronicheskij-gajmorit",
+   "section_id": "14",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Синусит (гайморит)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/rinit/haimoritis-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/rinit/haimoritis-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Современные эффективные способы лечения хронического гайморита\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/rinit/haimoritis-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Современные эффективные способы лечения хронического гайморита",
+   "excerpt": "Что такое хронический гайморит? Узнаем о симптомах, причинах, диагностике и способах лечения хронического гайморита у взрослых. Как распознать обострение и избежать осложнений?",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/lechenie-gajmorita",
+   "section_id": "14",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Синусит (гайморит)",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/Gajmorit/lechenie-haimoritis-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Gajmorit/lechenie-haimoritis-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективные способы лечения гайморита\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/Gajmorit/lechenie-haimoritis-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Эффективные способы лечения гайморита",
+   "excerpt": "Заболевание само по себе не пройдет, поэтому лечение гайморита является обязательным! Вылечить его без осложнений можно только применяя эффективные способы",
+   "_tpl": "article/card"
+  }
+ ]
 }
