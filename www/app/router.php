@@ -72,6 +72,11 @@ function route_request()
     }
 
     $page = load_page($clean, isset($_GET['page']) ? (int) $_GET['page'] : 0);
+    // разделы блога теперь целиком на одной странице (app/blog.php)
+    if ($page !== null && $page['type'] === 'blog-category' && isset($_GET['page'])) {
+        redirect(B . $clean);
+        return;
+    }
     if ($page === null) {
         not_found();
         return;
@@ -143,6 +148,9 @@ function load_page($path, $page_no)
         $page['main'] = preg_replace_callback('/\{\{part:([a-z0-9\/-]+)\}\}\n?/', function ($m) {
             return file_get_contents(ROOT . '/templates/parts/' . $m[1] . '.html');
         }, $page['main']);
+        if ($page['type'] === 'blog-category' && $page_no === 0) {
+            $page = blog_category_prepare($page, $dir, $path);
+        }
         if (!empty($page['cards'])) {
             // {{card:N}} — карточка товара из общего шаблона product/card
             $cards = $page['cards'];

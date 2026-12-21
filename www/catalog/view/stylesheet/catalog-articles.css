@@ -659,3 +659,20 @@ html[data-theme="dark"] #imm-catalog .imm-section-index__item.is-active {
 #imm-catalog .imm-catalog__section-title a:focus-visible {
   color: var(--imm-cat-accent);
 }
+
+/* Хлебные крошки раздела блога (ТЗ, п. 14). */
+.imm-breadcrumbs { margin: 0 0 20px; }
+.imm-breadcrumbs ol { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 0; margin: 0; padding: 0; list-style: none; font-family: TildaSans, Arial, sans-serif; font-size: 14px; line-height: 1.5; color: var(--imm-cat-soft); }
+.imm-breadcrumbs li { display: inline-flex; align-items: center; }
+.imm-breadcrumbs li + li::before { content: ""; width: 6px; height: 6px; margin: 0 10px; border-top: 1px solid currentColor; border-right: 1px solid currentColor; transform: rotate(45deg); }
+.imm-breadcrumbs a { color: var(--imm-cat-muted); text-decoration: none; }
+.imm-breadcrumbs a:hover, .imm-breadcrumbs a:focus-visible { color: var(--imm-cat-accent); text-decoration: underline; }
+.imm-breadcrumbs [aria-current] { color: var(--imm-cat-ink); }
+
+/* Кнопка "Показать еще" вместо подгрузки при прокрутке (п. 15). */
+.imm-catalog__more { display: flex; justify-content: center; margin-top: 40px; }
+.imm-catalog__more-button { min-height: 48px; padding: 0 32px; border: 1px solid var(--imm-cat-ink); border-radius: 999px; background: transparent; color: var(--imm-cat-ink); font-family: TildaSans, Arial, sans-serif; font-size: 15px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; cursor: pointer; transition: background-color .2s, color .2s; }
+.imm-catalog__more-button:hover, .imm-catalog__more-button:focus-visible { background: var(--imm-cat-ink); color: #fff; }
+.imm-catalog__more-button[hidden] { display: none; }
+.imm-catalog__empty { margin: 32px 0 0; text-align: center; color: var(--imm-cat-muted); font-size: 16px; }
+html[data-theme="dark"] .imm-catalog__more-button:hover, html[data-theme="dark"] .imm-catalog__more-button:focus-visible { color: #111; }
