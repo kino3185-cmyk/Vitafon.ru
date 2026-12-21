@@ -73,6 +73,8 @@
 <div class="imm-mega-editorial__col imm-mega-editorial__col--topics">
 <span class="imm-mega-editorial__label">Разделы</span>
 <ul class="imm-mega-editorial__topics">
+<li><a href="<?= B ?>/estestvennye-metody-ozdorovleniya">Естественные методы оздоровления</a></li>
+<li><a href="<?= B ?>/vibroakusticheskiy-metod">Виброакустический метод</a></li>
 <li><a href="<?= B ?>/ob_immunitete">Об иммунитете</a></li>
 <li><a href="<?= B ?>/o_zakalivanii">О закаливании</a></li>
 <li><a href="<?= B ?>/ob-ochischenii-organizma">Об очищении организма</a></li>

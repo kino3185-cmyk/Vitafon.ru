@@ -676,3 +676,31 @@ html[data-theme="dark"] #imm-catalog .imm-section-index__item.is-active {
 .imm-catalog__more-button[hidden] { display: none; }
 .imm-catalog__empty { margin: 32px 0 0; text-align: center; color: var(--imm-cat-muted); font-size: 16px; }
 html[data-theme="dark"] .imm-catalog__more-button:hover, html[data-theme="dark"] .imm-catalog__more-button:focus-visible { color: #111; }
+
+/* Структура разделов на главных страницах блога (ТЗ, п. 11, 13). */
+.imm-blog-tree { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 56px; align-items: start; margin-top: 8px; margin-bottom: 48px; }
+.imm-blog-tree__title { margin: 0 0 8px; font-family: var(--imm-font-heading); font-size: 28px; font-weight: 500; letter-spacing: var(--imm-heading-tracking); line-height: 1.2; }
+.imm-blog-tree__title a { color: var(--imm-cat-ink); text-decoration: none; }
+.imm-blog-tree__title a:hover, .imm-blog-tree__title a:focus-visible { color: var(--imm-cat-accent); }
+.imm-blog-tree__group { border-bottom: 1px solid var(--imm-cat-line); }
+.imm-blog-tree__group summary { display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 12px 0; list-style: none; cursor: pointer; color: var(--imm-cat-ink); font-family: TildaSans, Arial, sans-serif; font-size: 18px; line-height: 1.35; }
+.imm-blog-tree__group summary::-webkit-details-marker { display: none; }
+.imm-blog-tree__group summary::after { content: ""; flex: none; width: 9px; height: 9px; margin: 0 4px 4px 0; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg); transition: transform .2s; }
+.imm-blog-tree__group[open] summary::after { margin: 4px 4px 0 0; transform: rotate(-135deg); }
+.imm-blog-tree__group summary:hover .imm-blog-tree__name, .imm-blog-tree__group summary:focus-visible .imm-blog-tree__name { color: var(--imm-cat-accent); }
+.imm-blog-tree__name { flex: 1; }
+.imm-blog-tree__count { color: var(--imm-cat-soft); font-size: 14px; }
+.imm-blog-tree__group--link a { display: flex; align-items: center; min-height: 56px; padding: 12px 0; color: var(--imm-cat-ink); font-size: 18px; text-decoration: none; }
+.imm-blog-tree__body { padding: 0 0 20px; }
+.imm-blog-tree__sub { margin: 14px 0 6px; font-size: 14px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--imm-cat-soft); }
+.imm-blog-tree__sub a { color: inherit; text-decoration: none; }
+.imm-blog-tree__sub a:hover, .imm-blog-tree__sub a:focus-visible { color: var(--imm-cat-accent); }
+.imm-blog-tree__list { margin: 0; padding: 0; list-style: none; }
+.imm-blog-tree__list li { padding: 5px 0; }
+.imm-blog-tree__list a { color: var(--imm-cat-muted); font-size: 16px; line-height: 1.45; text-decoration: none; }
+.imm-blog-tree__list a:hover, .imm-blog-tree__list a:focus-visible { color: var(--imm-cat-accent); text-decoration: underline; }
+.imm-blog-tree__all { display: inline-block; margin-top: 12px; color: var(--imm-cat-accent); font-size: 15px; font-weight: 600; }
+@media (max-width: 767px) {
+  .imm-blog-tree { grid-template-columns: minmax(0, 1fr); }
+  .imm-blog-tree__col + .imm-blog-tree__col .imm-blog-tree__title { margin-top: 32px; }
+}

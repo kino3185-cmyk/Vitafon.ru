@@ -4,6 +4,7 @@
  * $page — данные страницы из content/pages (см. app/router.php), $path — её адрес.
  */
 $canonical = SITE_URL . ($path === '/' ? '/' : $path);
+ob_start();
 ?><!DOCTYPE html>
 <html data-base="<?= e(B) ?>" data-language="ru-ru" dir="ltr" lang="ru">
 <head>
@@ -30,3 +31,4 @@ if (isset($page['template'])) {
 ?>
 <?php render('partials/footer'); ?>
 </body></html>
+<?php echo asset_versions(ob_get_clean()); ?>

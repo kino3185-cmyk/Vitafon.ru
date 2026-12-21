@@ -65,6 +65,13 @@ function blog_category_prepare(array $page, $dir, $path)
         }
         return $m[1] . blog_breadcrumbs($page['main'], $path, $m[2]) . "\n<h1>" . $m[2] . '</h1>' . $lead;
     }, $main, 1);
+    // главные страницы блога: структура разделов сразу видна, вместо свернутой навигации (п. 11, 13)
+    if (in_array($path, array('/stati', '/lechenie-zabolevanij', '/nauchnaya_osnova'), true)) {
+        $tree = blog_tree_html($path);
+        $main = preg_replace_callback('#<details class="imm-section-index container">.*?</details>#s', function () use ($tree) {
+            return $tree;
+        }, $main, 1);
+    }
     $page['main'] = $main;
     return $page;
 }
@@ -117,4 +124,129 @@ function blog_breadcrumbs($main, $path, $title)
         $html .= '<meta content="' . ($n + 1) . '" itemprop="position"/></li>';
     }
     return $html . '</ol></nav>';
+}
+
+/* ---------- Структура разделов на главных страницах блога (ТЗ, п. 11, 13) ---------- */
+
+/** Статьи раздела: все страницы, без повторов. [[href, title], ...] */
+function blog_cards($path)
+{
+    $dir = ROOT . '/content/pages' . $path;
+    $files = glob($dir . '/meta.page-*.json');
+    natsort($files);
+    array_unshift($files, $dir . '/meta.json');
+    $list = array();
+    foreach ($files as $file) {
+        if (!is_file($file)) {
+            continue;
+        }
+        $meta = json_decode(file_get_contents($file), true);
+        foreach (isset($meta['cards']) ? $meta['cards'] : array() as $card) {
+            $href = str_replace('{{B}}', '', $card['href']);
+            $list[$href] = array($href, $card['title']);
+        }
+    }
+    return $list;
+}
+
+/** Группы корневого раздела по его навигации: [{href, title, children:[{href,title}]}]. */
+function blog_groups($root)
+{
+    $main = file_get_contents(ROOT . '/content/pages' . $root . '/main.html');
+    preg_match_all('#<a (?:aria-current="page" )?class="imm-section-index__item([^"]*)" href="\{\{B\}\}([^"]*)">\s*<span>(.*?)</span>#s', $main, $m, PREG_SET_ORDER);
+    $groups = array();
+    foreach ($m as $i => $item) {
+        if ($i === 0) {
+            continue; // "Все материалы"
+        }
+        $node = array('href' => $item[2], 'title' => trim($item[3]), 'children' => array());
+        if (strpos($item[1], 'is-nested') !== false && $groups) {
+            $groups[count($groups) - 1]['children'][] = $node;
+        } else {
+            $groups[] = $node;
+        }
+    }
+    return $groups;
+}
+
+function blog_is_category($path)
+{
+    return is_file(ROOT . '/content/pages' . $path . '/meta.json')
+        && strpos(file_get_contents(ROOT . '/content/pages' . $path . '/meta.json'), '"blog-category"') !== false;
+}
+
+function blog_links($items)
+{
+    $html = '<ul class="imm-blog-tree__list">';
+    foreach ($items as $a) {
+        $html .= '<li><a href="{{B}}' . e($a[0]) . '">' . e($a[1]) . '</a></li>';
+    }
+    return $html . '</ul>';
+}
+
+/** Одна группа: заголовок с числом статей, по клику список подразделов и статей. */
+function blog_group_html($g)
+{
+    $seen = array();
+    $all = blog_is_category($g['href']) ? blog_cards($g['href']) : array();
+    $body = '';
+    foreach ($g['children'] as $c) {
+        if (blog_is_category($c['href'])) {
+            $cards = blog_cards($c['href']);
+            $all += $cards;
+            $body .= '<p class="imm-blog-tree__sub"><a href="{{B}}' . e($c['href']) . '">' . e($c['title']) . '</a></p>' . blog_links($cards);
+            foreach ($cards as $href => $_) {
+                $seen[$href] = true;
+            }
+        } else {
+            $all[$c['href']] = array($c['href'], $c['title']);
+            $body .= '<p class="imm-blog-tree__sub"><a href="{{B}}' . e($c['href']) . '">' . e($c['title']) . '</a></p>';
+            $seen[$c['href']] = true;
+        }
+    }
+    $own = array();
+    foreach ($all as $href => $a) {
+        if (empty($seen[$href])) {
+            $own[] = $a;
+        }
+    }
+    if ($own) {
+        $body = ($g['children'] ? '<p class="imm-blog-tree__sub">Общие статьи</p>' : '') . blog_links($own) . $body;
+    }
+    if (!$all) {
+        return '<div class="imm-blog-tree__group imm-blog-tree__group--link"><a href="{{B}}' . e($g['href']) . '">' . e($g['title']) . '</a></div>';
+    }
+    if (blog_is_category($g['href'])) {
+        $body .= '<a class="imm-blog-tree__all" href="{{B}}' . e($g['href']) . '">Все статьи раздела</a>';
+    }
+    return '<details class="imm-blog-tree__group"><summary><span class="imm-blog-tree__name">' . e($g['title'])
+        . '</span><span class="imm-blog-tree__count">' . count($all) . '</span></summary>'
+        . '<div class="imm-blog-tree__body">' . $body . '</div></details>';
+}
+
+/** Блок структуры: на /stati оба корневых раздела, на корневом разделе его группы в две колонки. */
+function blog_tree_html($path)
+{
+    $roots = array('/nauchnaya_osnova' => 'Научная основа', '/lechenie-zabolevanij' => 'Лечение заболеваний');
+    $html = '<section aria-label="Разделы статей" class="imm-blog-tree container">';
+    if ($path === '/stati') {
+        foreach ($roots as $root => $title) {
+            $html .= '<div class="imm-blog-tree__col"><h2 class="imm-blog-tree__title"><a href="{{B}}' . $root . '">' . $title . '</a></h2>';
+            foreach (blog_groups($root) as $g) {
+                $html .= blog_group_html($g);
+            }
+            $html .= '</div>';
+        }
+    } else {
+        $groups = blog_groups($path);
+        $half = (int) ceil(count($groups) / 2);
+        foreach (array(array_slice($groups, 0, $half), array_slice($groups, $half)) as $col) {
+            $html .= '<div class="imm-blog-tree__col">';
+            foreach ($col as $g) {
+                $html .= blog_group_html($g);
+            }
+            $html .= '</div>';
+        }
+    }
+    return $html . '</section>';
 }

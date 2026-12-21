@@ -1,0 +1,141 @@
+{
+ "type": "blog-category",
+ "title": "Виброакустический метод",
+ "body_class": "",
+ "meta": "<meta content=\"Виброакустическая терапия и аппараты Витафон: как работает фонирование, исследования, инструкции, противопоказания и отзывы врачей.\" name=\"description\"/> <meta content=\"index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1\" name=\"robots\"/>\n<meta content=\"website\" property=\"og:type\"/>\n<meta content=\"Иммунитет\" property=\"og:site_name\"/>\n<meta content=\"Виброакустический метод\" property=\"og:title\"/>\n<meta content=\"Виброакустическая терапия и аппараты Витафон: как работает фонирование, исследования, инструкции, противопоказания и отзывы врачей.\" property=\"og:description\"/>\n<meta content=\"https://immunitet.org/vibroakusticheskiy-metod\" property=\"og:url\"/>\n<meta content=\"ru_RU\" property=\"og:locale\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" property=\"og:image\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Виброакустический метод\" name=\"twitter:title\"/>\n<meta content=\"Виброакустическая терапия и аппараты Витафон: как работает фонирование, исследования, инструкции, противопоказания и отзывы врачей.\" name=\"twitter:description\"/>\n<meta content=\"https://immunitet.org/image/data/2immunitet-org-logotype.png\" name=\"twitter:image\"/>",
+ "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/vibroakusticheskiy-metod#webpage\",\"url\":\"https://immunitet.org/vibroakusticheskiy-metod\",\"name\":\"Виброакустический метод\",\"description\":\"Виброакустическая терапия и аппараты Витафон: как работает фонирование, исследования, инструкции, противопоказания и отзывы врачей.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
+ "cards": [
+  {
+   "href": "{{B}}/nauchnaya_osnova/vitafon_otzyvy_vrachej",
+   "section_id": "1",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Виброакустический метод",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-reviews-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-reviews-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Видео отзывы врачей и пользователей о Витафоне\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-reviews-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Видео отзывы врачей и пользователей о Витафоне",
+   "excerpt": "Витафон видео отзывы врачей и пользователей, а также ссылки на сайты с отзывами пользователей, отрицательные отзывы",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/vitafon_instrukciya_po_primeneniyu",
+   "section_id": "1",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Виброакустический метод",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/article-instrukcii-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/article-instrukcii-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Инструкции по применению аппаратов Витафон\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/article-instrukcii-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Инструкции по применению аппаратов Витафон",
+   "excerpt": "Самые актуальные инструкции по применению и методики фонирования от производителя ко всем аппаратам Витафон можно посмотреть и скачать на этой странице.",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/issledovaniya-po-vibroakusticheskoj-terapii",
+   "section_id": "1",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Виброакустический метод",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/issledovania-po-vibroacousctic-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/issledovania-po-vibroacousctic-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Исследования и литература по виброакустической терапии (фонированию)\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/issledovania-po-vibroacousctic-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Исследования и литература по виброакустической терапии (фонированию)",
+   "excerpt": "Данные издания могут быть полезны медицинским работниками, студентам медицинских вузов, а также всем, кто интересуется ресурсным подходом к здоровью",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/istoria-odnogo-otkrytia",
+   "section_id": "1",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Виброакустический метод",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/Fedorova-V.A-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Fedorova-V.A-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"История гениального открытия Федорова В.А.\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/Fedorova-V.A-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "История гениального открытия Федорова В.А.",
+   "excerpt": "Открытие оказалось как и все гениальное просто. Результат превзошел ожидания и поразил врачей. Аппарат был назван Витафон или «звуки жизни» (пер. с латыни).",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/voprosi-vitafon",
+   "section_id": "1",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Виброакустический метод",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-vitafon5-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-vitafon5-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Как выбрать аппарат?\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-vitafon5-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Как выбрать аппарат?",
+   "excerpt": "Как выбрать модель аппарата Витафон: отличия комплектаций, дополнительные функции и на что обратить внимание перед покупкой.",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/apparati_vitafon",
+   "section_id": "1",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Виброакустический метод",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-vitafon5-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-vitafon5-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Лечение и профилактика заболеваний при помощи аппаратов Витафон\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-vitafon5-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Лечение и профилактика заболеваний при помощи аппаратов Витафон",
+   "excerpt": "\"Витафон\" воздействует на причину болезни и повышает иммунитет, а не борется со следствиями, как это часто бывает при использовании лекарственных препаратов",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/mikrovibratsija",
+   "section_id": "1",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Виброакустический метод",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-vibration-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-vibration-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Микровибрация - пятый ресурс организма\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-vibration-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Микровибрация - пятый ресурс организма",
+   "excerpt": "Микровибрация стимулирует и придает организму сил самостоятельно справляться с заболеваниями, ускоряются регенеративные процессы и повышается иммунитет.",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/oblasti-vozdejstvija",
+   "section_id": "1",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Виброакустический метод",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-woman-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-woman-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Области воздействия и места установки виброфонов\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-woman-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Области воздействия и места установки виброфонов",
+   "excerpt": "Области воздействия и места установки виброфонов аппаратов Витафон",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/pribor-vitafon-protivopokazaniya",
+   "section_id": "1",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Виброакустический метод",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/protivopokazania-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/protivopokazania-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Противопоказания для фонирования аппаратом Витафон\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/protivopokazania-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Противопоказания для фонирования аппаратом Витафон",
+   "excerpt": "Противопоказано ли кому-либо говорить? Этот вопрос звучит также странно, как и противопоказания для фонирования, поскольку человеческая речь и фонирование по звуковой амплитуде и частоте совершенно одинаковые воздействия",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/licenses-and-certificates",
+   "section_id": "1",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Виброакустический метод",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-dokumentacia-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-dokumentacia-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Разрешительная документация на продукцию ООО Витафон\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-dokumentacia-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Разрешительная документация на продукцию ООО Витафон",
+   "excerpt": "Предлагаем ознакомиться с разрешительной документацией на продажу и использование продукции ООО Витафон",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/nejromyshechnaya-amortizaciya",
+   "section_id": "1",
+   "date": "обновлено 09.09.2026",
+   "datetime": "",
+   "tag": "Виброакустический метод",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-freddie-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-freddie-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Система нейромышечной амортизации организма\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-freddie-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Система нейромышечной амортизации организма",
+   "excerpt": "Нейромышечная амортизация - это система организма, защищающая суставы и позвоночник от разрушительного воздействия ударных нагрузок при повседневной жизни",
+   "_tpl": "article/card"
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/vitafon-fonirovanie",
+   "section_id": "1",
+   "date": "обновлено 02.10.2026",
+   "datetime": "",
+   "tag": "Виброакустический метод",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/phonirovanie-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/phonirovanie-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Что такое фонирование?\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/phonirovanie-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "title": "Что такое фонирование?",
+   "excerpt": "Фонирование приборами Витафон: физиотерапевтические процедуры для улучшения лимфотока и кровотока при артрите, артрозе, болях в спине и реабилитации.",
+   "_tpl": "article/card"
+  }
+ ]
+}

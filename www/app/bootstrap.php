@@ -26,3 +26,15 @@ function render($template, array $vars = array())
     extract($vars, EXTR_SKIP);
     include ROOT . '/templates/' . $template . '.php';
 }
+
+/**
+ * Добавляет к своим стилям и скриптам ?v=дата изменения файла: браузер хранит
+ * их неделю, а с меткой после правки сразу берет новый файл.
+ */
+function asset_versions($html)
+{
+    return preg_replace_callback('#((?:href|src)=")(' . preg_quote(B, '#') . '/catalog/view/[^"?]+\.(?:css|js))"#', function ($m) {
+        $file = ROOT . substr($m[2], strlen(B));
+        return $m[1] . $m[2] . (is_file($file) ? '?v=' . filemtime($file) : '') . '"';
+    }, $html);
+}
