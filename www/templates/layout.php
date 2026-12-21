@@ -14,7 +14,7 @@ ob_start();
 
 <?php render('assets/' . $page['type']); ?>
 <link href="<?= e($canonical) ?>" rel="canonical"/>
-<?= $page['ld'] ?>
+<?= schema_fix_ld($page['ld'], $path) . schema_extra($page, $path) ?>
 
 <?php render('partials/head-bottom'); ?>
 </head>

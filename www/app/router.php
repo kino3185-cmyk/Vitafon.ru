@@ -35,6 +35,12 @@ function route_request()
         return;
     }
 
+    // Старая карта сайта OpenCart
+    if (isset($_GET['route']) && $_GET['route'] === 'information/sitemap') {
+        redirect(B . '/karta-sajta');
+        return;
+    }
+
     // Прочие запросы к старому движку (капча, поиск OpenCart) не обслуживаются.
     if (isset($_GET['route'])) {
         not_found();
@@ -81,10 +87,12 @@ function route_request()
         not_found();
         return;
     }
-    // страницы разделов блога собираются из чужих страниц, у них 304 не отдаем
-    $is_blog = $page['type'] === 'blog-category';
-    header('Cache-Control: no-cache');
-    if (!$is_blog && not_modified(max($page['mtime'], templates_mtime()))) {
+    // разделы блога собираются из карточек статей: их дата меняется вместе с любой страницей сайта
+    $time = max($page['mtime'], templates_mtime());
+    if ($page['type'] === 'blog-category') {
+        $time = max($time, content_mtime());
+    }
+    if (not_modified($time)) {
         return;
     }
     render('layout', array('page' => $page, 'path' => $clean));
@@ -124,6 +132,17 @@ function templates_mtime()
     return $time;
 }
 
+/** Самая поздняя дата изменения страниц сайта (для разделов блога). */
+function content_mtime()
+{
+    $time = 0;
+    $it = new RecursiveIteratorIterator(new RecursiveDirectoryIterator(ROOT . '/content', FilesystemIterator::SKIP_DOTS));
+    foreach ($it as $file) {
+        $time = max($time, $file->getMTime());
+    }
+    return $time;
+}
+
 /** Читает страницу из content/pages. Возвращает null, если такой нет. */
 function load_page($path, $page_no)
 {
@@ -157,6 +176,15 @@ function load_page($path, $page_no)
         $page['main'] = preg_replace_callback('/\{\{part:([a-z0-9\/-]+)\}\}\n?/', function ($m) {
             return file_get_contents(ROOT . '/templates/parts/' . $m[1] . '.html');
         }, $page['main']);
+        if ($page['type'] === 'article' && preg_match('#<h1 data-audio-segment="article-title">(.*?)</h1>#s', $page['main'], $h)) {
+            // крошки над заголовком статьи (п. 14)
+            $crumbs = article_breadcrumbs($path, html_entity_decode(strip_tags($h[1]), ENT_QUOTES, 'UTF-8'));
+            $page['main'] = preg_replace('#(<div class="imm-article-title-frame">\s*)#', '$1' . str_replace(array('\\', '$'), array('\\\\', '\\$'), $crumbs) . "\n", $page['main'], 1);
+        }
+        if (strpos($page['main'], '{{sitemap}}') !== false) {
+            $page['main'] = str_replace('{{sitemap}}', sitemap_html(), $page['main']);
+            $page['mtime'] = max($page['mtime'], content_mtime());
+        }
         if ($page['type'] === 'blog-category' && $page_no === 0) {
             $page = blog_category_prepare($page, $dir, $path);
         }

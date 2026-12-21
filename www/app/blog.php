@@ -26,7 +26,12 @@ function blog_category_prepare(array $page, $dir, $path)
     $seen = array();
     $unique = array();
     foreach ($cards as $card) {
-        $href = str_replace('{{B}}', '', $card['href']);
+        // карточка ведет сразу на конечный адрес, карточки несуществующих статей не выводим (п. 51, 52)
+        $href = blog_card_target(str_replace('{{B}}', '', $card['href']));
+        if ($href === null) {
+            continue;
+        }
+        $card['href'] = '{{B}}' . $href;
         $card['views'] = isset($views[$href]) ? $views[$href] : 0;
         if (!isset($seen[$card['href']])) {
             $seen[$card['href']] = true;
@@ -81,8 +86,27 @@ function blog_category_prepare(array $page, $dir, $path)
     return $page;
 }
 
-/** Цепочка "Главная → Статьи → Раздел → Подраздел" по навигации раздела. */
+/** Конечный адрес статьи из карточки: через карту редиректов; null, если такой страницы нет. */
+function blog_card_target($href)
+{
+    static $redirects = null;
+    if ($redirects === null) {
+        $redirects = json_decode(file_get_contents(ROOT . '/content/redirects.json'), true);
+    }
+    if (isset($redirects[$href])) {
+        $href = $redirects[$href];
+    }
+    return is_file(ROOT . '/content/pages' . $href . '/meta.json') ? $href : null;
+}
+
+/** Хлебные крошки раздела блога (п. 14). */
 function blog_breadcrumbs($main, $path, $title)
+{
+    return breadcrumbs_html(blog_chain($main, $path, $title));
+}
+
+/** Цепочка "Главная → Статьи → Раздел → Подраздел" по навигации раздела: [[адрес, название], ...]. */
+function blog_chain($main, $path, $title)
 {
     $chain = array(array('/', 'Главная'), array('/stati', 'Статьи'));
     preg_match_all('#<a (aria-current="page" )?class="imm-section-index__item([^"]*)" href="\{\{B\}\}([^"]*)">\s*<span>(.*?)</span>#s', $main, $m, PREG_SET_ORDER);
@@ -116,8 +140,13 @@ function blog_breadcrumbs($main, $path, $title)
     if ($path !== '/stati') {
         $chain[] = array($path, $title);
     }
+    return $chain;
+}
 
-    $html = '<nav aria-label="Хлебные крошки" class="imm-breadcrumbs"><ol itemscope itemtype="https://schema.org/BreadcrumbList">';
+/** Разметка крошек: последняя без ссылки, микроразметка BreadcrumbList (п. 60). */
+function breadcrumbs_html(array $chain, $class = '')
+{
+    $html = '<nav aria-label="Хлебные крошки" class="imm-breadcrumbs' . ($class !== '' ? ' ' . $class : '') . '"><ol itemscope itemtype="https://schema.org/BreadcrumbList">';
     $last = count($chain) - 1;
     foreach ($chain as $n => $c) {
         $html .= '<li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">';
@@ -129,6 +158,43 @@ function blog_breadcrumbs($main, $path, $title)
         $html .= '<meta content="' . ($n + 1) . '" itemprop="position"/></li>';
     }
     return $html . '</ol></nav>';
+}
+
+/**
+ * Крошки статьи: цепочка самого узкого раздела, где статья есть, и сама статья.
+ * Раздел ищется по карточкам разделов блога, поэтому новая статья в разделе
+ * сразу получает правильную цепочку.
+ */
+function article_breadcrumbs($path, $title)
+{
+    static $index = null;
+    if ($index === null) {
+        $index = array();
+        $sizes = array();
+        foreach (glob(ROOT . '/content/pages/*/meta.json') as $file) {
+            $cat = '/' . basename(dirname($file));
+            if (!blog_is_category($cat)) {
+                continue;
+            }
+            $cards = blog_cards($cat);
+            foreach ($cards as $href => $card) {
+                // статья из нескольких разделов относится к самому узкому
+                if (!isset($index[$href]) || count($cards) < $sizes[$href]) {
+                    $index[$href] = $cat;
+                    $sizes[$href] = count($cards);
+                }
+            }
+        }
+    }
+    if (!isset($index[$path])) {
+        return '';
+    }
+    $cat = $index[$path];
+    $main = file_get_contents(ROOT . '/content/pages' . $cat . '/main.html');
+    $cat_title = preg_match('#<div class="container imm-catalog__hero-inner">\s*<h1>(.*?)</h1>#s', $main, $m) ? $m[1] : '';
+    $chain = blog_chain($main, $cat, $cat_title);
+    $chain[] = array($path, e($title));
+    return breadcrumbs_html($chain, 'imm-breadcrumbs--article');
 }
 
 /* ---------- Структура разделов на главных страницах блога (ТЗ, п. 11, 13) ---------- */
@@ -147,7 +213,10 @@ function blog_cards($path)
         }
         $meta = json_decode(file_get_contents($file), true);
         foreach (isset($meta['cards']) ? $meta['cards'] : array() as $card) {
-            $href = str_replace('{{B}}', '', $card['href']);
+            $href = blog_card_target(str_replace('{{B}}', '', $card['href']));
+            if ($href === null) {
+                continue;
+            }
             $list[$href] = array($href, $card['title']);
         }
     }
@@ -184,7 +253,10 @@ function blog_links($items)
 {
     $html = '<ul class="imm-blog-tree__list">';
     foreach ($items as $a) {
-        $html .= '<li><a href="{{B}}' . e($a[0]) . '">' . e($a[1]) . '</a></li>';
+        if (blog_card_target($a[0]) === null) {
+            continue;
+        }
+        $html .= '<li><a href="{{B}}' . e(blog_card_target($a[0])) . '">' . e($a[1]) . '</a></li>';
     }
     return $html . '</ul>';
 }
@@ -348,6 +420,83 @@ function blog_tree_html($path)
     $html = '<section aria-label="Подразделы" class="imm-blog-tree container"><div class="imm-blog-acc" data-blog-acc>';
     foreach (blog_groups($path) as $i => $g) {
         $html .= blog_group_html($g, $i + 1);
+    }
+    return $html . '</div></section>';
+}
+
+/* ---------- Карта сайта для посетителей (/karta-sajta) ---------- */
+
+/** Заголовок страницы по ее h1 (для разделов каталога и служебных страниц). */
+function page_h1($path)
+{
+    $file = ROOT . '/content/pages' . ($path === '/' ? '/index' : $path) . '/main.html';
+    if (is_file($file) && preg_match('#<h1[^>]*>(.*?)</h1>#s', file_get_contents($file), $m)) {
+        return trim(strip_tags($m[1]));
+    }
+    return '';
+}
+
+/** Колонка карты сайта: заголовок-ссылка и список. */
+function sitemap_group($href, $title, $items)
+{
+    $html = '<div class="imm-sitemap__group">';
+    if ($title !== '') {
+        $html .= '<h3><a href="{{B}}' . e($href) . '">' . e($title) . '</a></h3>';
+    }
+    if ($items) {
+        $html .= '<ul>';
+        foreach ($items as $a) {
+            if (blog_card_target($a[0]) === null) {
+                continue; // мертвые пункты навигации в карту не попадают
+            }
+            $html .= '<li><a href="{{B}}' . blog_card_target($a[0]) . '">' . e(strip_tags($a[1])) . '</a></li>';
+        }
+        $html .= '</ul>';
+    }
+    return $html . '</div>';
+}
+
+/** Все разделы, статьи, товары и страницы. Собирается из content, обновлять не нужно. */
+function sitemap_html()
+{
+    $html = '';
+    foreach (array('/nauchnaya_osnova' => 'Научная основа', '/lechenie-zabolevanij' => 'Лечение заболеваний') as $root => $name) {
+        $html .= '<section class="imm-sitemap__section"><h2><a href="{{B}}' . $root . '">' . $name . '</a></h2><div class="imm-sitemap__grid">';
+        foreach (blog_groups($root) as $g) {
+            $items = $g['children'] ? array_map(function ($c) { return array($c['href'], $c['title']); }, $g['children']) : array_values(blog_cards($g['href']));
+            $html .= sitemap_group($g['href'], $g['title'], $items);
+        }
+        $html .= '</div></section>';
+    }
+
+    $cats = array();
+    $products = array();
+    $pages = array();
+    foreach (glob(ROOT . '/content/pages/{*,*/*,*/*/*}/meta.json', GLOB_BRACE) as $file) {
+        $path = str_replace('\\', '/', substr(dirname($file), strlen(ROOT . '/content/pages')));
+        $meta = json_decode(file_get_contents($file), true);
+        if ($meta['type'] === 'store-category' && $path !== '/tovary_zdorovia') {
+            $cats[$path] = page_h1($path);
+        } elseif ($meta['type'] === 'product') {
+            $p = json_decode(file_get_contents(ROOT . '/content/products/' . (int) $meta['product'] . '.json'), true);
+            $products[dirname($path)][] = array($path, $p['name']);
+        } elseif (in_array($meta['type'], array('information', 'quiz'), true) && !in_array($path, array('/karta-sajta', '/404'), true) && page_h1($path) !== '') {
+            $pages[] = array($path, page_h1($path));
+        }
+    }
+    ksort($cats);
+    $html .= '<section class="imm-sitemap__section"><h2><a href="{{B}}/tovary_zdorovia">Товары для здоровья</a></h2><div class="imm-sitemap__grid">';
+    foreach ($cats as $path => $title) {
+        $items = isset($products[$path]) ? $products[$path] : array();
+        usort($items, function ($a, $b) { return strcmp($a[1], $b[1]); });
+        $html .= sitemap_group($path, $title, $items);
+    }
+    $html .= '</div></section>';
+
+    usort($pages, function ($a, $b) { return strcmp($a[1], $b[1]); });
+    $html .= '<section class="imm-sitemap__section"><h2>О сайте и покупке</h2><div class="imm-sitemap__grid imm-sitemap__grid--flat">';
+    foreach (array_chunk($pages, (int) ceil(count($pages) / 3)) as $chunk) {
+        $html .= sitemap_group('', '', $chunk);
     }
     return $html . '</div></section>';
 }

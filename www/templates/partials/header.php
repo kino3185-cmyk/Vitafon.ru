@@ -257,7 +257,7 @@
 <a href="<?= B ?>/o_nas">О нас</a>
 <a href="<?= B ?>/documents">Документы и реквизиты</a>
 <a href="<?= B ?>/contacts">Контакты</a>
-<a href="<?= B ?>/policy">Политика обработки персональных данных</a><a href="<?= B ?>/purchase-terms">Условия покупки, доставки и возврата</a><a href="<?= B ?>/order-consent">Согласие на обработку данных для заказа</a><a href="<?= B ?>/soglasie-na-obrabotku-personalnyh-dannyh">Согласие на обработку персональных данных</a><a href="<?= B ?>/plavila-ispolzovaniya-cookie">Политика использования cookie</a><a href="<?= B ?>/licenses">Лицензии и атрибуция</a><a href="<?= B ?>/?route=information/sitemap">Карта сайта</a> </div>
+<a href="<?= B ?>/policy">Политика обработки персональных данных</a><a href="<?= B ?>/purchase-terms">Условия покупки, доставки и возврата</a><a href="<?= B ?>/order-consent">Согласие на обработку данных для заказа</a><a href="<?= B ?>/soglasie-na-obrabotku-personalnyh-dannyh">Согласие на обработку персональных данных</a><a href="<?= B ?>/plavila-ispolzovaniya-cookie">Политика использования cookie</a><a href="<?= B ?>/licenses">Лицензии и атрибуция</a><a href="<?= B ?>/karta-sajta">Карта сайта</a> </div>
 </div>
 </div>
 </div>

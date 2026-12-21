@@ -411,3 +411,15 @@ html[data-theme="dark"] #cms-blog .imm-article-audio--card .imm-article-audio__p
 /* Видео и встроенные блоки в тексте статьи не шире колонки (на телефоне вылезали на 4 px). */
 #cms-blog iframe, #cms-blog video, #cms-blog embed { max-width: 100%; }
 #cms-blog .imm-article-body p > iframe:only-child { display: block; margin-inline: auto; text-indent: 0; }
+
+/* Хлебные крошки над заголовком статьи (п. 14): путь до раздела, сама статья — заголовок ниже */
+#cms-blog .imm-breadcrumbs--article { margin: 0 0 18px; }
+#cms-blog .imm-breadcrumbs--article ol { justify-content: flex-start; font-size: 14px; }
+#cms-blog .imm-breadcrumbs--article li:last-child { display: none; }
+@media (max-width: 575px) {
+  /* на телефоне только шаг назад, в раздел статьи */
+  #cms-blog .imm-breadcrumbs--article { margin-bottom: 12px; }
+  #cms-blog .imm-breadcrumbs--article li { display: none; }
+  #cms-blog .imm-breadcrumbs--article li:nth-last-child(2) { display: inline-flex; }
+  #cms-blog .imm-breadcrumbs--article li:nth-last-child(2)::before { content: ""; width: 6px; height: 6px; margin: 0 8px 0 2px; border-bottom: 1px solid currentColor; border-left: 1px solid currentColor; border-top: 0; border-right: 0; transform: rotate(45deg); }
+}
