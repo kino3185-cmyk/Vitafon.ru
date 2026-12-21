@@ -720,4 +720,5 @@
 }
 :root {
   --imm-font-heading: Manrope, "Segoe UI", Arial, sans-serif;
+  --imm-heading-tracking: -0.01em;
 }

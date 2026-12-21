@@ -160,7 +160,7 @@ html[data-theme="dark"] .imm-scroll-top:focus-visible {
   font-family: var(--imm-font-heading);
   font-size:clamp(43px,4.15vw,72px);
   font-weight:500;
-  letter-spacing:-.025em;
+  letter-spacing: var(--imm-heading-tracking);
   line-height:.98;
 }
 #cms-blog .imm-article-dek {
@@ -969,7 +969,7 @@ html[data-theme="dark"] #cms-blog .imm-article-body iframe[src*="youtube.com"] {
   color:#171717;
   font-family: var(--imm-font-heading) !important;
   font-weight:500;
-  letter-spacing:-.025em;
+  letter-spacing: var(--imm-heading-tracking);
 }
 #cms-blog .imm-article-body h2 {
   margin:2.4em 0 .75em;
@@ -1091,7 +1091,7 @@ html[data-theme="dark"] #cms-blog .imm-article-body h3:has([style*="font-size: 1
   font-size: clamp(22px, 2.05vw, 28px);
   font-weight: 500;
   font-style: normal;
-  letter-spacing: -.02em;
+  letter-spacing: var(--imm-heading-tracking);
   line-height: 1.28;
   text-align: left;
   text-indent: 0;
@@ -2290,7 +2290,7 @@ html[data-theme="dark"] #cms-blog .imm-comment-notice.is-error {
   font-family: var(--imm-font-heading);
   font-size: clamp(28px, 3.2vw, 40px);
   font-weight: 600;
-  letter-spacing: -.02em;
+  letter-spacing: var(--imm-heading-tracking);
   line-height: 1.12;
 }
 #cms-blog .imm-related-articles__grid {
@@ -3542,7 +3542,7 @@ html[data-theme="dark"] #cms-blog .imm-article-body .imm-doc-card__cta {
   font-size: clamp(24px, 2vw, 28px) !important;
   font-weight: 500 !important;
   font-style: normal !important;
-  letter-spacing: -.02em !important;
+  letter-spacing: var(--imm-heading-tracking) !important;
   line-height: 1.1 !important;
   text-transform: none !important;
 }
@@ -3650,7 +3650,7 @@ html[data-theme="dark"] #cms-blog .imm-article-body .imm-doc-card__cta {
     font-size: clamp(24px, 2.2vw, 30px) !important;
     font-weight: 500 !important;
     font-style: normal;
-    letter-spacing: -.02em;
+    letter-spacing: var(--imm-heading-tracking);
     line-height: 1.1;
   }
   #cms-blog .imm-article-rail-callback__btn {
@@ -3770,7 +3770,7 @@ html[data-theme="dark"] #cms-blog .imm-article-body .imm-doc-card__cta {
   margin: 0 !important;
   color: #1a1714 !important;
   font: 500 clamp(24px, 2.2vw, 30px)/1.1 var(--imm-font-heading) !important;
-  letter-spacing: -.02em !important;
+  letter-spacing: var(--imm-heading-tracking) !important;
   text-align: center !important;
   text-decoration: none !important;
 }
@@ -4035,7 +4035,7 @@ html[data-theme="dark"] #cms-blog .imm-article-toc.is-open .imm-article-toc__lis
   font-size: clamp(24px, 2.4vw, 32px) !important;
   font-weight: 500 !important;
   font-style: normal !important;
-  letter-spacing: -.02em !important;
+  letter-spacing: var(--imm-heading-tracking) !important;
   line-height: 1.15 !important;
 }
 #cms-blog .imm-article-callback__lead,
@@ -4288,7 +4288,7 @@ html[data-theme="dark"] #cms-blog .imm-article-newsletter__btn:focus-visible {
   font-size: clamp(34px, 4.2vw, 56px) !important;
   font-weight: 500 !important;
   font-style: normal !important;
-  letter-spacing: -.03em !important;
+  letter-spacing: var(--imm-heading-tracking) !important;
   line-height: 1.05 !important;
   text-align: center !important;
 }
@@ -4395,7 +4395,7 @@ html[data-theme="dark"] #cms-blog .imm-article-newsletter__btn:focus-visible {
   font-size: clamp(20px, 1.7vw, 27px) !important;
   font-weight: 600 !important;
   font-style: normal !important;
-  letter-spacing: -.02em !important;
+  letter-spacing: var(--imm-heading-tracking) !important;
   line-height: 1.15 !important;
   text-decoration: none !important;
 }
@@ -4501,7 +4501,7 @@ html[data-theme="dark"] #cms-blog .imm-related-articles .imm-outline-tag {
   font-size: clamp(34px, 4.2vw, 56px) !important;
   font-weight: 500 !important;
   font-style: normal !important;
-  letter-spacing: -.03em !important;
+  letter-spacing: var(--imm-heading-tracking) !important;
   line-height: 1.05 !important;
   text-align: center !important;
 }
@@ -4555,7 +4555,7 @@ html[data-theme="dark"] #cms-blog .imm-related-articles .imm-outline-tag {
   font-size: clamp(24px, 2.4vw, 32px) !important;
   font-weight: 500 !important;
   font-style: normal !important;
-  letter-spacing: -.02em !important;
+  letter-spacing: var(--imm-heading-tracking) !important;
   line-height: 1.12 !important;
   text-align: center !important;
 }
@@ -5231,7 +5231,7 @@ html[data-theme="dark"] #cms-blog .imm-comment-pagination .page-item.disabled > 
   font-size: clamp(28px, 3.4vw, 38px) !important;
   font-weight: 500 !important;
   font-style: normal !important;
-  letter-spacing: -.02em !important;
+  letter-spacing: var(--imm-heading-tracking) !important;
   line-height: 1.1 !important;
   text-align: center !important;
 }
@@ -5537,7 +5537,7 @@ html[data-theme="dark"] .imm-comment-reply-modal .imm-comment-captcha__image {
     font-family: var(--imm-font-heading) !important;
     font-size: clamp(24px, 2.4vw, 32px) !important;
     font-weight: 500 !important;
-    letter-spacing: -.02em !important;
+    letter-spacing: var(--imm-heading-tracking) !important;
     line-height: 1.15 !important;
   }
   #cms-blog .imm-article-mobile-quiz .imm-quiz-star .imm-quiz-preview--sidebar .imm-quiz-preview__action {
@@ -6361,7 +6361,7 @@ html[data-theme="dark"] #cms-blog .imm-article-body > div[style*="border:"] {
   font-size: clamp(22px, 1.9vw, 28px) !important;
   font-weight: 500 !important;
   font-style: normal !important;
-  letter-spacing: -.02em !important;
+  letter-spacing: var(--imm-heading-tracking) !important;
   line-height: 1.25 !important;
 }
 #cms-blog .imm-article-body div[style*="border-left"] > p:first-child > strong:only-child {
@@ -6377,7 +6377,7 @@ html[data-theme="dark"] #cms-blog .imm-article-body > div[style*="border:"] {
   font-size: clamp(22px, 1.9vw, 28px) !important;
   font-weight: 500 !important;
   font-style: normal !important;
-  letter-spacing: -.02em !important;
+  letter-spacing: var(--imm-heading-tracking) !important;
   line-height: 1.25 !important;
   text-align: left !important;
 }
@@ -6487,7 +6487,7 @@ html[data-theme="dark"] #cms-blog .imm-article-body div[style*="border-left"] > 
   font-size: clamp(20px, 1.7vw, 26px) !important;
   font-weight: 500 !important;
   font-style: normal !important;
-  letter-spacing: -.02em !important;
+  letter-spacing: var(--imm-heading-tracking) !important;
   line-height: 1.2 !important;
   text-decoration: none !important;
 }
@@ -6856,7 +6856,7 @@ html[data-theme="dark"] #cms-blog .imm-article-body table[style*="border-style: 
     font-family: var(--imm-font-heading) !important;
     font-size: clamp(20px, 5.4vw, 26px) !important;
     font-weight: 500 !important;
-    letter-spacing: -.02em !important;
+    letter-spacing: var(--imm-heading-tracking) !important;
     line-height: 1.2 !important;
   }
   #cms-blog .imm-article-body table:has(td[data-label]) td::before {
@@ -6973,7 +6973,7 @@ html[data-theme="dark"] #cms-blog .imm-article-body table:has(td[data-label]) th
     font-size: clamp(24px, 2.4vw, 32px) !important;
     font-weight: 500 !important;
     font-style: normal !important;
-    letter-spacing: -.02em !important;
+    letter-spacing: var(--imm-heading-tracking) !important;
     line-height: 1.15 !important;
   }
   #cms-blog .imm-article-mobile-quiz .imm-quiz-star .imm-quiz-preview--sidebar .imm-quiz-preview__text {

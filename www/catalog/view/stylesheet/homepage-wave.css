@@ -42,7 +42,7 @@
   font-family: var(--imm-font-heading);
   font-size: clamp(62px, 6.35vw, 96px);
   font-weight: 500;
-  letter-spacing: -.042em;
+  letter-spacing: var(--imm-heading-tracking);
   line-height: .99;
   text-wrap: balance;
 }

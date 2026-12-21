@@ -27,7 +27,7 @@
   margin:0;
   font-family: var(--imm-font-heading);
   font-weight:600;
-  letter-spacing:-.02em;
+  letter-spacing: var(--imm-heading-tracking);
 }
 .imm-store__hero h1 { max-width:1000px; font-size:clamp(44px,5vw,72px); line-height:1; }
 .imm-store__description { max-width:820px; margin-top:20px; color:#5c5a54; font-size:16px; line-height:1.65; }
@@ -343,7 +343,7 @@ html[data-theme="dark"] .imm-product-order-dialog__price { color:#f2f0eb; }
   font-size:clamp(40px,4vw,62px);
   font-weight:600;
   line-height:1.02;
-  letter-spacing:-.02em;
+  letter-spacing: var(--imm-heading-tracking);
 }
 .imm-product__rating {
   display:flex;
@@ -595,7 +595,7 @@ html[data-theme="dark"] .imm-product-order-dialog__price { color:#f2f0eb; }
   color:#171717;
   font-family: var(--imm-font-heading) !important;
   font-weight:500;
-  letter-spacing:-.025em;
+  letter-spacing: var(--imm-heading-tracking);
 }
 .imm-product__description h2 {
   margin:2.4em 0 .75em;
@@ -926,7 +926,7 @@ html[data-theme="dark"] .imm-product-review-original__body {
   margin: 0 auto !important;
   color: #1a1714 !important;
   font: 500 clamp(18px, 1.7vw, 22px)/1.12 var(--imm-font-heading) !important;
-  letter-spacing: -.02em !important;
+  letter-spacing: var(--imm-heading-tracking) !important;
   text-align: center !important;
   text-decoration: none !important;
   text-wrap: balance;
@@ -1609,7 +1609,7 @@ html[data-theme="dark"] .imm-store-filter--price-only { border-color:#383e46; ba
   font-family: var(--imm-font-heading);
   font-size:28px;
   font-weight:700;
-  letter-spacing:-.02em;
+  letter-spacing: var(--imm-heading-tracking);
 }
 .imm-store .product-thumb .rating {
   display:flex;
@@ -2420,7 +2420,7 @@ html[data-theme="dark"] .imm-product__reviews-link:hover {
   font-size: clamp(46px, 7vw, 84px);
   font-weight: 500;
   font-style: normal;
-  letter-spacing: -.03em;
+  letter-spacing: var(--imm-heading-tracking);
   line-height: .96;
   text-wrap: balance;
 }
@@ -2488,7 +2488,7 @@ html[data-theme="dark"] .imm-product__reviews-link:hover {
   font-size: clamp(26px, 3vw, 36px);
   font-weight: 500;
   font-style: normal;
-  letter-spacing: -.02em;
+  letter-spacing: var(--imm-heading-tracking);
   line-height: 1.1;
 }
 #product-category .imm-section-index__body { display: block; padding: 8px 0 4px; }
@@ -2612,7 +2612,7 @@ html[data-theme="dark"] .imm-product__reviews-link:hover {
   font-size: clamp(28px, 3.2vw, 40px);
   font-weight: 500;
   font-style: normal;
-  letter-spacing: -.02em;
+  letter-spacing: var(--imm-heading-tracking);
   line-height: 1.1;
 }
 html[data-theme="dark"] #product-category .imm-store__search,
@@ -2746,7 +2746,7 @@ html[data-theme="dark"] #product-category .imm-store__sort select {
   font-size: clamp(18px, 1.5vw, 23px);
   font-weight: 600;
   font-style: normal;
-  letter-spacing: -.02em;
+  letter-spacing: var(--imm-heading-tracking);
   line-height: 1.2;
 }
 #product-category .product-thumb h4 a {
@@ -3527,11 +3527,11 @@ html[data-theme="dark"] #product-category .imm-store-filter__ranges input::-moz-
 }
 #product-info.imm-product--editorial .imm-product__title {
   margin-bottom: 24px;
-  font-size: clamp(44px, 4.6vw, 72px);
+  font-size: clamp(28px, 2.3vw, 34px);
   font-weight: 500;
   font-style: normal;
-  line-height: .96;
-  letter-spacing: -.04em;
+  line-height: 1.08;
+  letter-spacing: var(--imm-heading-tracking);
 }
 #product-info.imm-product--editorial .imm-product__rating { margin-bottom: 26px; }
 #product-info.imm-product--editorial .imm-product__price-block {
@@ -3634,7 +3634,7 @@ html[data-theme="dark"] #product-category .imm-store-filter__ranges input::-moz-
   font-size: 22px;
   font-weight: 500;
   font-style: normal;
-  letter-spacing: -.01em;
+  letter-spacing: var(--imm-heading-tracking);
   line-height: 1;
   text-transform: none;
   white-space: nowrap;
@@ -3962,7 +3962,7 @@ html[data-theme="dark"] #product-info.imm-product--editorial .imm-product__tab.i
   font-size: clamp(24px, 2.4vw, 32px);
   font-weight: 500;
   font-style: normal;
-  letter-spacing: -.02em;
+  letter-spacing: var(--imm-heading-tracking);
   line-height: 1.12;
   text-align: center;
 }
@@ -4399,7 +4399,7 @@ html[data-theme="dark"] #product-info.imm-product--editorial .imm-product-review
   font-size: clamp(34px, 4.2vw, 56px);
   font-weight: 500;
   font-style: normal;
-  letter-spacing: -.03em;
+  letter-spacing: var(--imm-heading-tracking);
   line-height: 1.05;
   text-wrap: balance;
 }
@@ -4495,7 +4495,7 @@ html[data-theme="dark"] #product-info.imm-product--editorial .imm-product-review
   font-size: clamp(20px, 1.7vw, 27px);
   font-weight: 500;
   font-style: normal;
-  letter-spacing: -.02em;
+  letter-spacing: var(--imm-heading-tracking);
   line-height: 1.15;
   text-align: center;
 }

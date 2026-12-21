@@ -160,7 +160,7 @@ body.mmr-search-open .mmr-search-panel {
   font-size: clamp(34px, 4.8vw, 56px) !important;
   font-weight: 500 !important;
   font-style: normal !important;
-  letter-spacing: -.03em;
+  letter-spacing: var(--imm-heading-tracking);
   line-height: 1.05 !important;
   text-wrap: balance;
 }
@@ -249,7 +249,7 @@ body.mmr-search-open .mmr-search-panel {
   font-size: clamp(28px, 3vw, 36px) !important;
   font-weight: 500 !important;
   font-style: normal !important;
-  letter-spacing: -.02em;
+  letter-spacing: var(--imm-heading-tracking);
   line-height: 1.1 !important;
 }
 .imm-result-group__head span {
@@ -276,7 +276,7 @@ body.mmr-search-open .mmr-search-panel {
   font-size: clamp(24px, 2.2vw, 30px) !important;
   font-weight: 500 !important;
   font-style: normal !important;
-  letter-spacing: -.02em;
+  letter-spacing: var(--imm-heading-tracking);
   line-height: 1.12 !important;
 }
 .imm-result-card h3 a { color: inherit !important; text-decoration: none; }

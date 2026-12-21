@@ -60,7 +60,7 @@
   font-family: var(--imm-font-heading) !important;
   font-weight: 500 !important;
   font-style: normal !important;
-  letter-spacing: -.03em;
+  letter-spacing: var(--imm-heading-tracking);
 }
 
 .imm-quiz-page .imm-quiz-hero h1 {

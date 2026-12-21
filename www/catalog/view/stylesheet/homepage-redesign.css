@@ -34,7 +34,7 @@
   font-family: var(--imm-font-heading);
   font-size: clamp(30px, 4.2vw, 56px);
   font-weight: 500;
-  letter-spacing: -.025em;
+  letter-spacing: var(--imm-heading-tracking);
   line-height: 1.14;
   text-align: center;
   text-wrap: balance;
@@ -181,7 +181,7 @@
   font-family: var(--imm-font-heading);
   font-size: clamp(36px, 4.2vw, 64px);
   font-weight: 600;
-  letter-spacing: -.035em;
+  letter-spacing: var(--imm-heading-tracking);
   line-height: 1.02;
   text-wrap: balance;
   text-shadow: 0 2px 24px rgba(0, 0, 0, .35);
@@ -416,7 +416,7 @@ html[data-theme="dark"] #imm-homepage .imm-home-articles-cta a:hover {
   font-family: var(--imm-font-heading);
   font-size: clamp(42px, 6vw, 92px);
   font-weight: 600;
-  letter-spacing: -.045em;
+  letter-spacing: var(--imm-heading-tracking);
   line-height: .9;
 }
 #imm-homepage .imm-outline-head--centered {
@@ -439,7 +439,7 @@ html[data-theme="dark"] #imm-homepage .imm-home-articles-cta a:hover {
   font-size: clamp(52px, 6.4vw, 104px);
   font-style: normal;
   font-weight: 500;
-  letter-spacing: -.035em;
+  letter-spacing: var(--imm-heading-tracking);
   line-height: .96;
   margin-bottom: 14px;
   text-align: center;
@@ -563,7 +563,7 @@ html[data-theme="dark"] #imm-homepage .imm-home-articles-cta a:hover {
   font-family: var(--imm-font-heading);
   font-size: clamp(24px, 2.2vw, 34px);
   font-weight: 600;
-  letter-spacing: -.02em;
+  letter-spacing: var(--imm-heading-tracking);
   line-height: 1;
 }
 #imm-homepage .imm-outline-card:not(.imm-outline-card--lead) .imm-outline-card__title {
@@ -1446,7 +1446,7 @@ body.imm-home-page.imm-home-header-peek .header-container {
   font-family: var(--imm-font-heading);
   font-size: clamp(52px, 6.4vw, 104px);
   font-weight: 600;
-  letter-spacing: -.035em;
+  letter-spacing: var(--imm-heading-tracking);
   line-height: .96;
   text-align: right;
   text-wrap: balance;
@@ -1498,7 +1498,7 @@ html[data-theme="dark"] #imm-homepage .imm-intro-hero h1.imm-intro-hero__title .
   font-family: var(--imm-font-heading);
   font-size: clamp(64px, 6.2vw, 96px);
   font-weight: 700;
-  letter-spacing: -.03em;
+  letter-spacing: var(--imm-heading-tracking);
   line-height: .92;
 }
 .imm-intro-hero__copy > p,

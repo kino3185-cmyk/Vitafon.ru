@@ -1174,7 +1174,7 @@ body.mmr-modal-open { overflow: hidden; }
   font-size: clamp(28px, 3.4vw, 38px);
   font-weight: 500;
   font-style: normal;
-  letter-spacing: -.02em;
+  letter-spacing: var(--imm-heading-tracking);
   line-height: 1.1;
   text-align: center;
 }

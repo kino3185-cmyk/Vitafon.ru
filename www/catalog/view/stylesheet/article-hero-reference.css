@@ -205,7 +205,7 @@ html[data-theme="dark"] #cms-blog .imm-article-audio--card .imm-article-audio__p
     font-size: var(--imm-hero-title-size, clamp(40px, 3.9vw, 65px)) !important;
     font-weight: 400 !important;
     line-height: 1.02 !important;
-    letter-spacing: -.04em !important;
+    letter-spacing: var(--imm-heading-tracking) !important;
     text-align: left !important;
   }
   #cms-blog .imm-article-reading-layout .imm-article-hero > .imm-article-dek {
