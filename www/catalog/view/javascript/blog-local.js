@@ -69,3 +69,34 @@
   if (searchButton) searchButton.addEventListener('click', function () { shown = PAGE; apply(); });
   apply();
 })();
+
+/**
+ * Корневой раздел блога: по клику на плашку раскрывается список ее статей
+ * во всю ширину под строкой (ТЗ, п. 13). Открыт один пункт за раз.
+ */
+(function () {
+  'use strict';
+  var box = document.querySelector('[data-blog-acc]');
+  if (!box) return;
+  var tiles = Array.prototype.slice.call(box.querySelectorAll('[data-acc-tile]'));
+  function set(tile, open) {
+    var panel = document.getElementById(tile.getAttribute('aria-controls'));
+    tile.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (panel) panel.hidden = !open;
+  }
+  tiles.forEach(function (tile) {
+    tile.addEventListener('click', function () {
+      var open = tile.getAttribute('aria-expanded') !== 'true';
+      tiles.forEach(function (other) { if (other !== tile) set(other, false); });
+      set(tile, open);
+      if (open) {
+        var panel = document.getElementById(tile.getAttribute('aria-controls'));
+        var r = panel.getBoundingClientRect();
+        if (r.bottom > window.innerHeight) {
+          var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+          window.scrollBy({ top: Math.min(r.bottom - window.innerHeight + 24, tile.getBoundingClientRect().top - 110), behavior: reduce ? 'auto' : 'smooth' });
+        }
+      }
+    });
+  });
+})();

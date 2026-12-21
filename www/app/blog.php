@@ -184,17 +184,21 @@ function blog_links($items)
     return $html . '</ul>';
 }
 
-/** Одна группа: заголовок с числом статей, по клику список подразделов и статей. */
-function blog_group_html($g)
+/**
+ * Одна группа корневого раздела: плашка-кнопка и панель со статьями.
+ * Панель стоит сразу за плашкой и раскрывается во всю ширину под ее строкой (п. 13).
+ */
+function blog_group_html($g, $n)
 {
     $seen = array();
     $all = blog_is_category($g['href']) ? blog_cards($g['href']) : array();
-    $body = '';
+    $blocks = '';
     foreach ($g['children'] as $c) {
         if (blog_is_category($c['href'])) {
             $cards = blog_cards($c['href']);
             $all += $cards;
-            $body .= '<p class="imm-blog-tree__sub"><a href="{{B}}' . e($c['href']) . '">' . e($c['title']) . '</a></p>' . blog_links($cards);
+            $blocks .= '<div class="imm-blog-acc__block"><p class="imm-blog-acc__sub"><a href="{{B}}' . e($c['href']) . '">'
+                . e($c['title']) . '</a></p>' . blog_links($cards) . '</div>';
             foreach ($cards as $href => $_) {
                 $seen[$href] = true;
             }
@@ -203,6 +207,9 @@ function blog_group_html($g)
             $all[$c['href']] = array($c['href'], $c['title']);
         }
     }
+    if (!$all) {
+        return '<a class="imm-blog-acc__tile" href="{{B}}' . e($g['href']) . '"><span class="imm-blog-acc__name">' . e($g['title']) . '</span></a>';
+    }
     $own = array();
     foreach ($all as $href => $a) {
         if (empty($seen[$href])) {
@@ -210,17 +217,16 @@ function blog_group_html($g)
         }
     }
     if ($own) {
-        $body = ($body !== '' ? '<p class="imm-blog-tree__sub">Общие статьи</p>' : '') . blog_links($own) . $body;
+        $blocks = '<div class="imm-blog-acc__block">' . ($blocks !== '' ? '<p class="imm-blog-acc__sub">Общие статьи</p>' : '')
+            . blog_links($own) . '</div>' . $blocks;
     }
-    if (!$all) {
-        return '<div class="imm-blog-tree__group imm-blog-tree__group--link"><a href="{{B}}' . e($g['href']) . '">' . e($g['title']) . '</a></div>';
-    }
-    if (blog_is_category($g['href'])) {
-        $body .= '<a class="imm-blog-tree__all" href="{{B}}' . e($g['href']) . '">Все статьи раздела</a>';
-    }
-    return '<details class="imm-blog-tree__group"><summary><span class="imm-blog-tree__name">' . e($g['title'])
-        . '</span><span class="imm-blog-tree__count">' . count($all) . '</span></summary>'
-        . '<div class="imm-blog-tree__body">' . $body . '</div></details>';
+    $all_link = blog_is_category($g['href'])
+        ? '<a class="imm-blog-acc__all" href="{{B}}' . e($g['href']) . '">Все статьи раздела</a>' : '';
+    $id = 'imm-acc-' . $n;
+    return '<button aria-controls="' . $id . '" aria-expanded="false" class="imm-blog-acc__tile" data-acc-tile type="button">'
+        . '<span class="imm-blog-acc__name">' . e($g['title']) . '</span><span class="imm-blog-acc__count">' . count($all) . '</span>'
+        . '<span aria-hidden="true" class="imm-blog-acc__chevron"></span></button>'
+        . '<div class="imm-blog-acc__panel" hidden id="' . $id . '"><div class="imm-blog-acc__blocks">' . $blocks . '</div>' . $all_link . '</div>';
 }
 
 /** Сколько статей в группе (сам раздел и его подразделы, без повторов). */
@@ -259,15 +265,9 @@ function blog_tree_html($path)
         }
         return $html . '</div></section>';
     }
-    $groups = blog_groups($path);
-    $half = (int) ceil(count($groups) / 2);
-    $html = '<section aria-label="Подразделы" class="imm-blog-tree container"><div class="imm-blog-tree__panel">';
-    foreach (array(array_slice($groups, 0, $half), array_slice($groups, $half)) as $col) {
-        $html .= '<div class="imm-blog-tree__col">';
-        foreach ($col as $g) {
-            $html .= blog_group_html($g);
-        }
-        $html .= '</div>';
+    $html = '<section aria-label="Подразделы" class="imm-blog-tree container"><div class="imm-blog-acc" data-blog-acc>';
+    foreach (blog_groups($path) as $i => $g) {
+        $html .= blog_group_html($g, $i + 1);
     }
     return $html . '</div></section>';
 }

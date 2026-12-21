@@ -470,6 +470,7 @@ document.addEventListener('DOMContentLoaded', function () {
   // travel from the link down into the panel without it disappearing.
   const OPEN_DELAY = 120;
   const CLOSE_DELAY = 260;
+  const SWITCH_DELAY = 220;
   let openTimer = null;
   let closeTimer = null;
   let activeDropdown = null;
@@ -495,7 +496,9 @@ document.addEventListener('DOMContentLoaded', function () {
     clearTimeout(closeTimer);
     clearTimeout(openTimer);
     if (activeDropdown && activeDropdown !== dropdown) {
-      openDropdownNow(dropdown);
+      // курсор по пути к открытому меню может задеть соседний пункт:
+      // переключаем, только если на нем задержались
+      openTimer = setTimeout(function () { openDropdownNow(dropdown); }, SWITCH_DELAY);
     } else if (!activeDropdown) {
       openTimer = setTimeout(function () { openDropdownNow(dropdown); }, OPEN_DELAY);
     }
