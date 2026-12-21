@@ -1,0 +1,280 @@
+<main class="content-container">
+<main class="imm-catalog" id="imm-catalog">
+<section class="imm-catalog__hero">
+<div class="container imm-catalog__hero-inner">
+<h1>Каталог статей</h1>
+</div>
+</section>
+<details class="imm-section-index container">
+<summary class="imm-section-index__summary">
+<span class="imm-section-index__title">Навигация по каталогу</span>
+<i aria-hidden="true" class="fa-solid fa-chevron-down"></i>
+</summary>
+<div class="imm-section-index__body">
+<nav aria-label="Разделы каталога" class="imm-section-index__list">
+<a aria-current="page" class="imm-section-index__item is-active" href="{{B}}/stati">
+<span>Все статьи</span>
+</a>
+<a class="imm-section-index__item" href="{{B}}/nauchnaya_osnova">
+<span>Научная основа</span>
+</a>
+<a class="imm-section-index__item" href="{{B}}/lechenie-zabolevanij">
+<span>Лечение заболеваний</span>
+</a>
+</nav>
+</div>
+</details>
+<div class="imm-catalog__toolbar">
+<div class="container imm-catalog__toolbar-inner">
+<div class="imm-catalog__controls">
+<div class="imm-catalog__search">
+<input id="input-search" name="search" placeholder="Поиск по статьям" type="text" value=""/>
+<button aria-label="Уточнить поиск" id="button-search" type="button"><i aria-hidden="true" class="fa-solid fa-magnifying-glass"></i></button>
+</div>
+<label class="imm-catalog__sort">
+<span>Сортировка:</span>
+<select id="input-sort" onchange="location = this.value;">
+<option selected="" value="../stati?sort=section&amp;order=ASC">По разделам</option>
+<option value="../stati?sort=name&amp;order=ASC">По названию (А–Я)</option>
+<option value="../stati?sort=topic&amp;order=ASC">По разделам (А–Я)</option>
+<option value="../stati?sort=topic&amp;order=DESC">По разделам (Я–А)</option>
+<option value="../stati?sort=name&amp;order=DESC">По названию (Я–А)</option>
+<option value="../stati?sort=date_added&amp;order=ASC">Сначала старые</option>
+<option value="../stati?sort=date_added&amp;order=DESC">Сначала новые</option>
+</select>
+</label>
+</div>
+</div>
+</div>
+<div class="container imm-catalog__body">
+<div class="imm-catalog__grid" id="imm-catalog-grid">
+<h2 class="imm-catalog__section-title" data-section-id="1">
+<a href="{{B}}/nauchnaya_osnova">Научная основа</a> </h2>
+<a class="imm-catalog__card" data-section-id="1" href="{{B}}/nauchnaya_osnova/kak_podnjat_immunitet_rebenku">
+<span class="imm-catalog__card-top">
+<time class="imm-catalog__card-date" datetime="">обновлено 09.09.2026</time>
+<span class="imm-catalog__card-tag">Об иммунитете</span> </span>
+<span class="imm-catalog__card-media">
+<picture>
+<source sizes="(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw" srcset="{{B}}/image/cache/catalog/articles/immunitet-child-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-child-720x540-cover.webp 720w" type="image/webp"> <img alt="Безопасные способы поднять иммунитет ребенку" decoding="async" height="540" loading="lazy" src="{{B}}/image/cache/catalog/articles/immunitet-child-720x540-cover.jpg" width="720"/>
+</source></picture>
+</span>
+<span class="imm-catalog__card-body">
+<span class="imm-catalog__card-title">Безопасные способы поднять иммунитет ребенку</span>
+<span class="imm-catalog__card-excerpt">Как поднять иммунитет ребенку? Когда и с чего начинать? Что эффективно? Что нужно учитывать и что мы часто упускаем из виду при повышении иммунитета ребенка?</span> </span>
+</a>
+<a class="imm-catalog__card" data-section-id="1" href="{{B}}/nauchnaya_osnova/vitafon_otzyvy_vrachej">
+<span class="imm-catalog__card-top">
+<time class="imm-catalog__card-date" datetime="">обновлено 02.10.2026</time>
+<span class="imm-catalog__card-tag">Научная основа</span> </span>
+<span class="imm-catalog__card-media">
+<picture>
+<source sizes="(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw" srcset="{{B}}/image/cache/catalog/articles/immunitet-reviews-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-reviews-720x540-cover.webp 720w" type="image/webp"> <img alt="Видео отзывы врачей и пользователей о Витафоне" decoding="async" height="540" loading="lazy" src="{{B}}/image/cache/catalog/articles/immunitet-reviews-720x540-cover.jpg" width="720"/>
+</source></picture>
+</span>
+<span class="imm-catalog__card-body">
+<span class="imm-catalog__card-title">Видео отзывы врачей и пользователей о Витафоне</span>
+<span class="imm-catalog__card-excerpt">Витафон видео отзывы врачей и пользователей, а также ссылки на сайты с отзывами пользователей, отрицательные отзывы</span> </span>
+</a>
+<a class="imm-catalog__card" data-section-id="1" href="{{B}}/nauchnaya_osnova/vidy-zakalivanija">
+<span class="imm-catalog__card-top">
+<time class="imm-catalog__card-date" datetime="">обновлено 09.09.2026</time>
+<span class="imm-catalog__card-tag">О закаливании</span> </span>
+<span class="imm-catalog__card-media">
+<picture>
+<source sizes="(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw" srcset="{{B}}/image/cache/catalog/articles/immunitet-man-n-boy-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-man-n-boy-720x540-cover.webp 720w" type="image/webp"> <img alt="Виды и способы закаливания" decoding="async" height="540" loading="lazy" src="{{B}}/image/cache/catalog/articles/immunitet-man-n-boy-720x540-cover.jpg" width="720"/>
+</source></picture>
+</span>
+<span class="imm-catalog__card-body">
+<span class="imm-catalog__card-title">Виды и способы закаливания</span>
+<span class="imm-catalog__card-excerpt">Закаливание - это попытка не дать угаснуть адаптационным способностям организма. Лучшие виды и способы закаливания</span> </span>
+</a>
+<a class="imm-catalog__card" data-section-id="1" href="{{B}}/nauchnaya_osnova/zakalivanie">
+<span class="imm-catalog__card-top">
+<time class="imm-catalog__card-date" datetime="">обновлено 01.09.2026</time>
+<span class="imm-catalog__card-tag">О закаливании</span> </span>
+<span class="imm-catalog__card-media">
+<picture>
+<source sizes="(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw" srcset="{{B}}/image/cache/data/zakalivanie-polza-480x360-cover.webp 480w, {{B}}/image/cache/data/zakalivanie-polza-720x540-cover.webp 720w" type="image/webp"> <img alt="Закаливание организма - эффективный способ поднять иммунитет" decoding="async" height="540" loading="lazy" src="{{B}}/image/cache/data/zakalivanie-polza-720x540-cover.jpg" width="720"/>
+</source></picture>
+</span>
+<span class="imm-catalog__card-body">
+<span class="imm-catalog__card-title">Закаливание организма - эффективный способ поднять иммунитет</span>
+<span class="imm-catalog__card-excerpt">Закаливание или по научному холодотерапия. Реакция тела человека на холод весьма интересна, что позволило эффективно использовать закаливание в лечебных целях</span> </span>
+</a>
+<a class="imm-catalog__card" data-section-id="1" href="{{B}}/nauchnaya_osnova/vitafon_instrukciya_po_primeneniyu">
+<span class="imm-catalog__card-top">
+<time class="imm-catalog__card-date" datetime="">обновлено 02.10.2026</time>
+<span class="imm-catalog__card-tag">Научная основа</span> </span>
+<span class="imm-catalog__card-media">
+<picture>
+<source sizes="(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw" srcset="{{B}}/image/cache/data/Posts/article-instrukcii-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/article-instrukcii-720x540-cover.webp 720w" type="image/webp"> <img alt="Инструкции по применению аппаратов Витафон" decoding="async" height="540" loading="lazy" src="{{B}}/image/cache/data/Posts/article-instrukcii-720x540-cover.jpg" width="720"/>
+</source></picture>
+</span>
+<span class="imm-catalog__card-body">
+<span class="imm-catalog__card-title">Инструкции по применению аппаратов Витафон</span>
+<span class="imm-catalog__card-excerpt">Самые актуальные инструкции по применению и методики фонирования от производителя ко всем аппаратам Витафон можно посмотреть и скачать на этой странице.</span> </span>
+</a>
+<a class="imm-catalog__card" data-section-id="1" href="{{B}}/nauchnaya_osnova/issledovaniya-po-vibroakusticheskoj-terapii">
+<span class="imm-catalog__card-top">
+<time class="imm-catalog__card-date" datetime="">обновлено 02.10.2026</time>
+<span class="imm-catalog__card-tag">Научная основа</span> </span>
+<span class="imm-catalog__card-media">
+<picture>
+<source sizes="(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw" srcset="{{B}}/image/cache/data/Posts/issledovania-po-vibroacousctic-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/issledovania-po-vibroacousctic-720x540-cover.webp 720w" type="image/webp"> <img alt="Исследования и литература по виброакустической терапии (фонированию)" decoding="async" height="540" loading="lazy" src="{{B}}/image/cache/data/Posts/issledovania-po-vibroacousctic-720x540-cover.jpg" width="720"/>
+</source></picture>
+</span>
+<span class="imm-catalog__card-body">
+<span class="imm-catalog__card-title">Исследования и литература по виброакустической терапии (фонированию)</span>
+<span class="imm-catalog__card-excerpt">Данные издания могут быть полезны медицинским работниками, студентам медицинских вузов, а также всем, кто интересуется ресурсным подходом к здоровью</span> </span>
+</a>
+<a class="imm-catalog__card" data-section-id="1" href="{{B}}/nauchnaya_osnova/istoria-odnogo-otkrytia">
+<span class="imm-catalog__card-top">
+<time class="imm-catalog__card-date" datetime="">обновлено 02.10.2026</time>
+<span class="imm-catalog__card-tag">Научная основа</span> </span>
+<span class="imm-catalog__card-media">
+<picture>
+<source sizes="(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw" srcset="{{B}}/image/cache/data/Posts/Fedorova-V.A-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Fedorova-V.A-720x540-cover.webp 720w" type="image/webp"> <img alt="История гениального открытия Федорова В.А." decoding="async" height="540" loading="lazy" src="{{B}}/image/cache/data/Posts/Fedorova-V.A-720x540-cover.jpg" width="720"/>
+</source></picture>
+</span>
+<span class="imm-catalog__card-body">
+<span class="imm-catalog__card-title">История гениального открытия Федорова В.А.</span>
+<span class="imm-catalog__card-excerpt">Открытие оказалось как и все гениальное просто. Результат превзошел ожидания и поразил врачей. Аппарат был назван Витафон или «звуки жизни» (пер. с латыни).</span> </span>
+</a>
+<a class="imm-catalog__card" data-section-id="1" href="{{B}}/nauchnaya_osnova/voprosi-vitafon">
+<span class="imm-catalog__card-top">
+<time class="imm-catalog__card-date" datetime="">обновлено 02.10.2026</time>
+<span class="imm-catalog__card-tag">Научная основа</span> </span>
+<span class="imm-catalog__card-media">
+<picture>
+<source sizes="(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw" srcset="{{B}}/image/cache/catalog/articles/immunitet-vitafon5-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-vitafon5-720x540-cover.webp 720w" type="image/webp"> <img alt="Как выбрать аппарат?" decoding="async" height="540" loading="lazy" src="{{B}}/image/cache/catalog/articles/immunitet-vitafon5-720x540-cover.jpg" width="720"/>
+</source></picture>
+</span>
+<span class="imm-catalog__card-body">
+<span class="imm-catalog__card-title">Как выбрать аппарат?</span>
+<span class="imm-catalog__card-excerpt">Как выбрать модель аппарата Витафон: отличия комплектаций, дополнительные функции и на что обратить внимание перед покупкой.</span> </span>
+</a>
+<a class="imm-catalog__card" data-section-id="1" href="{{B}}/nauchnaya_osnova/povrezhdayushchie_faktory">
+<span class="imm-catalog__card-top">
+<time class="imm-catalog__card-date" datetime="">обновлено 09.09.2026</time>
+<span class="imm-catalog__card-tag">Научная основа</span> </span>
+<span class="imm-catalog__card-media">
+<picture>
+<source sizes="(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw" srcset="{{B}}/image/cache/catalog/articles/immunitet-cell-demolition-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-cell-demolition-720x540-cover.webp 720w" type="image/webp"> <img alt="Как уменьшить гибель клеток? Повреждающие факторы. 1 часть." decoding="async" height="540" loading="lazy" src="{{B}}/image/cache/catalog/articles/immunitet-cell-demolition-720x540-cover.jpg" width="720"/>
+</source></picture>
+</span>
+<span class="imm-catalog__card-body">
+<span class="imm-catalog__card-title">Как уменьшить гибель клеток? Повреждающие факторы. 1 часть.</span>
+<span class="imm-catalog__card-excerpt">Существуют разные мнения на счет продолжительности жизни клеток. Одни ученые предполагают, что в идеальных условиях клетка может жить вечно, а другие считают, что она запрограммирована на гибель через определенное время.</span> </span>
+</a>
+<a class="imm-catalog__card" data-section-id="1" href="{{B}}/nauchnaya_osnova/apparati_vitafon">
+<span class="imm-catalog__card-top">
+<time class="imm-catalog__card-date" datetime="">обновлено 02.10.2026</time>
+<span class="imm-catalog__card-tag">Научная основа</span> </span>
+<span class="imm-catalog__card-media">
+<picture>
+<source sizes="(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw" srcset="{{B}}/image/cache/catalog/articles/immunitet-vitafon5-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-vitafon5-720x540-cover.webp 720w" type="image/webp"> <img alt="Лечение и профилактика заболеваний при помощи аппаратов Витафон" decoding="async" height="540" loading="lazy" src="{{B}}/image/cache/catalog/articles/immunitet-vitafon5-720x540-cover.jpg" width="720"/>
+</source></picture>
+</span>
+<span class="imm-catalog__card-body">
+<span class="imm-catalog__card-title">Лечение и профилактика заболеваний при помощи аппаратов Витафон</span>
+<span class="imm-catalog__card-excerpt">"Витафон" воздействует на причину болезни и повышает иммунитет, а не борется со следствиями, как это часто бывает при использовании лекарственных препаратов</span> </span>
+</a>
+</div>
+<div class="imm-catalog__infinite" data-next="{{B}}/stati?page=2">
+<div aria-live="polite" class="imm-catalog__loading" data-text-done="Все статьи загружены" data-text-fail="Не удалось загрузить статьи. Прокрутите страницу ещё раз." data-text-loading="Загружаем статьи…" data-text-more="Следующие статьи загрузятся автоматически">
+<i aria-hidden="true" class="fa-solid fa-spinner"></i><span>Следующие статьи загрузятся автоматически</span> </div>
+<div aria-hidden="true" class="imm-catalog__sentinel"></div>
+<noscript><div class="imm-catalog__pagination-links"><ul class="pagination">
+<li class="page-item active"><span class="page-link">1</span></li>
+<li class="page-item"><a class="page-link" href="{{B}}/stati?page=2">2</a></li>
+<li class="page-item"><a class="page-link" href="{{B}}/stati?page=3">3</a></li>
+<li class="page-item"><a class="page-link" href="{{B}}/stati?page=4">4</a></li>
+<li class="page-item"><a class="page-link" href="{{B}}/stati?page=5">5</a></li>
+<li class="page-item"><a class="page-link" href="{{B}}/stati?page=6">6</a></li>
+<li class="page-item"><a class="page-link" href="{{B}}/stati?page=7">7</a></li>
+<li class="page-item"><a class="page-link" href="{{B}}/stati?page=8">8</a></li>
+<li class="page-item"><a class="page-link" href="{{B}}/stati?page=9">9</a></li>
+<li class="page-item"><a class="page-link" href="{{B}}/stati?page=2">&gt;</a></li>
+<li class="page-item"><a class="page-link" href="{{B}}/stati?page=12">&gt;|</a></li>
+</ul></div></noscript>
+</div>
+</div>
+</main>
+<script type="text/javascript"><!--
+$('#button-search').on('click', function () {
+  var url = 'index.php?route=cms/blog&language=ru-ru';
+  var search = $('#input-search').val();
+  if (search) url += '&search=' + encodeURIComponent(search);
+    url += '&sort=section&order=ASC';
+  location = url;
+});
+$('#input-search').on('keydown', function (e) {
+  if (e.keyCode === 13) $('#button-search').trigger('click');
+});
+(function () {
+  var infinite = document.querySelector('.imm-catalog__infinite');
+  var grid = document.getElementById('imm-catalog-grid');
+  var sentinel = document.querySelector('.imm-catalog__sentinel');
+  var status = document.querySelector('.imm-catalog__loading');
+  var loading = false;
+  if (!infinite || !grid || !sentinel || !infinite.getAttribute('data-next')) return;
+
+  function statusText(key) {
+    return (status && status.getAttribute('data-text-' + key)) || '';
+  }
+
+  function loadNext() {
+    var next = infinite.getAttribute('data-next');
+    if (!next || loading) return;
+    loading = true;
+    status.classList.add('is-loading');
+    status.querySelector('span').textContent = statusText('loading');
+
+    fetch(next, { credentials: 'same-origin' })
+      .then(function (response) {
+        if (!response.ok) throw new Error('load failed');
+        return response.text();
+      })
+      .then(function (html) {
+        var page = new DOMParser().parseFromString(html, 'text/html');
+        var nextGrid = page.getElementById('imm-catalog-grid');
+        if (!nextGrid) throw new Error('catalog grid missing');
+        var items = nextGrid.children;
+        Array.prototype.forEach.call(items, function (item) {
+          // A section may span pages. Keep its heading only at the first card.
+          if (item.classList.contains('imm-catalog__section-title') &&
+              grid.lastElementChild &&
+              grid.lastElementChild.getAttribute('data-section-id') === item.getAttribute('data-section-id')) return;
+          grid.appendChild(document.importNode(item, true));
+        });
+
+        var nextInfinite = page.querySelector('.imm-catalog__infinite');
+
+        if (nextInfinite && nextInfinite.getAttribute('data-next')) {
+          infinite.setAttribute('data-next', nextInfinite.getAttribute('data-next'));
+          loading = false;
+          status.classList.remove('is-loading');
+          status.querySelector('span').textContent = statusText('more');
+        } else {
+          infinite.removeAttribute('data-next');
+          observer.disconnect();
+          status.classList.remove('is-loading');
+          status.querySelector('span').textContent = statusText('done');
+        }
+      })
+      .catch(function () {
+        loading = false;
+        status.classList.remove('is-loading');
+        status.querySelector('span').textContent = statusText('fail');
+      });
+  }
+
+  var observer = new IntersectionObserver(function (entries) {
+    if (entries[0] && entries[0].isIntersecting) loadNext();
+  }, { rootMargin: '500px 0px' });
+
+  observer.observe(sentinel);
+})();
+//--></script>
+</main>

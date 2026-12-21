@@ -1,0 +1,14 @@
+# Файлы (картинки, стили, скрипты, PDF) отдаются как есть,
+# все остальные адреса обрабатывает index.php.
+AddDefaultCharset UTF-8
+DirectoryIndex index.php
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# служебные папки снаружи не открываются
+RewriteRule ^(app|templates|content)(/|$) - [F,L]
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^ - [L]
+RewriteRule ^ index.php [L,QSA]
+</IfModule>

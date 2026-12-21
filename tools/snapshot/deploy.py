@@ -9,8 +9,10 @@ from pathlib import Path
 import paramiko
 
 ENV = Path(os.environ["LOCALAPPDATA"]) / "CrazyAssistant/creds/card-729.env"
-REMOTE = "/home/o/office5c/vasil.crazytest.ru/public_html/vitafon.ru"
-SITE = Path(__file__).parent.parent / "site"
+# DEPLOY_SRC: какая папка проекта уходит на стенд (www — каркас на PHP, site — старый снимок)
+# DEPLOY_DIR: папка на стенде (vitafon.ru — та, что видит заказчик)
+REMOTE = "/home/o/office5c/vasil.crazytest.ru/public_html/" + os.environ.get("DEPLOY_DIR", "vitafon.ru")
+SITE = Path(__file__).parent.parent / os.environ.get("DEPLOY_SRC", "www")
 ARCH = Path(os.environ.get("TEMP", ".")) / "vitafon-site.tar.gz"
 
 env = dict(l.strip().split("=", 1) for l in ENV.read_text(encoding="utf-8").splitlines() if "=" in l and not l.startswith("#"))
@@ -53,7 +55,7 @@ with tarfile.open(ARCH, "w:gz", compresslevel=5) as t:
 size = ARCH.stat().st_size
 print(f"archive {size // 1024 // 1024} MB", flush=True)
 
-remote_arch = f"{REMOTE}/../.vitafon-deploy.tar.gz"
+remote_arch = f"{REMOTE}.deploy.tar.gz"
 for attempt in range(1, 6):
     try:
         c = connect()

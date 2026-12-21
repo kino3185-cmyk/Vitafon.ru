@@ -1,0 +1,357 @@
+<main class="content-container">
+<main class="imm-store" id="product-category">
+<div class="imm-store__layout">
+<div class="imm-store__content" id="content">
+<header class="imm-store__hero">
+<span class="imm-store__eyebrow">Каталог</span>
+<h1>Средства защиты позвоночника</h1>
+<div class="imm-store__description"><p style="text-align: justify;">
+<span style="font-size:18px;">Позволяют защитить позвоночник <strong>от ударных и сдвиговых нагрузок при езде на автомобиле</strong>, а так же <strong>предотвратить гиподинамию</strong> при длительном нахождении в сидячем положении, как на работе, дома, так и в автомобиле. Данные средства <strong>незаменимы для людей с грыжами межпозвонковых дисков</strong>.</span></p></div>
+</header>
+<section aria-label="Категории товаров" class="imm-section-index container imm-section-index--open">
+<h2 class="imm-section-index__title">Навигация по каталогу</h2>
+<div class="imm-section-index__body">
+<nav aria-label="Категории товаров" class="imm-section-index__list">
+<a class="imm-section-index__item" href="{{B}}/tovary_zdorovia">
+<span>Все товары: Товары для здоровья</span>
+</a>
+<a class="imm-section-index__item" href="{{B}}/tovary_zdorovia/apparaty_vitafon">
+<span>Медицинские аппараты Витафон</span>
+</a>
+<a class="imm-section-index__item" href="{{B}}/tovary_zdorovia/dopolnenia_vitafon">
+<span>Дополнения к медицинским аппаратам Витафон</span>
+</a>
+<a aria-current="page" class="imm-section-index__item is-active" href="{{B}}/tovary_zdorovia/sredstva_zashhity_pozvonochnika">
+<span>Средства защиты позвоночника</span>
+</a>
+<a class="imm-section-index__item" href="{{B}}/tovary_zdorovia/literatura">
+<span>Литература</span>
+</a>
+</nav>
+</div>
+</section>
+<form action="{{B}}/tovary_zdorovia/sredstva_zashhity_pozvonochnika" class="imm-store-filter imm-store-filter--price-only" data-store-filter="" method="get">
+<input name="sort" type="hidden" value="p.sort_order"/>
+<input name="order" type="hidden" value="ASC"/>
+<input name="limit" type="hidden" value="48"/>
+<input name="search" type="hidden" value=""/>
+<div class="imm-store-filter__body">
+<div class="imm-store-filter__group imm-store-filter__group--price">
+<span class="imm-store-filter__label">Цена</span>
+<div class="imm-store-filter__numbers">
+<label><span class="visually-hidden">Цена от</span><input autocomplete="off" data-price-input="min" inputmode="numeric" max="4990" min="2820" name="price_min" pattern="[0-9]*" step="1" type="number" value="2820"/></label>
+<span aria-hidden="true">—</span>
+<label><span class="visually-hidden">Цена до</span><input autocomplete="off" data-price-input="max" inputmode="numeric" max="4990" min="2820" name="price_max" pattern="[0-9]*" step="1" type="number" value="4990"/></label>
+</div>
+<div class="imm-store-filter__ranges" data-price-ranges="">
+<span aria-hidden="true" class="imm-store-filter__range-track" data-price-track=""></span>
+<input aria-label="Минимальная цена" data-price-range="min" max="4990" min="2820" step="1" type="range" value="2820"/>
+<input aria-label="Максимальная цена" data-price-range="max" max="4990" min="2820" step="1" type="range" value="4990"/>
+</div>
+</div>
+<div class="imm-store-filter__actions"><a class="imm-store-filter__reset" href="{{B}}/tovary_zdorovia/sredstva_zashhity_pozvonochnika">Сбросить</a></div>
+</div>
+<span aria-live="polite" class="imm-store-filter__status" data-store-filter-status=""></span>
+</form>
+<div class="imm-store__controls">
+<div class="imm-store__search">
+<input autocomplete="off" id="input-store-search" name="search" placeholder="Поиск по товарам" type="text" value=""/>
+<button aria-label="Уточнить поиск" id="button-store-search" type="button"><i aria-hidden="true" class="fa-solid fa-magnifying-glass"></i></button>
+</div>
+<label class="imm-store__sort" for="input-sort">
+<span>Сортировка</span>
+<select id="input-sort" onchange="location = this.value;">
+<option selected="" value="../../tovary_zdorovia/sredstva_zashhity_pozvonochnika?sort=p.sort_order&amp;order=ASC">По умолчанию</option>
+<option value="../../tovary_zdorovia/sredstva_zashhity_pozvonochnika?sort=pd.name&amp;order=ASC">Название: А–Я</option>
+<option value="../../tovary_zdorovia/sredstva_zashhity_pozvonochnika?sort=pd.name&amp;order=DESC">Название: Я–А</option>
+<option value="../../tovary_zdorovia/sredstva_zashhity_pozvonochnika?sort=p.price&amp;order=ASC">Сначала дешевле</option>
+<option value="../../tovary_zdorovia/sredstva_zashhity_pozvonochnika?sort=p.price&amp;order=DESC">Сначала дороже</option>
+<option value="../../tovary_zdorovia/sredstva_zashhity_pozvonochnika?sort=rating&amp;order=DESC">Сначала с высокой оценкой</option>
+<option value="../../tovary_zdorovia/sredstva_zashhity_pozvonochnika?sort=rating&amp;order=ASC">Сначала с низкой оценкой</option>
+<option value="../../tovary_zdorovia/sredstva_zashhity_pozvonochnika?sort=p.model&amp;order=ASC">Модель: А–Я</option>
+<option value="../../tovary_zdorovia/sredstva_zashhity_pozvonochnika?sort=p.model&amp;order=DESC">Модель: Я–А</option>
+</select>
+</label>
+</div>
+<section aria-label="Товары раздела" class="imm-store__products">
+<div class="imm-store__grid" id="imm-store-product-list">
+<div class="imm-store__grid-item" data-featured="0"><div class="product-thumb">
+<div class="image"><a href="{{B}}/tovary_zdorovia/sredstva_zashhity_pozvonochnika/%D0%BF%D0%BE%D0%B4%D1%83%D1%88%D0%BA%D0%B0"><img alt="Сиденье накладка-тренажер Дина М01 (цвет кофейный, велюр)" class="img-fluid" loading="lazy" src="{{B}}/image/cache/catalog/products-transparant/grizzly_bear-250x250.webp" title="Сиденье накладка-тренажер Дина М01 (цвет кофейный, велюр)"/></a></div>
+<div class="content">
+<div class="description">
+<h4><a href="{{B}}/tovary_zdorovia/sredstva_zashhity_pozvonochnika/%D0%BF%D0%BE%D0%B4%D1%83%D1%88%D0%BA%D0%B0" title="Сиденье накладка-тренажер Дина М01 (цвет кофейный, велюр)">Сиденье накладка-тренажер Дина М01 (цвет кофейный, велюр)</a></h4>
+<p>Сиденье накладка Дина М01 – это изобретение российских ученых биофизиков (патент РФ), не имеющее ана..</p>
+<div class="imm-store-card__meta">
+<div aria-label="У товара пока нет оценок" class="rating rating--empty">
+<span>Пока нет оценок</span>
+</div>
+<div class="price">
+<span class="price-new">4 990₽</span>
+</div>
+</div>
+</div>
+<div class="imm-store-card__actions">
+<a class="imm-store-card__details" href="{{B}}/tovary_zdorovia/sredstva_zashhity_pozvonochnika/%D0%BF%D0%BE%D0%B4%D1%83%D1%88%D0%BA%D0%B0">Подробнее</a>
+<a class="imm-store-card__manufacturer" href="https://www.vitafon-market.ru/catalog/tovary_dlya_zdorovya/tovary_dlya_zdorovya_pozvonochnika/nakladka_dina_m01_sidene_tsvet_kofeynyy/" rel="noopener" target="_blank">Заказать у производителя</a>
+</div>
+</div>
+</div>
+</div>
+<div class="imm-store__grid-item" data-featured="0"><div class="product-thumb">
+<div class="image"><a href="{{B}}/tovary_zdorovia/sredstva_zashhity_pozvonochnika/sidene-nakladka-dina-m01-old"><img alt="Сиденье накладка-тренажер Дина М01 (цвет серый, велюр)" class="img-fluid" loading="lazy" src="{{B}}/image/cache/catalog/products-transparant/wolf-250x250.webp" title="Сиденье накладка-тренажер Дина М01 (цвет серый, велюр)"/></a></div>
+<div class="content">
+<div class="description">
+<h4><a href="{{B}}/tovary_zdorovia/sredstva_zashhity_pozvonochnika/sidene-nakladka-dina-m01-old" title="Сиденье накладка-тренажер Дина М01 (цвет серый, велюр)">Сиденье накладка-тренажер Дина М01 (цвет серый, велюр)</a></h4>
+<p>Сиденье накладка Дина М01 – это изобретение российских ученых биофизиков (патент РФ), не имеющее ана..</p>
+<div class="imm-store-card__meta">
+<div aria-label="Рейтинг 5.0 из 5" class="rating">
+<i aria-hidden="true" class="fa-solid fa-star"></i>
+<span>5.0</span>
+</div>
+<div class="price">
+<span class="price-new">4 990₽</span>
+</div>
+</div>
+</div>
+<div class="imm-store-card__actions">
+<a class="imm-store-card__details" href="{{B}}/tovary_zdorovia/sredstva_zashhity_pozvonochnika/sidene-nakladka-dina-m01-old">Подробнее</a>
+<a class="imm-store-card__manufacturer" href="https://www.vitafon-market.ru/catalog/tovary_dlya_zdorovya/tovary_dlya_zdorovya_pozvonochnika/nakladka_dina_m01_sidene_seryy/" rel="noopener" target="_blank">Заказать у производителя</a>
+</div>
+</div>
+</div>
+</div>
+<div class="imm-store__grid-item" data-featured="0"><div class="product-thumb">
+<div class="image"><a href="{{B}}/tovary_zdorovia/sredstva_zashhity_pozvonochnika/sidene-nakladka-dina-m01"><img alt="Сиденье накладка Дина М01 (цвет черный)" class="img-fluid" loading="lazy" src="{{B}}/image/cache/catalog/products-transparant/pillow-250x250.webp" title="Сиденье накладка Дина М01 (цвет черный)"/></a></div>
+<div class="content">
+<div class="description">
+<h4><a href="{{B}}/tovary_zdorovia/sredstva_zashhity_pozvonochnika/sidene-nakladka-dina-m01" title="Сиденье накладка Дина М01 (цвет черный)">Сиденье накладка Дина М01 (цвет черный)</a></h4>
+<p>Сиденье накладка Дина М01 – это изобретение российских ученых биофизиков (патент РФ), не имеющее ана..</p>
+<div class="imm-store-card__meta">
+<div aria-label="Рейтинг 5.0 из 5" class="rating">
+<i aria-hidden="true" class="fa-solid fa-star"></i>
+<span>5.0</span>
+</div>
+<div class="price">
+<span class="price-new">4 990₽</span>
+</div>
+</div>
+</div>
+<div class="imm-store-card__actions">
+<a class="imm-store-card__details" href="{{B}}/tovary_zdorovia/sredstva_zashhity_pozvonochnika/sidene-nakladka-dina-m01">Подробнее</a>
+<a class="imm-store-card__manufacturer" href="https://www.vitafon-market.ru/catalog/tovary_dlya_zdorovya/tovary_dlya_zdorovya_pozvonochnika/nakladka_dina_m01_sidene_tsvet_chernyy/" rel="noopener" target="_blank">Заказать у производителя</a>
+</div>
+</div>
+</div>
+</div>
+<div class="imm-store__grid-item" data-featured="0"><div class="product-thumb">
+<div class="image"><a href="{{B}}/tovary_zdorovia/sredstva_zashhity_pozvonochnika/nakladka-dina-m01-spinka"><img alt="Накладка на спинку Дина-М01" class="img-fluid" loading="lazy" src="{{B}}/image/cache/catalog/products-transparant/deformed_memory2-250x250.png" title="Накладка на спинку Дина-М01"/></a></div>
+<div class="content">
+<div class="description">
+<h4><a href="{{B}}/tovary_zdorovia/sredstva_zashhity_pozvonochnika/nakladka-dina-m01-spinka" title="Накладка на спинку Дина-М01">Накладка на спинку Дина-М01</a></h4>
+<p>В основе конструкции комплекта – изобретение биофизиков (патент РФ №2229227). Эффект антигиподинамии..</p>
+<div class="imm-store-card__meta">
+<div aria-label="У товара пока нет оценок" class="rating rating--empty">
+<span>Пока нет оценок</span>
+</div>
+<div class="price">
+<span class="price-new">2 820₽</span>
+</div>
+</div>
+</div>
+<div class="imm-store-card__actions">
+<a class="imm-store-card__details" href="{{B}}/tovary_zdorovia/sredstva_zashhity_pozvonochnika/nakladka-dina-m01-spinka">Подробнее</a>
+<a class="imm-store-card__manufacturer" href="https://www.vitafon-market.ru/index.php?route=product/search&amp;search=%D0%9D%D0%B0%D0%BA%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0%20%D0%BD%D0%B0%20%D1%81%D0%BF%D0%B8%D0%BD%D0%BA%D1%83%20%D0%94%D0%B8%D0%BD%D0%B0-%D0%9C01" rel="noopener" target="_blank">Заказать у производителя</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="imm-store__infinite" data-next="">
+<div aria-live="polite" class="imm-store__loading">
+<span>Все товары раздела загружены</span>
+</div>
+<div aria-hidden="true" class="imm-store__sentinel"></div>
+<noscript><div class="imm-store__pagination"></div></noscript>
+</div>
+</section>
+</div>
+</div>
+</main>
+<script>
+window.ImmStoreMarkTitleClamp = function (scope) {
+  var root = scope || document;
+  Array.prototype.forEach.call(root.querySelectorAll('.product-thumb h4 a[title]'), function (link) {
+    link.classList.toggle('is-title-clamped', link.scrollHeight > link.clientHeight + 1);
+  });
+};
+
+window.ImmStorePackMosaic = function (grid) {
+  if (!grid) return;
+
+  // Keep catalog sort order. Only refresh featured side classes so CSS dense
+  // packing can alternate left/right after infinite-scroll appends.
+  var featuredIndex = 0;
+
+  Array.prototype.forEach.call(grid.children, function (el) {
+    el.classList.remove(
+      'imm-store__grid-item--feat-start',
+      'imm-store__grid-item--feat-end',
+      'imm-store__grid-item--wide',
+      'imm-store__grid-item--standard',
+      'imm-store__grid-item--tall'
+    );
+
+    if (el.getAttribute('data-featured') === '1') {
+      var side = (featuredIndex % 2 === 0) ? 'start' : 'end';
+      el.classList.add('imm-store__grid-item--wide', 'imm-store__grid-item--feat-' + side);
+      featuredIndex += 1;
+    }
+  });
+
+  window.ImmStoreMarkTitleClamp(grid);
+};
+
+window.ImmStoreInitInfinite = function (scope) {
+  var i18n = {
+    loading: "\u0417\u0430\u0433\u0440\u0443\u0436\u0430\u0435\u043c \u0442\u043e\u0432\u0430\u0440\u044b\u2026",
+    more: "\u0421\u043b\u0435\u0434\u0443\u044e\u0449\u0438\u0435 \u0442\u043e\u0432\u0430\u0440\u044b \u0437\u0430\u0433\u0440\u0443\u0437\u044f\u0442\u0441\u044f \u0430\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0447\u0435\u0441\u043a\u0438",
+    done: "\u0412\u0441\u0435 \u0442\u043e\u0432\u0430\u0440\u044b \u0440\u0430\u0437\u0434\u0435\u043b\u0430 \u0437\u0430\u0433\u0440\u0443\u0436\u0435\u043d\u044b",
+    fail: "\u041d\u0435 \u0443\u0434\u0430\u043b\u043e\u0441\u044c \u0437\u0430\u0433\u0440\u0443\u0437\u0438\u0442\u044c \u0442\u043e\u0432\u0430\u0440\u044b. \u041f\u0440\u043e\u043a\u0440\u0443\u0442\u0438\u0442\u0435 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0443 \u0435\u0449\u0451 \u0440\u0430\u0437."
+  };
+  var root = scope || document;
+  var infinite = root.querySelector('.imm-store__infinite');
+  var grid = root.querySelector('#imm-store-product-list') || root.querySelector('.imm-store__grid');
+  var sentinel = root.querySelector('.imm-store__sentinel');
+  var status = root.querySelector('.imm-store__loading');
+  var loading = false;
+  var observer = null;
+
+  if (!grid) return;
+
+  window.ImmStorePackMosaic(grid);
+
+  if (!infinite || infinite.dataset.infiniteBound === 'true' || !sentinel) return;
+
+  infinite.dataset.infiniteBound = 'true';
+
+  function mosaicNeedsRegulars() {
+    var featured = 0;
+    var regular = 0;
+    Array.prototype.forEach.call(grid.children, function (el) {
+      if (el.getAttribute('data-featured') === '1') featured += 1;
+      else regular += 1;
+    });
+    return Math.max(0, featured * 2 - regular);
+  }
+
+  function loadNext(options) {
+    options = options || {};
+    var quiet = !!options.quiet;
+    var next = infinite.getAttribute('data-next');
+    if (!next || loading) return Promise.resolve(false);
+
+    loading = true;
+    if (!quiet && status) {
+      status.classList.add('is-loading');
+      var label = status.querySelector('span');
+      if (label) label.textContent = i18n.loading;
+    }
+
+    return fetch(next, { credentials: 'same-origin' })
+      .then(function (response) {
+        if (!response.ok) throw new Error('load failed');
+        return response.text();
+      })
+      .then(function (html) {
+        var page = new DOMParser().parseFromString(html, 'text/html');
+        var items = page.querySelectorAll('.imm-store__grid-item');
+        items.forEach(function (item) {
+          grid.appendChild(document.importNode(item, true));
+        });
+
+        window.ImmStorePackMosaic(grid);
+
+        var nextInfinite = page.querySelector('.imm-store__infinite');
+        var nextResults = page.querySelector('.imm-store__results');
+        var results = document.querySelector('.imm-store__results');
+
+        if (nextResults && results) results.textContent = nextResults.textContent;
+
+        if (nextInfinite && nextInfinite.getAttribute('data-next')) {
+          infinite.setAttribute('data-next', nextInfinite.getAttribute('data-next'));
+          loading = false;
+          if (status) {
+            status.classList.remove('is-loading');
+            var moreLabel = status.querySelector('span');
+            if (moreLabel) moreLabel.textContent = i18n.more;
+          }
+          return true;
+        }
+
+        infinite.removeAttribute('data-next');
+        if (observer) observer.disconnect();
+        loading = false;
+        if (status) {
+          status.classList.remove('is-loading');
+          var doneLabel = status.querySelector('span');
+          if (doneLabel) doneLabel.textContent = i18n.done;
+        }
+        return false;
+      })
+      .catch(function () {
+        loading = false;
+        if (status) {
+          status.classList.remove('is-loading');
+          var failLabel = status.querySelector('span');
+          if (failLabel) failLabel.textContent = i18n.fail;
+        }
+        return false;
+      });
+  }
+
+  function prefetchForMosaic() {
+    if (mosaicNeedsRegulars() <= 0 || !infinite.getAttribute('data-next')) {
+      return Promise.resolve();
+    }
+    return loadNext({ quiet: true }).then(function (loaded) {
+      if (!loaded) return;
+      return prefetchForMosaic();
+    });
+  }
+
+  observer = new IntersectionObserver(function (entries) {
+    if (entries[0] && entries[0].isIntersecting) loadNext();
+  }, { rootMargin: '500px 0px' });
+
+  observer.observe(sentinel);
+  prefetchForMosaic();
+};
+
+window.ImmStoreInitInfinite(document);
+
+(function () {
+  var input = document.getElementById('input-store-search');
+  var button = document.getElementById('button-store-search');
+  if (!input || !button) return;
+
+  function runSearch() {
+    var url = new URL(window.location.href);
+    var query = (input.value || '').trim();
+
+    if (query) url.searchParams.set('search', query);
+    else url.searchParams.delete('search');
+
+    url.searchParams.delete('page');
+    window.location = url.toString();
+  }
+
+  button.addEventListener('click', runSearch);
+  input.addEventListener('keydown', function (event) {
+    if (event.key === 'Enter') {
+      event.preventDefault();
+      runSearch();
+    }
+  });
+})();
+</script>
+</main>

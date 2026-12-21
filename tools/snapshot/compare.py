@@ -6,7 +6,7 @@
 
 Запуск: python compare.py 1440 [limit]   |   python compare.py 390 40
 """
-import asyncio, json, sys
+import os, re, asyncio, json, sys
 from pathlib import Path
 from PIL import Image, ImageChops
 
@@ -19,6 +19,10 @@ OUT = ROOT / "compare" / (str(WIDTH) + ("-" + sys.argv[3].strip("/") if len(sys.
 ORIG = "https://testing.vitafon.ru"
 STAND = "http://vasil.crazytest.ru/vitafon.ru"
 
+# COMPARE_NEXT=1: сравнить статический стенд (vitafon.ru) с каркасом на PHP (vitafon-next)
+NEXT = "http://vasil.crazytest.ru/vitafon-next" if os.environ.get("COMPARE_NEXT") else ""
+if NEXT:
+    OUT = OUT.with_name(OUT.name + "-next")
 report = json.loads((ROOT / "raw/report.json").read_text(encoding="utf-8"))
 pages = []
 for u, v in report.items():
@@ -26,7 +30,15 @@ for u, v in report.items():
         rel = Path(v["file"]).relative_to("pages").as_posix()
         path = u.split("testing.vitafon.ru", 1)[1]
         stand_rel = rel[: -len("index.html")] if rel.endswith("index.html") else rel
-        pages.append((path, f"{ORIG}{path}", f"{STAND}/{stand_rel}"))
+        if NEXT:
+            if path.startswith("/en"):
+                continue
+            m = re.match(r"(.*?)/?index(?:\.page-(\d+))?\.html$", rel)
+            route = "/" + m.group(1) if m.group(1) else "/"
+            nxt = NEXT + route + (f"?page={m.group(2)}" if m.group(2) else "")
+            pages.append((path, f"{STAND}/{stand_rel}", nxt))
+        else:
+            pages.append((path, f"{ORIG}{path}", f"{STAND}/{stand_rel}"))
 pages.sort()
 ONLY = sys.argv[3] if len(sys.argv) > 3 else ""
 if ONLY == "ru":

@@ -1,0 +1,282 @@
+<main class="content-container">
+<main class="imm-catalog" id="imm-catalog">
+<section class="imm-catalog__hero">
+<div class="container imm-catalog__hero-inner">
+<h1>Каталог статей</h1>
+</div>
+</section>
+<details class="imm-section-index container">
+<summary class="imm-section-index__summary">
+<span class="imm-section-index__title">Навигация по каталогу</span>
+<i aria-hidden="true" class="fa-solid fa-chevron-down"></i>
+</summary>
+<div class="imm-section-index__body">
+<nav aria-label="Разделы каталога" class="imm-section-index__list">
+<a aria-current="page" class="imm-section-index__item is-active" href="{{B}}/stati">
+<span>Все статьи</span>
+</a>
+<a class="imm-section-index__item" href="{{B}}/nauchnaya_osnova">
+<span>Научная основа</span>
+</a>
+<a class="imm-section-index__item" href="{{B}}/lechenie-zabolevanij">
+<span>Лечение заболеваний</span>
+</a>
+</nav>
+</div>
+</details>
+<div class="imm-catalog__toolbar">
+<div class="container imm-catalog__toolbar-inner">
+<div class="imm-catalog__controls">
+<div class="imm-catalog__search">
+<input id="input-search" name="search" placeholder="Поиск по статьям" type="text" value=""/>
+<button aria-label="Уточнить поиск" id="button-search" type="button"><i aria-hidden="true" class="fa-solid fa-magnifying-glass"></i></button>
+</div>
+<label class="imm-catalog__sort">
+<span>Сортировка:</span>
+<select id="input-sort" onchange="location = this.value;">
+<option selected="" value="../stati?sort=section&amp;order=ASC">По разделам</option>
+<option value="../stati?sort=name&amp;order=ASC">По названию (А–Я)</option>
+<option value="../stati?sort=topic&amp;order=ASC">По разделам (А–Я)</option>
+<option value="../stati?sort=topic&amp;order=DESC">По разделам (Я–А)</option>
+<option value="../stati?sort=name&amp;order=DESC">По названию (Я–А)</option>
+<option value="../stati?sort=date_added&amp;order=ASC">Сначала старые</option>
+<option value="../stati?sort=date_added&amp;order=DESC">Сначала новые</option>
+</select>
+</label>
+</div>
+</div>
+</div>
+<div class="container imm-catalog__body">
+<div class="imm-catalog__grid" id="imm-catalog-grid">
+<h2 class="imm-catalog__section-title" data-section-id="2">
+<a href="{{B}}/lechenie-zabolevanij">Лечение заболеваний</a> </h2>
+<a class="imm-catalog__card" data-section-id="2" href="{{B}}/lechenie-zabolevanij/pyatochnaya-shpora-plantarnyj-fasciit-prichiny-simptomy">
+<span class="imm-catalog__card-top">
+<time class="imm-catalog__card-date" datetime="">обновлено 02.10.2026</time>
+<span class="imm-catalog__card-tag">Пяточная шпора</span> </span>
+<span class="imm-catalog__card-media">
+<picture>
+<source sizes="(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw" srcset="{{B}}/image/cache/data/Posts/shpora/lechenie-pyatochnoy-shpori-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/shpora/lechenie-pyatochnoy-shpori-720x540-cover.webp 720w" type="image/webp"> <img alt="Пяточная шпора (плантарный фасциит): причины, симптомы и последствия" decoding="async" height="540" loading="lazy" src="{{B}}/image/cache/data/Posts/shpora/lechenie-pyatochnoy-shpori-720x540-cover.jpg" width="720"/>
+</source></picture>
+</span>
+<span class="imm-catalog__card-body">
+<span class="imm-catalog__card-title">Пяточная шпора (плантарный фасциит): причины, симптомы и последствия</span>
+<span class="imm-catalog__card-excerpt">Одной из самых частых причин появления болей в стопе является пяточная шпора, а это заболевание может грозить потерей трудоспособности. Знание же причины возникновения пяточной шпоры позволяет определить наиболее эффективный метод лечения</span> </span>
+</a>
+<a class="imm-catalog__card" data-section-id="2" href="{{B}}/lechenie-zabolevanij/rinit-nasmork-vidy-simptomy-prichiny">
+<span class="imm-catalog__card-top">
+<time class="imm-catalog__card-date" datetime="">обновлено 09.09.2026</time>
+<span class="imm-catalog__card-tag">Ринит (насморк)</span> </span>
+<span class="imm-catalog__card-media">
+<picture>
+<source sizes="(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw" srcset="{{B}}/image/cache/catalog/articles/immunitet-rinit-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-rinit-720x540-cover.webp 720w" type="image/webp"> <img alt="Ринит (насморк) - виды, симптомы и причины" decoding="async" height="540" loading="lazy" src="{{B}}/image/cache/catalog/articles/immunitet-rinit-720x540-cover.jpg" width="720"/>
+</source></picture>
+</span>
+<span class="imm-catalog__card-body">
+<span class="imm-catalog__card-title">Ринит (насморк) - виды, симптомы и причины</span>
+<span class="imm-catalog__card-excerpt">Насморк или ринит - это недуг, который при возникновении осложнений может закончиться летальным исходом, хотя многие относятся к нему снисходительно</span> </span>
+</a>
+<a class="imm-catalog__card" data-section-id="2" href="{{B}}/lechenie-zabolevanij/lechenie-gajmorita-narodnymi-sredstvami-samye-ehffektivnye">
+<span class="imm-catalog__card-top">
+<time class="imm-catalog__card-date" datetime="">обновлено 09.09.2026</time>
+<span class="imm-catalog__card-tag">Синусит (гайморит)</span> </span>
+<span class="imm-catalog__card-media">
+<picture>
+<source sizes="(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw" srcset="{{B}}/image/cache/catalog/articles/immunitet-gaimorit-narod-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-gaimorit-narod-720x540-cover.webp 720w" type="image/webp"> <img alt="Самые эффективные народные средства лечения гайморита" decoding="async" height="540" loading="lazy" src="{{B}}/image/cache/catalog/articles/immunitet-gaimorit-narod-720x540-cover.jpg" width="720"/>
+</source></picture>
+</span>
+<span class="imm-catalog__card-body">
+<span class="imm-catalog__card-title">Самые эффективные народные средства лечения гайморита</span>
+<span class="imm-catalog__card-excerpt">Лечение гайморита даже самыми эффективными народными методами в домашних условиях без обращения к врачу грозить переходом болезни в хроническую форму и развитием серьезных осложнений</span> </span>
+</a>
+<a class="imm-catalog__card" data-section-id="2" href="{{B}}/lechenie-zabolevanij/lechenie-gajmorita-v-domashnih-usloviyah">
+<span class="imm-catalog__card-top">
+<time class="imm-catalog__card-date" datetime="">обновлено 02.10.2026</time>
+<span class="imm-catalog__card-tag">Синусит (гайморит)</span> </span>
+<span class="imm-catalog__card-media">
+<picture>
+<source sizes="(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw" srcset="{{B}}/image/cache/catalog/articles/immunitet-sopli-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-sopli-720x540-cover.webp 720w" type="image/webp"> <img alt="Симптомы и лечение гайморита в домашних условиях" decoding="async" height="540" loading="lazy" src="{{B}}/image/cache/catalog/articles/immunitet-sopli-720x540-cover.jpg" width="720"/>
+</source></picture>
+</span>
+<span class="imm-catalog__card-body">
+<span class="imm-catalog__card-title">Симптомы и лечение гайморита в домашних условиях</span>
+<span class="imm-catalog__card-excerpt">Многие боятся прокола пазухи носа и выбирают лечение гайморита в домашних условиях, но стоит знать о «подводных камнях» такого лечения и возможных осложнениях</span> </span>
+</a>
+<a class="imm-catalog__card" data-section-id="2" href="{{B}}/lechenie-zabolevanij/laktostaz-u-kormyashchej-materi-simptomy-i-lechenie">
+<span class="imm-catalog__card-top">
+<time class="imm-catalog__card-date" datetime="">обновлено 02.10.2026</time>
+<span class="imm-catalog__card-tag">Лактостаз (застой молока)</span> </span>
+<span class="imm-catalog__card-media">
+<picture>
+<source sizes="(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw" srcset="{{B}}/image/cache/catalog/articles/immunitet-laktozz-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-laktozz-720x540-cover.webp 720w" type="image/webp"> <img alt="Симптомы и лечение лактостаза у кормящей матери в домашних условиях" decoding="async" height="540" loading="lazy" src="{{B}}/image/cache/catalog/articles/immunitet-laktozz-720x540-cover.jpg" width="720"/>
+</source></picture>
+</span>
+<span class="imm-catalog__card-body">
+<span class="imm-catalog__card-title">Симптомы и лечение лактостаза у кормящей матери в домашних условиях</span>
+<span class="imm-catalog__card-excerpt">Радость грудного вскармливания может омрачиться лактостазом. Если срочно не предпринять эффективных мер, то можно лишить ребенка молока</span> </span>
+</a>
+<a class="imm-catalog__card" data-section-id="2" href="{{B}}/lechenie-zabolevanij/simptomy-i-lechenie-seroznogo-mastita">
+<span class="imm-catalog__card-top">
+<time class="imm-catalog__card-date" datetime="">обновлено 09.09.2026</time>
+<span class="imm-catalog__card-tag">Серозный мастит</span> </span>
+<span class="imm-catalog__card-media">
+<picture>
+<source sizes="(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw" srcset="{{B}}/image/cache/data/Posts/Mastit/lechenie-mastita-serosnogo-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Mastit/lechenie-mastita-serosnogo-720x540-cover.webp 720w" type="image/webp"> <img alt="Симптомы и лечение серозного мастита" decoding="async" height="540" loading="lazy" src="{{B}}/image/cache/data/Posts/Mastit/lechenie-mastita-serosnogo-720x540-cover.jpg" width="720"/>
+</source></picture>
+</span>
+<span class="imm-catalog__card-body">
+<span class="imm-catalog__card-title">Симптомы и лечение серозного мастита</span>
+<span class="imm-catalog__card-excerpt">Серозный мастит – послеродовое воспаление молочной железы у женщин, возникающее с частотой до 20% от общего числа родов по данным профессора Л.Н. Бисенкова</span> </span>
+</a>
+<a class="imm-catalog__card" data-section-id="2" href="{{B}}/lechenie-zabolevanij/sinusit-simptomy-lechenie">
+<span class="imm-catalog__card-top">
+<time class="imm-catalog__card-date" datetime="">обновлено 02.10.2026</time>
+<span class="imm-catalog__card-tag">Синусит (гайморит)</span> </span>
+<span class="imm-catalog__card-media">
+<picture>
+<source sizes="(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw" srcset="{{B}}/image/cache/data/Posts/rinit/sinusitis-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/rinit/sinusitis-720x540-cover.webp 720w" type="image/webp"> <img alt="Симптомы и лечение синусита" decoding="async" height="540" loading="lazy" src="{{B}}/image/cache/data/Posts/rinit/sinusitis-720x540-cover.jpg" width="720"/>
+</source></picture>
+</span>
+<span class="imm-catalog__card-body">
+<span class="imm-catalog__card-title">Симптомы и лечение синусита</span>
+<span class="imm-catalog__card-excerpt">Время не стоит на месте, а методы лечения совершенствуются, и такое тяжелейшее заболевание носа, как синусит, можно вылечить, не прибегая к проколу (пункции)</span> </span>
+</a>
+<a class="imm-catalog__card" data-section-id="2" href="{{B}}/lechenie-zabolevanij/prolezhni-chto-ehto-takoe-foto">
+<span class="imm-catalog__card-top">
+<time class="imm-catalog__card-date" datetime="">обновлено 09.09.2026</time>
+<span class="imm-catalog__card-tag">Пролежни</span> </span>
+<span class="imm-catalog__card-media">
+<picture>
+<source sizes="(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw" srcset="{{B}}/image/cache/data/Posts/prolezhni/article-symptomi-prolegney-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/prolezhni/article-symptomi-prolegney-720x540-cover.webp 720w" type="image/webp"> <img alt="Симптомы и причины пролежней, а также чем они опасны" decoding="async" height="540" loading="lazy" src="{{B}}/image/cache/data/Posts/prolezhni/article-symptomi-prolegney-720x540-cover.jpg" width="720"/>
+</source></picture>
+</span>
+<span class="imm-catalog__card-body">
+<span class="imm-catalog__card-title">Симптомы и причины пролежней, а также чем они опасны</span>
+<span class="imm-catalog__card-excerpt">Пролежни – это участки омертвения тканей у больных, вынужденных вести малоподвижный образ жизни. Их появление может стать причиной гибели человека</span> </span>
+</a>
+<a class="imm-catalog__card" data-section-id="2" href="{{B}}/lechenie-zabolevanij/gajmorit-simptomy-i-lechenie-u-detej">
+<span class="imm-catalog__card-top">
+<time class="imm-catalog__card-date" datetime="">обновлено 02.10.2026</time>
+<span class="imm-catalog__card-tag">Синусит (гайморит)</span> </span>
+<span class="imm-catalog__card-media">
+<picture>
+<source sizes="(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw" srcset="{{B}}/image/cache/data/Posts/rinit/article-gaimorit-u-detey-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/rinit/article-gaimorit-u-detey-720x540-cover.webp 720w" type="image/webp"> <img alt="Симптомы и эффективное лечение гайморита у детей" decoding="async" height="540" loading="lazy" src="{{B}}/image/cache/data/Posts/rinit/article-gaimorit-u-detey-720x540-cover.jpg" width="720"/>
+</source></picture>
+</span>
+<span class="imm-catalog__card-body">
+<span class="imm-catalog__card-title">Симптомы и эффективное лечение гайморита у детей</span>
+<span class="imm-catalog__card-excerpt">Гайморит у детей – проблема достаточно распространенная. Нередко родители боятся этого диагноза, считая заболевание серьезным и даже опасным</span> </span>
+</a>
+<a class="imm-catalog__card" data-section-id="2" href="{{B}}/lechenie-zabolevanij/hronicheskij-gajmorit">
+<span class="imm-catalog__card-top">
+<time class="imm-catalog__card-date" datetime="">обновлено 02.10.2026</time>
+<span class="imm-catalog__card-tag">Синусит (гайморит)</span> </span>
+<span class="imm-catalog__card-media">
+<picture>
+<source sizes="(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw" srcset="{{B}}/image/cache/data/Posts/rinit/haimoritis-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/rinit/haimoritis-720x540-cover.webp 720w" type="image/webp"> <img alt="Современные эффективные способы лечения хронического гайморита" decoding="async" height="540" loading="lazy" src="{{B}}/image/cache/data/Posts/rinit/haimoritis-720x540-cover.jpg" width="720"/>
+</source></picture>
+</span>
+<span class="imm-catalog__card-body">
+<span class="imm-catalog__card-title">Современные эффективные способы лечения хронического гайморита</span>
+<span class="imm-catalog__card-excerpt">Что такое хронический гайморит? Узнаем о симптомах, причинах, диагностике и способах лечения хронического гайморита у взрослых. Как распознать обострение и избежать осложнений?</span> </span>
+</a>
+</div>
+<div class="imm-catalog__infinite" data-next="{{B}}/stati?page=11">
+<div aria-live="polite" class="imm-catalog__loading" data-text-done="Все статьи загружены" data-text-fail="Не удалось загрузить статьи. Прокрутите страницу ещё раз." data-text-loading="Загружаем статьи…" data-text-more="Следующие статьи загрузятся автоматически">
+<i aria-hidden="true" class="fa-solid fa-spinner"></i><span>Следующие статьи загрузятся автоматически</span> </div>
+<div aria-hidden="true" class="imm-catalog__sentinel"></div>
+<noscript><div class="imm-catalog__pagination-links"><ul class="pagination">
+<li class="page-item"><a class="page-link" href="{{B}}/stati">|&lt;</a></li>
+<li class="page-item"><a class="page-link" href="{{B}}/stati?page=9">&lt;</a></li>
+<li class="page-item"><a class="page-link" href="{{B}}/stati?page=4">4</a></li>
+<li class="page-item"><a class="page-link" href="{{B}}/stati?page=5">5</a></li>
+<li class="page-item"><a class="page-link" href="{{B}}/stati?page=6">6</a></li>
+<li class="page-item"><a class="page-link" href="{{B}}/stati?page=7">7</a></li>
+<li class="page-item"><a class="page-link" href="{{B}}/stati?page=8">8</a></li>
+<li class="page-item"><a class="page-link" href="{{B}}/stati?page=9">9</a></li>
+<li class="page-item active"><span class="page-link">10</span></li>
+<li class="page-item"><a class="page-link" href="{{B}}/stati?page=11">11</a></li>
+<li class="page-item"><a class="page-link" href="{{B}}/stati?page=12">12</a></li>
+<li class="page-item"><a class="page-link" href="{{B}}/stati?page=11">&gt;</a></li>
+<li class="page-item"><a class="page-link" href="{{B}}/stati?page=12">&gt;|</a></li>
+</ul></div></noscript>
+</div>
+</div>
+</main>
+<script type="text/javascript"><!--
+$('#button-search').on('click', function () {
+  var url = 'index.php?route=cms/blog&language=ru-ru';
+  var search = $('#input-search').val();
+  if (search) url += '&search=' + encodeURIComponent(search);
+    url += '&sort=section&order=ASC';
+  location = url;
+});
+$('#input-search').on('keydown', function (e) {
+  if (e.keyCode === 13) $('#button-search').trigger('click');
+});
+(function () {
+  var infinite = document.querySelector('.imm-catalog__infinite');
+  var grid = document.getElementById('imm-catalog-grid');
+  var sentinel = document.querySelector('.imm-catalog__sentinel');
+  var status = document.querySelector('.imm-catalog__loading');
+  var loading = false;
+  if (!infinite || !grid || !sentinel || !infinite.getAttribute('data-next')) return;
+
+  function statusText(key) {
+    return (status && status.getAttribute('data-text-' + key)) || '';
+  }
+
+  function loadNext() {
+    var next = infinite.getAttribute('data-next');
+    if (!next || loading) return;
+    loading = true;
+    status.classList.add('is-loading');
+    status.querySelector('span').textContent = statusText('loading');
+
+    fetch(next, { credentials: 'same-origin' })
+      .then(function (response) {
+        if (!response.ok) throw new Error('load failed');
+        return response.text();
+      })
+      .then(function (html) {
+        var page = new DOMParser().parseFromString(html, 'text/html');
+        var nextGrid = page.getElementById('imm-catalog-grid');
+        if (!nextGrid) throw new Error('catalog grid missing');
+        var items = nextGrid.children;
+        Array.prototype.forEach.call(items, function (item) {
+          // A section may span pages. Keep its heading only at the first card.
+          if (item.classList.contains('imm-catalog__section-title') &&
+              grid.lastElementChild &&
+              grid.lastElementChild.getAttribute('data-section-id') === item.getAttribute('data-section-id')) return;
+          grid.appendChild(document.importNode(item, true));
+        });
+
+        var nextInfinite = page.querySelector('.imm-catalog__infinite');
+
+        if (nextInfinite && nextInfinite.getAttribute('data-next')) {
+          infinite.setAttribute('data-next', nextInfinite.getAttribute('data-next'));
+          loading = false;
+          status.classList.remove('is-loading');
+          status.querySelector('span').textContent = statusText('more');
+        } else {
+          infinite.removeAttribute('data-next');
+          observer.disconnect();
+          status.classList.remove('is-loading');
+          status.querySelector('span').textContent = statusText('done');
+        }
+      })
+      .catch(function () {
+        loading = false;
+        status.classList.remove('is-loading');
+        status.querySelector('span').textContent = statusText('fail');
+      });
+  }
+
+  var observer = new IntersectionObserver(function (entries) {
+    if (entries[0] && entries[0].isIntersecting) loadNext();
+  }, { rootMargin: '500px 0px' });
+
+  observer.observe(sentinel);
+})();
+//--></script>
+</main>
