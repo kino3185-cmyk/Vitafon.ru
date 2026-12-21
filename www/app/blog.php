@@ -71,6 +71,11 @@ function blog_category_prepare(array $page, $dir, $path)
         $main = preg_replace_callback('#<details class="imm-section-index container">.*?</details>#s', function () use ($tree) {
             return $tree;
         }, $main, 1);
+    } elseif (($nav = blog_sub_nav_html($path)) !== '') {
+        // подразделы: та же светлая подложка с тегами вместо старой свернутой навигации с линиями
+        $main = preg_replace_callback('#<details class="imm-section-index container">.*?</details>#s', function () use ($nav) {
+            return $nav;
+        }, $main, 1);
     }
     $page['main'] = $main;
     return $page;
@@ -279,6 +284,49 @@ function blog_group_count($g)
  * Блок структуры. На /stati: оба корневых раздела строками, подразделы плитками-ссылками.
  * На корневом разделе: подразделы карточками в две колонки, по клику список статей (п. 13).
  */
+/** Тег раздела для подложки: значок, название, число статей; текущий отмечен. */
+function blog_chip_html($g, $current)
+{
+    $n = blog_group_count($g);
+    $on = $g['href'] === $current;
+    return '<li><a ' . ($on ? 'aria-current="page" ' : '') . 'class="imm-blog-dir__chip' . ($on ? ' is-current' : '') . '" href="{{B}}' . e($g['href']) . '">'
+        . '<span class="imm-blog-dir__icon">' . blog_icon($g['href']) . '</span><span>' . e($g['title']) . '</span>'
+        . ($n ? '<span class="imm-blog-dir__count">' . $n . '</span>' : '') . '</a></li>';
+}
+
+/** Навигация на странице подраздела: соседние разделы тегами, у открытой группы ее подразделы. */
+function blog_sub_nav_html($path)
+{
+    $roots = array('/nauchnaya_osnova' => 'Научная основа', '/lechenie-zabolevanij' => 'Лечение заболеваний');
+    foreach ($roots as $root => $title) {
+        $groups = blog_groups($root);
+        foreach ($groups as $g) {
+            $hrefs = array_merge(array($g['href']), array_column($g['children'], 'href'));
+            if (!in_array($path, $hrefs, true)) {
+                continue;
+            }
+            $html = '<nav aria-label="Разделы" class="imm-blog-dir imm-blog-dir--sub container"><div class="imm-blog-dir__panel">'
+                . '<div class="imm-blog-dir__row"><div class="imm-blog-dir__head"><p class="imm-blog-dir__title">' . $title . '</p>'
+                . '<a class="imm-blog-dir__all" href="{{B}}' . $root . '">Все статьи раздела<span class="imm-blog-dir__count">' . count(blog_cards($root)) . '</span></a></div>'
+                . '<ul class="imm-blog-dir__grid">';
+            foreach ($groups as $o) {
+                $html .= blog_chip_html($o, $o['href'] === $g['href'] ? $g['href'] : $path);
+            }
+            $html .= '</ul></div>';
+            if ($g['children']) {
+                $html .= '<div class="imm-blog-dir__row"><div class="imm-blog-dir__head"><p class="imm-blog-dir__title">' . e($g['title']) . '</p>'
+                    . ($path !== $g['href'] ? '<a class="imm-blog-dir__all" href="{{B}}' . e($g['href']) . '">Все статьи группы</a>' : '') . '</div><ul class="imm-blog-dir__grid">';
+                foreach ($g['children'] as $c) {
+                    $html .= blog_chip_html($c + array('children' => array()), $path);
+                }
+                $html .= '</ul></div>';
+            }
+            return $html . '</div></nav>';
+        }
+    }
+    return '';
+}
+
 function blog_tree_html($path)
 {
     if ($path === '/stati') {

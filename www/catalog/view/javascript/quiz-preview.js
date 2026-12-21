@@ -57,7 +57,8 @@ const initQuizPreviews = () => {
 
   nodes.forEach(async (node) => {
     const slug = node.dataset.immQuiz;
-    if (!slug) return;
+    // карточка уже собрана в разметке страницы: запрашивать нечего
+    if (!slug || node.querySelector('.imm-quiz-preview__title')) return;
     node.dataset.quizLoading = 'true';
     try {
       const url = new URL('/index.php', location.origin);

@@ -768,3 +768,8 @@ html[data-theme="dark"] #imm-catalog { --imm-cat-panel: #1a1e23; --imm-cat-tile:
 @media (min-width: 768px) and (max-width: 991px) {
   #imm-catalog .imm-blog-acc__inner { padding-left: 28px; }
 }
+
+/* Подраздел: текущий раздел отмечен акцентом, заголовок подложки скромнее, чем на "Статьях". */
+#imm-catalog .imm-blog-dir__chip.is-current { background: var(--imm-cat-accent); color: #fff; }
+#imm-catalog .imm-blog-dir__chip.is-current .imm-blog-dir__icon, #imm-catalog .imm-blog-dir__chip.is-current .imm-blog-dir__count { color: rgba(255, 255, 255, .8); }
+#imm-catalog .imm-blog-dir--sub .imm-blog-dir__title { font-size: 18px; white-space: normal; }

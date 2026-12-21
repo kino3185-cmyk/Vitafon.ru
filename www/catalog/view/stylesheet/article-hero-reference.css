@@ -407,3 +407,7 @@ html[data-theme="dark"] #cms-blog .imm-article-audio--card .imm-article-audio__p
   #cms-blog .imm-article-audio--card.is-mobile-docked .imm-article-audio__close { display: grid; grid-area: 1 / 3; justify-self: end; }
   #cms-blog .imm-article-audio--card.is-mobile-docked .imm-article-audio__time { margin-right: 32px; }
 }
+
+/* Видео и встроенные блоки в тексте статьи не шире колонки (на телефоне вылезали на 4 px). */
+#cms-blog iframe, #cms-blog video, #cms-blog embed { max-width: 100%; }
+#cms-blog .imm-article-body p > iframe:only-child { display: block; margin-inline: auto; text-indent: 0; }
