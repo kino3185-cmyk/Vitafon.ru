@@ -5,6 +5,34 @@
  * $reviews_html — список отзывов для текущей страницы отзывов, $path — адрес страницы.
  * Сделан из настоящей страницы снимка (tools/skeleton/gen_product_template.py), дальше правится руками.
  */
+
+// Вкладки как на текущем immunitet.org (ТЗ, п. 23): Описание, Характеристики,
+// Дополнения, вкладки товара (Комплектация, Параметры и др.), Отзывы.
+// В боковой колонке остаются только "Обзор" и "Заказ и доставка".
+$side = array();
+$spec = null;
+$extra = array();
+foreach ($p['details'] as $d) {
+    if (in_array($d['title'], array('Обзор', 'Заказ и доставка'), true)) {
+        $side[] = $d;
+    } elseif ($d['title'] === 'Характеристики') {
+        $spec = $d;
+    } else {
+        $extra[] = $d;
+    }
+}
+$review_tab = end($p['tabs']);
+$tabs = array(array('tab-description', 'Описание'));
+if ($spec) {
+    $tabs[] = array('tab-specification', 'Характеристики');
+}
+if ($p['related']) {
+    $tabs[] = array('tab-dop', 'Дополнения');
+}
+foreach ($extra as $i => $d) {
+    $tabs[] = array('tab-extra-' . $i, $d['title']);
+}
+$tabs[] = array('tab-review', $review_tab[1]);
 ?>
 <main class="content-container">
 <div class="container imm-product imm-product--editorial" id="product-info">
@@ -32,7 +60,6 @@
 <button class="imm-product__reviews-link" data-imm-tab="tab-review" type="button"><?= e($p['reviews_link']) ?></button>
 </div>
 <div class="imm-product__price-block"><?= $p['price_block'] ?></div>
-<div class="imm-product__intro"><?= $p['intro'] ?></div>
 <div class="imm-product__actions" id="product">
 <form id="form-product"><?= $p['options_html'] ?>
 <div class="imm-product-purchase">
@@ -71,7 +98,7 @@
 </form>
 </div>
 <div class="imm-product__side-details">
-<?php foreach ($p['details'] as $d): ?>
+<?php foreach ($side as $d): ?>
 <details<?= $d['open'] ? ' open=""' : '' ?>>
 <summary><?= e($d['title']) ?></summary>
 <?= $d['html'] ?>
@@ -82,7 +109,7 @@
 </section>
 <section class="imm-product__panels">
 <div class="imm-product__tabs" role="tablist">
-<?php foreach ($p['tabs'] as $i => $t): ?>
+<?php foreach ($tabs as $i => $t): ?>
 <button aria-selected="<?= $i === 0 ? 'true' : 'false' ?>" class="imm-product__tab<?= $i === 0 ? ' is-active' : '' ?>" data-imm-tab="<?= e($t[0]) ?>" role="tab" type="button"><?= e($t[1]) ?></button>
 <?php endforeach; ?>
 </div>
@@ -90,6 +117,27 @@
 <div class="imm-product__panel is-active" id="tab-description" role="tabpanel">
 <div class="imm-product__description"><?= $p['description'] ?></div>
 </div>
+<?php if ($spec): ?>
+<div class="imm-product__panel" hidden="" id="tab-specification" role="tabpanel">
+<?= $spec['html'] ?>
+</div>
+<?php endif; ?>
+<?php if ($p['related']): ?>
+<div class="imm-product__panel" hidden="" id="tab-dop" role="tabpanel">
+<div class="imm-product-related">
+<div class="imm-product-related__grid">
+<?php foreach ($p['related'] as $card): ?>
+<div class="imm-product-related__item"><?php render('product/card', array('card' => $card)); ?></div>
+<?php endforeach; ?>
+</div>
+</div>
+</div>
+<?php endif; ?>
+<?php foreach ($extra as $i => $d): ?>
+<div class="imm-product__panel" hidden="" id="tab-extra-<?= $i ?>" role="tabpanel">
+<div class="imm-product__description"><?= $d['html'] ?></div>
+</div>
+<?php endforeach; ?>
 <div class="imm-product__panel" hidden="" id="tab-review" role="tabpanel">
 <div class="imm-product-reviews" data-notice-error-title="Не удалось отправить" data-notice-network="Проверьте соединение и попробуйте ещё раз." data-notice-success-title="Спасибо!" id="imm-product-reviews">
 <div class="imm-product-reviews__layout">
@@ -294,18 +342,6 @@
 </div>
 </section>
 <?= $p['market_reviews'] ?>
-<?php if ($p['related']): ?>
-<section aria-labelledby="imm-product-related-title" class="imm-product-related">
-<div class="imm-product-related__head">
-<h2 class="imm-product-related__title" id="imm-product-related-title"><?= e($p['related_title']) ?></h2>
-</div>
-<div class="imm-product-related__grid">
-<?php foreach ($p['related'] as $card): ?>
-<div class="imm-product-related__item"><?php render('product/card', array('card' => $card)); ?></div>
-<?php endforeach; ?>
-</div>
-</section>
-<?php endif; ?>
 </div>
 </div>
 <div aria-hidden="true" class="imm-feedback-modal" id="product-order-modal">
