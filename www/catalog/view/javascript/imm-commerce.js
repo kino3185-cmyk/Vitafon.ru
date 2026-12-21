@@ -85,7 +85,7 @@
       function disablePayment() {
         document.querySelectorAll('#checkout-payment button,#checkout-payment input[type=submit]').forEach(el => el.disabled = true);
         const hint = document.querySelector('[data-imm-payment-hint]');
-        if (hint) hint.textContent = english ? 'Fill in your contacts and accept the required consents.' : 'Заполните контакты и отметьте обязательные согласия.';
+        if (hint) hint.textContent = english ? 'Fill in your contacts and accept the required consents.' : 'Заполните поля со звездочкой, и кнопка станет активной.';
         status.classList.remove('is-ready');
       }
       function ready() {
@@ -108,6 +108,18 @@
         status.textContent = ''; retry.hidden = true;
         timer = setTimeout(verify, 650);
       }
+      // ошибку поля убираем, как только значение стало верным: иначе она пропадает на уходе с поля,
+      // форма сдвигается вверх и клик по галочке ниже приходится мимо
+      contact.addEventListener('input', function (event) {
+        const input = event.target;
+        if (input.getAttribute('aria-invalid') !== 'true') return;
+        ready();
+        if (input.validity.valid) {
+          input.removeAttribute('aria-invalid');
+          const error = contact.querySelector('[data-imm-error="' + input.name + '"]');
+          if (error) error.textContent = '';
+        }
+      });
       contact.addEventListener('input', markDirty);
       contact.addEventListener('change', markDirty);
       contact.addEventListener('submit', function (event) { event.preventDefault(); clearTimeout(timer); verify(); });

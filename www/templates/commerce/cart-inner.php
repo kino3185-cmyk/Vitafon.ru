@@ -1,30 +1,31 @@
 <?php
 /** Содержимое корзины: отдается целиком и при каждом изменении (route=checkout/cart.list). */
-$back = '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m5-5-5 5 5 5"/></svg>';
+require_once ROOT . '/templates/commerce/icons.php';
 $count = 0;
 foreach ($items as $i) {
     $count += $i['quantity'];
 }
+$gaps = shop_delivery_gaps($items);
 ?>
-<a class="imm-cart-back" href="<?= B ?>/tovary_zdorovia"><?= $back ?><span>Вернуться к товарам</span></a>
-<div class="imm-commerce__heading imm-cart-heading"><h1>Корзина<?php if ($count): ?><span class="imm-cart-heading__count" aria-label="Товаров в корзине: <?= $count ?>"><?= $count ?></span><?php endif; ?></h1></div>
+<a class="imm-co-back" href="<?= B ?>/tovary_zdorovia"><?= co_icon('back', 18) ?><span>Вернуться к товарам</span></a>
+<div class="imm-co-head"><h1>Корзина</h1><?php if ($count): ?><span class="imm-co-head__count"><?= $count ?> <?= blog_plural($count, 'товар', 'товара', 'товаров') ?></span><?php endif; ?></div>
 <?php if (!$items): ?>
-<div class="imm-cart-empty"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i><p>В корзине пока ничего нет.</p><a class="imm-commerce-button" href="<?= B ?>/tovary_zdorovia"><span>Перейти в каталог</span></a></div>
+<div class="imm-co-empty"><span class="imm-co-empty__icon"><?= co_icon('bag', 32) ?></span><p class="imm-co-empty__title">В корзине пока ничего нет</p><p class="imm-co-empty__text">Аппараты Витафон и принадлежности к ним собраны в каталоге.</p><a class="imm-commerce-button" href="<?= B ?>/tovary_zdorovia"><span>Перейти в каталог</span></a></div>
 <?php else: ?>
-<div class="imm-commerce__layout">
-  <section class="imm-cart-items" aria-label="Товары в корзине">
-    <div class="imm-cart-columns" aria-hidden="true"><span>Товар</span><span>Количество</span><span>Сумма</span></div>
-<?php foreach ($items as $i): ?>
-    <article class="imm-cart-item" data-imm-cart-item>
-      <a class="imm-cart-item__image" href="<?= e($i['url']) ?>" tabindex="-1" aria-hidden="true"><img src="<?= e($i['image']) ?>" alt="" width="160" height="160"/></a>
-      <div class="imm-cart-item__body">
-        <a class="imm-cart-item__name" href="<?= e($i['url']) ?>"><?= e($i['name']) ?></a>
+<div class="imm-co-layout">
+  <section class="imm-co-panel imm-co-items" aria-label="Товары в корзине">
+<?php foreach ($items as $i): $ozon = shop_ozon_sku($i['product_id']) > 0; ?>
+    <article class="imm-co-item" data-imm-cart-item>
+      <a class="imm-co-item__image" href="<?= e($i['url']) ?>" tabindex="-1" aria-hidden="true"><img src="<?= e($i['image']) ?>" alt="" width="96" height="96"/></a>
+      <div class="imm-co-item__body">
+        <a class="imm-co-item__name" href="<?= e($i['url']) ?>"><?= e($i['name']) ?></a>
 <?php foreach ($i['options'] as $o): ?>
-        <p class="imm-cart-item__option"><?= e($o) ?></p>
+        <p class="imm-co-item__option"><?= e($o) ?></p>
 <?php endforeach; ?>
-        <p class="imm-cart-item__unit"><?= shop_money($i['price']) ?> <span>/ шт.</span></p>
+        <p class="imm-co-item__unit"><?= shop_money($i['price']) ?> за шт.</p>
+        <p class="imm-co-badge<?= $ozon ? '' : ' imm-co-badge--manual' ?>"><?= co_icon('truck', 16) ?><span><?= $ozon ? 'Доставка Ozon' : 'Доставку согласуем по телефону' ?></span></p>
       </div>
-      <form class="imm-cart-item__controls" data-imm-cart-edit action="<?= B ?>/?route=checkout/cart.edit" method="post">
+      <form class="imm-co-item__qty" data-imm-cart-edit action="<?= B ?>/?route=checkout/cart.edit" method="post">
         <div class="imm-stepper" data-imm-stepper>
           <button type="button" data-imm-step="-1" aria-label="Уменьшить количество: <?= e($i['name']) ?>">−</button>
           <input type="number" name="quantity" value="<?= (int) $i['quantity'] ?>" min="1" max="999" step="1" required inputmode="numeric" aria-label="Количество: <?= e($i['name']) ?>"/>
@@ -32,18 +33,26 @@ foreach ($items as $i) {
         </div>
         <input type="hidden" name="key" value="<?= (int) $i['key'] ?>"/>
       </form>
-      <strong class="imm-cart-item__total"><?= shop_money($i['total']) ?></strong>
-      <button type="button" class="imm-cart-item__remove" data-imm-remove="<?= B ?>/?route=checkout/cart.remove&amp;key=<?= (int) $i['key'] ?>" title="Удалить" aria-label="Удалить: <?= e($i['name']) ?>"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      <strong class="imm-co-item__total"><?= shop_money($i['total']) ?></strong>
+      <button type="button" class="imm-co-item__remove" data-imm-remove="<?= B ?>/?route=checkout/cart.remove&amp;key=<?= (int) $i['key'] ?>" aria-label="Удалить: <?= e($i['name']) ?>"><?= co_icon('close', 18) ?></button>
     </article>
 <?php endforeach; ?>
-    <a class="imm-cart-back imm-cart-back--bottom" href="<?= B ?>/tovary_zdorovia"><?= $back ?><span>Продолжить покупки</span></a>
   </section>
-  <aside class="imm-order-summary" aria-labelledby="imm-cart-summary-title">
+  <aside class="imm-co-summary" aria-labelledby="imm-cart-summary-title">
     <h2 id="imm-cart-summary-title">Ваш заказ</h2>
-    <div class="imm-cart-order-details"><span>Товаров<strong><?= $count ?></strong></span></div>
-    <dl class="imm-totals"><div class="imm-totals__final"><dt>Итого</dt><dd><?= shop_money(shop_total($items)) ?></dd></div></dl>
-    <p class="imm-commerce__shipping-disclosure">Доставка не включена. Ее стоимость будет указана на странице Ozon до оплаты.</p>
-    <a class="imm-commerce-button imm-cart-checkout" href="<?= B ?>/?route=checkout/checkout"><span>Оформить заказ</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
+    <dl class="imm-co-totals">
+      <div><dt>Товары, <?= $count ?> шт.</dt><dd><?= shop_money(shop_total($items)) ?></dd></div>
+      <div><dt>Доставка</dt><dd class="imm-co-totals__muted"><?= $gaps ? 'по договоренности' : 'при оплате на Ozon' ?></dd></div>
+      <div class="imm-co-totals__final"><dt>Итого</dt><dd><?= shop_money(shop_total($items)) ?></dd></div>
+    </dl>
+<?php if ($gaps): ?>
+    <div class="imm-co-note imm-co-note--warn" role="note"><?= co_icon('alert', 18) ?><p>Доставка Ozon недоступна для <?= count($gaps) === count($items) ? 'этого заказа' : 'части товаров' ?>. Оформить и оплатить заказ можно, доставку согласуем с вами по телефону.</p></div>
+<?php endif; ?>
+    <a class="imm-commerce-button imm-co-cta" href="<?= B ?>/?route=checkout/checkout"><span>Оформить заказ</span><?= co_icon('next', 20) ?></a>
+    <ul class="imm-co-trust">
+      <li><?= co_icon('lock', 18) ?><span>Оплата на защищенной странице Ozon Pay</span></li>
+      <li><?= co_icon('pin', 18) ?><span>Пункт выдачи Ozon выбираете при оплате</span></li>
+    </ul>
   </aside>
 </div>
 <?php endif; ?>

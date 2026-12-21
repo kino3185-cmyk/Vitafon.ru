@@ -375,6 +375,18 @@ function shop_contact_save()
 /* ---------- Заказ и Ozon Pay ---------- */
 
 /** Ozon SKU товаров: без него Ozon не повезет товар в пункт выдачи. */
+/** Позиции корзины, которые Ozon доставить не может (нет SKU в content/ozon-sku.json), п. 30. */
+function shop_delivery_gaps($items)
+{
+    $gaps = array();
+    foreach ($items as $i) {
+        if (!shop_ozon_sku($i['product_id'])) {
+            $gaps[] = $i['name'];
+        }
+    }
+    return array_values(array_unique($gaps));
+}
+
 function shop_ozon_sku($product_id)
 {
     static $skus = null;
