@@ -474,25 +474,13 @@ $tabs[] = array('tab-review', $review_tab[1]);
 
     var params = new URLSearchParams();
     params.append('page_url', window.location.href);
-    params.append('product_title', document.getElementById('product_order_title').value);
-    params.append('product_price', document.getElementById('product_order_price').value);
-    params.append('product_code', document.getElementById('product_order_code').value);
-    params.append('product_url', document.getElementById('product_order_url').value);
-    params.append('mmr_quickorder_fields[]', document.getElementById('mmr_product_order_name').value);
-    params.append('mmr_quickorder_fields[]', orderPhone.value);
-    params.append('mmr_quickorder_fields_label[]', 'Имя');
-    params.append('mmr_quickorder_fields_label[]', 'Телефон');
-    params.append('mmr_quickorder_fields_required[]', '0');
-    params.append('mmr_quickorder_fields_required[]', '1');
-    params.append('email', 'info@immunitet.org');
-    params.append('email_subject', 'Иммунитет.орг — быстрый заказ');
-    params.append('email_order_received', 'Вы получили заказ');
-    params.append('email_order_detail', 'Детали заказа');
-    params.append('email_url', 'Адрес страницы');
-    params.append('country', 'Российская Федерация');
-    params.append('city', '');
+    params.append('product', '<?= (int) $p['id'] ?>');
+    params.append('fields[]', document.getElementById('mmr_product_order_name').value);
+    params.append('fields[]', orderPhone.value);
+    params.append('labels[]', 'Имя');
+    params.append('labels[]', 'Телефон');
 
-    fetch('catalog/view/javascript/moneymaker_quickorder.php', {
+    fetch((document.documentElement.dataset.base || '') + '/?route=common/lead&type=product', {
       method: 'POST',
       headers: {'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8'},
       body: params.toString()

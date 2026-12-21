@@ -14,7 +14,7 @@ const SHOP_ROUTES = array(
     'common/cart.count', 'checkout/cart', 'checkout/cart.add', 'checkout/cart.edit',
     'checkout/cart.remove', 'checkout/cart.list', 'checkout/cart.selection',
     'checkout/checkout', 'checkout/imm_contact.save', 'checkout/confirm.confirm',
-    'checkout/pay', 'checkout/success', 'checkout/fail', 'checkout/ozon_callback',
+    'checkout/pay', 'checkout/success', 'checkout/fail', 'checkout/ozon_callback', 'common/lead',
 );
 
 /** Обрабатывает запрос магазина. Возвращает false, если route не наш. */
@@ -29,6 +29,9 @@ function shop_dispatch($route)
     switch ($route) {
         case 'common/cart.count':
             shop_json(array('count' => shop_cart_count()));
+            break;
+        case 'common/lead':
+            $post ? shop_lead() : shop_json(array('error' => 'method'), 405);
             break;
         case 'checkout/ozon_callback':
             shop_ozon_callback();
@@ -559,16 +562,11 @@ function shop_order_update($order, $status)
     return $order;
 }
 
-/** Письмо менеджеру. Адрес в config/secrets.php (order_email); пусто — письмо не уходит. */
+/** Уведомление менеджеру о заказе. */
 function shop_notify($order, $subject)
 {
-    $to = shop_config('order_email');
-    shop_log($subject);
-    if (!$to) {
-        return;
-    }
     $c = $order['contact'];
-    $lines = array($subject, '', 'Покупатель: ' . $c['firstname'] . ' ' . $c['lastname'], 'Телефон: ' . $c['telephone'], 'Почта: ' . $c['email']);
+    $lines = array('Покупатель: ' . $c['firstname'] . ' ' . $c['lastname'], 'Телефон: ' . $c['telephone'], 'Почта: ' . $c['email']);
     if ($c['comment'] !== '') {
         $lines[] = 'Комментарий: ' . $c['comment'];
     }
@@ -579,9 +577,39 @@ function shop_notify($order, $subject)
     $lines[] = 'Итого за товары: ' . shop_money($order['total']);
     $lines[] = $order['delivery_ozon'] ? 'Доставка: пункт выдачи Ozon, выбирает покупатель при оплате.' : 'Доставка: не через Ozon, нужно связаться с покупателем.';
     $lines[] = 'Статус в Ozon: ' . $order['status'];
-    $from = 'noreply@' . preg_replace('/^www\./', '', $_SERVER['HTTP_HOST']);
-    $headers = "From: Иммунитет.орг <$from>\r\nContent-Type: text/plain; charset=UTF-8\r\nReply-To: " . $c['email'];
-    mail($to, '=?UTF-8?B?' . base64_encode($subject) . '?=', implode("\n", $lines), $headers);
+    shop_send($subject, $lines, $c['email']);
+}
+
+/**
+ * Отправка менеджерам: на почту (order_email) и в Telegram (telegram_bot_token +
+ * telegram_chat_id) из config/secrets.php. Не задано ни то ни другое — только в журнал.
+ */
+function shop_send($subject, array $lines, $reply = '')
+{
+    shop_log($subject);
+    $text = $subject . "\n\n" . implode("\n", $lines);
+    $to = shop_config('order_email');
+    if ($to) {
+        $from = 'noreply@' . preg_replace('/^www\./', '', $_SERVER['HTTP_HOST']);
+        $headers = "From: =?UTF-8?B?" . base64_encode('Иммунитет.орг') . "?= <$from>\r\nContent-Type: text/plain; charset=UTF-8";
+        if ($reply !== '' && filter_var($reply, FILTER_VALIDATE_EMAIL)) {
+            $headers .= "\r\nReply-To: " . $reply;
+        }
+        if (!mail($to, '=?UTF-8?B?' . base64_encode($subject) . '?=', $text, $headers)) {
+            shop_log('mail failed: ' . $subject);
+        }
+    }
+    $bot = shop_config('telegram_bot_token');
+    $chat = shop_config('telegram_chat_id');
+    if ($bot && $chat) {
+        $ch = curl_init('https://api.telegram.org/bot' . $bot . '/sendMessage');
+        curl_setopt_array($ch, array(CURLOPT_RETURNTRANSFER => true, CURLOPT_POST => true, CURLOPT_TIMEOUT => 10,
+            CURLOPT_POSTFIELDS => array('chat_id' => $chat, 'text' => mb_substr($text, 0, 4000, 'UTF-8'))));
+        if (curl_exec($ch) === false) {
+            shop_log('telegram failed: ' . curl_error($ch));
+        }
+        curl_close($ch);
+    }
 }
 
 function shop_log($message)
@@ -590,6 +618,75 @@ function shop_log($message)
         mkdir(ROOT . '/storage', 0750, true);
     }
     file_put_contents(ROOT . '/storage/shop.log', date('c') . ' ' . $message . "\n", FILE_APPEND | LOCK_EX);
+}
+
+/* ---------- Заявки из форм (ТЗ, п. 32) ---------- */
+
+/**
+ * Обратный звонок, вопрос, заказ через оператора. Поля приходят парами
+ * fields[] / labels[]; адрес получателя из запроса не берется (только из настроек).
+ * Ответ 1 — принято, 0 — ошибка (так ждут скрипты форм).
+ */
+function shop_lead()
+{
+    $types = array('callback' => 'Обратный звонок', 'question' => 'Вопрос с сайта', 'product' => 'Заказ через оператора');
+    $type = isset($_GET['type']) ? (string) $_GET['type'] : '';
+    $fields = isset($_POST['fields']) && is_array($_POST['fields']) ? array_slice($_POST['fields'], 0, 6) : array();
+    $labels = isset($_POST['labels']) && is_array($_POST['labels']) ? array_slice($_POST['labels'], 0, 6) : array();
+    $phone = '';
+    $lines = array();
+    foreach ($fields as $i => $value) {
+        $value = trim(mb_substr((string) $value, 0, 2000, 'UTF-8'));
+        $label = isset($labels[$i]) ? trim(mb_substr(strip_tags((string) $labels[$i]), 0, 40, 'UTF-8')) : 'Поле';
+        if ($value === '') {
+            continue;
+        }
+        if ($label === 'Телефон') {
+            $phone = $value;
+        }
+        $lines[] = $label . ': ' . $value;
+    }
+    $digits = preg_replace('/\D/', '', $phone);
+    if (!isset($types[$type]) || strlen($digits) < 10 || strlen($digits) > 15 || !empty($_POST['website']) || !shop_lead_rate_ok()) {
+        echo '0';
+        return;
+    }
+    if ($type === 'product' && !empty($_POST['product'])) {
+        $p = shop_product($_POST['product']);
+        if ($p) {
+            array_unshift($lines, 'Товар: ' . $p['name'] . ', ' . $p['price']);
+        }
+    }
+    $page = isset($_POST['page_url']) ? mb_substr((string) $_POST['page_url'], 0, 500, 'UTF-8') : '';
+    if ($page !== '') {
+        $lines[] = 'Страница: ' . $page;
+    }
+    $lead = array('type' => $type, 'at' => date('c'), 'lines' => $lines);
+    if (!is_dir(ROOT . '/storage/leads')) {
+        mkdir(ROOT . '/storage/leads', 0750, true);
+    }
+    file_put_contents(ROOT . '/storage/leads/' . date('Ymd-His') . '-' . bin2hex(random_bytes(3)) . '.json', json_encode($lead, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT), LOCK_EX);
+    shop_send($types[$type] . ': ' . $phone, $lines);
+    echo '1';
+}
+
+/** Не больше 5 заявок за 10 минут с одного адреса: защита от спама. */
+function shop_lead_rate_ok()
+{
+    $dir = ROOT . '/storage/rate';
+    if (!is_dir($dir)) {
+        mkdir($dir, 0750, true);
+    }
+    $file = $dir . '/' . md5(isset($_SERVER['REMOTE_ADDR']) ? $_SERVER['REMOTE_ADDR'] : '') . '.json';
+    $now = time();
+    $hits = is_file($file) ? json_decode(file_get_contents($file), true) : array();
+    $hits = array_values(array_filter((array) $hits, function ($t) use ($now) { return $t > $now - 600; }));
+    if (count($hits) >= 5) {
+        return false;
+    }
+    $hits[] = $now;
+    file_put_contents($file, json_encode($hits), LOCK_EX);
+    return true;
 }
 
 /* ---------- Страницы и ответы ---------- */

@@ -343,7 +343,7 @@ document.addEventListener('DOMContentLoaded', function () {
   function submitFeedbackForm(form, resultEl, submitBtn, payload) {
     resultEl.innerHTML = '<div class="alert alert-info">' + "\u041e\u0442\u043f\u0440\u0430\u0432\u043b\u044f\u0435\u043c\u2026" + '</div>';
     submitBtn.disabled = true;
-    fetch('catalog/view/javascript/moneymaker_callback.php', {
+    fetch((document.documentElement.dataset.base || '') + '/?route=common/lead&type=' + (form.id === 'question_form' ? 'question' : 'callback'), {
       method: 'POST',
       headers: {'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8'},
       body: payload.toString()
@@ -363,17 +363,10 @@ document.addEventListener('DOMContentLoaded', function () {
     }
     const params = new URLSearchParams();
     params.append('page_url', window.location.href);
-    params.append('mmr_callback_fields[]', document.querySelector('#mmr_callback_field0').value);
-    params.append('mmr_callback_fields[]', callbackPhone.value);
-    params.append('mmr_callback_fields_label[]', "\u0418\u043c\u044f");
-    params.append('mmr_callback_fields_label[]', "\u0422\u0435\u043b\u0435\u0444\u043e\u043d");
-    params.append('mmr_callback_fields_required[]', '0');
-    params.append('mmr_callback_fields_required[]', '1');
-    params.append('email', 'info@immunitet.org');
-    params.append('email_subject', 'Иммунитет.орг — обратный звонок');
-    params.append('email_order_received', 'Получена заявка на обратный звонок');
-    params.append('email_order_detail', 'Данные заявки');
-    params.append('email_url', 'Страница');
+    params.append('fields[]', document.querySelector('#mmr_callback_field0').value);
+    params.append('fields[]', callbackPhone.value);
+    params.append('labels[]', "\u0418\u043c\u044f");
+    params.append('labels[]', "\u0422\u0435\u043b\u0435\u0444\u043e\u043d");
     submitFeedbackForm(callbackForm, document.querySelector('#callback_result'), callbackForm.querySelector('.mmr-callback-submit'), params);
   });
   questionForm?.addEventListener('submit', function (event) {
@@ -384,20 +377,12 @@ document.addEventListener('DOMContentLoaded', function () {
     }
     const params = new URLSearchParams();
     params.append('page_url', window.location.href);
-    params.append('mmr_callback_fields[]', questionPhone.value);
-    params.append('mmr_callback_fields[]', document.querySelector('#mmr_question_email').value);
-    params.append('mmr_callback_fields[]', document.querySelector('#mmr_question_text').value);
-    params.append('mmr_callback_fields_label[]', "\u0422\u0435\u043b\u0435\u0444\u043e\u043d");
-    params.append('mmr_callback_fields_label[]', 'Email');
-    params.append('mmr_callback_fields_label[]', "\u0412\u043e\u043f\u0440\u043e\u0441");
-    params.append('mmr_callback_fields_required[]', '1');
-    params.append('mmr_callback_fields_required[]', '0');
-    params.append('mmr_callback_fields_required[]', '1');
-    params.append('email', 'info@immunitet.org');
-    params.append('email_subject', 'Иммунитет.орг — новый вопрос');
-    params.append('email_order_received', 'Новый вопрос');
-    params.append('email_order_detail', 'Детали');
-    params.append('email_url', 'Страница');
+    params.append('fields[]', questionPhone.value);
+    params.append('fields[]', document.querySelector('#mmr_question_email').value);
+    params.append('fields[]', document.querySelector('#mmr_question_text').value);
+    params.append('labels[]', "\u0422\u0435\u043b\u0435\u0444\u043e\u043d");
+    params.append('labels[]', 'Email');
+    params.append('labels[]', "\u0412\u043e\u043f\u0440\u043e\u0441");
     submitFeedbackForm(questionForm, document.querySelector('#question_result'), questionForm.querySelector('.mmr-question-submit'), params);
   });
   document.querySelectorAll('.mmr-callback-catalog, .mmr-question-catalog').forEach(function (link) {
