@@ -36,10 +36,10 @@ main.content-container:has(#imm-catalog) {
 .imm-catalog__hero h1 {
   margin: 0;
   color: var(--imm-cat-ink);
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-family: var(--imm-font-heading);
   font-size: clamp(46px, 7vw, 84px);
   font-weight: 500;
-  font-style: italic;
+  font-style: normal;
   letter-spacing: -.03em;
   line-height: .96;
   text-wrap: balance;
@@ -297,7 +297,7 @@ main.content-container:has(#imm-catalog) {
 }
 .imm-catalog__card-title {
   color: var(--imm-cat-ink);
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-family: var(--imm-font-heading);
   font-size: clamp(22px, 1.9vw, 28px);
   font-weight: 600;
   letter-spacing: -.02em;
@@ -421,10 +421,10 @@ main.content-container:has(#imm-catalog) {
 }
 #imm-catalog .imm-section-index__title {
   color: var(--imm-cat-ink);
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: var(--imm-font-heading);
   font-size: clamp(26px, 3vw, 36px);
   font-weight: 500;
-  font-style: italic;
+  font-style: normal;
   letter-spacing: -.02em;
   line-height: 1.1;
   transition: color .18s ease;
@@ -638,7 +638,7 @@ html[data-theme="dark"] #imm-catalog .imm-section-index__item.is-active {
   margin: 24px 0 4px;
   padding: 18px 0 8px;
   color: var(--imm-cat-ink);
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-family: var(--imm-font-heading);
   font-size: clamp(32px, 4.2vw, 52px);
   font-weight: 500;
   line-height: 1.08;

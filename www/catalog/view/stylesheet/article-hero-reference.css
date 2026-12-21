@@ -201,7 +201,7 @@ html[data-theme="dark"] #cms-blog .imm-article-audio--card .imm-article-audio__p
   #cms-blog .imm-article-reading-layout .imm-article-hero__copy { display: contents !important; }
   #cms-blog .imm-article-reading-layout .imm-article-title-frame { grid-area: 1 / 1 / auto / -1 !important; }
   #cms-blog .imm-article-reading-layout .imm-article-title-frame h1 {
-    font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif !important;
+    font-family: var(--imm-font-heading) !important;
     font-size: var(--imm-hero-title-size, clamp(40px, 3.9vw, 65px)) !important;
     font-weight: 400 !important;
     line-height: 1.02 !important;

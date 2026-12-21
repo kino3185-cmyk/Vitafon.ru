@@ -31,7 +31,7 @@
   max-width: min(880px, calc(100% - 48px));
   padding: clamp(20px, 3vw, 32px) clamp(20px, 4vw, 32px) clamp(4px, 1vw, 8px);
   color: #171a1f;
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: var(--imm-font-heading);
   font-size: clamp(30px, 4.2vw, 56px);
   font-weight: 500;
   letter-spacing: -.025em;
@@ -40,7 +40,7 @@
   text-wrap: balance;
 }
 .imm-ny-mission span {
-  font-style: italic;
+  font-style: normal;
   font-weight: 400;
 }
 
@@ -178,7 +178,7 @@
   z-index: 1;
   margin: 0 0 14px;
   color: #f7f4ef;
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: var(--imm-font-heading);
   font-size: clamp(36px, 4.2vw, 64px);
   font-weight: 600;
   letter-spacing: -.035em;
@@ -413,7 +413,7 @@ html[data-theme="dark"] #imm-homepage .imm-home-articles-cta a:hover {
 #imm-homepage .imm-outline-feature h2 {
   margin: 0;
   color: #171a1f;
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: var(--imm-font-heading);
   font-size: clamp(42px, 6vw, 92px);
   font-weight: 600;
   letter-spacing: -.045em;
@@ -437,7 +437,7 @@ html[data-theme="dark"] #imm-homepage .imm-home-articles-cta a:hover {
 }
 #imm-homepage .imm-outline-head--centered h2 {
   font-size: clamp(52px, 6.4vw, 104px);
-  font-style: italic;
+  font-style: normal;
   font-weight: 500;
   letter-spacing: -.035em;
   line-height: .96;
@@ -560,7 +560,7 @@ html[data-theme="dark"] #imm-homepage .imm-home-articles-cta a:hover {
 }
 #imm-homepage .imm-outline-card__title {
   color: #1a1714;
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: var(--imm-font-heading);
   font-size: clamp(24px, 2.2vw, 34px);
   font-weight: 600;
   letter-spacing: -.02em;
@@ -714,7 +714,7 @@ html[data-theme="dark"] #imm-homepage .imm-home-articles-cta a:hover {
   overflow: hidden;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 3;
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: var(--imm-font-heading);
   font-size: clamp(20px, 1.55vw, 26px);
   font-weight: 600;
   line-height: 1.14;
@@ -953,7 +953,7 @@ html[data-theme="dark"] #imm-homepage .imm-outline-product__more:hover { color: 
     -webkit-line-clamp: 2;
     max-height: calc(1.15em * 2);
     font-size: clamp(16px, 1.2vw, 20px);
-    font-style: italic;
+    font-style: normal;
     line-height: 1.15;
     text-align: center;
   }
@@ -1012,7 +1012,7 @@ html[data-theme="dark"] #imm-homepage .imm-outline-product__more:hover { color: 
   background: transparent;
 }
 #imm-homepage .imm-outline-section--products .imm-outline-card__title {
-  font-style: italic;
+  font-style: normal;
 }
 /* No red media underline on product cards — looks like a stray border. */
 #imm-homepage .imm-outline-section--products .imm-outline-card__media::after {
@@ -1443,7 +1443,7 @@ body.imm-home-page.imm-home-header-peek .header-container {
   margin: 0;
   padding: 0;
   color: #f7f4ef;
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: var(--imm-font-heading);
   font-size: clamp(52px, 6.4vw, 104px);
   font-weight: 600;
   letter-spacing: -.035em;
@@ -1468,7 +1468,7 @@ body.imm-home-page.imm-home-header-peek .header-container {
   font-weight: 600;
 }
 #imm-homepage .imm-intro-hero h1.imm-intro-hero__title .imm-intro-hero__title-italic {
-  font-style: italic;
+  font-style: normal;
   font-weight: 500;
 }
 html[data-theme="dark"] #imm-homepage .imm-intro-hero h1.imm-intro-hero__title .imm-intro-hero__title-accent {
@@ -1495,7 +1495,7 @@ html[data-theme="dark"] #imm-homepage .imm-intro-hero h1.imm-intro-hero__title .
   max-width: 780px;
   margin: 0;
   color: #151719;
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: var(--imm-font-heading);
   font-size: clamp(64px, 6.2vw, 96px);
   font-weight: 700;
   letter-spacing: -.03em;

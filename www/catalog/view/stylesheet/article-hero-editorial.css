@@ -484,7 +484,7 @@ html[data-theme="dark"] #cms-blog .imm-article-reading-layout .imm-article-hero 
 }
 
 /* Mobile: retain the same five-column table rhythm in a single compact row. */
-#cms-blog .imm-article-reading-layout .imm-article-hero > .imm-article-dek { font-style: italic !important; }
+#cms-blog .imm-article-reading-layout .imm-article-hero > .imm-article-dek { font-style: normal !important; }
 
 @media (max-width: 767px) {
   #cms-blog .imm-article-reading-layout .imm-article-hero__copy { grid-template-columns: minmax(0,1fr) minmax(100px,120px) !important; gap: 0 10px !important; }

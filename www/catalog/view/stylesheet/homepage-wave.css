@@ -39,7 +39,7 @@
   max-width: 100%;
   margin: 0;
   color: var(--imm-wave-ink);
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: var(--imm-font-heading);
   font-size: clamp(62px, 6.35vw, 96px);
   font-weight: 500;
   letter-spacing: -.042em;
@@ -49,7 +49,7 @@
 #imm-homepage .imm-wave-hero__title .imm-intro-hero__title-sub { display: block; font-size: .8em; margin-top: .12em; font-weight: 500; line-height: 1.08; }
 #imm-homepage .imm-wave-hero__title .imm-intro-hero__title-sub > br { display: none; }
 #imm-homepage .imm-wave-hero__title .imm-intro-hero__title-accent { color: var(--imm-wave-red); font-weight: 500; }
-#imm-homepage .imm-wave-hero__title .imm-intro-hero__title-italic { margin-left: .12em; font-style: italic; font-weight: 500; }
+#imm-homepage .imm-wave-hero__title .imm-intro-hero__title-italic { margin-left: .12em; font-style: normal; font-weight: 500; }
 
 #imm-homepage .imm-wave-hero__text {
   max-width: 490px;

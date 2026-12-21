@@ -35,7 +35,7 @@ html[data-theme="dark"] ::-moz-selection {
 }
 
 /* Reusable quiz preview: article rail and HTML embeds share one component. */
-.imm-quiz-preview{display:flex;min-width:0;flex-direction:column;gap:10px;padding:22px;border:1px solid #ddd8cf;border-radius:14px;background:#f7f5f1;color:#1d2228;text-decoration:none;transition:border-color .2s,background-color .2s}.imm-quiz-preview:hover{border-color:#a99f92;background:#f2eee8;color:#1d2228}.imm-quiz-preview__eyebrow{display:none!important}.imm-quiz-preview__title{font:28px/1.08 'Cormorant Garamond',Georgia,serif}.imm-quiz-preview__text{color:#5f646b;font:14px/1.55 Arial,sans-serif}.imm-quiz-preview__action{display:flex;align-items:center;justify-content:space-between;margin-top:4px;font:700 13px/1.2 Arial,sans-serif}.imm-quiz-preview__action::after{content:'\2192';color:#c92335;font-size:20px}.imm-quiz-preview[data-quiz-loading="true"]{opacity:.72}.imm-article-rail-callback+.imm-quiz-preview{margin-top:18px}
+.imm-quiz-preview{display:flex;min-width:0;flex-direction:column;gap:10px;padding:22px;border:1px solid #ddd8cf;border-radius:14px;background:#f7f5f1;color:#1d2228;text-decoration:none;transition:border-color .2s,background-color .2s}.imm-quiz-preview:hover{border-color:#a99f92;background:#f2eee8;color:#1d2228}.imm-quiz-preview__eyebrow{display:none!important}.imm-quiz-preview__title{font:28px/1.08 var(--imm-font-heading)}.imm-quiz-preview__text{color:#5f646b;font:14px/1.55 Arial,sans-serif}.imm-quiz-preview__action{display:flex;align-items:center;justify-content:space-between;margin-top:4px;font:700 13px/1.2 Arial,sans-serif}.imm-quiz-preview__action::after{content:'\2192';color:#c92335;font-size:20px}.imm-quiz-preview[data-quiz-loading="true"]{opacity:.72}.imm-article-rail-callback+.imm-quiz-preview{margin-top:18px}
 html[data-theme="dark"] .imm-quiz-preview{border-color:#363b42;background:#1c1f23;color:#f1eee8}html[data-theme="dark"] .imm-quiz-preview:hover{border-color:#5c626b;background:#22262b;color:#fff}html[data-theme="dark"] .imm-quiz-preview__text{color:#b9bdc3}
 @media(max-width:1199px){.imm-quiz-preview{padding:18px}.imm-quiz-preview__title{font-size:24px}}
 
@@ -577,7 +577,7 @@ html body #container #menu.navbar .nav.navbar-nav > li.dropdown.open > a {
 }
 .imm-mega-editorial__topics-solo-name {
   color: #1a1714;
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-family: var(--imm-font-heading);
   font-size: 21px;
   font-weight: 600;
   line-height: 1.25;
@@ -593,7 +593,7 @@ html body #container #menu.navbar .nav.navbar-nav > li.dropdown.open > a {
   display: block;
   padding: 8px 0;
   color: #1a1714;
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-family: var(--imm-font-heading);
   font-size: 18px;
   font-weight: 600;
   line-height: 1.25;
@@ -706,7 +706,7 @@ html body #container #menu.navbar .nav.navbar-nav > li.dropdown.open > a {
 .imm-mega-editorial__card-title {
   display: block;
   color: #1a1714 !important;
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-family: var(--imm-font-heading);
   font-size: 15.5px;
   font-weight: 600;
   line-height: 1.28;
@@ -739,7 +739,7 @@ html body #container #menu.navbar .nav.navbar-nav > li.dropdown.open > a {
 .imm-mega-editorial__feature-title {
   display: block;
   color: #1a1714 !important;
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-family: var(--imm-font-heading);
   font-size: 19px;
   font-weight: 600;
   line-height: 1.2;
@@ -761,7 +761,7 @@ html body #container #menu.navbar .nav.navbar-nav > li.dropdown.open > a {
   border-radius: 0;
   background: transparent;
   color: #1a1714 !important;
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-family: var(--imm-font-heading);
   font-size: 19px;
   font-weight: 600;
   white-space: normal;
@@ -906,7 +906,7 @@ html body #container #menu.navbar .nav.navbar-nav > li.dropdown.open > a {
   margin-left: 4px;
   padding-left: 12px;
   border-left: 1px solid #e3ddd0;
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-family: var(--imm-font-heading);
   font-size: 18px;
   font-weight: 600;
   color: #23272e;
@@ -996,7 +996,7 @@ footer,
 }
 .imm-footer__brand {
   color: #171717 !important;
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-family: var(--imm-font-heading);
   font-size: clamp(31px, 4vw, 52px);
   font-weight: 600;
   letter-spacing: .035em;
@@ -1043,7 +1043,7 @@ footer,
   border: 0;
   background: transparent;
   color: #1d1f22 !important;
-  font: 500 18px/1.35 "Cormorant Garamond", Georgia, serif;
+  font: 500 18px/1.35 var(--imm-font-heading);
   text-align: left;
   text-decoration: none !important;
   transition: color .18s ease;
@@ -1170,10 +1170,10 @@ body.mmr-modal-open { overflow: hidden; }
   margin: 0 0 8px;
   padding-right: 32px;
   color: #1a1714;
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-family: var(--imm-font-heading);
   font-size: clamp(28px, 3.4vw, 38px);
   font-weight: 500;
-  font-style: italic;
+  font-style: normal;
   letter-spacing: -.02em;
   line-height: 1.1;
   text-align: center;
@@ -2892,7 +2892,7 @@ html[data-theme="dark"] html body #container #menu.navbar .dropdown-menu.mmr-meg
 .imm-comment-write__title {
   margin: 0 0 8px;
   color: #161a1f;
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: var(--imm-font-heading);
   font-size: clamp(31px, 3vw, 42px);
   font-weight: 600;
   line-height: .98;
@@ -3722,7 +3722,7 @@ html[data-theme="dark"] .imm-card:hover {
 .imm-quiz-preview > .imm-quiz-preview__title:visited,
 .imm-quiz-preview:hover > .imm-quiz-preview__title {
   color: #20242a !important;
-  font: 28px/1.08 'Cormorant Garamond', Georgia, serif !important;
+  font: 28px/1.08 var(--imm-font-heading) !important;
   text-decoration: none !important;
 }
 html[data-theme="dark"] .imm-quiz-preview,

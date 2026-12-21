@@ -157,7 +157,7 @@ html[data-theme="dark"] .imm-scroll-top:focus-visible {
   max-width:720px;
   margin:0 auto 22px;
   color:#171717;
-  font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  font-family: var(--imm-font-heading);
   font-size:clamp(43px,4.15vw,72px);
   font-weight:500;
   letter-spacing:-.025em;
@@ -169,7 +169,7 @@ html[data-theme="dark"] .imm-scroll-top:focus-visible {
   color:#333;
   font-family:TildaSans,"Segoe UI",system-ui,sans-serif;
   font-size:clamp(17px,1.35vw,21px);
-  font-style:italic;
+  font-style:normal;
   line-height:1.48;
 }
 #cms-blog .imm-article-folio {
@@ -389,7 +389,7 @@ html[data-theme="dark"] #cms-blog .imm-article-stats__item {
   cursor:pointer;
 }
 #cms-blog .imm-article-toc__title {
-  font-family:"Cormorant Garamond",Georgia,serif;
+  font-family: var(--imm-font-heading);
   font-size:25px;
   font-weight:600;
   line-height:1;
@@ -629,7 +629,7 @@ html[data-theme="dark"] #cms-blog .imm-article-toc__item > a[aria-current="locat
   #cms-blog .imm-article-rail-callback__title {
     margin:0 0 14px;
     color:#20242a;
-    font-family:"Cormorant Garamond",Georgia,serif;
+    font-family: var(--imm-font-heading);
     font-size:23px;
     font-weight:600;
     line-height:1.05;
@@ -960,14 +960,14 @@ html[data-theme="dark"] #cms-blog .imm-article-body iframe[src*="youtube.com"] {
 #cms-blog .imm-article-body h1,
 #cms-blog .imm-article-body h5,
 #cms-blog .imm-article-body h6 {
-  font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  font-family: var(--imm-font-heading);
   line-height:1.12;
 }
 #cms-blog .imm-article-body h2,
 #cms-blog .imm-article-body h3,
 #cms-blog .imm-article-body h4 {
   color:#171717;
-  font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif !important;
+  font-family: var(--imm-font-heading) !important;
   font-weight:500;
   letter-spacing:-.025em;
 }
@@ -1087,10 +1087,10 @@ html[data-theme="dark"] #cms-blog .imm-article-body h3:has([style*="font-size: 1
   gap: 20px;
   padding: 1.15rem 0;
   color: #1a1714;
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-family: var(--imm-font-heading);
   font-size: clamp(22px, 2.05vw, 28px);
   font-weight: 500;
-  font-style: italic;
+  font-style: normal;
   letter-spacing: -.02em;
   line-height: 1.28;
   text-align: left;
@@ -1203,7 +1203,7 @@ html[data-theme="dark"] #cms-blog .imm-article-faq__answer {
   margin:0 0 22px;
   max-width:640px;
   color:#1d1f22;
-  font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  font-family: var(--imm-font-heading);
   font-size:clamp(24px,2.4vw,30px);
   font-weight:600;
   line-height:1.18;
@@ -1285,7 +1285,7 @@ html[data-theme="dark"] #cms-blog .imm-article-faq__answer {
 #cms-blog .imm-article-callback__title {
   margin:0 0 10px;
   color:#1d1f22;
-  font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  font-family: var(--imm-font-heading);
   font-size:clamp(24px,2.4vw,30px);
   font-weight:600;
   line-height:1.18;
@@ -1381,7 +1381,7 @@ html[data-theme="dark"] #cms-blog .imm-article-callback__btn:focus-visible {
 #cms-blog .imm-article-newsletter__title {
   margin:0 0 10px;
   color:#1d1f22;
-  font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  font-family: var(--imm-font-heading);
   font-size:clamp(24px,2.4vw,30px);
   font-weight:600;
   line-height:1.18;
@@ -1483,38 +1483,38 @@ html[data-theme="dark"] #cms-blog .imm-article-share__status { color:#9a9390; }
   #cms-blog .imm-article-hero h1 {
     font-size:clamp(34px,10.2vw,48px) !important;
     line-height:1.05 !important;
-    font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif !important;
+    font-family: var(--imm-font-heading) !important;
   }
   #cms-blog .imm-article-body h1 {
     font-size:clamp(30px,8.5vw,38px) !important;
     line-height:1.08 !important;
-    font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif !important;
+    font-family: var(--imm-font-heading) !important;
   }
   #cms-blog .imm-article-body h2 {
     font-size:clamp(30px,8vw,38px) !important;
     line-height:1.06 !important;
-    font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif !important;
+    font-family: var(--imm-font-heading) !important;
   }
   #cms-blog .imm-article-body h3 {
     font-size:clamp(28px, 7.2vw, 35px) !important;
     line-height:1.08 !important;
-    font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif !important;
+    font-family: var(--imm-font-heading) !important;
   }
   #cms-blog .imm-article-body h4 {
     font-size:clamp(22px,5.8vw,26px) !important;
     line-height:1.1 !important;
-    font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif !important;
+    font-family: var(--imm-font-heading) !important;
   }
   #cms-blog .imm-article-callback__title,
   #cms-blog .imm-article-newsletter__title,
   #cms-blog .imm-comments__title {
     font-size:clamp(26px,7vw,32px) !important;
-    font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif !important;
+    font-family: var(--imm-font-heading) !important;
   }
   #cms-blog .imm-comments__list-title,
   #cms-blog .imm-comment-write__title {
     font-size:clamp(24px,6.5vw,28px) !important;
-    font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif !important;
+    font-family: var(--imm-font-heading) !important;
   }
   #cms-blog .imm-article-hero__media {
     --imm-hero-media-inset: clamp(10px, 3vw, 16px);
@@ -1694,7 +1694,7 @@ html[data-theme="dark"] #cms-blog .imm-article-share__status { color:#9a9390; }
 #cms-blog .imm-comments__list-title {
   margin:0;
   color:#1d1f22;
-  font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  font-family: var(--imm-font-heading);
   font-size:clamp(22px,2.2vw,28px);
   font-weight:600;
   line-height:1.12;
@@ -1713,7 +1713,7 @@ html[data-theme="dark"] #cms-blog .imm-article-share__status { color:#9a9390; }
 #cms-blog .imm-comments__title {
   margin:0;
   color:#1d1f22;
-  font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  font-family: var(--imm-font-heading);
   font-size:clamp(30px,3vw,38px);
   font-weight:600;
   line-height:1.08;
@@ -1956,7 +1956,7 @@ html[data-theme="dark"] #cms-blog .imm-article-share__status { color:#9a9390; }
 #cms-blog .imm-comment-write__title {
   margin:0 0 8px;
   color:#1d1f22;
-  font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  font-family: var(--imm-font-heading);
   font-size:clamp(24px,2.4vw,30px);
   font-weight:600;
   line-height:1.15;
@@ -2287,7 +2287,7 @@ html[data-theme="dark"] #cms-blog .imm-comment-notice.is-error {
 #cms-blog .imm-related-articles__title {
   margin: 0;
   color: #1f2227;
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-family: var(--imm-font-heading);
   font-size: clamp(28px, 3.2vw, 40px);
   font-weight: 600;
   letter-spacing: -.02em;
@@ -2321,7 +2321,7 @@ html[data-theme="dark"] #cms-blog .imm-comment-notice.is-error {
 #cms-blog .imm-article-body div[style*="border-left: 5px solid #1f7ae0"] > h4 {
   margin: 0 0 .55rem;
   color: #2d3440;
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-family: var(--imm-font-heading);
   font-size: 1.35rem;
   line-height: 1.2;
 }
@@ -3538,10 +3538,10 @@ html[data-theme="dark"] #cms-blog .imm-article-body .imm-doc-card__cta {
 }
 #cms-blog .imm-article-toc__title {
   color: #1a1714 !important;
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif !important;
+  font-family: var(--imm-font-heading) !important;
   font-size: clamp(24px, 2vw, 28px) !important;
   font-weight: 500 !important;
-  font-style: italic !important;
+  font-style: normal !important;
   letter-spacing: -.02em !important;
   line-height: 1.1 !important;
   text-transform: none !important;
@@ -3646,10 +3646,10 @@ html[data-theme="dark"] #cms-blog .imm-article-body .imm-doc-card__cta {
   #cms-blog .imm-article-rail-callback__title {
     margin: 0 0 18px;
     color: #1a1714 !important;
-    font-family: "Cormorant Garamond", Georgia, serif !important;
+    font-family: var(--imm-font-heading) !important;
     font-size: clamp(24px, 2.2vw, 30px) !important;
     font-weight: 500 !important;
-    font-style: italic;
+    font-style: normal;
     letter-spacing: -.02em;
     line-height: 1.1;
   }
@@ -3769,7 +3769,7 @@ html[data-theme="dark"] #cms-blog .imm-article-body .imm-doc-card__cta {
   display: block !important;
   margin: 0 !important;
   color: #1a1714 !important;
-  font: italic 500 clamp(24px, 2.2vw, 30px)/1.1 "Cormorant Garamond", Georgia, serif !important;
+  font: 500 clamp(24px, 2.2vw, 30px)/1.1 var(--imm-font-heading) !important;
   letter-spacing: -.02em !important;
   text-align: center !important;
   text-decoration: none !important;
@@ -4031,7 +4031,7 @@ html[data-theme="dark"] #cms-blog .imm-article-toc.is-open .imm-article-toc__lis
 #cms-blog .imm-article-newsletter__title {
   margin: 0 0 14px !important;
   color: #1a1714 !important;
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif !important;
+  font-family: var(--imm-font-heading) !important;
   font-size: clamp(24px, 2.4vw, 32px) !important;
   font-weight: 500 !important;
   font-style: normal !important;
@@ -4284,10 +4284,10 @@ html[data-theme="dark"] #cms-blog .imm-article-newsletter__btn:focus-visible {
 #cms-blog .imm-related-articles__title {
   margin: 0 !important;
   color: #1a1714 !important;
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif !important;
+  font-family: var(--imm-font-heading) !important;
   font-size: clamp(34px, 4.2vw, 56px) !important;
   font-weight: 500 !important;
-  font-style: italic !important;
+  font-style: normal !important;
   letter-spacing: -.03em !important;
   line-height: 1.05 !important;
   text-align: center !important;
@@ -4391,7 +4391,7 @@ html[data-theme="dark"] #cms-blog .imm-article-newsletter__btn:focus-visible {
   -webkit-line-clamp: 3;
   margin: 0 !important;
   color: #1a1714 !important;
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif !important;
+  font-family: var(--imm-font-heading) !important;
   font-size: clamp(20px, 1.7vw, 27px) !important;
   font-weight: 600 !important;
   font-style: normal !important;
@@ -4497,10 +4497,10 @@ html[data-theme="dark"] #cms-blog .imm-related-articles .imm-outline-tag {
 #cms-blog .imm-comments__title {
   margin: 0 !important;
   color: #1a1714 !important;
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif !important;
+  font-family: var(--imm-font-heading) !important;
   font-size: clamp(34px, 4.2vw, 56px) !important;
   font-weight: 500 !important;
-  font-style: italic !important;
+  font-style: normal !important;
   letter-spacing: -.03em !important;
   line-height: 1.05 !important;
   text-align: center !important;
@@ -4551,10 +4551,10 @@ html[data-theme="dark"] #cms-blog .imm-related-articles .imm-outline-tag {
 #cms-blog .imm-comment-write__title {
   margin: 0 !important;
   color: #1a1714 !important;
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif !important;
+  font-family: var(--imm-font-heading) !important;
   font-size: clamp(24px, 2.4vw, 32px) !important;
   font-weight: 500 !important;
-  font-style: italic !important;
+  font-style: normal !important;
   letter-spacing: -.02em !important;
   line-height: 1.12 !important;
   text-align: center !important;
@@ -5227,10 +5227,10 @@ html[data-theme="dark"] #cms-blog .imm-comment-pagination .page-item.disabled > 
   margin: 0 0 8px !important;
   padding-right: 32px !important;
   color: #1a1714 !important;
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif !important;
+  font-family: var(--imm-font-heading) !important;
   font-size: clamp(28px, 3.4vw, 38px) !important;
   font-weight: 500 !important;
-  font-style: italic !important;
+  font-style: normal !important;
   letter-spacing: -.02em !important;
   line-height: 1.1 !important;
   text-align: center !important;
@@ -5534,7 +5534,7 @@ html[data-theme="dark"] .imm-comment-reply-modal .imm-comment-captcha__image {
   #cms-blog .imm-article-mobile-quiz .imm-quiz-star .imm-quiz-preview--sidebar .imm-quiz-preview__title,
   #cms-blog .imm-article-mobile-quiz .imm-quiz-star .imm-quiz-preview--sidebar .imm-quiz-preview__title:visited {
     max-width: none !important;
-    font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif !important;
+    font-family: var(--imm-font-heading) !important;
     font-size: clamp(24px, 2.4vw, 32px) !important;
     font-weight: 500 !important;
     letter-spacing: -.02em !important;
@@ -5849,10 +5849,10 @@ html[data-theme="dark"] #cms-blog .imm-article-mobile-quiz > .imm-quiz-star:focu
 #cms-blog .imm-article-body .imm-article-faq__question {
   padding: 1.15rem 0 !important;
   color: #1a1714 !important;
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif !important;
+  font-family: var(--imm-font-heading) !important;
   font-size: clamp(22px, 2.05vw, 28px) !important;
   font-weight: 500 !important;
-  font-style: italic !important;
+  font-style: normal !important;
   text-indent: 0 !important;
 }
 #cms-blog .imm-article-body .imm-article-faq__answer {
@@ -6357,10 +6357,10 @@ html[data-theme="dark"] #cms-blog .imm-article-body > div[style*="border:"] {
 #cms-blog .imm-article-body div[style*="border-left"] > p:first-child:has(> strong:only-child) {
   margin-bottom: .55em !important;
   color: #1a1714 !important;
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif !important;
+  font-family: var(--imm-font-heading) !important;
   font-size: clamp(22px, 1.9vw, 28px) !important;
   font-weight: 500 !important;
-  font-style: italic !important;
+  font-style: normal !important;
   letter-spacing: -.02em !important;
   line-height: 1.25 !important;
 }
@@ -6373,10 +6373,10 @@ html[data-theme="dark"] #cms-blog .imm-article-body > div[style*="border:"] {
 #cms-blog .imm-article-body div[style*="border-left"] > h3 {
   margin: 0 0 .55em !important;
   color: #1a1714 !important;
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif !important;
+  font-family: var(--imm-font-heading) !important;
   font-size: clamp(22px, 1.9vw, 28px) !important;
   font-weight: 500 !important;
-  font-style: italic !important;
+  font-style: normal !important;
   letter-spacing: -.02em !important;
   line-height: 1.25 !important;
   text-align: left !important;
@@ -6483,10 +6483,10 @@ html[data-theme="dark"] #cms-blog .imm-article-body div[style*="border-left"] > 
 #cms-blog .imm-article-body .imm-forum-review__author,
 #cms-blog .imm-article-body .imm-forum-review__author-name {
   color: #1a1714 !important;
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif !important;
+  font-family: var(--imm-font-heading) !important;
   font-size: clamp(20px, 1.7vw, 26px) !important;
   font-weight: 500 !important;
-  font-style: italic !important;
+  font-style: normal !important;
   letter-spacing: -.02em !important;
   line-height: 1.2 !important;
   text-decoration: none !important;
@@ -6853,7 +6853,7 @@ html[data-theme="dark"] #cms-blog .imm-article-body table[style*="border-style: 
   #cms-blog .imm-article-body table:has(td[data-label]) td:first-child {
     padding-bottom: 14px !important;
     color: #1a1714 !important;
-    font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif !important;
+    font-family: var(--imm-font-heading) !important;
     font-size: clamp(20px, 5.4vw, 26px) !important;
     font-weight: 500 !important;
     letter-spacing: -.02em !important;
@@ -6969,7 +6969,7 @@ html[data-theme="dark"] #cms-blog .imm-article-body table:has(td[data-label]) th
     max-width: 22ch !important;
     margin: 0 auto !important;
     color: #1a1714 !important;
-    font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif !important;
+    font-family: var(--imm-font-heading) !important;
     font-size: clamp(24px, 2.4vw, 32px) !important;
     font-weight: 500 !important;
     font-style: normal !important;

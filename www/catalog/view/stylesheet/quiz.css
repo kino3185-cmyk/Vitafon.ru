@@ -57,9 +57,9 @@
 .imm-quiz-page .imm-quiz-question__title,
 .imm-quiz-page .imm-quiz-result h3 {
   color: var(--quiz-ink) !important;
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif !important;
+  font-family: var(--imm-font-heading) !important;
   font-weight: 500 !important;
-  font-style: italic !important;
+  font-style: normal !important;
   letter-spacing: -.03em;
 }
 

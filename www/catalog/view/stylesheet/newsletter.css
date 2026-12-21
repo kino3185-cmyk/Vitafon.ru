@@ -115,9 +115,9 @@
   margin: 0 0 8px;
   padding-right: 32px;
   color: #1a1714;
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-family: var(--imm-font-heading);
   font-weight: 500;
-  font-style: italic;
+  font-style: normal;
   letter-spacing: -.02em;
   line-height: 1.1;
   text-align: center;

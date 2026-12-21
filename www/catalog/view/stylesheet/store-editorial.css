@@ -25,7 +25,7 @@
 .imm-store__section-head h2,
 .imm-store__products-head h2 {
   margin:0;
-  font-family:"Cormorant Garamond",Georgia,serif;
+  font-family: var(--imm-font-heading);
   font-weight:600;
   letter-spacing:-.02em;
 }
@@ -130,7 +130,7 @@
 .imm-store .product-thumb .description { display:flex; flex:1; flex-direction:column; padding:0; }
 .imm-store .product-thumb h4 {
   margin:0 0 10px;
-  font-family:"Cormorant Garamond",Georgia,serif;
+  font-family: var(--imm-font-heading);
   font-size:25px;
   font-weight:600;
   line-height:1.08;
@@ -306,7 +306,7 @@ a.imm-product__eyebrow:hover { color:#861b24; }
 .imm-product-order-dialog__price {
   margin:-4px 0 12px;
   color:#151719;
-  font-family:"Cormorant Garamond",Georgia,serif;
+  font-family: var(--imm-font-heading);
   font-size:32px;
   font-weight:600;
   line-height:1;
@@ -339,7 +339,7 @@ html[data-theme="dark"] .imm-product-order-dialog__image {
 html[data-theme="dark"] .imm-product-order-dialog__price { color:#f2f0eb; }
 .imm-product__title {
   margin:0 0 18px;
-  font-family:"Cormorant Garamond",Georgia,serif;
+  font-family: var(--imm-font-heading);
   font-size:clamp(40px,4vw,62px);
   font-weight:600;
   line-height:1.02;
@@ -448,7 +448,7 @@ html[data-theme="dark"] .imm-product-order-dialog__price { color:#f2f0eb; }
 .imm-product__options { margin-bottom:18px; }
 .imm-product__options-title {
   margin:0 0 14px;
-  font-family:"Cormorant Garamond",Georgia,serif;
+  font-family: var(--imm-font-heading);
   font-size:24px;
   font-weight:600;
 }
@@ -593,7 +593,7 @@ html[data-theme="dark"] .imm-product-order-dialog__price { color:#f2f0eb; }
 .imm-product__description h5,
 .imm-product__description h6 {
   color:#171717;
-  font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif!important;
+  font-family: var(--imm-font-heading) !important;
   font-weight:500;
   letter-spacing:-.025em;
 }
@@ -679,7 +679,7 @@ html[data-theme="dark"] .imm-product__description hr { border-top-color:#454b53;
 .imm-product__spec-group + .imm-product__spec-group { margin-top:28px; }
 .imm-product__spec-group h3 {
   margin:0 0 14px;
-  font-family:"Cormorant Garamond",Georgia,serif;
+  font-family: var(--imm-font-heading);
   font-size:28px;
   font-weight:600;
 }
@@ -925,7 +925,7 @@ html[data-theme="dark"] .imm-product-review-original__body {
   max-width: 16ch;
   margin: 0 auto !important;
   color: #1a1714 !important;
-  font: italic 500 clamp(18px, 1.7vw, 22px)/1.12 "Cormorant Garamond", Georgia, serif !important;
+  font: 500 clamp(18px, 1.7vw, 22px)/1.12 var(--imm-font-heading) !important;
   letter-spacing: -.02em !important;
   text-align: center !important;
   text-decoration: none !important;
@@ -985,7 +985,7 @@ html[data-theme="dark"] #product-category .imm-store__hero > .imm-quiz-star.imm-
 }
 .imm-product-review-write__title {
   margin:0 0 8px;
-  font-family:"Cormorant Garamond",Georgia,serif;
+  font-family: var(--imm-font-heading);
   font-size:clamp(24px,2.4vw,30px);
   font-weight:600;
   line-height:1.15;
@@ -1606,7 +1606,7 @@ html[data-theme="dark"] .imm-store-filter--price-only { border-color:#383e46; ba
 .imm-store .product-thumb .price {
   margin:auto 0 8px;
   color:#b62532;
-  font-family:"Cormorant Garamond",Georgia,serif;
+  font-family: var(--imm-font-heading);
   font-size:28px;
   font-weight:700;
   letter-spacing:-.02em;
@@ -1752,7 +1752,7 @@ html[data-theme="dark"] .imm-store-filter--price-only { border-color:#383e46; ba
 .imm-product-related__head h2 {
   margin:0;
   color:#1a1714;
-  font-family:"Cormorant Garamond",Georgia,serif;
+  font-family: var(--imm-font-heading);
   font-size:clamp(32px,3vw,44px);
   font-weight:600;
   line-height:1.06;
@@ -2416,10 +2416,10 @@ html[data-theme="dark"] .imm-product__reviews-link:hover {
   width: 100%;
   margin: 0;
   color: var(--imm-store-ink);
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-family: var(--imm-font-heading);
   font-size: clamp(46px, 7vw, 84px);
   font-weight: 500;
-  font-style: italic;
+  font-style: normal;
   letter-spacing: -.03em;
   line-height: .96;
   text-wrap: balance;
@@ -2484,10 +2484,10 @@ html[data-theme="dark"] .imm-product__reviews-link:hover {
   padding: 14px 0 12px;
   border-bottom: 1px solid var(--imm-store-line);
   color: var(--imm-store-ink);
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-family: var(--imm-font-heading);
   font-size: clamp(26px, 3vw, 36px);
   font-weight: 500;
-  font-style: italic;
+  font-style: normal;
   letter-spacing: -.02em;
   line-height: 1.1;
 }
@@ -2608,10 +2608,10 @@ html[data-theme="dark"] .imm-product__reviews-link:hover {
 #product-category .imm-store__products-head h2 {
   margin: 0;
   color: var(--imm-store-ink);
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: var(--imm-font-heading);
   font-size: clamp(28px, 3.2vw, 40px);
   font-weight: 500;
-  font-style: italic;
+  font-style: normal;
   letter-spacing: -.02em;
   line-height: 1.1;
 }
@@ -2742,10 +2742,10 @@ html[data-theme="dark"] #product-category .imm-store__sort select {
   z-index: 2;
   margin: 0;
   min-height: 0;
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-family: var(--imm-font-heading);
   font-size: clamp(18px, 1.5vw, 23px);
   font-weight: 600;
-  font-style: italic;
+  font-style: normal;
   letter-spacing: -.02em;
   line-height: 1.2;
 }
@@ -3529,7 +3529,7 @@ html[data-theme="dark"] #product-category .imm-store-filter__ranges input::-moz-
   margin-bottom: 24px;
   font-size: clamp(44px, 4.6vw, 72px);
   font-weight: 500;
-  font-style: italic;
+  font-style: normal;
   line-height: .96;
   letter-spacing: -.04em;
 }
@@ -3630,10 +3630,10 @@ html[data-theme="dark"] #product-category .imm-store-filter__ranges input::-moz-
   text-transform: uppercase;
 }
 #product-info.imm-product--editorial .imm-product__order--operator .imm-product__order-title {
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-family: var(--imm-font-heading);
   font-size: 22px;
   font-weight: 500;
-  font-style: italic;
+  font-style: normal;
   letter-spacing: -.01em;
   line-height: 1;
   text-transform: none;
@@ -3958,10 +3958,10 @@ html[data-theme="dark"] #product-info.imm-product--editorial .imm-product__tab.i
 #product-info.imm-product--editorial .imm-product-review-write__title {
   margin: 0;
   color: #1a1714;
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-family: var(--imm-font-heading);
   font-size: clamp(24px, 2.4vw, 32px);
   font-weight: 500;
-  font-style: italic;
+  font-style: normal;
   letter-spacing: -.02em;
   line-height: 1.12;
   text-align: center;
@@ -4395,10 +4395,10 @@ html[data-theme="dark"] #product-info.imm-product--editorial .imm-product-review
 .imm-product-related__title {
   margin: 0;
   color: #1a1714;
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-family: var(--imm-font-heading);
   font-size: clamp(34px, 4.2vw, 56px);
   font-weight: 500;
-  font-style: italic;
+  font-style: normal;
   letter-spacing: -.03em;
   line-height: 1.05;
   text-wrap: balance;
@@ -4491,10 +4491,10 @@ html[data-theme="dark"] #product-info.imm-product--editorial .imm-product-review
 .imm-product-related .product-thumb h4 {
   margin: 0;
   width: 100%;
-  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-family: var(--imm-font-heading);
   font-size: clamp(20px, 1.7vw, 27px);
   font-weight: 500;
-  font-style: italic;
+  font-style: normal;
   letter-spacing: -.02em;
   line-height: 1.15;
   text-align: center;
@@ -4924,7 +4924,7 @@ html[data-theme="dark"] #product-info .imm-product__description a.btn.btn-primar
   #product-info .imm-product-related__head h2 {
     font-size: clamp(32px, 9vw, 42px) !important;
     font-weight: 500 !important;
-    font-style: italic !important;
+    font-style: normal !important;
     letter-spacing: -.03em !important;
     line-height: 1.08 !important;
   }
@@ -4935,7 +4935,7 @@ html[data-theme="dark"] #product-info .imm-product__description a.btn.btn-primar
   #product-info .imm-product-related .product-thumb h4 a {
     font-size: clamp(22px, 6.2vw, 28px) !important;
     font-weight: 500 !important;
-    font-style: italic !important;
+    font-style: normal !important;
     letter-spacing: -.02em !important;
     line-height: 1.2 !important;
   }
