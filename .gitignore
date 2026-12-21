@@ -1,0 +1,3 @@
+# Ключи Ozon и заказы покупателей: только на сервере
+www/config/secrets.php
+www/storage/

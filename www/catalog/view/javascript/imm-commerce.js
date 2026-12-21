@@ -1,15 +1,17 @@
 (function () {
   'use strict';
   function language() { return document.documentElement.dataset.language || 'ru-ru'; }
+  function base() { return document.documentElement.dataset.base || ''; }
   async function refreshCount() {
     try {
-      const r = await fetch('index.php?route=common/cart.count&language=' + encodeURIComponent(language()), {credentials: 'same-origin', cache: 'no-store'});
+      const r = await fetch(base() + '/?route=common/cart.count&language=' + encodeURIComponent(language()), {credentials: 'same-origin', cache: 'no-store'});
       if (!r.ok) return;
       const json = await r.json();
       document.querySelectorAll('[data-imm-cart-count]').forEach(el => { el.textContent = json.count; el.hidden = !json.count; });
     } catch (_) { /* The basket remains accessible even when a badge refresh fails. */ }
   }
   document.addEventListener('DOMContentLoaded', function () {
+    if (/(?:^|; )imm_cart=1/.test(document.cookie)) refreshCount();
     function updateStepper(stepper) {
       const input = stepper.querySelector('input');
       const value = Number(input.value);
@@ -32,7 +34,7 @@
         if (!response.ok) throw new Error('http');
         const json = await response.json();
         if (json.error) throw new Error('cart');
-        const list = await fetch('index.php?route=checkout/cart.list&language=' + encodeURIComponent(language()), {credentials: 'same-origin', cache: 'no-store'});
+        const list = await fetch(base() + '/?route=checkout/cart.list&language=' + encodeURIComponent(language()), {credentials: 'same-origin', cache: 'no-store'});
         if (!list.ok) throw new Error('http');
         cart.innerHTML = await list.text();
         cart.querySelectorAll('[data-imm-stepper]').forEach(updateStepper);

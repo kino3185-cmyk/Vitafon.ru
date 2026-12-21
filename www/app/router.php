@@ -18,6 +18,11 @@ function route_request()
         $path = '/';
     }
 
+    // Корзина и оформление заказа (app/shop.php).
+    if (isset($_GET['route']) && shop_dispatch((string) $_GET['route'])) {
+        return;
+    }
+
     // Дубли главной: /index.php и ?route=common/home ведут на главную (ТЗ, п. 49).
     if ($path === '/index.php' || (isset($_GET['route']) && $_GET['route'] === 'common/home')) {
         redirect(B . '/');
@@ -30,7 +35,7 @@ function route_request()
         return;
     }
 
-    // Запросы к старому движку (корзина, капча, поиск OpenCart) пока не обслуживаются.
+    // Прочие запросы к старому движку (капча, поиск OpenCart) не обслуживаются.
     if (isset($_GET['route'])) {
         not_found();
         return;

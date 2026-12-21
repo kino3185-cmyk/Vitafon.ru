@@ -1,0 +1,627 @@
+<?php
+/**
+ * Корзина, оформление заказа и оплата через Ozon Pay (ТЗ, п. 29-31).
+ *
+ * Корзина и контакты покупателя живут в сессии PHP, заказы — файлами JSON
+ * в storage/orders (папка закрыта от браузера). Базы данных нет.
+ * Ключи Ozon и почта для заказов — в config/secrets.php, файл не в git.
+ *
+ * Адреса те же, что у прежнего движка (?route=checkout/...), поэтому
+ * скрипт imm-commerce.js работает без переделки.
+ */
+
+const SHOP_ROUTES = array(
+    'common/cart.count', 'checkout/cart', 'checkout/cart.add', 'checkout/cart.edit',
+    'checkout/cart.remove', 'checkout/cart.list', 'checkout/cart.selection',
+    'checkout/checkout', 'checkout/imm_contact.save', 'checkout/confirm.confirm',
+    'checkout/pay', 'checkout/success', 'checkout/fail', 'checkout/ozon_callback',
+);
+
+/** Обрабатывает запрос магазина. Возвращает false, если route не наш. */
+function shop_dispatch($route)
+{
+    if (!in_array($route, SHOP_ROUTES, true)) {
+        return false;
+    }
+    header('Cache-Control: no-store');
+    header('X-Robots-Tag: noindex, nofollow');
+    $post = $_SERVER['REQUEST_METHOD'] === 'POST';
+    switch ($route) {
+        case 'common/cart.count':
+            shop_json(array('count' => shop_cart_count()));
+            break;
+        case 'checkout/ozon_callback':
+            shop_ozon_callback();
+            break;
+        case 'checkout/cart':
+            shop_page('Корзина', 'commerce/cart', array());
+            break;
+        case 'checkout/cart.list':
+            shop_session();
+            render('commerce/cart-inner', array('items' => shop_cart_items()));
+            break;
+        case 'checkout/cart.selection':
+            shop_session();
+            $p = shop_product(isset($_POST['product_id']) ? $_POST['product_id'] : 0);
+            $key = $p ? shop_find_item($p['id'], shop_selected_options($p)) : 0;
+            shop_json(array('product_id' => $p ? $p['id'] : 0, 'cart' => shop_cart_state($key)));
+            break;
+        case 'checkout/cart.add':
+            $post ? shop_cart_add() : shop_json(array('error' => 'method'), 405);
+            break;
+        case 'checkout/cart.edit':
+            shop_session();
+            $key = isset($_POST['key']) ? (int) $_POST['key'] : 0;
+            $qty = isset($_POST['quantity']) ? (int) $_POST['quantity'] : 0;
+            if (!$post || !isset($_SESSION['cart'][$key])) {
+                shop_json(array('error' => 'Товар не найден в корзине.'));
+                break;
+            }
+            if ($qty <= 0) {
+                unset($_SESSION['cart'][$key]);
+            } else {
+                $_SESSION['cart'][$key]['quantity'] = min(999, $qty);
+            }
+            shop_cart_flag();
+            shop_json(array('success' => true, 'cart' => shop_cart_state($key)));
+            break;
+        case 'checkout/cart.remove':
+            shop_session();
+            unset($_SESSION['cart'][isset($_GET['key']) ? (int) $_GET['key'] : 0]);
+            shop_cart_flag();
+            shop_json(array('success' => true));
+            break;
+        case 'checkout/checkout':
+            shop_session();
+            if (!shop_cart_items()) {
+                redirect(B . '/?route=checkout/cart', 302);
+                break;
+            }
+            shop_page('Оформление заказа', 'commerce/checkout', array('contact' => shop_contact(), 'token' => shop_token()));
+            break;
+        case 'checkout/imm_contact.save':
+            $post ? shop_contact_save() : shop_json(array('error' => 'method'), 405);
+            break;
+        case 'checkout/confirm.confirm':
+            shop_session();
+            render('commerce/summary', array('items' => shop_cart_items(), 'ready' => shop_contact_ready(), 'token' => shop_token()));
+            break;
+        case 'checkout/pay':
+            $post ? shop_pay() : redirect(B . '/?route=checkout/checkout', 302);
+            break;
+        case 'checkout/success':
+        case 'checkout/fail':
+            shop_result_page($route === 'checkout/success');
+            break;
+    }
+    return true;
+}
+
+/* ---------- Сессия, товары, корзина ---------- */
+
+function shop_config($key)
+{
+    static $config = null;
+    if ($config === null) {
+        $file = ROOT . '/config/secrets.php';
+        $config = is_file($file) ? require $file : array();
+    }
+    return isset($config[$key]) ? $config[$key] : null;
+}
+
+function shop_session()
+{
+    if (session_status() === PHP_SESSION_ACTIVE) {
+        return;
+    }
+    session_name('immsid');
+    session_set_cookie_params(0, B === '' ? '/' : B . '/', '', shop_https(), true);
+    session_start();
+    if (!isset($_SESSION['cart'])) {
+        $_SESSION['cart'] = array();
+        $_SESSION['cart_seq'] = 0;
+    }
+}
+
+function shop_https()
+{
+    return (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off')
+        || (isset($_SERVER['HTTP_X_FORWARDED_PROTO']) && $_SERVER['HTTP_X_FORWARDED_PROTO'] === 'https');
+}
+
+/** Метка для скрипта: в корзине что-то есть, стоит показать счётчик в шапке. */
+function shop_cart_flag()
+{
+    $path = B === '' ? '/' : B . '/';
+    if ($_SESSION['cart']) {
+        setcookie('imm_cart', '1', 0, $path);
+    } elseif (isset($_COOKIE['imm_cart'])) {
+        setcookie('imm_cart', '', time() - 3600, $path);
+    }
+}
+
+function shop_cart_count()
+{
+    if (!isset($_COOKIE['immsid'])) {
+        return 0;
+    }
+    shop_session();
+    $count = 0;
+    foreach ($_SESSION['cart'] as $item) {
+        $count += $item['quantity'];
+    }
+    return $count;
+}
+
+/** Товар из content/products с ценой числом и адресом страницы. */
+function shop_product($id)
+{
+    $id = (int) $id;
+    $file = ROOT . '/content/products/' . $id . '.json';
+    if ($id <= 0 || !is_file($file)) {
+        return null;
+    }
+    $p = json_decode(file_get_contents($file), true);
+    $p['price_value'] = (int) preg_replace('/\D/', '', $p['price']);
+    if ($p['price_value'] <= 0) {
+        return null;
+    }
+    $p['url'] = with_base(shop_product_url($id));
+    $p['image'] = with_base(isset($p['modal_image']) ? $p['modal_image'] : '');
+    return $p;
+}
+
+/** Адрес страницы товара: из списка товаров каталога (content/product-urls.json). */
+function shop_product_url($id)
+{
+    static $urls = null;
+    if ($urls === null) {
+        $file = ROOT . '/content/product-urls.json';
+        $urls = is_file($file) ? json_decode(file_get_contents($file), true) : array();
+    }
+    return isset($urls[$id]) ? '{{B}}' . $urls[$id] : '{{B}}/tovary_zdorovia';
+}
+
+/** Варианты товара (размер, цвет) из разметки options_html. */
+function shop_options($p)
+{
+    $options = array();
+    if (preg_match_all('#<div class="imm-product__option( required)?">.*?<label[^>]*>(.*?)</label>\s*<select[^>]*name="option\[(\d+)\]"[^>]*>(.*?)</select>#s', $p['options_html'], $m, PREG_SET_ORDER)) {
+        foreach ($m as $o) {
+            preg_match_all('#<option value="(\d+)"[^>]*>(.*?)</option>#s', $o[4], $vals);
+            $options[(int) $o[3]] = array(
+                'name' => trim(strip_tags($o[2])),
+                'required' => $o[1] !== '',
+                'values' => array_combine(array_map('intval', $vals[1]), array_map('trim', $vals[2])),
+            );
+        }
+    }
+    return $options;
+}
+
+/** Выбранные покупателем варианты из запроса: только существующие у товара. */
+function shop_selected_options($p)
+{
+    $chosen = array();
+    $sent = isset($_POST['option']) && is_array($_POST['option']) ? $_POST['option'] : array();
+    foreach (shop_options($p) as $id => $o) {
+        $value = isset($sent[$id]) ? (int) $sent[$id] : 0;
+        if ($value && isset($o['values'][$value])) {
+            $chosen[$id] = $value;
+        }
+    }
+    ksort($chosen);
+    return $chosen;
+}
+
+function shop_find_item($product_id, $options)
+{
+    foreach ($_SESSION['cart'] as $key => $item) {
+        if ($item['product_id'] === $product_id && $item['option'] == $options) {
+            return $key;
+        }
+    }
+    return 0;
+}
+
+function shop_cart_state($key)
+{
+    return isset($_SESSION['cart'][$key])
+        ? array('key' => $key, 'quantity' => $_SESSION['cart'][$key]['quantity'])
+        : null;
+}
+
+function shop_cart_add()
+{
+    shop_session();
+    $p = shop_product(isset($_POST['product_id']) ? $_POST['product_id'] : 0);
+    if (!$p) {
+        shop_json(array('error' => 'Товар недоступен для заказа.'));
+        return;
+    }
+    $chosen = shop_selected_options($p);
+    $errors = array();
+    foreach (shop_options($p) as $id => $o) {
+        if ($o['required'] && !isset($chosen[$id])) {
+            $errors['option_' . $id] = 'Выберите: ' . mb_strtolower($o['name'], 'UTF-8') . '.';
+        }
+    }
+    if ($errors) {
+        shop_json(array('error' => $errors, 'product_id' => $p['id']));
+        return;
+    }
+    $qty = max(1, min(999, isset($_POST['quantity']) ? (int) $_POST['quantity'] : 1));
+    $key = shop_find_item($p['id'], $chosen);
+    if ($key) {
+        $_SESSION['cart'][$key]['quantity'] = min(999, $_SESSION['cart'][$key]['quantity'] + $qty);
+    } else {
+        $key = ++$_SESSION['cart_seq'];
+        $_SESSION['cart'][$key] = array('product_id' => $p['id'], 'option' => $chosen, 'quantity' => $qty);
+    }
+    shop_cart_flag();
+    shop_json(array('success' => true, 'product_id' => $p['id'], 'cart' => shop_cart_state($key)));
+}
+
+/** Позиции корзины с актуальными ценами и названиями вариантов. */
+function shop_cart_items()
+{
+    $items = array();
+    foreach ($_SESSION['cart'] as $key => $item) {
+        $p = shop_product($item['product_id']);
+        if (!$p) {
+            unset($_SESSION['cart'][$key]);
+            continue;
+        }
+        $labels = array();
+        $options = shop_options($p);
+        foreach ($item['option'] as $id => $value) {
+            if (isset($options[$id]['values'][$value])) {
+                $labels[] = $options[$id]['name'] . ': ' . $options[$id]['values'][$value];
+            }
+        }
+        $items[] = array(
+            'key' => $key, 'product_id' => $p['id'], 'name' => $p['name'], 'url' => $p['url'],
+            'image' => $p['image'], 'options' => $labels, 'quantity' => $item['quantity'],
+            'price' => $p['price_value'], 'total' => $p['price_value'] * $item['quantity'],
+        );
+    }
+    return $items;
+}
+
+function shop_total($items)
+{
+    $sum = 0;
+    foreach ($items as $i) {
+        $sum += $i['total'];
+    }
+    return $sum;
+}
+
+function shop_money($value)
+{
+    return number_format($value, 0, '', ' ') . '₽';
+}
+
+/* ---------- Контакты покупателя ---------- */
+
+function shop_token()
+{
+    shop_session();
+    if (empty($_SESSION['token'])) {
+        $_SESSION['token'] = bin2hex(random_bytes(16));
+    }
+    return $_SESSION['token'];
+}
+
+function shop_contact()
+{
+    $empty = array('firstname' => '', 'lastname' => '', 'email' => '', 'telephone' => '', 'comment' => '', 'newsletter' => false);
+    return isset($_SESSION['contact']) ? $_SESSION['contact'] + $empty : $empty;
+}
+
+function shop_contact_ready()
+{
+    return !empty($_SESSION['contact_ok']) && shop_cart_items();
+}
+
+function shop_contact_save()
+{
+    shop_session();
+    $_SESSION['contact_ok'] = false;
+    if (!isset($_POST['token']) || !hash_equals(shop_token(), (string) $_POST['token'])) {
+        shop_json(array('error' => array('warning' => 'Страница устарела. Обновите ее и попробуйте еще раз.')));
+        return;
+    }
+    $v = array();
+    foreach (array('firstname', 'lastname', 'email', 'telephone', 'comment') as $f) {
+        $v[$f] = trim(preg_replace('/\s+/u', ' ', isset($_POST[$f]) ? (string) $_POST[$f] : ''));
+    }
+    $errors = array();
+    if ($v['firstname'] === '' || mb_strlen($v['firstname'], 'UTF-8') > 32) {
+        $errors['firstname'] = 'Введите имя.';
+    }
+    if ($v['lastname'] === '' || mb_strlen($v['lastname'], 'UTF-8') > 32) {
+        $errors['lastname'] = 'Введите фамилию.';
+    }
+    if (!filter_var($v['email'], FILTER_VALIDATE_EMAIL) || strlen($v['email']) > 96) {
+        $errors['email'] = 'Введите корректную электронную почту.';
+    }
+    $digits = preg_replace('/\D/', '', $v['telephone']);
+    if (strlen($digits) < 10 || strlen($digits) > 15 || !preg_match('/^[0-9+()\s.\-]+$/', $v['telephone'])) {
+        $errors['telephone'] = 'Введите телефон с кодом страны.';
+    }
+    if (mb_strlen($v['comment'], 'UTF-8') > 2000) {
+        $errors['comment'] = 'Не более 2000 символов.';
+    }
+    if (empty($_POST['agree'])) {
+        $errors['agree'] = 'Нужно принять условия покупки.';
+    }
+    if (empty($_POST['privacy_agree'])) {
+        $errors['privacy_agree'] = 'Нужно согласие на обработку данных.';
+    }
+    if ($errors) {
+        shop_json(array('error' => $errors));
+        return;
+    }
+    $v['newsletter'] = !empty($_POST['newsletter']);
+    $_SESSION['contact'] = $v;
+    $_SESSION['contact_ok'] = true;
+    shop_json(array('success' => true));
+}
+
+/* ---------- Заказ и Ozon Pay ---------- */
+
+/** Ozon SKU товаров: без него Ozon не повезет товар в пункт выдачи. */
+function shop_ozon_sku($product_id)
+{
+    static $skus = null;
+    if ($skus === null) {
+        $skus = json_decode(file_get_contents(ROOT . '/content/ozon-sku.json'), true);
+    }
+    return isset($skus[$product_id]) ? (int) $skus[$product_id] : 0;
+}
+
+function shop_order_file($id)
+{
+    return ROOT . '/storage/orders/' . preg_replace('/\D/', '', $id) . '.json';
+}
+
+function shop_order_load($id)
+{
+    $file = shop_order_file($id);
+    return is_file($file) ? json_decode(file_get_contents($file), true) : null;
+}
+
+function shop_order_save($order)
+{
+    if (!is_dir(ROOT . '/storage/orders')) {
+        mkdir(ROOT . '/storage/orders', 0750, true);
+    }
+    file_put_contents(shop_order_file($order['id']), json_encode($order, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT), LOCK_EX);
+}
+
+function shop_ozon_call($path, array $payload)
+{
+    $url = rtrim((string) shop_config('ozon_api_url'), '/') . $path;
+    $ch = curl_init($url);
+    curl_setopt_array($ch, array(
+        CURLOPT_RETURNTRANSFER => true, CURLOPT_POST => true, CURLOPT_TIMEOUT => 30,
+        CURLOPT_HTTPHEADER => array('Content-Type: application/json', 'Accept: application/json'),
+        CURLOPT_POSTFIELDS => json_encode($payload, JSON_UNESCAPED_UNICODE),
+    ));
+    $response = curl_exec($ch);
+    $error = curl_error($ch);
+    curl_close($ch);
+    if ($error) {
+        shop_log('ozon ' . $path . ': ' . $error);
+        return array();
+    }
+    $json = json_decode($response, true);
+    return is_array($json) ? $json : array();
+}
+
+function shop_sign(array $parts)
+{
+    return hash('sha256', implode('', $parts) . shop_config('ozon_secret_key'));
+}
+
+function shop_ozon_status($order)
+{
+    $req = array('id' => $order['ozon_id'], 'extId' => $order['id'], 'accessKey' => shop_config('ozon_access_key'));
+    $req['requestSign'] = shop_sign(array($req['id'], $req['extId'], $req['accessKey']));
+    $res = shop_ozon_call('/v1/getOrderStatus', $req);
+    return isset($res['status']) ? $res['status'] : '';
+}
+
+function shop_pay()
+{
+    shop_session();
+    $items = shop_cart_items();
+    if (!isset($_POST['imm_ozonpay_token']) || !hash_equals(shop_token(), (string) $_POST['imm_ozonpay_token']) || !$items || !shop_contact_ready()) {
+        redirect(B . '/?route=checkout/checkout', 302);
+        return;
+    }
+    if (!shop_config('ozon_access_key')) {
+        shop_result_page(false, 'Оплата на сайте пока не подключена. Заказ не создан.');
+        return;
+    }
+    $contact = shop_contact();
+    $id = date('ymdHis') . random_int(10, 99);
+    $base = (shop_https() ? 'https://' : 'http://') . $_SERVER['HTTP_HOST'] . B;
+    $delivery = true;
+    $ozon_items = array();
+    foreach ($items as $i) {
+        $item = array(
+            'extId' => (string) $i['product_id'],
+            'name' => $i['name'] . ($i['options'] ? ' (' . implode(', ', $i['options']) . ')' : ''),
+            'price' => array('currencyCode' => '643', 'value' => $i['price'] * 100),
+            'quantity' => $i['quantity'],
+            'type' => 'TYPE_PRODUCT',
+            'vat' => shop_config('ozon_vat'),
+        );
+        $sku = shop_ozon_sku($i['product_id']);
+        if ($sku) {
+            $item['sku'] = $sku;
+        } else {
+            $delivery = false;
+        }
+        $ozon_items[] = $item;
+    }
+    $total = shop_total($items);
+    $req = array(
+        'accessKey' => shop_config('ozon_access_key'),
+        'amount' => array('currencyCode' => '643', 'value' => $total * 100),
+        'enableFiscalization' => (bool) shop_config('ozon_fiscalization'),
+        'extData' => array('email' => $contact['email']),
+        'items' => $ozon_items,
+        'extId' => $id,
+        'expiresAt' => gmdate('Y-m-d\TH:i:s\Z', strtotime('+24 hours')),
+        'fiscalizationPhone' => $contact['telephone'],
+        'fiscalizationType' => shop_config('ozon_fiscalization_type'),
+        'paymentAlgorithm' => shop_config('ozon_pay_type'),
+        'receiptEmail' => $contact['email'],
+        'successUrl' => $base . '/?route=checkout/success&order=' . $id,
+        'failUrl' => $base . '/?route=checkout/fail&order=' . $id,
+        'notificationUrl' => $base . '/?route=checkout/ozon_callback',
+    );
+    if ($delivery) {
+        $req['deliverySettings'] = array('isEnabled' => true);
+    }
+    $req['requestSign'] = shop_sign(array($req['accessKey'], $req['expiresAt'], $req['extId'], $req['fiscalizationType'],
+        $req['paymentAlgorithm'], $req['amount']['currencyCode'], $req['amount']['value']));
+
+    $res = shop_ozon_call('/v1/createOrder', $req);
+    $link = isset($res['order']['payLink']) ? $res['order']['payLink'] : '';
+    $host = strtolower((string) parse_url($link, PHP_URL_HOST));
+    if (empty($res['order']['id']) || parse_url($link, PHP_URL_SCHEME) !== 'https' || ($host !== 'ozon.ru' && substr($host, -8) !== '.ozon.ru')) {
+        shop_log('createOrder ' . $id . ': ' . json_encode(isset($res['error']) ? $res['error'] : $res, JSON_UNESCAPED_UNICODE));
+        shop_result_page(false, 'Не удалось перейти к оплате. Попробуйте еще раз чуть позже или позвоните нам.');
+        return;
+    }
+    $order = array(
+        'id' => $id, 'ozon_id' => (string) $res['order']['id'], 'created' => date('c'), 'status' => 'STATUS_PAYMENT_PENDING',
+        'delivery_ozon' => $delivery, 'contact' => $contact, 'items' => $items, 'total' => $total, 'pay_link' => $link,
+    );
+    shop_order_save($order);
+    shop_notify($order, 'Новый заказ ' . $id . ' на ' . shop_money($total) . ', ждет оплаты');
+    $_SESSION['cart'] = array();
+    $_SESSION['contact_ok'] = false;
+    shop_cart_flag();
+    redirect($link, 302);
+}
+
+/** Уведомление Ozon об оплате: проверка подписи, затем статус спрашиваем у Ozon сами. */
+function shop_ozon_callback()
+{
+    $n = json_decode((string) file_get_contents('php://input'), true);
+    if (!is_array($n) || empty($n['requestSign']) || !shop_config('ozon_notification_secret_key')) {
+        http_response_code(400);
+        exit('Bad request');
+    }
+    $fields = array('orderID', 'transactionID', 'extOrderID', 'amount', 'currencyCode');
+    $parts = array(shop_config('ozon_access_key'));
+    foreach ($fields as $f) {
+        $parts[] = isset($n[$f]) && is_scalar($n[$f]) ? (string) $n[$f] : '';
+    }
+    $parts[] = shop_config('ozon_notification_secret_key');
+    if (!hash_equals(hash('sha256', implode('|', $parts)), (string) $n['requestSign'])) {
+        shop_log('callback: bad signature');
+        http_response_code(403);
+        exit('Bad signature');
+    }
+    $order = shop_order_load(isset($n['extOrderID']) ? $n['extOrderID'] : '');
+    if (!$order || $order['ozon_id'] !== (string) $n['orderID']) {
+        http_response_code(404);
+        exit('Order not found');
+    }
+    $status = shop_ozon_status($order);
+    if ($status === '') {
+        http_response_code(503);
+        exit('Status unavailable');
+    }
+    shop_order_update($order, $status);
+    exit('OK');
+}
+
+function shop_order_update($order, $status)
+{
+    if ($order['status'] === $status) {
+        return $order;
+    }
+    $order['status'] = $status;
+    $order['history'][] = array('at' => date('c'), 'status' => $status);
+    shop_order_save($order);
+    $names = array('STATUS_PAID' => 'оплачен', 'STATUS_CANCELLED' => 'отменен', 'STATUS_PAYMENT_FAILED' => 'не оплачен, ошибка оплаты', 'STATUS_EXPIRED' => 'не оплачен, ссылка истекла',
+        'STATUS_REFUNDED' => 'возвращен', 'STATUS_PARTIALLY_REFUNDED' => 'частично возвращен');
+    if (isset($names[$status])) {
+        shop_notify($order, 'Заказ ' . $order['id'] . ' ' . $names[$status]);
+    }
+    return $order;
+}
+
+/** Письмо менеджеру. Адрес в config/secrets.php (order_email); пусто — письмо не уходит. */
+function shop_notify($order, $subject)
+{
+    $to = shop_config('order_email');
+    shop_log($subject);
+    if (!$to) {
+        return;
+    }
+    $c = $order['contact'];
+    $lines = array($subject, '', 'Покупатель: ' . $c['firstname'] . ' ' . $c['lastname'], 'Телефон: ' . $c['telephone'], 'Почта: ' . $c['email']);
+    if ($c['comment'] !== '') {
+        $lines[] = 'Комментарий: ' . $c['comment'];
+    }
+    $lines[] = '';
+    foreach ($order['items'] as $i) {
+        $lines[] = $i['name'] . ($i['options'] ? ' (' . implode(', ', $i['options']) . ')' : '') . ' x ' . $i['quantity'] . ' = ' . shop_money($i['total']);
+    }
+    $lines[] = 'Итого за товары: ' . shop_money($order['total']);
+    $lines[] = $order['delivery_ozon'] ? 'Доставка: пункт выдачи Ozon, выбирает покупатель при оплате.' : 'Доставка: не через Ozon, нужно связаться с покупателем.';
+    $lines[] = 'Статус в Ozon: ' . $order['status'];
+    $from = 'noreply@' . preg_replace('/^www\./', '', $_SERVER['HTTP_HOST']);
+    $headers = "From: Иммунитет.орг <$from>\r\nContent-Type: text/plain; charset=UTF-8\r\nReply-To: " . $c['email'];
+    mail($to, '=?UTF-8?B?' . base64_encode($subject) . '?=', implode("\n", $lines), $headers);
+}
+
+function shop_log($message)
+{
+    if (!is_dir(ROOT . '/storage')) {
+        mkdir(ROOT . '/storage', 0750, true);
+    }
+    file_put_contents(ROOT . '/storage/shop.log', date('c') . ' ' . $message . "\n", FILE_APPEND | LOCK_EX);
+}
+
+/* ---------- Страницы и ответы ---------- */
+
+function shop_json($data, $code = 200)
+{
+    http_response_code($code);
+    header('Content-Type: application/json; charset=utf-8');
+    echo json_encode($data, JSON_UNESCAPED_UNICODE);
+}
+
+function shop_page($title, $template, array $vars)
+{
+    shop_session();
+    $page = array(
+        'type' => 'commerce', 'title' => e($title) . ' — Иммунитет.орг', 'body_class' => '', 'ld' => '',
+        'meta' => '<meta content="noindex, nofollow" name="robots"/>',
+        'template' => $template, 'vars' => $vars + array('items' => shop_cart_items()),
+    );
+    render('layout', array('page' => $page, 'path' => '/'));
+}
+
+function shop_result_page($success, $message = '')
+{
+    shop_session();
+    $order = shop_order_load(isset($_GET['order']) ? $_GET['order'] : '');
+    if ($order && $message === '') {
+        $status = shop_ozon_status($order);
+        if ($status !== '') {
+            $order = shop_order_update($order, $status);
+        }
+    }
+    shop_page($success ? 'Спасибо за заказ' : 'Оплата не прошла', 'commerce/result',
+        array('order' => $order, 'success' => $success, 'message' => $message));
+}

@@ -5,7 +5,7 @@
  */
 $canonical = SITE_URL . ($path === '/' ? '/' : $path);
 ?><!DOCTYPE html>
-<html data-language="ru-ru" dir="ltr" lang="ru">
+<html data-base="<?= e(B) ?>" data-language="ru-ru" dir="ltr" lang="ru">
 <head>
 <?php render('partials/head-top'); ?>
 <title><?= $page['title'] ?></title>

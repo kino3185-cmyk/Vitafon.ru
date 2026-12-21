@@ -15,7 +15,7 @@ RewriteCond %{HTTPS} !=on
 RewriteCond %{HTTP:X-Forwarded-Proto} !=https
 RewriteRule ^ https://immunitet.org%{REQUEST_URI} [R=301,L]
 # служебные папки снаружи не открываются
-RewriteRule ^(app|templates|content)(/|$) - [F,L]
+RewriteRule ^(app|templates|content|config|storage)(/|$) - [F,L]
 RewriteCond %{REQUEST_FILENAME} -f
 RewriteRule ^ - [L]
 RewriteRule ^ index.php [L,QSA]
