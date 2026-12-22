@@ -123,3 +123,45 @@ html[data-theme="dark"] #product-info .imm-product__order-actions .imm-product__
   #product-info .imm-product-purchase__controls [data-imm-purchase-label] { white-space: nowrap; }
   #product-info .imm-product-purchase__controls > .imm-commerce-button { padding: 0 6px; font-size: 12px; letter-spacing: .015em; }
 }
+
+/* п. 24: блок покупки по макету клиента: счётчик слева от "В корзину" виден всегда,
+   под ними плашки "Оплата через Ozon Pay" и "Доставка Ozon". */
+#product-info .imm-product-purchase__controls,
+#product-info .imm-product-purchase.is-in-cart .imm-product-purchase__controls { grid-template-columns: 120px minmax(0,1fr); }
+#product-info .imm-product-purchase__controls .imm-stepper { order: -1; border-left: 0 !important; border-right: 1px solid var(--shop-border) !important; }
+#product-info .imm-product-purchase__badges {
+  display: grid;
+  grid-template-columns: minmax(0,1fr);
+  gap: 8px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+#product-info .imm-product-purchase__badge {
+  display: grid;
+  grid-template-columns: 36px minmax(0,1fr);
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  padding: 10px 12px;
+  border: 1px solid var(--purchase-line);
+  border-radius: 4px;
+  color: var(--purchase-ink);
+}
+#product-info .imm-product-purchase__badge-logo { display: block; width: 36px; height: 36px; }
+#product-info .imm-product-purchase__badge-icon {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 4px;
+  background: var(--purchase-fill);
+  color: var(--purchase-on-fill);
+}
+#product-info .imm-product-purchase__badge-body { display: grid; gap: 2px; min-width: 0; }
+#product-info .imm-product-purchase__badge-title { font: 600 14px/1.3 TildaSans,"Tilda Sans",Arial,sans-serif; }
+#product-info .imm-product-purchase__badge-text { color: var(--purchase-muted); font: 400 14px/1.35 TildaSans,"Tilda Sans",Arial,sans-serif; }
+@media (max-width: 479px) {
+  #product-info .imm-product-purchase__controls,
+  #product-info .imm-product-purchase.is-in-cart .imm-product-purchase__controls { grid-template-columns: 118px minmax(0,1fr); }
+}

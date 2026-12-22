@@ -2963,3 +2963,20 @@ html[data-theme="dark"] #imm-homepage .imm-product-card {
   background: transparent !important;
   box-shadow: none !important;
 }
+
+/* п. 7: подписи поверх фото в "Выборе редакции" читаемы на любом снимке:
+   мягкое затемнение снизу фото, подпись светлее и крупнее, с лёгкой тенью */
+#imm-homepage .imm-ny-editor-choice .imm-ny-editor-choice__media::after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  background: linear-gradient(to top, rgba(10, 12, 16, .78) 0%, rgba(10, 12, 16, .42) 32%, rgba(10, 12, 16, 0) 60%);
+  pointer-events: none;
+}
+#imm-homepage .imm-ny-editor-choice .imm-ny-editor-choice__meta {
+  color: #f7f4ef;
+  font-size: 15px;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, .55);
+}
+#imm-homepage .imm-ny-editor-choice .imm-ny-editor-choice__meta-label { color: rgba(247, 244, 239, .86); }

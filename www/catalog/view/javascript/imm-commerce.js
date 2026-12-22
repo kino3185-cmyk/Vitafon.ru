@@ -186,7 +186,6 @@
       let cartKey = 0, savedQuantity = 0, busy = false;
       const minimum = Math.max(1, Number(quantity.min) || 1);
       quantity.dataset.immPurchaseMinimum = String(minimum);
-      quantity.min = '0';
       quantity.required = true;
       function validateQuantity() {
         quantity.setCustomValidity('');
@@ -215,7 +214,8 @@
         const added = cartKey > 0 && savedQuantity > 0;
         purchase.classList.toggle('is-in-cart', added);
         label.textContent = added ? button.dataset.cartLabel : button.dataset.addLabel;
-        stepper.hidden = !added;
+        // п. 24: счётчик виден всегда; до добавления он выбирает количество, после меняет его в корзине.
+        quantity.min = added ? '0' : String(minimum);
         quantity.value = added ? savedQuantity : minimum;
         button.setAttribute('aria-label', added ? (english ? 'Open shopping cart' : 'Перейти в корзину') : button.dataset.addLabel);
         updatePurchaseControls();

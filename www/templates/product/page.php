@@ -66,16 +66,20 @@ $tabs[] = array('tab-review', $review_tab[1]);
 <div class="imm-product-purchase__controls">
 <input name="product_id" type="hidden" value="<?= (int) $p['id'] ?>"/>
 <button class="imm-commerce-button" data-add-label="В корзину" data-cart-label="В корзине" data-cart-url="<?= B ?>/?route=checkout/cart" data-edit-url="<?= B ?>/?route=checkout/cart.edit" data-imm-add-to-cart="" data-state-url="<?= B ?>/?route=checkout/cart.selection" data-url="<?= B ?>/?route=checkout/cart.add" type="button">
-<span class="imm-product-purchase__caption"><span data-imm-purchase-label="">В корзину</span><small class="imm-product-purchase__delivery">Доставка в ПВЗ Ozon</small></span>
+<span class="imm-product-purchase__caption"><span data-imm-purchase-label="">В корзину</span></span>
 <span aria-hidden="true" class="imm-product-purchase__arrow"><svg class="imm-product-purchase__icon--bag" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" width="20"><path d="M6 7h12l1 13H5L6 7Z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg><svg class="imm-product-purchase__icon--go" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" width="20"><path d="M5 12h14m-5-5 5 5-5 5"></path></svg></span>
 </button>
-<div class="imm-stepper" data-imm-stepper="" hidden="">
+<div class="imm-stepper" data-imm-stepper="">
 <button aria-label="Уменьшить количество" data-imm-step="-1" type="button">−</button>
 <input aria-label="Количество" inputmode="numeric" max="999" min="1" name="quantity" step="1" type="number" value="1"/>
 <button aria-label="Увеличить количество" data-imm-step="1" type="button">+</button>
 </div>
 </div>
 <div aria-live="polite" class="imm-product-purchase__feedback" data-imm-cart-feedback="" role="status"></div>
+<ul class="imm-product-purchase__badges">
+<li class="imm-product-purchase__badge"><img alt="" class="imm-product-purchase__badge-logo" height="36" src="<?= B ?>/image/logos/ozon.svg" width="36"/><span class="imm-product-purchase__badge-body"><span class="imm-product-purchase__badge-title">Оплата через Ozon Pay</span><span class="imm-product-purchase__badge-text">Безопасная оплата на странице Ozon</span></span></li>
+<li class="imm-product-purchase__badge"><span aria-hidden="true" class="imm-product-purchase__badge-icon"><svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 24 24" width="24"><path d="M3 6.5h11v9H3z"></path><path d="M14 9.5h3.6l3.4 3.4v2.6h-7z"></path><circle cx="7" cy="17.5" r="1.8"></circle><circle cx="17" cy="17.5" r="1.8"></circle></svg></span><span class="imm-product-purchase__badge-body"><span class="imm-product-purchase__badge-title">Доставка Ozon</span><span class="imm-product-purchase__badge-text">В пункт выдачи по всей России</span></span></li>
+</ul>
 </div>
 <div class="imm-product__order-actions">
 <?php if ($p['order_url'] !== ''): ?><a class="imm-product__order" href="<?= e($p['order_url']) ?>" rel="noopener" target="_blank">
