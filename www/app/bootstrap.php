@@ -174,3 +174,105 @@ function fix_images($html)
         return preg_replace('#\s*/?>$#', $add . (substr($tag, -2) === '/>' ? '/>' : '>'), $tag, 1);
     }, $html);
 }
+
+/**
+ * Человекопонятные адреса (ТЗ, п. 54): латиница, строчные, слова через дефис.
+ * Папки страниц в content/pages остались со старыми именами (o_nas, tovary_zdorovia),
+ * код читает файлы по ним. Наружу сайт показывает адрес с дефисами: /o-nas.
+ * Старый адрес с подчёркиванием отдаёт 301 на новый (app/router.php),
+ * ссылки в готовой странице меняет public_urls().
+ */
+function url_public($path)
+{
+    return strtolower(strtr($path, '_', '-'));
+}
+
+/** Папка страницы по адресу из браузера: /o-nas → /o_nas. null, если такой страницы нет. */
+function url_internal($path)
+{
+    if ($path === '/') {
+        return '/';
+    }
+    if (strpos($path, "\0") !== false) {
+        return null;
+    }
+    $root = ROOT . '/content/pages';
+    $dir = '';
+    foreach (explode('/', trim($path, '/')) as $seg) {
+        if ($seg === '' || $seg === '.' || $seg === '..') {
+            return null;
+        }
+        if (is_dir($root . $dir . '/' . $seg)) {
+            $dir .= '/' . $seg;
+            continue;
+        }
+        $found = null;
+        foreach (scandir($root . $dir) as $child) {
+            if ($child[0] !== '.' && url_public($child) === $seg && is_dir($root . $dir . '/' . $child)) {
+                $found = $child;
+                break;
+            }
+        }
+        if ($found === null) {
+            return null;
+        }
+        $dir .= '/' . $found;
+    }
+    return is_file($root . $dir . '/meta.json') ? $dir : null;
+}
+
+/**
+ * Какие адреса в ссылках менять: старый адрес страницы → новый. Сюда входят
+ * папки с подчёркиванием и старые адреса из content/redirects.json (ссылка
+ * сразу ведёт на конечную страницу, без лишнего перехода).
+ */
+function public_url_map()
+{
+    $map = array();
+    $root = ROOT . '/content/pages';
+    $it = new RecursiveIteratorIterator(new RecursiveDirectoryIterator($root, FilesystemIterator::SKIP_DOTS), RecursiveIteratorIterator::SELF_FIRST);
+    foreach ($it as $file) {
+        if ($file->isDir()) {
+            $path = str_replace('\\', '/', substr($file->getPathname(), strlen($root)));
+            if (url_public($path) !== $path) {
+                $map[$path] = url_public($path);
+            }
+        }
+    }
+    $redirects = json_decode(file_get_contents(ROOT . '/content/redirects.json'), true);
+    foreach ((array) $redirects as $from => $to) {
+        $first = explode('/', trim($from, '/'))[0];
+        // только адреса страниц, не файлы сайта (картинки, стили)
+        if (preg_match('#^(/[A-Za-z0-9_\-]+)+$#', $from) && !is_dir(ROOT . '/' . $first)) {
+            $map[$from] = url_public($to);
+        }
+    }
+    return $map;
+}
+
+/**
+ * Меняет в готовом ответе (HTML, JSON, карта сайта) старые адреса страниц на новые:
+ * меню, подвал, крошки, canonical, разметка schema.org, ссылки внутри статей.
+ * Адрес меняется, только если совпадает со страницей целиком: /o_nas → /o-nas,
+ * а /image/o_nas.jpg и /o_nas.pdf остаются как есть.
+ */
+function public_urls($out)
+{
+    static $map = null;
+    if ($map === null) {
+        $map = public_url_map();
+    }
+    if (!$map || $out === '') {
+        return $out;
+    }
+    $before = '["\'=(\s>,]|immunitet\.org' . (B !== '' ? '|' . preg_quote(B, '#') : '');
+    $result = preg_replace_callback('#(?<=' . $before . ')((?:\\\\?/[A-Za-z0-9_\-]+)++)(?![.\w\-])#', function ($m) use ($map) {
+        $escaped = strpos($m[1], '\\/') !== false;
+        $path = $escaped ? str_replace('\\/', '/', $m[1]) : $m[1];
+        if (!isset($map[$path])) {
+            return $m[0];
+        }
+        return $escaped ? str_replace('/', '\\/', $map[$path]) : $map[$path];
+    }, $out);
+    return $result === null ? $out : $result;
+}

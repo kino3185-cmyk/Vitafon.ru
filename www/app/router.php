@@ -18,6 +18,11 @@ function route_request()
         $path = '/';
     }
 
+    // Старые адреса страниц в ссылках ответа меняются на новые (ТЗ, п. 54, app/bootstrap.php).
+    ob_start(function ($out) {
+        return public_urls($out);
+    });
+
     // Корзина и оформление заказа (app/shop.php).
     if (isset($_GET['route']) && shop_dispatch((string) $_GET['route'])) {
         return;
@@ -55,6 +60,19 @@ function route_request()
         return;
     }
 
+    // Листалка комментариев и отзывов старого движка (?route=cms/comment.list&page=2 в статьях,
+    // ?route=product/review.list&page=2 у товаров): по прямой ссылке ведёт на саму страницу.
+    // Запрос из скрипта страницы (подгрузка списка) не перенаправляем, иначе он вставит
+    // в список комментариев всю страницу целиком.
+    $xhr = isset($_SERVER['HTTP_X_REQUESTED_WITH']) && strtolower($_SERVER['HTTP_X_REQUESTED_WITH']) === 'xmlhttprequest';
+    if (!$xhr && isset($_GET['route']) && in_array((string) $_GET['route'], array('cms/comment.list', 'product/review.list'), true)) {
+        $target = final_path('/' . trim(preg_replace('#/+#', '/', $path), '/'));
+        if (url_internal($target) !== null) {
+            redirect(B . ($target === '/' ? '/' : $target));
+            return;
+        }
+    }
+
     // Прочие запросы к старому движку (капча, поиск OpenCart) не обслуживаются.
     if (isset($_GET['route'])) {
         not_found();
@@ -63,22 +81,19 @@ function route_request()
 
     // Адреса статической копии (/x/index.html, /x/index.page-2.html) ведут на обычные.
     if (preg_match('#^(.*?)/index(?:\.page-(\d+))?\.html$#', $path, $m)) {
-        redirect(B . ($m[1] === '' ? '/' : $m[1]) . (isset($m[2]) && $m[2] !== '' ? '?page=' . $m[2] : ''));
+        $target = $m[1] === '' ? '/' : final_path($m[1]);
+        redirect(B . $target . (isset($m[2]) && $m[2] !== '' ? '?page=' . $m[2] : ''));
         return;
     }
 
     // Единый формат адресов без слеша на конце и без повторных слешей (ТЗ, п. 46-47).
+    // Старые адреса-дубли (content/redirects.json, ТЗ п. 2, 50-51) и адреса с подчёркиванием
+    // или заглавными (п. 54) ведут одним 301 сразу на конечный адрес, без цепочек.
     $clean = '/' . trim(preg_replace('#/+#', '/', $path), '/');
-    if ($clean !== $path && $path !== '/') {
+    $target = $clean === '/' ? '/' : final_path($clean);
+    if ($target !== $path && $path !== '/') {
         $query = isset($uri['query']) ? '?' . $uri['query'] : '';
-        redirect(B . ($clean === '/' ? '/' : $clean) . $query);
-        return;
-    }
-
-    // Старые адреса-дубли ведут на один основной адрес (content/redirects.json, ТЗ п. 2, 50-51).
-    $redirects = json_decode(file_get_contents(ROOT . '/content/redirects.json'), true);
-    if (isset($redirects[$clean])) {
-        redirect(B . $redirects[$clean] . (isset($uri['query']) ? '?' . $uri['query'] : ''));
+        redirect(B . $target . $query);
         return;
     }
 
@@ -91,7 +106,9 @@ function route_request()
         return;
     }
 
-    $page = load_page($clean, isset($_GET['page']) ? (int) $_GET['page'] : 0);
+    // адрес с дефисами открывает папку страницы со старым именем: /o-nas → content/pages/o_nas
+    $internal = url_internal($clean);
+    $page = $internal === null ? null : load_page($internal, isset($_GET['page']) ? (int) $_GET['page'] : 0);
     // разделы блога теперь целиком на одной странице (app/blog.php)
     if ($page !== null && $page['type'] === 'blog-category' && isset($_GET['page'])) {
         redirect(B . $clean);
@@ -109,7 +126,33 @@ function route_request()
     if (not_modified($time)) {
         return;
     }
-    render('layout', array('page' => $page, 'path' => $clean));
+    render('layout', array('page' => $page, 'path' => $internal));
+}
+
+/**
+ * Конечный адрес для запрошенного: старый адрес из content/redirects.json → его страница,
+ * адрес с подчёркиванием или заглавными → тот же с дефисами и строчными (ТЗ, п. 54).
+ * Если менять нечего, возвращает адрес как есть.
+ */
+function final_path($path)
+{
+    static $redirects = null;
+    if ($redirects === null) {
+        $redirects = json_decode(file_get_contents(ROOT . '/content/redirects.json'), true);
+    }
+    if (isset($redirects[$path])) {
+        return url_public($redirects[$path]);
+    }
+    $public = url_public($path);
+    if ($public !== $path) {
+        if (isset($redirects[$public])) {
+            return url_public($redirects[$public]);
+        }
+        if (url_internal($public) !== null) {
+            return $public;
+        }
+    }
+    return $path;
 }
 
 /**
@@ -278,7 +321,7 @@ function sitemap()
     echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
     echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' . "\n";
     foreach ($urls as $path => $time) {
-        echo '<url><loc>' . e(SITE_URL . ($path === '/' ? '/' : $path)) . '</loc><lastmod>' . date('Y-m-d', $time) . "</lastmod></url>\n";
+        echo '<url><loc>' . e(SITE_URL . ($path === '/' ? '/' : url_public($path))) . '</loc><lastmod>' . date('Y-m-d', $time) . "</lastmod></url>\n";
     }
     echo "</urlset>\n";
 }
