@@ -5062,7 +5062,7 @@ html[data-theme="dark"] #cms-blog .imm-related-articles .imm-outline-tag {
   order: 2 !important;
   color: #8f887d !important;
   font-family: TildaSans, "Tilda Sans", "Segoe UI", system-ui, sans-serif !important;
-  font-size: 13px !important;
+  font-size: 14px !important;
   letter-spacing: .01em !important;
   text-align: center !important;
 }
@@ -6613,9 +6613,9 @@ html[data-theme="dark"] #cms-blog .imm-article-body div[style*="border-left"] > 
 #cms-blog .imm-article-body .imm-forum-review__date {
   color: #78746e !important;
   font-family: TildaSans, "Tilda Sans", Arial, sans-serif !important;
-  font-size: 11px !important;
+  font-size: 14px !important;
   font-weight: 600 !important;
-  letter-spacing: .08em !important;
+  letter-spacing: .04em !important;
   text-transform: uppercase !important;
   white-space: nowrap !important;
 }
@@ -6656,9 +6656,9 @@ html[data-theme="dark"] #cms-blog .imm-article-body div[style*="border-left"] > 
   background: transparent !important;
   color: #303640 !important;
   font-family: TildaSans, "Tilda Sans", Arial, sans-serif !important;
-  font-size: 12px !important;
+  font-size: 14px !important;
   font-weight: 600 !important;
-  letter-spacing: .12em !important;
+  letter-spacing: .06em !important;
   line-height: 1.35 !important;
   text-transform: uppercase !important;
   text-decoration: none !important;
