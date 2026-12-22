@@ -373,7 +373,8 @@ html[data-theme="dark"] #cms-blog .imm-article-body h3,
 html[data-theme="dark"] #cms-blog .imm-article-body h4,
 html[data-theme="dark"] #cms-blog .imm-article-body .imm-hl-3,
 html[data-theme="dark"] #cms-blog .imm-article-body .imm-hl-4 { color:#e8e6e1; }
-html[data-theme="dark"] #cms-blog .imm-article-body :not(img):not(picture):not(video):not(iframe):not(svg):not(a):not(mark) {
+/* блоки статьи со своей темной палитрой (article-blocks.css) под общий сброс не попадают */
+html[data-theme="dark"] #cms-blog .imm-article-body :not(img):not(picture):not(video):not(iframe):not(svg):not(a):not(mark):not(.imm-article-note, .imm-article-author, .imm-article-product):not(:is(.imm-article-note, .imm-article-author, .imm-article-product) *) {
   background-color:transparent!important;
   background-image:none!important;
   color:inherit!important;

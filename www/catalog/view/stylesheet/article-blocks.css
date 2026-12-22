@@ -1,0 +1,354 @@
+/*
+ * Единые блоки статей (ТЗ п. 34, 37, 38, 39):
+ * автор статьи, список литературы и сноски, напоминание о консультации
+ * с врачом, противопоказания, товарная вставка.
+ * Разметку вставляет _work/article_blocks.py, общие куски в templates/parts/article.
+ * Цвета и размеры повторяют соседние блоки статьи: обратный звонок,
+ * карточки аппаратов, подпись автора в шапке.
+ */
+#cms-blog {
+  --imm-ab-ink: #1d1f22;
+  --imm-ab-text: #3d3a36;
+  --imm-ab-muted: #686661;
+  --imm-ab-surface: #fafafa;
+  --imm-ab-line: #dfe3e7;
+  --imm-ab-card-line: #c9c4bb;
+  --imm-ab-media: #fff;
+  --imm-ab-accent: #c92335;
+  --imm-ab-accent-soft: #fcebed;
+  --imm-ab-focus: #8d3945;
+  --imm-ab-radius: 6px;
+  --imm-ab-card-radius: 28px;
+  --imm-ab-gap: 16px;
+  --imm-ab-note-icon: 40px;
+  --imm-ab-note-title: 18px;
+  --imm-ab-pad: 24px 28px;
+  --imm-ab-font: "TildaSans", "Segoe UI", system-ui, sans-serif;
+  --imm-ab-text-size: 16px;
+  --imm-ab-small: 14px;
+}
+html[data-theme="dark"] #cms-blog {
+  --imm-ab-ink: #f2f0eb;
+  --imm-ab-text: #d8d3cb;
+  --imm-ab-muted: #b8b2aa;
+  --imm-ab-surface: #1b1e22;
+  --imm-ab-line: #383e46;
+  --imm-ab-card-line: #5a616a;
+  --imm-ab-accent: #ff8b90;
+  --imm-ab-accent-soft: #302027;
+  --imm-ab-focus: #ffb0b3;
+}
+
+/* Общая основа: плашка как у блока обратного звонка */
+#cms-blog .imm-article-body .imm-article-note,
+#cms-blog .imm-article-body .imm-article-author {
+  box-sizing: border-box;
+  clear: both;
+  margin: 32px 0;
+  padding: var(--imm-ab-pad);
+  border: 1px solid var(--imm-ab-line);
+  border-radius: var(--imm-ab-radius);
+  background: var(--imm-ab-surface);
+  color: var(--imm-ab-text);
+  font-family: var(--imm-ab-font);
+  font-size: var(--imm-ab-text-size);
+  line-height: 1.55;
+  text-align: left;
+}
+#cms-blog .imm-article-body :is(.imm-article-note, .imm-article-author, .imm-article-product) p {
+  margin: 0;
+  text-align: left;
+  text-indent: 0;
+}
+
+/* ---- п.38 напоминание о консультации и противопоказания ---- */
+#cms-blog .imm-article-body .imm-article-note {
+  display: grid;
+  grid-template-columns: var(--imm-ab-note-icon) minmax(0, 1fr);
+  column-gap: var(--imm-ab-gap);
+  align-items: start;
+}
+#cms-blog .imm-article-note__icon {
+  display: flex;
+  width: var(--imm-ab-note-icon);
+  height: var(--imm-ab-note-icon);
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--imm-ab-accent-soft);
+  color: var(--imm-ab-accent);
+}
+#cms-blog .imm-article-note__icon svg {
+  display: block;
+  width: 22px;
+  height: 22px;
+}
+#cms-blog .imm-article-note__body {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 8px;
+  /* заголовок в одну строку: его середина совпадает с серединой кружка, а не верх */
+  padding-top: calc((var(--imm-ab-note-icon) - var(--imm-ab-note-title) * 1.4) / 2);
+}
+#cms-blog .imm-article-body .imm-article-note__title {
+  color: var(--imm-ab-ink);
+  font-size: var(--imm-ab-note-title);
+  font-weight: 700;
+  line-height: 1.4;
+}
+#cms-blog .imm-article-body .imm-article-note__list {
+  margin: 0;
+  padding: 0 0 0 1.2em;
+}
+#cms-blog .imm-article-body .imm-article-note__list li {
+  margin: 0 0 4px;
+  padding: 0;
+  color: var(--imm-ab-text);
+  font-size: var(--imm-ab-text-size);
+  line-height: 1.5;
+  text-align: left;
+}
+#cms-blog .imm-article-body .imm-article-note__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+}
+#cms-blog .imm-article-body .imm-article-note__links a:is(:link, :visited) {
+  font-size: var(--imm-ab-text-size);
+}
+
+/* ---- п.39 товарная вставка: в стиле карточек аппаратов ---- */
+#cms-blog .imm-article-body .imm-article-product {
+  display: grid;
+  box-sizing: border-box;
+  grid-template-columns: minmax(0, 220px) minmax(0, 1fr);
+  clear: both;
+  overflow: hidden;
+  margin: 32px 0;
+  border: 1px solid var(--imm-ab-card-line);
+  border-radius: var(--imm-ab-card-radius);
+  font-family: var(--imm-ab-font);
+}
+#cms-blog .imm-article-body .imm-article-product a.imm-article-product__media:is(:link, :visited) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: var(--imm-ab-media);
+  text-decoration: none;
+}
+#cms-blog .imm-article-body .imm-article-product__media img {
+  display: block;
+  width: 100%;
+  max-width: 200px;
+  margin: 0;
+  object-fit: contain;
+}
+#cms-blog .imm-article-product__body {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 24px 28px;
+}
+#cms-blog .imm-article-body .imm-article-product__eyebrow {
+  color: var(--imm-ab-accent);
+  font-size: var(--imm-ab-small);
+  font-weight: 700;
+  letter-spacing: .08em;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+#cms-blog .imm-article-body .imm-article-product__name {
+  color: var(--imm-ab-ink);
+  font-family: var(--imm-font-heading);
+  font-size: clamp(24px, 2.2vw, 30px);
+  font-weight: 500;
+  letter-spacing: var(--imm-heading-tracking);
+  line-height: 1.15;
+}
+#cms-blog .imm-article-body .imm-article-product__text {
+  color: var(--imm-ab-text);
+  font-size: var(--imm-ab-text-size);
+  line-height: 1.55;
+}
+#cms-blog .imm-article-body .imm-article-product a.imm-article-product__btn:is(:link, :visited) {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  margin-top: 4px;
+  padding: 8px 0;
+  color: var(--imm-ab-ink);
+  font-size: var(--imm-ab-small);
+  font-weight: 600;
+  letter-spacing: .04em;
+  line-height: 1.3;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+#cms-blog .imm-article-product__btn::after {
+  position: absolute;
+  right: 0;
+  bottom: 4px;
+  left: 0;
+  height: 1.5px;
+  content: "";
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform .25s cubic-bezier(.4, 0, .2, 1);
+}
+#cms-blog .imm-article-product__btn:is(:hover, :focus-visible)::after {
+  transform: scaleX(1);
+}
+#cms-blog .imm-article-body .imm-article-product a:focus-visible {
+  outline: 3px solid var(--imm-ab-focus);
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  #cms-blog .imm-article-product__btn::after { transition: none; }
+}
+
+/* ---- п.34 автор статьи ---- */
+#cms-blog .imm-article-body .imm-article-author__title {
+  margin-bottom: 16px;
+  color: var(--imm-ab-accent);
+  font-size: var(--imm-ab-small);
+  font-weight: 700;
+  letter-spacing: .08em;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+#cms-blog .imm-article-author__people {
+  display: grid;
+  gap: 20px;
+}
+#cms-blog .imm-article-author__person {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr);
+  column-gap: var(--imm-ab-gap);
+  align-items: start;
+}
+#cms-blog .imm-article-author__mark {
+  display: flex;
+  width: 56px;
+  height: 56px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--imm-ab-accent-soft);
+  color: var(--imm-ab-accent);
+}
+#cms-blog .imm-article-author__mark svg {
+  display: block;
+  width: 26px;
+  height: 26px;
+}
+#cms-blog .imm-article-author__info {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 4px;
+}
+#cms-blog .imm-article-body .imm-article-author__name {
+  color: var(--imm-ab-ink);
+  font-family: var(--imm-font-heading);
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: var(--imm-heading-tracking);
+  line-height: 1.25;
+}
+#cms-blog .imm-article-body .imm-article-author__role {
+  color: var(--imm-ab-text);
+  font-size: var(--imm-ab-text-size);
+  line-height: 1.45;
+}
+#cms-blog .imm-article-body .imm-article-author__place {
+  color: var(--imm-ab-muted);
+  font-size: var(--imm-ab-small);
+  line-height: 1.45;
+}
+#cms-blog .imm-article-body .imm-article-author__more:is(:link, :visited) {
+  align-self: flex-start;
+  margin-top: 4px;
+  font-size: var(--imm-ab-small);
+}
+#cms-blog .imm-article-body .imm-article-author__reviewer {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--imm-ab-line);
+  color: var(--imm-ab-text);
+  font-size: var(--imm-ab-text-size);
+  line-height: 1.5;
+}
+#cms-blog .imm-article-author__people + .imm-article-author__reviewer {
+  margin-top: 20px;
+}
+#cms-blog .imm-article-author__title + .imm-article-author__reviewer,
+#cms-blog .imm-article-author > .imm-article-author__reviewer:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+#cms-blog .imm-article-author__reviewer-label {
+  color: var(--imm-ab-ink);
+  font-weight: 700;
+}
+
+/* ---- п.37 список литературы и сноски ---- */
+#cms-blog .imm-article-body .imm-article-sources__list {
+  margin: 0 0 1.45em;
+  padding: 0 0 0 1.6em;
+  list-style: decimal;
+}
+#cms-blog .imm-article-body .imm-article-sources__list li {
+  margin: 0 0 .6em;
+  padding-left: .3em;
+  font-size: var(--imm-ab-text-size);
+  line-height: 1.6;
+  text-align: left;
+  overflow-wrap: anywhere;
+  scroll-margin-top: 120px;
+}
+#cms-blog .imm-article-body .imm-article-sources__list li:target {
+  border-radius: 4px;
+  background: var(--imm-ab-accent-soft);
+}
+#cms-blog .imm-article-body .imm-article-fn {
+  font-size: .7em;
+  line-height: 0;
+  white-space: nowrap;
+}
+#cms-blog .imm-article-body .imm-article-fn a:is(:link, :visited) {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+@media (max-width: 575px) {
+  #cms-blog {
+    --imm-ab-pad: 20px 18px;
+    --imm-ab-card-radius: 20px;
+    --imm-ab-radius: 12px;
+  }
+  #cms-blog .imm-article-body .imm-article-product {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #cms-blog .imm-article-body .imm-article-product a.imm-article-product__media:is(:link, :visited) {
+    padding: 16px 16px 4px;
+  }
+  #cms-blog .imm-article-body .imm-article-product__media img {
+    max-width: 180px;
+  }
+  #cms-blog .imm-article-product__body {
+    padding: 12px 20px 20px;
+  }
+  #cms-blog .imm-article-author__person {
+    grid-template-columns: 48px minmax(0, 1fr);
+  }
+  #cms-blog .imm-article-author__mark {
+    width: 48px;
+    height: 48px;
+  }
+}
