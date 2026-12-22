@@ -1,0 +1,254 @@
+/* Контакты (/contacts) и документы с реквизитами (/documents).
+   Подключается из main.html этих страниц, после information-editorial.css. */
+
+.imm-contact-page,
+.imm-docs {
+  --pi-ink: #1a1714;
+  --pi-text: #33302c;
+  --pi-muted: #5a5450;
+  --pi-line: #e4dfd7;
+  --pi-link-line: #c9c4bb;
+  --pi-accent: #b62532;
+  --pi-btn-border: #c92335;
+  --pi-icon: #c92335;
+  --pi-btn-text: #303640;
+  --pi-card-bg: #faf8f5;
+  --pi-paper: #fff;
+  --pi-font-text: TildaSans, "Tilda Sans", "Segoe UI", system-ui, sans-serif;
+  --pi-font-heading: var(--imm-font-heading);
+  --pi-tracking-heading: var(--imm-heading-tracking);
+  --pi-radius-btn: 10px;
+  --pi-radius-card: 14px;
+  --pi-radius-preview: 4px;
+  --pi-ease: .18s ease;
+}
+html[data-theme="dark"] .imm-contact-page,
+html[data-theme="dark"] .imm-docs {
+  --pi-ink: #f2f1ed;
+  --pi-text: #e8e6e1;
+  --pi-muted: #b8bdc3;
+  --pi-line: #30353c;
+  --pi-link-line: #6a727c;
+  --pi-accent: #ff8b90;
+  --pi-btn-border: rgba(255, 139, 144, .58);
+  --pi-icon: #ff8b90;
+  --pi-btn-text: #f2f1ed;
+  --pi-card-bg: #1c1f23;
+}
+
+/* ---------- Контакты ---------- */
+
+.imm-contact-card__label {
+  margin: 0 0 10px;
+  color: var(--pi-muted);
+  font-family: var(--pi-font-text);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+.imm-contact-card__more {
+  display: inline-block;
+  margin-top: 12px;
+  font-family: var(--pi-font-text);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* Кнопка "Заказать звонок": как в шапке на компьютере. */
+.imm-contact-page .imm-contact-call {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  margin: 18px 0 0;
+  padding: 0 20px;
+  border: 1px solid var(--pi-btn-border);
+  border-radius: var(--pi-radius-btn);
+  background: transparent;
+  color: var(--pi-btn-text);
+  font-family: var(--pi-font-text);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: .045em;
+  line-height: 1;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: color var(--pi-ease), border-color var(--pi-ease), background-color var(--pi-ease);
+}
+.imm-contact-call__icon {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  color: var(--pi-icon);
+}
+.imm-contact-page .imm-contact-call:hover,
+.imm-contact-page .imm-contact-call:focus-visible {
+  border-color: var(--pi-accent);
+  color: var(--pi-accent);
+}
+.imm-contact-page .imm-contact-call:focus-visible {
+  outline: 2px solid var(--pi-accent);
+  outline-offset: 3px;
+}
+.imm-contact-call:hover .imm-contact-call__icon,
+.imm-contact-call:focus-visible .imm-contact-call__icon {
+  color: var(--pi-accent);
+}
+
+/* На планшете две колонки слишком узкие для крупных заголовков карточек:
+   карточки встают сеткой 2 × 2, форма под ними на всю ширину. */
+@media (min-width: 576px) and (max-width: 991px) {
+  .imm-contact-page .imm-contact-page__grid { grid-template-columns: 1fr; }
+  .imm-contact-page__aside {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 32px;
+  }
+}
+.imm-contact-card h2 a { overflow-wrap: anywhere; }
+
+/* ---------- Документы и реквизиты ---------- */
+
+.imm-docs {
+  max-width: 1000px;
+  margin: 0 auto;
+  color: var(--pi-text);
+  font-family: var(--pi-font-text);
+}
+.imm-docs__section + .imm-docs__section {
+  margin-top: clamp(48px, 7vw, 80px);
+}
+.imm-docs .imm-docs__title {
+  margin: 0 0 24px;
+  color: var(--pi-ink);
+  font-family: var(--pi-font-heading);
+  font-size: clamp(30px, 3.6vw, 40px);
+  font-weight: 500;
+  letter-spacing: var(--pi-tracking-heading);
+  line-height: 1.1;
+}
+
+/* Реквизиты: подпись слева, значение справа; на телефоне друг под другом. */
+.imm-docs__requisites {
+  margin: 0;
+  border-top: 1px solid var(--pi-line);
+}
+.imm-docs__row {
+  display: grid;
+  grid-template-columns: minmax(180px, 280px) minmax(0, 1fr);
+  gap: 6px 32px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--pi-line);
+}
+.imm-docs__row dt {
+  color: var(--pi-muted);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+.imm-docs__row dd {
+  margin: 0;
+  color: var(--pi-ink);
+  font-size: 17px;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+/* :any-link поднимает вес над общим правилом тёмной темы для всех ссылок. */
+.imm-docs a:any-link {
+  color: var(--pi-ink);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: var(--pi-link-line);
+  text-underline-offset: 3px;
+  transition: color var(--pi-ease), text-decoration-color var(--pi-ease);
+}
+.imm-docs a:any-link:hover,
+.imm-docs a:any-link:focus-visible {
+  color: var(--pi-accent);
+  text-decoration-color: var(--pi-accent);
+}
+
+/* Карточки документов: скан слева, подпись справа, чтобы две карточки
+   заполняли ширину, а не оставляли пустую третью колонку. */
+.imm-docs__cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.imm-doc-card {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid var(--pi-line);
+  border-radius: var(--pi-radius-card);
+  background: var(--pi-card-bg);
+}
+.imm-doc-card__preview {
+  display: block;
+  border-radius: var(--pi-radius-preview);
+}
+.imm-doc-card__preview:focus-visible {
+  outline: 2px solid var(--pi-accent);
+  outline-offset: 3px;
+}
+.imm-doc-card__preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 413 / 600;
+  border: 1px solid var(--pi-line);
+  border-radius: var(--pi-radius-preview);
+  background: var(--pi-paper);
+  object-fit: contain;
+}
+.imm-doc-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-self: stretch;
+  min-width: 0;
+}
+.imm-docs .imm-doc-card__title {
+  margin: 0;
+  color: var(--pi-ink);
+  font-family: var(--pi-font-text);
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.35;
+}
+.imm-doc-card__meta {
+  margin: 0;
+  color: var(--pi-muted);
+  font-size: 15px;
+  line-height: 1.5;
+}
+.imm-docs .imm-doc-card__open {
+  margin-top: auto;
+  padding-top: 8px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+@media (max-width: 575px) {
+  .imm-docs__row {
+    grid-template-columns: 1fr;
+    padding: 14px 0;
+  }
+  .imm-docs__row dd { font-size: 16px; }
+  .imm-doc-card {
+    grid-template-columns: 104px minmax(0, 1fr);
+    gap: 16px;
+    padding: 16px;
+  }
+  .imm-docs .imm-doc-card__title { font-size: 16px; }
+}
