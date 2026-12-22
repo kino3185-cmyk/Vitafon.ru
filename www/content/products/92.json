@@ -14,26 +14,36 @@
  "intro": "<p>Манжета одевается на тело под одежду или поверх одежды из тонких тканей. Для удобства применения рекомендуется приобрести дополнительно виброфоны В2, либо В3, либо В2+В2, чтобы использовать их только в манжете (если манжета используется вместе с аппаратом Витафон-5). Аналогично дополнительно можно приобрести сдвоенные виброфоны, если манжета будет использ…</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
  "gallery": {
   "main": {
-   "href": "{{B}}/image/cache/catalog/products-transparant/armmmmmmhmhmhm-800x800.png",
-   "src": "{{B}}/image/cache/catalog/products-transparant/armmmmmmhmhmhm-500x500.webp",
-   "title": "Манжета фиксирующая плечевая"
+   "href": "{{B}}/image/tovary/manzheta-plechevaya/manzheta-plechevaya.webp",
+   "src": "{{B}}/image/tovary/manzheta-plechevaya/manzheta-plechevaya.webp",
+   "title": "Манжета фиксирующая плечевая",
+   "width": 800,
+   "height": 800
   },
   "thumbs": [
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/92/product-92-01-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/92/product-92-01-74x74.webp"
+    "href": "{{B}}/image/tovary/manzheta-plechevaya/manzheta-plechevaya-foto-1.webp",
+    "src": "{{B}}/image/tovary/manzheta-plechevaya/manzheta-plechevaya-foto-1-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/92/product-92-02-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/92/product-92-02-74x74.webp"
+    "href": "{{B}}/image/tovary/manzheta-plechevaya/manzheta-plechevaya-foto-2.webp",
+    "src": "{{B}}/image/tovary/manzheta-plechevaya/manzheta-plechevaya-foto-2-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/92/product-92-03-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/92/product-92-03-74x74.webp"
+    "href": "{{B}}/image/tovary/manzheta-plechevaya/manzheta-plechevaya-foto-3.webp",
+    "src": "{{B}}/image/tovary/manzheta-plechevaya/manzheta-plechevaya-foto-3-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/92/product-92-04-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/92/product-92-04-74x74.webp"
+    "href": "{{B}}/image/tovary/manzheta-plechevaya/manzheta-plechevaya-foto-4.webp",
+    "src": "{{B}}/image/tovary/manzheta-plechevaya/manzheta-plechevaya-foto-4-120.webp",
+    "width": 120,
+    "height": 120
    }
   ]
  },
@@ -100,7 +110,7 @@
   }
  ],
  "related_title": "С этим товаром также смотрят",
- "modal_image": "{{B}}/image/cache/catalog/products-transparant/armmmmmmhmhmhm-500x500.webp",
+ "modal_image": "{{B}}/image/tovary/manzheta-plechevaya/manzheta-plechevaya-500.webp",
  "modal_price_html": "<p class=\"imm-product-order-dialog__price\">850₽</p>",
  "reviews_pages": {
   "0": " <div class=\"imm-product-review-list\">\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">Е</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Екатерина</span>\n<time class=\"imm-product-review__date\" datetime=\"15.06.2026\">15.06.2026</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Качественная и удобная манжета. Существенно облегчает фонирования плечевого сустава, ранее приходилось держать руками - очень неудобно было.</div>\n</article>\n</div>\n",

@@ -14,66 +14,96 @@
  "intro": "<p>О том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице: \"Как выбрать аппарат?\". Аппарат виброакустического и инфракрасного воздействия Витафон-2 является изделием медицинской техники и предназначен для применения в лечебных учреждениях и в домашних условиях. Зарегистрирован в РФ и внесен в государственный реестр изделий ме…</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
  "gallery": {
   "main": {
-   "href": "{{B}}/image/cache/catalog/products-transparant/vitafon2-800x800.webp",
-   "src": "{{B}}/image/cache/catalog/products-transparant/vitafon2-500x500.webp",
-   "title": "Витафон-2 (стандартная комплектация)"
+   "href": "{{B}}/image/tovary/vitafon-2/vitafon-2.webp",
+   "src": "{{B}}/image/tovary/vitafon-2/vitafon-2.webp",
+   "title": "Витафон-2 (стандартная комплектация)",
+   "width": 900,
+   "height": 900
   },
   "thumbs": [
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/65/product-65-01-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/65/product-65-01-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-2/vitafon-2-foto-1.webp",
+    "src": "{{B}}/image/tovary/vitafon-2/vitafon-2-foto-1-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/65/product-65-02-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/65/product-65-02-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-2/vitafon-2-foto-2.webp",
+    "src": "{{B}}/image/tovary/vitafon-2/vitafon-2-foto-2-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/65/product-65-03-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/65/product-65-03-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-2/vitafon-2-foto-3.webp",
+    "src": "{{B}}/image/tovary/vitafon-2/vitafon-2-foto-3-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/65/product-65-04-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/65/product-65-04-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-2/vitafon-2-foto-4.webp",
+    "src": "{{B}}/image/tovary/vitafon-2/vitafon-2-foto-4-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/65/product-65-05-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/65/product-65-05-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-2/vitafon-2-foto-5.webp",
+    "src": "{{B}}/image/tovary/vitafon-2/vitafon-2-foto-5-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/65/product-65-06-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/65/product-65-06-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-2/vitafon-2-foto-6.webp",
+    "src": "{{B}}/image/tovary/vitafon-2/vitafon-2-foto-6-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/65/product-65-07-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/65/product-65-07-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-2/vitafon-2-foto-7.webp",
+    "src": "{{B}}/image/tovary/vitafon-2/vitafon-2-foto-7-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/65/product-65-08-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/65/product-65-08-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-2/vitafon-2-foto-8.webp",
+    "src": "{{B}}/image/tovary/vitafon-2/vitafon-2-foto-8-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/65/product-65-09-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/65/product-65-09-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-2/vitafon-2-foto-9.webp",
+    "src": "{{B}}/image/tovary/vitafon-2/vitafon-2-foto-9-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/65/product-65-10-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/65/product-65-10-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-2/vitafon-2-foto-10.webp",
+    "src": "{{B}}/image/tovary/vitafon-2/vitafon-2-foto-10-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/65/product-65-11-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/65/product-65-11-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-2/vitafon-2-foto-11.webp",
+    "src": "{{B}}/image/tovary/vitafon-2/vitafon-2-foto-11-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/65/product-65-12-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/65/product-65-12-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-2/vitafon-2-foto-12.webp",
+    "src": "{{B}}/image/tovary/vitafon-2/vitafon-2-foto-12-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/65/product-65-13-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/65/product-65-13-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-2/vitafon-2-foto-13.webp",
+    "src": "{{B}}/image/tovary/vitafon-2/vitafon-2-foto-13-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/65/product-65-14-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/65/product-65-14-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-2/vitafon-2-foto-14.webp",
+    "src": "{{B}}/image/tovary/vitafon-2/vitafon-2-foto-14-120.webp",
+    "width": 120,
+    "height": 120
    }
   ]
  },
@@ -155,7 +185,7 @@
   }
  ],
  "related_title": "С этим товаром также смотрят",
- "modal_image": "{{B}}/image/cache/catalog/products-transparant/vitafon2-500x500.webp",
+ "modal_image": "{{B}}/image/tovary/vitafon-2/vitafon-2-500.webp",
  "modal_price_html": "<p class=\"imm-product-order-dialog__price\">18 150₽</p>",
  "reviews_pages": {
   "0": " <div class=\"imm-product-review-list\">\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">В</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Владимир</span>\n<time class=\"imm-product-review__date\" datetime=\"14.12.2020\">14.12.2020</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">витафоном 5 я вылечил за 4 месяца тазобедренный сустав а сейчас лечу аденому и межпозвоночную грыжу я очень доволен витафоном</div>\n</article>\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">Е</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Елена</span>\n<time class=\"imm-product-review__date\" datetime=\"29.10.2018\">29.10.2018</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Пользуюсь аппаратом уже неделю. Боли были в пятке. Чувствую значительное облегчение. Мужу на ногу упала доска и травмировала ногу. Вечером на свой страх использовала витафон,утром отёчности не было совсем. ОЧЕНЬ поверила в этот аппарат и вспомнила,что видела его давно в физиокабинетах,куда водила своих маленьких детей.</div>\n</article>\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">Г</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Галя</span>\n<time class=\"imm-product-review__date\" datetime=\"06.10.2018\">06.10.2018</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Оказался очень полезный прибор, так как за 2 месяца вылечила грыжу. До этого ни какие лекарства и мануальная терапия не помогали. Совсем замучилась, еле высиживала день на работе, а теперь боль прошла и жизнь наладилась. Только нужно сразу настраиваться на то, что лечение витафоном - это работа. Каждый день, по 2-3 раза, по 45-60 минут. Но это все же лучше, чем с болью жить. Всем рекомендую! Правда, если бы снова покупала аппарат, то наверное нужно было бы брать Витафон-5, похоже он по удобнее.</div>\n</article>\n</div>\n",

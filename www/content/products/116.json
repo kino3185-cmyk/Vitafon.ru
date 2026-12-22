@@ -14,86 +14,126 @@
  "intro": "<p>Блок управления аппарата Витафон-5 + виброакустический корсет – это комплект для тех, кто хочет выполнять процедуры в любом положении тела, а не только лёжа! Использование корсета с 12 встроенными виброфонами позволяет в автоматическом режиме воздействовать на жизненно важные органы (почки, печень и пояснично-крестцовый отдел позвоночник). Эти органы испы…</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
  "gallery": {
   "main": {
-   "href": "{{B}}/image/cache/catalog/products-transparant/vitafon-stripe-800x800.png",
-   "src": "{{B}}/image/cache/catalog/products-transparant/vitafon-stripe-500x500.webp",
-   "title": "Виброакустический корсет с блоком управления Витафон-5"
+   "href": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5.webp",
+   "src": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5.webp",
+   "title": "Виброакустический корсет с блоком управления Витафон-5",
+   "width": 800,
+   "height": 800
   },
   "thumbs": [
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-01-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-01-74x74.webp"
+    "href": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-1.webp",
+    "src": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-1-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-02-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-02-74x74.webp"
+    "href": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-2.webp",
+    "src": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-2-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-03-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-03-74x74.webp"
+    "href": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-3.webp",
+    "src": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-3-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-04-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-04-74x74.webp"
+    "href": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-4.webp",
+    "src": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-4-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-05-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-05-74x74.webp"
+    "href": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-5.webp",
+    "src": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-5-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-06-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-06-74x74.webp"
+    "href": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-6.webp",
+    "src": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-6-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-07-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-07-74x74.webp"
+    "href": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-7.webp",
+    "src": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-7-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-08-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-08-74x74.webp"
+    "href": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-8.webp",
+    "src": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-8-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-09-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-09-74x74.webp"
+    "href": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-9.webp",
+    "src": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-9-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-10-800x800.png",
-    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-10-74x74.webp"
+    "href": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-10.webp",
+    "src": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-10-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-11-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-11-74x74.webp"
+    "href": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-11.webp",
+    "src": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-11-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-12-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-12-74x74.webp"
+    "href": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-12.webp",
+    "src": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-12-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-13-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-13-74x74.webp"
+    "href": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-13.webp",
+    "src": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-13-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-14-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-14-74x74.webp"
+    "href": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-14.webp",
+    "src": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-14-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-15-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-15-74x74.webp"
+    "href": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-15.webp",
+    "src": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-15-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-16-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-16-74x74.webp"
+    "href": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-16.webp",
+    "src": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-16-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-17-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-17-74x74.webp"
+    "href": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-17.webp",
+    "src": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-17-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-18-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-18-74x74.webp"
+    "href": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-18.webp",
+    "src": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-18-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/116/product-116-19-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/116/product-116-19-74x74.webp"
+    "href": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-19.webp",
+    "src": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-foto-19-120.webp",
+    "width": 120,
+    "height": 120
    }
   ]
  },
@@ -175,7 +215,7 @@
   }
  ],
  "related_title": "С этим товаром также смотрят",
- "modal_image": "{{B}}/image/cache/catalog/products-transparant/vitafon-stripe-500x500.webp",
+ "modal_image": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-500.webp",
  "modal_price_html": "<p class=\"imm-product-order-dialog__price\">17 500₽</p>",
  "reviews_pages": {
   "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",

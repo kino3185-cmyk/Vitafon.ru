@@ -14,22 +14,30 @@
  "intro": "<p>Установка 4 виброфонов применяется при больших размерах сустава или при недостаточности эффекта от 2 виброфонов. Размер: обхват 32-54 см. Для удобства применения рекомендуется приобрести дополнительно виброфоны В2+В2, чтобы использовать их только в манжете (если манжета используется вместе с аппаратом Витафон-5). Аналогично дополнительно можно приобрести …</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
  "gallery": {
   "main": {
-   "href": "{{B}}/image/cache/catalog/products-transparant/knee_pad_que_question_mark-800x800.png",
-   "src": "{{B}}/image/cache/catalog/products-transparant/knee-pad-que-question-mark-500x500.webp",
-   "title": "Манжета фиксирующая для коленного сустава"
+   "href": "{{B}}/image/tovary/manzheta-dlya-kolennogo-sustava/manzheta-dlya-kolennogo-sustava.webp",
+   "src": "{{B}}/image/tovary/manzheta-dlya-kolennogo-sustava/manzheta-dlya-kolennogo-sustava.webp",
+   "title": "Манжета фиксирующая для коленного сустава",
+   "width": 800,
+   "height": 800
   },
   "thumbs": [
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/97/product-97-01-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/97/product-97-01-74x74.webp"
+    "href": "{{B}}/image/tovary/manzheta-dlya-kolennogo-sustava/manzheta-dlya-kolennogo-sustava-foto-1.webp",
+    "src": "{{B}}/image/tovary/manzheta-dlya-kolennogo-sustava/manzheta-dlya-kolennogo-sustava-foto-1-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/97/product-97-02-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/97/product-97-02-74x74.webp"
+    "href": "{{B}}/image/tovary/manzheta-dlya-kolennogo-sustava/manzheta-dlya-kolennogo-sustava-foto-2.webp",
+    "src": "{{B}}/image/tovary/manzheta-dlya-kolennogo-sustava/manzheta-dlya-kolennogo-sustava-foto-2-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/97/product-97-03-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/97/product-97-03-74x74.webp"
+    "href": "{{B}}/image/tovary/manzheta-dlya-kolennogo-sustava/manzheta-dlya-kolennogo-sustava-foto-3.webp",
+    "src": "{{B}}/image/tovary/manzheta-dlya-kolennogo-sustava/manzheta-dlya-kolennogo-sustava-foto-3-120.webp",
+    "width": 120,
+    "height": 120
    }
   ]
  },
@@ -96,7 +104,7 @@
   }
  ],
  "related_title": "С этим товаром также смотрят",
- "modal_image": "{{B}}/image/cache/catalog/products-transparant/knee-pad-que-question-mark-500x500.webp",
+ "modal_image": "{{B}}/image/tovary/manzheta-dlya-kolennogo-sustava/manzheta-dlya-kolennogo-sustava-500.webp",
  "modal_price_html": "<p class=\"imm-product-order-dialog__price\">850₽</p>",
  "reviews_pages": {
   "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",

@@ -3,11 +3,12 @@
  * Карточка товара в каталоге и в "Дополнениях" (ТЗ, п. 19): фото, название,
  * короткое описание, цена и кнопка "Заказать", как на текущем immunitet.org.
  */
+require_once __DIR__ . '/photos.php';
 // короткое описание целыми предложениями, без обрыва на полуслове (ТЗ, п. 9)
 $text = product_card_text($card['href'], $card['text']);
 ?>
 <div class="product-thumb">
-<div class="image"><a href="<?= e(with_base($card['href'])) ?>"><img alt="<?= e($card['name']) ?>" class="img-fluid" loading="lazy" src="<?= e(with_base($card['image'])) ?>" title="<?= e($card['name']) ?>"/></a></div>
+<div class="image"><a href="<?= e(with_base($card['href'])) ?>"><img alt="<?= e($card['name']) ?>" class="img-fluid" loading="lazy"<?= product_card_img($card['image']) ?> title="<?= e($card['name']) ?>"/></a></div>
 <div class="content">
 <div class="description">
 <h4><a href="<?= e(with_base($card['href'])) ?>" title="<?= e($card['name']) ?>"><?= e($card['name']) ?></a></h4>

@@ -14,22 +14,30 @@
  "intro": "<p>Мини-манжета состоит из двух съемных небольших карманов, в которые вставляются виброфоны, а также элемента, который позволяет зафиксировать карманы. Благодаря такой фиксации виброфоны внутри мини-манжеты располагаются на расстоянии 2 см друг от друга. Съемные карманы можно использовать отдельно от фиксирующего элемента: виброфон в таком кармане можно прик…</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
  "gallery": {
   "main": {
-   "href": "{{B}}/image/cache/catalog/products-transparant/manzheta-800x800.png",
-   "src": "{{B}}/image/cache/catalog/products-transparant/manzheta-500x500.webp",
-   "title": "Мини-манжета"
+   "href": "{{B}}/image/tovary/mini-manzheta/mini-manzheta.webp",
+   "src": "{{B}}/image/tovary/mini-manzheta/mini-manzheta.webp",
+   "title": "Мини-манжета",
+   "width": 800,
+   "height": 800
   },
   "thumbs": [
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/114/product-114-01-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/114/product-114-01-74x74.webp"
+    "href": "{{B}}/image/tovary/mini-manzheta/mini-manzheta-foto-1.webp",
+    "src": "{{B}}/image/tovary/mini-manzheta/mini-manzheta-foto-1-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/114/product-114-02-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/114/product-114-02-74x74.webp"
+    "href": "{{B}}/image/tovary/mini-manzheta/mini-manzheta-foto-2.webp",
+    "src": "{{B}}/image/tovary/mini-manzheta/mini-manzheta-foto-2-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/114/product-114-03-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/114/product-114-03-74x74.webp"
+    "href": "{{B}}/image/tovary/mini-manzheta/mini-manzheta-foto-3.webp",
+    "src": "{{B}}/image/tovary/mini-manzheta/mini-manzheta-foto-3-120.webp",
+    "width": 120,
+    "height": 120
    }
   ]
  },
@@ -96,7 +104,7 @@
   }
  ],
  "related_title": "С этим товаром также смотрят",
- "modal_image": "{{B}}/image/cache/catalog/products-transparant/manzheta-500x500.webp",
+ "modal_image": "{{B}}/image/tovary/mini-manzheta/mini-manzheta-500.webp",
  "modal_price_html": "<p class=\"imm-product-order-dialog__price\">430₽</p>",
  "reviews_pages": {
   "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",

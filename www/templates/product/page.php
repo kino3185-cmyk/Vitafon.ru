@@ -21,6 +21,7 @@ foreach ($p['details'] as $d) {
         $extra[] = $d;
     }
 }
+require_once __DIR__ . '/photos.php';
 $review_tab = end($p['tabs']);
 $tabs = array(array('tab-description', 'Описание'));
 if ($spec) {
@@ -41,13 +42,14 @@ $tabs[] = array('tab-review', $review_tab[1]);
 <div class="imm-product__gallery">
 <div class="imm-product__gallery-main magnific-popup">
 <a class="imm-product__gallery-link" href="<?= e($p['gallery']['main']['href']) ?>" title="<?= e($p['gallery']['main']['title']) ?>">
-<img alt="<?= e($p['name']) ?>" class="imm-product__gallery-image" src="<?= e($p['gallery']['main']['src']) ?>"/>
+<?php // фото товара 800-900 px (ТЗ, п. 25): размеры в разметке, чтобы место было занято до загрузки ?>
+<img alt="<?= e($p['name']) ?>" class="imm-product__gallery-image" fetchpriority="high"<?= img_size_attrs($p['gallery']['main']) ?> src="<?= e($p['gallery']['main']['src']) ?>"/>
 </a>
 </div>
 <?php if ($p['gallery']['thumbs']): ?><div class="imm-product__gallery-thumbs magnific-popup">
 <?php foreach ($p['gallery']['thumbs'] as $t): ?>
 <a class="imm-product__gallery-thumb" href="<?= e($t['href']) ?>" title="<?= e($p['name']) ?>">
-<img alt="<?= e($p['name']) ?>" src="<?= e($t['src']) ?>"/>
+<img alt="<?= e($p['name']) ?>"<?= img_size_attrs($t) ?> src="<?= e($t['src']) ?>"/>
 </a>
 <?php endforeach; ?>
 </div><?php endif; ?>

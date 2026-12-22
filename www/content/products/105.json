@@ -14,34 +14,48 @@
  "intro": "<p>Виброакустический корсет является дополнением к аппарату Витафон-5, так как использует блок управления аппарата. Корсет является эффективным средством лечения, улучшения результатов лечения, повышения работоспособности, улучшения самочувствия и качества жизни. Используется как при лечении различных заболеваний, так и для выполнения программы по методике О…</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
  "gallery": {
   "main": {
-   "href": "{{B}}/image/cache/catalog/products-transparant/mc_korset-800x800.png",
-   "src": "{{B}}/image/cache/catalog/products-transparant/mc-korset-500x500.webp",
-   "title": "Виброакустический корсет"
+   "href": "{{B}}/image/tovary/polumatrac-orpo/polumatrac-orpo.webp",
+   "src": "{{B}}/image/tovary/polumatrac-orpo/polumatrac-orpo.webp",
+   "title": "Виброакустический корсет",
+   "width": 800,
+   "height": 800
   },
   "thumbs": [
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/105/product-105-01-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/105/product-105-01-74x74.webp"
+    "href": "{{B}}/image/tovary/polumatrac-orpo/polumatrac-orpo-foto-1.webp",
+    "src": "{{B}}/image/tovary/polumatrac-orpo/polumatrac-orpo-foto-1-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/105/product-105-03-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/105/product-105-03-74x74.webp"
+    "href": "{{B}}/image/tovary/polumatrac-orpo/polumatrac-orpo-foto-2.webp",
+    "src": "{{B}}/image/tovary/polumatrac-orpo/polumatrac-orpo-foto-2-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/105/product-105-04-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/105/product-105-04-74x74.webp"
+    "href": "{{B}}/image/tovary/polumatrac-orpo/polumatrac-orpo-foto-3.webp",
+    "src": "{{B}}/image/tovary/polumatrac-orpo/polumatrac-orpo-foto-3-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/105/product-105-05-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/105/product-105-05-74x74.webp"
+    "href": "{{B}}/image/tovary/polumatrac-orpo/polumatrac-orpo-foto-4.webp",
+    "src": "{{B}}/image/tovary/polumatrac-orpo/polumatrac-orpo-foto-4-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/105/product-105-06-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/105/product-105-06-74x74.webp"
+    "href": "{{B}}/image/tovary/polumatrac-orpo/polumatrac-orpo-foto-5.webp",
+    "src": "{{B}}/image/tovary/polumatrac-orpo/polumatrac-orpo-foto-5-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/105/product-105-07-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/105/product-105-07-74x74.webp"
+    "href": "{{B}}/image/tovary/polumatrac-orpo/polumatrac-orpo-foto-6.webp",
+    "src": "{{B}}/image/tovary/polumatrac-orpo/polumatrac-orpo-foto-6-120.webp",
+    "width": 120,
+    "height": 120
    }
   ]
  },
@@ -123,7 +137,7 @@
   }
  ],
  "related_title": "С этим товаром также смотрят",
- "modal_image": "{{B}}/image/cache/catalog/products-transparant/mc-korset-500x500.webp",
+ "modal_image": "{{B}}/image/tovary/polumatrac-orpo/polumatrac-orpo-500.webp",
  "modal_price_html": "<p class=\"imm-product-order-dialog__price\">9 400₽</p>",
  "reviews_pages": {
   "2": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",

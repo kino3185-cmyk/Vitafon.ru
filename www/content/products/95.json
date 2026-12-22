@@ -14,9 +14,11 @@
  "intro": "<p>Причиной, побудившей написать эту работу, пересмотреть некоторые медицинские доктрины и попытаться обобщить разрозненные знания в единую концепцию, стали результаты многолетних исследований механизма лечебного действия микровибрации. Удивительно высокая эффективность виброакустической терапии, которую нельзя было объяснить только улучшением кровоснабжения…</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
  "gallery": {
   "main": {
-   "href": "{{B}}/image/cache/catalog/products-transparant/resursi-800x800.webp",
-   "src": "{{B}}/image/cache/catalog/products-transparant/resursi-500x500.webp",
-   "title": "Книга Ресурсы организма - новый подход к выявлению причин заболеваний и методам их лечения"
+   "href": "{{B}}/image/tovary/kniga-resursy-organizma-novyj-podhod/kniga-resursy-organizma-novyj-podhod.webp",
+   "src": "{{B}}/image/tovary/kniga-resursy-organizma-novyj-podhod/kniga-resursy-organizma-novyj-podhod.webp",
+   "title": "Книга Ресурсы организма - новый подход к выявлению причин заболеваний и методам их лечения",
+   "width": 800,
+   "height": 800
   },
   "thumbs": []
  },
@@ -83,7 +85,7 @@
   }
  ],
  "related_title": "С этим товаром также смотрят",
- "modal_image": "{{B}}/image/cache/catalog/products-transparant/resursi-500x500.webp",
+ "modal_image": "{{B}}/image/tovary/kniga-resursy-organizma-novyj-podhod/kniga-resursy-organizma-novyj-podhod-500.webp",
  "modal_price_html": "<p class=\"imm-product-order-dialog__price\">100₽</p>",
  "reviews_pages": {
   "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",

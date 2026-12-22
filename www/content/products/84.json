@@ -14,14 +14,18 @@
  "intro": "<p>Гарантийный срок - 1 год (подробнее о гарантийном обслуживании). Срок службы - не менее 5 лет.</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
  "gallery": {
   "main": {
-   "href": "{{B}}/image/cache/catalog/products-transparant/red-vibrofon-IR-que-question-mark-800x800.png",
-   "src": "{{B}}/image/cache/catalog/products-transparant/red-vibrofon-ir-que-question-mark-500x500.webp",
-   "title": "Термофон инфракрасный одиночный"
+   "href": "{{B}}/image/tovary/termofon/termofon.webp",
+   "src": "{{B}}/image/tovary/termofon/termofon.webp",
+   "title": "Термофон инфракрасный одиночный",
+   "width": 800,
+   "height": 800
   },
   "thumbs": [
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/84/product-84-01-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/84/product-84-01-74x74.webp"
+    "href": "{{B}}/image/tovary/termofon/termofon-foto-1.webp",
+    "src": "{{B}}/image/tovary/termofon/termofon-foto-1-120.webp",
+    "width": 120,
+    "height": 120
    }
   ]
  },
@@ -88,7 +92,7 @@
   }
  ],
  "related_title": "С этим товаром также смотрят",
- "modal_image": "{{B}}/image/cache/catalog/products-transparant/red-vibrofon-ir-que-question-mark-500x500.webp",
+ "modal_image": "{{B}}/image/tovary/termofon/termofon-500.webp",
  "modal_price_html": "<p class=\"imm-product-order-dialog__price\">990₽</p>",
  "reviews_pages": {
   "4": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",

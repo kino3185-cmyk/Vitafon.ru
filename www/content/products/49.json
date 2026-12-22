@@ -14,74 +14,108 @@
  "intro": "<p>О том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице: \"Как выбрать аппарат?\". Аппарат виброакустического воздействия Витафон-5 является изделием медицинской техники и предназначен для применения в лечебных учреждениях и в домашних условиях. Зарегистрирован в РФ и внесен в государственный реестр изделий медицинского назна…</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
  "gallery": {
   "main": {
-   "href": "{{B}}/image/cache/catalog/products-transparant/vitafon-5-800x800.webp",
-   "src": "{{B}}/image/cache/catalog/products-transparant/vitafon-5-500x500.webp",
-   "title": "Витафон-5 (стандартная комплектация)"
+   "href": "{{B}}/image/tovary/vitafon-5/vitafon-5.webp",
+   "src": "{{B}}/image/tovary/vitafon-5/vitafon-5.webp",
+   "title": "Витафон-5 (стандартная комплектация)",
+   "width": 800,
+   "height": 800
   },
   "thumbs": [
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/49/product-49-01-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/49/product-49-01-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-1.webp",
+    "src": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-1-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/49/product-49-02-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/49/product-49-02-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-2.webp",
+    "src": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-2-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/49/product-49-03-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/49/product-49-03-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-3.webp",
+    "src": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-3-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/49/product-49-04-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/49/product-49-04-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-4.webp",
+    "src": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-4-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/49/product-49-05-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/49/product-49-05-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-5.webp",
+    "src": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-5-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/49/product-49-06-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/49/product-49-06-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-6.webp",
+    "src": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-6-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/49/product-49-07-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/49/product-49-07-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-7.webp",
+    "src": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-7-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/49/product-49-08-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/49/product-49-08-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-8.webp",
+    "src": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-8-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/49/product-49-09-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/49/product-49-09-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-9.webp",
+    "src": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-9-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/49/product-49-10-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/49/product-49-10-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-10.webp",
+    "src": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-10-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/49/product-49-11-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/49/product-49-11-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-11.webp",
+    "src": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-11-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/49/product-49-12-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/49/product-49-12-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-12.webp",
+    "src": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-12-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/49/product-49-13-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/49/product-49-13-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-13.webp",
+    "src": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-13-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/49/product-49-14-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/49/product-49-14-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-14.webp",
+    "src": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-14-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/49/product-49-15-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/49/product-49-15-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-15.webp",
+    "src": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-15-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/49/product-49-16-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/49/product-49-16-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-16.webp",
+    "src": "{{B}}/image/tovary/vitafon-5/vitafon-5-foto-16-120.webp",
+    "width": 120,
+    "height": 120
    }
   ]
  },
@@ -163,7 +197,7 @@
   }
  ],
  "related_title": "С этим товаром также смотрят",
- "modal_image": "{{B}}/image/cache/catalog/products-transparant/vitafon-5-500x500.webp",
+ "modal_image": "{{B}}/image/tovary/vitafon-5/vitafon-5-500.webp",
  "modal_price_html": "<p class=\"imm-product-order-dialog__price\">16 750₽</p>",
  "reviews_pages": {
   "0": " <div class=\"imm-product-review-list\">\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">В</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Владимир</span>\n<time class=\"imm-product-review__date\" datetime=\"13.02.2021\">13.02.2021</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Приобрел у Вас Витафон-5.<br/>\n\nВещь очень полезная для здоровья<br/>\n\nНо мне бы хотелось бы ещё приобрести:<br/>\n\n- сдвоенный  виброфон типа В2 - 2 шт.<br/>\n\n-разветвитель- 1 шт.<br/>\n\nВышлите пожалуйста счет на оплату с доставкой по почте</div>\n</article>\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">И</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Ирина Николаевна</span>\n<time class=\"imm-product-review__date\" datetime=\"19.01.2021\">19.01.2021</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Аппаратом довольна, спасибо вам!</div>\n</article>\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">П</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Петр</span>\n<time class=\"imm-product-review__date\" datetime=\"28.11.2020\">28.11.2020</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Спасибо за отличный лечебный аппарат!</div>\n</article>\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">Н</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Нина</span>\n<time class=\"imm-product-review__date\" datetime=\"01.12.2019\">01.12.2019</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Брали Витафон у соседки, хорошо помогает для лечения суставов. Теперь покупаем себе.</div>\n</article>\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">В</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Владислав</span>\n<time class=\"imm-product-review__date\" datetime=\"18.08.2019\">18.08.2019</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Спасибо за отличный лечебный аппарат! Про него узнал от товарища, у которого тоже пяточная шпора и который успешно применил Витафон для ее лечения.</div>\n</article>\n</div>\n<div class=\"imm-product-review-pagination\">\n<div class=\"imm-product-review-pagination__pages\"><ul class=\"pagination\">\n<li class=\"page-item active\"><span class=\"page-link\">1</span></li>\n<li class=\"page-item\"><a class=\"page-link\" href=\"{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-5?route=product/review.list&amp;page=2\">2</a></li>\n<li class=\"page-item\"><a class=\"page-link\" href=\"{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-5?route=product/review.list&amp;page=2\">&gt;</a></li>\n<li class=\"page-item\"><a class=\"page-link\" href=\"{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-5?route=product/review.list&amp;page=2\">&gt;|</a></li>\n</ul></div>\n<div class=\"imm-product-review-pagination__results\">Показано 1–5 из 10 (2 страниц)</div> </div>\n",

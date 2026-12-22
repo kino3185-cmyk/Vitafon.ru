@@ -14,22 +14,30 @@
  "intro": "<p>Гарантийный срок - 1 год. Срок службы - не менее 5 лет.</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
  "gallery": {
   "main": {
-   "href": "{{B}}/image/cache/catalog/products-transparant/nosferatu-800x800.png",
-   "src": "{{B}}/image/cache/catalog/products-transparant/nosferatu-500x500.webp",
-   "title": "Одиночный виброфон с повышенной амплитудой микровибрации"
+   "href": "{{B}}/image/tovary/odinochnyj-vibrofon-s-povyshennoj-amplitudoj-mikrovibracii/odinochnyj-vibrofon-s-povyshennoj-amplitudoj-mikrovibracii.webp",
+   "src": "{{B}}/image/tovary/odinochnyj-vibrofon-s-povyshennoj-amplitudoj-mikrovibracii/odinochnyj-vibrofon-s-povyshennoj-amplitudoj-mikrovibracii.webp",
+   "title": "Одиночный виброфон с повышенной амплитудой микровибрации",
+   "width": 800,
+   "height": 800
   },
   "thumbs": [
    {
-    "href": "{{B}}/image/cache/data/products/vitafon-2/Vitafon-2_apparat_549x496px-800x800.jpg",
-    "src": "{{B}}/image/cache/data/products/vitafon-2/vitafon-2-apparat-549x496px-74x74.webp"
+    "href": "{{B}}/image/tovary/odinochnyj-vibrofon-s-povyshennoj-amplitudoj-mikrovibracii/odinochnyj-vibrofon-s-povyshennoj-amplitudoj-mikrovibracii-foto-1.webp",
+    "src": "{{B}}/image/tovary/odinochnyj-vibrofon-s-povyshennoj-amplitudoj-mikrovibracii/odinochnyj-vibrofon-s-povyshennoj-amplitudoj-mikrovibracii-foto-1-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/data/products/vitafon-2/udostoverenie_vitafon-2_566x800px-800x800.jpg",
-    "src": "{{B}}/image/cache/data/products/vitafon-2/udostoverenie-vitafon-2-566x800px-74x74.webp"
+    "href": "{{B}}/image/tovary/odinochnyj-vibrofon-s-povyshennoj-amplitudoj-mikrovibracii/odinochnyj-vibrofon-s-povyshennoj-amplitudoj-mikrovibracii-foto-2.webp",
+    "src": "{{B}}/image/tovary/odinochnyj-vibrofon-s-povyshennoj-amplitudoj-mikrovibracii/odinochnyj-vibrofon-s-povyshennoj-amplitudoj-mikrovibracii-foto-2-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/data/products/vitafon-2/deklaraciya-2020-Vitafon-2-800x800.jpg",
-    "src": "{{B}}/image/cache/data/products/vitafon-2/deklaraciya-2020-vitafon-2-74x74.webp"
+    "href": "{{B}}/image/tovary/odinochnyj-vibrofon-s-povyshennoj-amplitudoj-mikrovibracii/odinochnyj-vibrofon-s-povyshennoj-amplitudoj-mikrovibracii-foto-3.webp",
+    "src": "{{B}}/image/tovary/odinochnyj-vibrofon-s-povyshennoj-amplitudoj-mikrovibracii/odinochnyj-vibrofon-s-povyshennoj-amplitudoj-mikrovibracii-foto-3-120.webp",
+    "width": 120,
+    "height": 120
    }
   ]
  },
@@ -96,7 +104,7 @@
   }
  ],
  "related_title": "С этим товаром также смотрят",
- "modal_image": "{{B}}/image/cache/catalog/products-transparant/nosferatu-500x500.webp",
+ "modal_image": "{{B}}/image/tovary/odinochnyj-vibrofon-s-povyshennoj-amplitudoj-mikrovibracii/odinochnyj-vibrofon-s-povyshennoj-amplitudoj-mikrovibracii-500.webp",
  "modal_price_html": "<p class=\"imm-product-order-dialog__price\">390₽</p>",
  "reviews_pages": {
   "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",

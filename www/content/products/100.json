@@ -14,26 +14,36 @@
  "intro": "<p>В основе конструкции комплекта – изобретение биофизиков (патент РФ №2229227). Эффект антигиподинамии обеспечивается встроенной четырехкамерной пневмодроссельной системой, на которую установлено основание с вентиляционными каналами. Вся конструкция размещена в декоративном чехле. Пневмокамеры, выполнены из натурального латекса, соединенные между собой чере…</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
  "gallery": {
   "main": {
-   "href": "{{B}}/image/cache/catalog/products-transparant/deformed_memory2-800x800.png",
-   "src": "{{B}}/image/cache/catalog/products-transparant/deformed-memory2-500x500.webp",
-   "title": "Накладка на спинку Дина-М01"
+   "href": "{{B}}/image/tovary/nakladka-dina-m01-spinka/nakladka-dina-m01-spinka.webp",
+   "src": "{{B}}/image/tovary/nakladka-dina-m01-spinka/nakladka-dina-m01-spinka.webp",
+   "title": "Накладка на спинку Дина-М01",
+   "width": 900,
+   "height": 900
   },
   "thumbs": [
    {
-    "href": "{{B}}/image/cache/data/products/spinka-dina/spinka-dina-m01-2-800x800.jpg",
-    "src": "{{B}}/image/cache/data/products/spinka-dina/spinka-dina-m01-2-74x74.webp"
+    "href": "{{B}}/image/tovary/nakladka-dina-m01-spinka/nakladka-dina-m01-spinka-foto-1.webp",
+    "src": "{{B}}/image/tovary/nakladka-dina-m01-spinka/nakladka-dina-m01-spinka-foto-1-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/data/products/sidenie_dina/ehkspertnoe_zaklyuchenie_dina_1_558x800px-800x800.jpg",
-    "src": "{{B}}/image/cache/data/products/sidenie_dina/ehkspertnoe-zaklyuchenie-dina-1-558x800px-74x74.webp"
+    "href": "{{B}}/image/tovary/nakladka-dina-m01-spinka/nakladka-dina-m01-spinka-foto-2.webp",
+    "src": "{{B}}/image/tovary/nakladka-dina-m01-spinka/nakladka-dina-m01-spinka-foto-2-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/data/products/sidenie_dina/ehkspertnoe_zaklyuchenie_dina_2_555x800px-800x800.jpg",
-    "src": "{{B}}/image/cache/data/products/sidenie_dina/ehkspertnoe-zaklyuchenie-dina-2-555x800px-74x74.webp"
+    "href": "{{B}}/image/tovary/nakladka-dina-m01-spinka/nakladka-dina-m01-spinka-foto-3.webp",
+    "src": "{{B}}/image/tovary/nakladka-dina-m01-spinka/nakladka-dina-m01-spinka-foto-3-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/data/products/sidenie_dina/ehkspertnoe_zaklyuchenie_dina_3_550x800px-800x800.jpg",
-    "src": "{{B}}/image/cache/data/products/sidenie_dina/ehkspertnoe-zaklyuchenie-dina-3-550x800px-74x74.webp"
+    "href": "{{B}}/image/tovary/nakladka-dina-m01-spinka/nakladka-dina-m01-spinka-foto-4.webp",
+    "src": "{{B}}/image/tovary/nakladka-dina-m01-spinka/nakladka-dina-m01-spinka-foto-4-120.webp",
+    "width": 120,
+    "height": 120
    }
   ]
  },
@@ -100,7 +110,7 @@
   }
  ],
  "related_title": "С этим товаром также смотрят",
- "modal_image": "{{B}}/image/cache/catalog/products-transparant/deformed-memory2-500x500.webp",
+ "modal_image": "{{B}}/image/tovary/nakladka-dina-m01-spinka/nakladka-dina-m01-spinka-500.webp",
  "modal_price_html": "<p class=\"imm-product-order-dialog__price\">2 820₽</p>",
  "reviews_pages": {
   "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",

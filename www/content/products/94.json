@@ -14,9 +14,11 @@
  "intro": "<p>Вы также можете посмотреть и скачать эту книгу в электронном формате бесплатно.</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
  "gallery": {
   "main": {
-   "href": "{{B}}/image/cache/catalog/products-transparant/self-made-800x800.webp",
-   "src": "{{B}}/image/cache/catalog/products-transparant/self-made-500x500.webp",
-   "title": "Книга Витафон - лечение и профилактика заболеваний"
+   "href": "{{B}}/image/tovary/kniga-vitafon-lechenie-i-profilaktika-zabolevanij/kniga-vitafon-lechenie-i-profilaktika-zabolevanij.webp",
+   "src": "{{B}}/image/tovary/kniga-vitafon-lechenie-i-profilaktika-zabolevanij/kniga-vitafon-lechenie-i-profilaktika-zabolevanij.webp",
+   "title": "Книга Витафон - лечение и профилактика заболеваний",
+   "width": 800,
+   "height": 800
   },
   "thumbs": []
  },
@@ -83,7 +85,7 @@
   }
  ],
  "related_title": "С этим товаром также смотрят",
- "modal_image": "{{B}}/image/cache/catalog/products-transparant/self-made-500x500.webp",
+ "modal_image": "{{B}}/image/tovary/kniga-vitafon-lechenie-i-profilaktika-zabolevanij/kniga-vitafon-lechenie-i-profilaktika-zabolevanij-500.webp",
  "modal_price_html": "<p class=\"imm-product-order-dialog__price\">100₽</p>",
  "reviews_pages": {
   "0": " <div class=\"imm-product-review-list\">\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">В</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Валентина</span>\n<time class=\"imm-product-review__date\" datetime=\"20.02.2020\">20.02.2020</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Отзыв был в предыдущем заказе  Оценка: \"хорошо\"! Разъяснено профессионально, надеюсь на успешное лечение.</div>\n</article>\n</div>\n",

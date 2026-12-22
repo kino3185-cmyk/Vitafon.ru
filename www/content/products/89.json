@@ -14,14 +14,18 @@
  "intro": "<p>Подробная информация об использовании аппарата Витафон-2 изложена в инструкции и методиках фонирования. Гарантийный срок - 1 год. Срок службы - не менее 5 лет.</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
  "gallery": {
   "main": {
-   "href": "{{B}}/image/cache/catalog/products-transparant/weird-case-800x800.png",
-   "src": "{{B}}/image/cache/catalog/products-transparant/weird-case-500x500.webp",
-   "title": "Виброакустический матрац для Витафон-2"
+   "href": "{{B}}/image/tovary/vibroakusticheskij-matrac-dlya-vitafon-2/vibroakusticheskij-matrac-dlya-vitafon-2.webp",
+   "src": "{{B}}/image/tovary/vibroakusticheskij-matrac-dlya-vitafon-2/vibroakusticheskij-matrac-dlya-vitafon-2.webp",
+   "title": "Виброакустический матрац для Витафон-2",
+   "width": 800,
+   "height": 800
   },
   "thumbs": [
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/89/product-89-01-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/89/product-89-01-74x74.webp"
+    "href": "{{B}}/image/tovary/vibroakusticheskij-matrac-dlya-vitafon-2/vibroakusticheskij-matrac-dlya-vitafon-2-foto-1.webp",
+    "src": "{{B}}/image/tovary/vibroakusticheskij-matrac-dlya-vitafon-2/vibroakusticheskij-matrac-dlya-vitafon-2-foto-1-120.webp",
+    "width": 120,
+    "height": 120
    }
   ]
  },
@@ -88,7 +92,7 @@
   }
  ],
  "related_title": "С этим товаром также смотрят",
- "modal_image": "{{B}}/image/cache/catalog/products-transparant/weird-case-500x500.webp",
+ "modal_image": "{{B}}/image/tovary/vibroakusticheskij-matrac-dlya-vitafon-2/vibroakusticheskij-matrac-dlya-vitafon-2-500.webp",
  "modal_price_html": "<p class=\"imm-product-order-dialog__price\">2 300₽</p>",
  "reviews_pages": {
   "2": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",

@@ -14,78 +14,114 @@
  "intro": "<p>О том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице: \"Как выбрать аппарат?\". Аппарат виброакустического воздействия Витафон-5 является изделием медицинской техники и предназначен для применения в лечебных учреждениях и в домашних условиях. Зарегистрирован в РФ и внесен в государственный реестр изделий медицинского назна…</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
  "gallery": {
   "main": {
-   "href": "{{B}}/image/cache/catalog/products-transparant/vitafon-5-extended-with-vibroacoustic-corset-800x800.webp",
-   "src": "{{B}}/image/cache/catalog/products-transparant/vitafon-5-extended-with-vibroacoustic-corset-500x500.webp",
-   "title": "Витафон-5 (расширенная комплектация) + виброакустический корсет"
+   "href": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo.webp",
+   "src": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo.webp",
+   "title": "Витафон-5 (расширенная комплектация) + виброакустический корсет",
+   "width": 800,
+   "height": 800
   },
   "thumbs": [
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/112/product-112-01-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/112/product-112-01-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-1.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-1-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/112/product-112-02-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/112/product-112-02-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-2.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-2-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/112/product-112-03-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/112/product-112-03-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-3.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-3-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/112/product-112-04-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/112/product-112-04-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-4.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-4-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/112/product-112-05-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/112/product-112-05-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-5.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-5-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/112/product-112-06-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/112/product-112-06-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-6.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-6-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/112/product-112-07-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/112/product-112-07-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-7.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-7-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/112/product-112-08-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/112/product-112-08-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-8.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-8-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/112/product-112-09-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/112/product-112-09-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-9.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-9-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/112/product-112-10-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/112/product-112-10-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-10.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-10-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/112/product-112-11-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/112/product-112-11-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-11.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-11-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/112/product-112-12-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/112/product-112-12-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-12.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-12-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/112/product-112-13-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/112/product-112-13-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-13.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-13-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/112/product-112-14-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/112/product-112-14-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-14.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-14-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/112/product-112-15-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/112/product-112-15-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-15.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-15-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/112/product-112-16-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/112/product-112-16-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-16.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-16-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/112/product-112-17-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/112/product-112-17-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-17.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-17-120.webp",
+    "width": 120,
+    "height": 120
    }
   ]
  },
@@ -167,7 +203,7 @@
   }
  ],
  "related_title": "С этим товаром также смотрят",
- "modal_image": "{{B}}/image/cache/catalog/products-transparant/vitafon-5-extended-with-vibroacoustic-corset-500x500.webp",
+ "modal_image": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-500.webp",
  "modal_price_html": "<p class=\"imm-product-order-dialog__price\">25 690₽</p>",
  "reviews_pages": {
   "2": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",

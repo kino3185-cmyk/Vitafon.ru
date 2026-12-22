@@ -14,70 +14,102 @@
  "intro": "<p>О том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице: \"Как выбрать аппарат?\". Аппарат виброакустического воздействия Витафон-5 является изделием медицинской техники и предназначен для применения в лечебных учреждениях и в домашних условиях. Зарегистрирован в РФ и внесен в государственный реестр изделий медицинского назна…</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
  "gallery": {
   "main": {
-   "href": "{{B}}/image/cache/catalog/products-transparant/mr_vitafon-800x800.png",
-   "src": "{{B}}/image/cache/catalog/products-transparant/mr-vitafon-500x500.webp",
-   "title": "Витафон-5 (расширенная комплектация) + Матрац ОРПО"
+   "href": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo.webp",
+   "src": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo.webp",
+   "title": "Витафон-5 (расширенная комплектация) + Матрац ОРПО",
+   "width": 800,
+   "height": 800
   },
   "thumbs": [
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/104/product-104-01-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/104/product-104-01-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo-foto-1.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo-foto-1-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/104/product-104-02-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/104/product-104-02-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo-foto-2.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo-foto-2-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/104/product-104-03-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/104/product-104-03-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo-foto-3.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo-foto-3-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/104/product-104-04-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/104/product-104-04-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo-foto-4.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo-foto-4-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/104/product-104-05-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/104/product-104-05-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo-foto-5.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo-foto-5-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/104/product-104-06-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/104/product-104-06-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo-foto-6.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo-foto-6-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/104/product-104-07-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/104/product-104-07-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo-foto-7.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo-foto-7-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/104/product-104-08-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/104/product-104-08-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo-foto-8.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo-foto-8-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/104/product-104-09-800x800.png",
-    "src": "{{B}}/image/cache/catalog/product-market-full/104/product-104-09-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo-foto-9.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo-foto-9-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/104/product-104-10-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/104/product-104-10-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo-foto-10.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo-foto-10-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/104/product-104-11-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/104/product-104-11-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo-foto-11.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo-foto-11-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/104/product-104-12-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/104/product-104-12-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo-foto-12.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo-foto-12-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/104/product-104-13-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/104/product-104-13-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo-foto-13.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo-foto-13-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/104/product-104-14-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/104/product-104-14-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo-foto-14.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo-foto-14-120.webp",
+    "width": 120,
+    "height": 120
    },
    {
-    "href": "{{B}}/image/cache/catalog/product-market-full/104/product-104-15-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/104/product-104-15-74x74.webp"
+    "href": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo-foto-15.webp",
+    "src": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo-foto-15-120.webp",
+    "width": 120,
+    "height": 120
    }
   ]
  },
@@ -159,7 +191,7 @@
   }
  ],
  "related_title": "С этим товаром также смотрят",
- "modal_image": "{{B}}/image/cache/catalog/products-transparant/mr-vitafon-500x500.webp",
+ "modal_image": "{{B}}/image/tovary/vitafon-5-rasshir-matrac-orpo/vitafon-5-rasshir-matrac-orpo-500.webp",
  "modal_price_html": "<p class=\"imm-product-order-dialog__price\">31 540₽</p>",
  "reviews_pages": {
   "2": " <div class=\"imm-product-review-list\">\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">В</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Виктор</span>\n<time class=\"imm-product-review__date\" datetime=\"15.10.2018\">15.10.2018</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Покупал в подарок. Мама довольна, говорит, что облегчила себе боли в суставах, теперь еще больше копается в огороде, а в свободное время лежит на витафоне и в телефоне ;)</div>\n</article>\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">С</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Сергей П.</span>\n<time class=\"imm-product-review__date\" datetime=\"07.10.2018\">07.10.2018</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Комплект пришел на смену старому аппарату Витафон-Т, которым в свое время успешно избавился от хронического гайморита. Так как простуды в нашем климате не редкость, то вспоминать про аппарат приходится часто, не себе? так родственникам. Витафон-5 помог вылечить начинавшийся артрит кистей, при этом затрачивается действительно меньше время на процедуры. В надежде на это и покупался 5-й витафон. Матрац очень удобен для профилактики и подъема общего тонуса организма. С женой пользуемся по очереди. Жаль нет ни чего такого для детей, хоть сам придумывай.</div>\n</article>\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">П</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Петр</span>\n<time class=\"imm-product-review__date\" datetime=\"26.09.2018\">26.09.2018</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Наиболее удобная комплектация для всей семьи, особенно хорош матрас, я на нем чаще всего засыпаю и только в середине ночи отстегиваю. Дополнительный эффект от использования - теперь нет проблем с бессонницей :) Спасибо!</div>\n</article>\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">И</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Ирина Владимировна</span>\n<time class=\"imm-product-review__date\" datetime=\"19.09.2018\">19.09.2018</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Так как это уже не первый аппарат Витафон в нашей семье, то есть с чем сравнить. Данный комплект оказался наиболее удобным и функциональным из всех предлагаемых. Я пользуюсь для общей ресурсной поддержки организма (ОРПО), а муж успешно лечит суставы. На все про все уходит по 30 минут утром и вечером, тогда как старым аппаратом тратили на это часы.</div>\n</article>\n</div>\n<div class=\"imm-product-review-pagination\">\n<div class=\"imm-product-review-pagination__pages\"><ul class=\"pagination\">\n<li class=\"page-item\"><a class=\"page-link\" href=\"{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-5-rasshir-matrac-orpo?route=product/review.list\">|&lt;</a></li>\n<li class=\"page-item\"><a class=\"page-link\" href=\"{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-5-rasshir-matrac-orpo?route=product/review.list\">&lt;</a></li>\n<li class=\"page-item\"><a class=\"page-link\" href=\"{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-5-rasshir-matrac-orpo?route=product/review.list&amp;page=1\">1</a></li>\n<li class=\"page-item active\"><span class=\"page-link\">2</span></li>\n</ul></div>\n<div class=\"imm-product-review-pagination__results\">Показано 6–9 из 9 (2 страниц)</div> </div>\n",
