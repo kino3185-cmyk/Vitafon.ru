@@ -415,7 +415,7 @@ html body #container #menu.navbar {
   display: block;
   position: relative;
   color: #303640;
-  font-size: 12px;
+  font-size: 14px;
   padding: 15px 15px;
   text-decoration: none;
   white-space: nowrap;
@@ -545,7 +545,7 @@ html body #container #menu.navbar .nav.navbar-nav > li.dropdown.open > a {
   padding-bottom: 0;
   border-bottom: 0;
   color: #8f887d;
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 700;
   letter-spacing: .14em;
   text-transform: uppercase;
@@ -1198,7 +1198,7 @@ body.mmr-modal-open { overflow: hidden; }
   margin-bottom: 7px;
   color: #5a5450;
   font-family: TildaSans, "Tilda Sans", "Segoe UI", system-ui, sans-serif;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 700;
   letter-spacing: .06em;
   text-transform: uppercase;
@@ -1309,7 +1309,7 @@ body.mmr-modal-open { overflow: hidden; }
 .imm-feedback-catalog {
   color: #8f887d !important;
   font-family: TildaSans, "Tilda Sans", Arial, sans-serif;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 500;
   text-decoration: none !important;
   transition: color .18s ease;
@@ -1323,7 +1323,7 @@ body.mmr-modal-open { overflow: hidden; }
   margin: 18px 0 0;
   color: #8f887d;
   font-family: TildaSans, "Tilda Sans", "Segoe UI", system-ui, sans-serif;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.45;
 }
 .imm-feedback-consent > input {
@@ -2314,7 +2314,7 @@ html body #container #menu.navbar .nav.navbar-nav > li {
   background: transparent !important;
   color: #303640 !important;
   font-family: Arial, sans-serif;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 600;
   line-height: 1.35;
   text-align: center !important;
@@ -2326,7 +2326,7 @@ html body #container #menu.navbar .nav.navbar-nav > li {
 html body #container #menu.navbar .nav.navbar-nav > li > a,
 html body #container #menu.navbar .mmr-newsletter-nav > .imm-newsletter-trigger,
 html body #container #menu.navbar .mmr-mobile-nav-action {
-  font-size: 12px !important;
+  font-size: 14px !important;
   font-weight: 600 !important;
   line-height: 1.35 !important;
   letter-spacing: .04em !important;
@@ -2371,7 +2371,7 @@ html body #container #menu.navbar .mmr-newsletter-nav > .imm-newsletter-trigger:
 #menu .mmr-newsletter-nav > .imm-newsletter-trigger {
   min-height: 58px;
   padding: 15px 52px;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 600;
 }
 
@@ -2487,7 +2487,7 @@ html body #container #menu.navbar .mmr-newsletter-nav > .imm-newsletter-trigger:
 }
 #menu .imm-mega-editorial__label {
   margin-bottom: 8px;
-  font-size: 11px;
+  font-size: 14px;
   letter-spacing: .12em;
 }
 #menu .imm-mega-editorial__topics {
@@ -2810,7 +2810,7 @@ html[data-theme="dark"] html body #container #menu.navbar .dropdown-menu.mmr-meg
 
   .imm-mega-editorial__label {
     margin-bottom: 12px;
-    font-size: 10px;
+    font-size: 14px;
   }
 
   .imm-mega-editorial__topics {
@@ -3079,7 +3079,7 @@ html[data-theme="dark"] .imm-comment-captcha__input::placeholder {
     padding-top: 14px;
     padding-bottom: 14px;
     font-family: TildaSans, Arial, sans-serif;
-    font-size: 13px !important;
+    font-size: 14px !important;
     font-weight: 650 !important;
     letter-spacing: .04em;
   }
@@ -4139,7 +4139,7 @@ html[data-theme="dark"] .imm-cookie__button:focus-visible {
     padding: 0 4px !important;
     color: #303640 !important;
     font-family: Arial, sans-serif;
-    font-size: 10.5px !important;
+    font-size: 14px !important;
     font-weight: 600 !important;
     line-height: 1 !important;
     letter-spacing: 0 !important;

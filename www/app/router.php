@@ -41,6 +41,20 @@ function route_request()
         return;
     }
 
+    // Поиск по сайту: подсказки под полем в шапке и страница результатов.
+    if (isset($_GET['route']) && $_GET['route'] === 'common/site_search.suggest') {
+        search_suggest();
+        return;
+    }
+    if (isset($_GET['route']) && in_array($_GET['route'], array('common/site_search', 'product/search'), true)) {
+        redirect(B . '/poisk' . (isset($_GET['search']) ? '?search=' . rawurlencode((string) $_GET['search']) : ''));
+        return;
+    }
+    if (rtrim($path, '/') === '/poisk') {
+        search_page();
+        return;
+    }
+
     // Прочие запросы к старому движку (капча, поиск OpenCart) не обслуживаются.
     if (isset($_GET['route'])) {
         not_found();
