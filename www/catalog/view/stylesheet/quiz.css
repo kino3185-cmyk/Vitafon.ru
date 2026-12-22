@@ -55,7 +55,8 @@
 .imm-quiz-page .imm-quiz-intro h2,
 .imm-quiz-page .imm-quiz-results__head h2,
 .imm-quiz-page .imm-quiz-question__title,
-.imm-quiz-page .imm-quiz-result h3 {
+.imm-quiz-page .imm-quiz-result h3,
+.imm-quiz-page .imm-quiz-result .imm-hl-3 {
   color: var(--quiz-ink) !important;
   font-family: var(--imm-font-heading) !important;
   font-weight: 500 !important;
@@ -429,7 +430,8 @@ a.imm-quiz-btn--ghost:focus-visible::after,
   object-fit: contain !important;
   object-position: center center;
 }
-.imm-quiz-result h3 {
+.imm-quiz-result h3,
+.imm-quiz-result .imm-hl-3 {
   margin: 0 0 10px;
   font-size: clamp(22px, 2vw, 28px) !important;
   line-height: 1.12 !important;

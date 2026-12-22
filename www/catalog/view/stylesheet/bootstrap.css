@@ -205,7 +205,11 @@ hr {
   border-top: var(--bs-border-width) solid;
   opacity: 0.25;
 }
-h1, .h1, h2, .h2, h3, .h3, h4, .h4, h5, .h5, h6, .h6 {
+h1, .h1, h2, .h2, h3, .h3, h4, .h4, h5, .h5, h6, .h6,
+.imm-hl-3,
+.imm-hl-4,
+.imm-hl-5,
+.imm-hl-6 {
   margin-top: 0;
   margin-bottom: 0.5rem;
   font-weight: 500;
@@ -228,21 +232,26 @@ h2, .h2 {
     font-size: 1.625rem;
   }
 }
-h3, .h3 {
+h3, .h3,
+.imm-hl-3 {
   font-size: calc(1.2671875rem + 0.20625vw);
 }
 @media (min-width: 1200px) {
-  h3, .h3 {
+  h3, .h3,
+.imm-hl-3 {
     font-size: 1.421875rem;
   }
 }
-h4, .h4 {
+h4, .h4,
+.imm-hl-4 {
   font-size: 1.21875rem;
 }
-h5, .h5 {
+h5, .h5,
+.imm-hl-5 {
   font-size: 1.015625rem;
 }
-h6, .h6 {
+h6, .h6,
+.imm-hl-6 {
   font-size: 0.8125rem;
 }
 p {

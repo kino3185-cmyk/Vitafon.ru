@@ -707,7 +707,8 @@ html[data-theme="dark"] #imm-homepage .imm-home-articles-cta a:hover {
   min-width: 0;
   padding: 22px;
 }
-#imm-homepage .imm-outline-product h3 {
+#imm-homepage .imm-outline-product h3,
+#imm-homepage .imm-outline-product .imm-hl-3 {
   display: -webkit-box;
   min-width: 0;
   margin: 0;
@@ -722,7 +723,8 @@ html[data-theme="dark"] #imm-homepage .imm-home-articles-cta a:hover {
   word-break: break-word;
   hyphens: auto;
 }
-#imm-homepage .imm-outline-product h3 a {
+#imm-homepage .imm-outline-product h3 a,
+#imm-homepage .imm-outline-product .imm-hl-3 a {
   color: #1a1714;
   text-decoration: none;
   overflow-wrap: anywhere;
@@ -772,7 +774,8 @@ html[data-theme="dark"] #imm-homepage .imm-home-articles-cta a:hover {
 
 html[data-theme="dark"] #imm-homepage .imm-outline-head h2,
 html[data-theme="dark"] #imm-homepage .imm-outline-card__title,
-html[data-theme="dark"] #imm-homepage .imm-outline-product h3 a { color: #fff; }
+html[data-theme="dark"] #imm-homepage .imm-outline-product h3 a,
+html[data-theme="dark"] #imm-homepage .imm-outline-product .imm-hl-3 a { color: #fff; }
 html[data-theme="dark"] #imm-homepage .imm-outline-head p,
 html[data-theme="dark"] #imm-homepage .imm-outline-card__text { color: #b8bdc3; }
 html[data-theme="dark"] #imm-homepage .imm-outline-card {
@@ -1125,7 +1128,8 @@ html[data-theme="dark"] #imm-homepage .imm-outline-card__price del { color: #757
     min-width: 0;
     padding: 18px 16px;
   }
-  #imm-homepage .imm-outline-product__body h3 {
+  #imm-homepage .imm-outline-product__body h3,
+#imm-homepage .imm-outline-product__body .imm-hl-3 {
     font-size: clamp(18px, 5.4vw, 23px);
     line-height: 1.12;
   }
@@ -2047,7 +2051,8 @@ html[data-theme="dark"] .imm-subscribe-marquee:focus-visible { background: #252a
   filter: none;
 }
 #imm-homepage .imm-outline-card__title,
-#imm-homepage .imm-outline-product h3 a {
+#imm-homepage .imm-outline-product h3 a,
+#imm-homepage .imm-outline-product .imm-hl-3 a {
   transition: none;
 }
 #imm-homepage .imm-outline-card:hover .imm-outline-card__title,
@@ -2055,7 +2060,9 @@ html[data-theme="dark"] .imm-subscribe-marquee:focus-visible { background: #252a
 #imm-homepage .imm-outline-card--lead:hover .imm-outline-card__title,
 #imm-homepage .imm-outline-card--lead:focus-within .imm-outline-card__title,
 #imm-homepage .imm-outline-product:hover h3 a,
-#imm-homepage .imm-outline-product:focus-within h3 a {
+#imm-homepage .imm-outline-product:focus-within h3 a,
+#imm-homepage .imm-outline-product:hover .imm-hl-3 a,
+#imm-homepage .imm-outline-product:focus-within .imm-hl-3 a {
   color: #b62532;
 }
 #imm-homepage .imm-outline-feature:hover .imm-outline-feature__more,
@@ -2083,7 +2090,9 @@ html[data-theme="dark"] #imm-homepage .imm-outline-card:focus-within .imm-outlin
 html[data-theme="dark"] #imm-homepage .imm-outline-card--lead:hover .imm-outline-card__title,
 html[data-theme="dark"] #imm-homepage .imm-outline-card--lead:focus-within .imm-outline-card__title,
 html[data-theme="dark"] #imm-homepage .imm-outline-product:hover h3 a,
-html[data-theme="dark"] #imm-homepage .imm-outline-product:focus-within h3 a {
+html[data-theme="dark"] #imm-homepage .imm-outline-product:focus-within h3 a,
+html[data-theme="dark"] #imm-homepage .imm-outline-product:hover .imm-hl-3 a,
+html[data-theme="dark"] #imm-homepage .imm-outline-product:focus-within .imm-hl-3 a {
   color: var(--imm-red, #ff8b90);
 }
 html[data-theme="dark"] #imm-homepage .imm-outline-card:hover .imm-outline-card__media img,

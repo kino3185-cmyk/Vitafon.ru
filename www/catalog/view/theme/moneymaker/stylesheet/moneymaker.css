@@ -189,7 +189,8 @@ select,textarea,input[type="text"],input[type="password"],input[type="datetime"]
 .advantages >a.r9,.advantages >div.r9{width:11.11%}
 .advantages >a.r10,.advantages >div.r10{width:10%}
 .tab-content >.active{padding-bottom:15px;padding-top:10px}
-.tab-content h1:first-child,.tab-content h2:first-child,.tab-content h3:first-child{margin-top:5px}
+.tab-content h1:first-child,.tab-content h2:first-child,.tab-content h3:first-child,
+.tab-content .imm-hl-3:first-child{margin-top:5px}
 .nav-pills >li.active >a,.nav-pills >li.active >a:hover,.nav-pills >li.active >a:focus{background-color:#bbb}
 #tab-specification .table >tbody{border-top-width:1px}
 #tab-specification .table >tbody >tr >td{border-width:0}
@@ -259,7 +260,10 @@ body >iframe[src="about:blank"]{display:none}
 .col-top{vertical-align:top}
 .col-middle{vertical-align:middle}
 .col-bottom{vertical-align:bottom}
-h1 a,h2 a,h3 a,h4 a,h5 a{cursor:pointer}
+h1 a,h2 a,h3 a,h4 a,h5 a,
+.imm-hl-3 a,
+.imm-hl-4 a,
+.imm-hl-5 a{cursor:pointer}
 .checkout-heading a{padding-left:10px}
 img{max-width:100%}
 .btn-group select{cursor:pointer}

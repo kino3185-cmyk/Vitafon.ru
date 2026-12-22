@@ -1539,7 +1539,9 @@ a:focus { color: var(--im-accent-hover); }
 }
 
 /* Typography */
-h1, h2, h3, h4 {
+h1, h2, h3, h4,
+.imm-hl-3,
+.imm-hl-4 {
   color: var(--im-text);
   line-height: 1.35;
   font-weight: 600;
@@ -1612,7 +1614,8 @@ h1, h2, h3, h4 {
 #content .tab-content li,
 #content #tab-description,
 #content #tab-description p,
-#content #tab-description span {
+#content #tab-description span,
+#content .category-description .imm-hl-4 {
   font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif !important;
   line-height: 1.65 !important;
 }
@@ -1626,7 +1629,8 @@ h1, h2, h3, h4 {
 #content #tab-description span {
   font-size: 15px !important;
 }
-#content .category-description h4 {
+#content .category-description h4,
+#content .category-description .imm-hl-4 {
   font-size: 16px !important;
   font-weight: 600 !important;
 }
@@ -1655,7 +1659,9 @@ h1, h2, h3, h4 {
 #content .basic div,
 #content .basic h2,
 #content .basic h3,
-#content .basic h4 {
+#content .basic h4,
+#content .basic .imm-hl-3,
+#content .basic .imm-hl-4 {
   font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif !important;
 }
 #content .basic p,
@@ -2380,7 +2386,8 @@ footer,
   h2 {
     font-size: 1.4em;
   }
-  h3 {
+  h3,
+.imm-hl-3 {
     font-size: 1.15em;
   }
   #menu.navbar .nav > li > a {
@@ -2528,7 +2535,15 @@ footer,
   #content .blog-record-description h1,
   #content .blog-record-description h2,
   #content .blog-record-description h3,
-  #content .blog-record-description h4 {
+  #content .blog-record-description h4,
+#content .category-description .imm-hl-3,
+#content .category-description .imm-hl-4,
+#content .basic .imm-hl-3,
+#content .basic .imm-hl-4,
+#content .record_description .imm-hl-3,
+#content .record_description .imm-hl-4,
+#content .blog-record-description .imm-hl-3,
+#content .blog-record-description .imm-hl-4 {
     text-align: left !important;
   }
 
@@ -2566,36 +2581,52 @@ footer,
     font-size: 26px !important;
     line-height: 1.28 !important;
   }
-  #content h2,
-  #content #hr2 h2,
-  #content .category-description h2,
-  #content .basic h2,
-  #content .record_description h2,
-  #content .blog-record-description h2,
-  #content .tab-content h2,
-  #content #tab-description h2 {
+  #content h2:where(:not(.imm-hl-5, .imm-hl-6)),
+  #content #hr2 h2:where(:not(.imm-hl-5, .imm-hl-6)),
+  #content .category-description h2:where(:not(.imm-hl-5, .imm-hl-6)),
+  #content .basic h2:where(:not(.imm-hl-5, .imm-hl-6)),
+  #content .record_description h2:where(:not(.imm-hl-5, .imm-hl-6)),
+  #content .blog-record-description h2:where(:not(.imm-hl-5, .imm-hl-6)),
+  #content .tab-content h2:where(:not(.imm-hl-5, .imm-hl-6)),
+  #content #tab-description h2:where(:not(.imm-hl-5, .imm-hl-6)) {
     font-size: 22px !important;
     line-height: 1.32 !important;
   }
-  #content h3,
-  #content #hr2 h3,
-  #content .category-description h3,
-  #content .basic h3,
-  #content .record_description h3,
-  #content .blog-record-description h3,
-  #content .tab-content h3,
-  #content #tab-description h3 {
+  #content h3:where(:not(.imm-hl-5, .imm-hl-6)),
+  #content #hr2 h3:where(:not(.imm-hl-5, .imm-hl-6)),
+  #content .category-description h3:where(:not(.imm-hl-5, .imm-hl-6)),
+  #content .basic h3:where(:not(.imm-hl-5, .imm-hl-6)),
+  #content .record_description h3:where(:not(.imm-hl-5, .imm-hl-6)),
+  #content .blog-record-description h3:where(:not(.imm-hl-5, .imm-hl-6)),
+  #content .tab-content h3:where(:not(.imm-hl-5, .imm-hl-6)),
+  #content #tab-description h3:where(:not(.imm-hl-5, .imm-hl-6)),
+#content .imm-hl-3,
+#content #hr2 .imm-hl-3,
+#content .category-description .imm-hl-3,
+#content .basic .imm-hl-3,
+#content .record_description .imm-hl-3,
+#content .blog-record-description .imm-hl-3,
+#content .tab-content .imm-hl-3,
+#content #tab-description .imm-hl-3 {
     font-size: 19px !important;
     line-height: 1.35 !important;
   }
-  #content h4,
-  #content #hr2 h4,
-  #content .category-description h4,
-  #content .basic h4,
-  #content .record_description h4,
-  #content .blog-record-description h4,
-  #content .tab-content h4,
-  #content #tab-description h4 {
+  #content h4:where(:not(.imm-hl-5, .imm-hl-6)),
+  #content #hr2 h4:where(:not(.imm-hl-5, .imm-hl-6)),
+  #content .category-description h4:where(:not(.imm-hl-5, .imm-hl-6)),
+  #content .basic h4:where(:not(.imm-hl-5, .imm-hl-6)),
+  #content .record_description h4:where(:not(.imm-hl-5, .imm-hl-6)),
+  #content .blog-record-description h4:where(:not(.imm-hl-5, .imm-hl-6)),
+  #content .tab-content h4:where(:not(.imm-hl-5, .imm-hl-6)),
+  #content #tab-description h4:where(:not(.imm-hl-5, .imm-hl-6)),
+#content .imm-hl-4,
+#content #hr2 .imm-hl-4,
+#content .category-description .imm-hl-4,
+#content .basic .imm-hl-4,
+#content .record_description .imm-hl-4,
+#content .blog-record-description .imm-hl-4,
+#content .tab-content .imm-hl-4,
+#content #tab-description .imm-hl-4 {
     font-size: 17px !important;
     line-height: 1.35 !important;
   }

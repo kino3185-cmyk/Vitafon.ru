@@ -270,13 +270,17 @@ html[data-theme="dark"] #imm-homepage .imm-section__title {
 html[data-theme="dark"] #imm-homepage .imm-ny-hero__title a,
 html[data-theme="dark"] #imm-homepage .imm-ny-feat-card__title a,
 html[data-theme="dark"] #imm-homepage .imm-product-card h3 a,
-html[data-theme="dark"] #imm-homepage .imm-useful-card h3 a {
+html[data-theme="dark"] #imm-homepage .imm-useful-card h3 a,
+html[data-theme="dark"] #imm-homepage .imm-product-card .imm-hl-3 a,
+html[data-theme="dark"] #imm-homepage .imm-useful-card .imm-hl-3 a {
   color:#fff;
 }
 html[data-theme="dark"] #imm-homepage .imm-ny-hero__title a:hover,
 html[data-theme="dark"] #imm-homepage .imm-ny-feat-card__title a:hover,
 html[data-theme="dark"] #imm-homepage .imm-product-card h3 a:hover,
-html[data-theme="dark"] #imm-homepage .imm-useful-card h3 a:hover {
+html[data-theme="dark"] #imm-homepage .imm-useful-card h3 a:hover,
+html[data-theme="dark"] #imm-homepage .imm-product-card .imm-hl-3 a:hover,
+html[data-theme="dark"] #imm-homepage .imm-useful-card .imm-hl-3 a:hover {
   color:#f2f0eb;
 }
 html[data-theme="dark"] #imm-homepage .imm-ny-hero__media,
@@ -330,7 +334,8 @@ html[data-theme="dark"] .imm-store .breadcrumb.imm-store__breadcrumbs {
 html[data-theme="dark"] .imm-store .imm-store__hero h1,
 html[data-theme="dark"] .imm-store .imm-store__section-head h2,
 html[data-theme="dark"] .imm-store .imm-store__products-head h2,
-html[data-theme="dark"] .imm-store .product-thumb h4 a {
+html[data-theme="dark"] .imm-store .product-thumb h4 a,
+html[data-theme="dark"] .imm-store .product-thumb .imm-hl-4 a {
   color:#f2f0eb;
 }
 html[data-theme="dark"] .imm-store .imm-store__categories a,
@@ -365,7 +370,9 @@ html[data-theme="dark"] #cms-blog .imm-article-body,
 html[data-theme="dark"] #cms-blog .imm-article-body h1,
 html[data-theme="dark"] #cms-blog .imm-article-body h2,
 html[data-theme="dark"] #cms-blog .imm-article-body h3,
-html[data-theme="dark"] #cms-blog .imm-article-body h4 { color:#e8e6e1; }
+html[data-theme="dark"] #cms-blog .imm-article-body h4,
+html[data-theme="dark"] #cms-blog .imm-article-body .imm-hl-3,
+html[data-theme="dark"] #cms-blog .imm-article-body .imm-hl-4 { color:#e8e6e1; }
 html[data-theme="dark"] #cms-blog .imm-article-body :not(img):not(picture):not(video):not(iframe):not(svg):not(a):not(mark) {
   background-color:transparent!important;
   background-image:none!important;
@@ -394,7 +401,11 @@ html[data-theme="dark"] #cms-blog .imm-article-body h4,
 html[data-theme="dark"] #cms-blog .imm-article-body h5,
 html[data-theme="dark"] #cms-blog .imm-article-body h6,
 html[data-theme="dark"] #cms-blog .imm-article-body strong,
-html[data-theme="dark"] #cms-blog .imm-article-body b {
+html[data-theme="dark"] #cms-blog .imm-article-body b,
+html[data-theme="dark"] #cms-blog .imm-article-body .imm-hl-3,
+html[data-theme="dark"] #cms-blog .imm-article-body .imm-hl-4,
+html[data-theme="dark"] #cms-blog .imm-article-body .imm-hl-5,
+html[data-theme="dark"] #cms-blog .imm-article-body .imm-hl-6 {
   color:#f4f2ed!important;
 }
 html[data-theme="dark"] #cms-blog .imm-article-body a strong,
@@ -406,7 +417,11 @@ html[data-theme="dark"] #cms-blog .imm-article-body h2 a,
 html[data-theme="dark"] #cms-blog .imm-article-body h3 a,
 html[data-theme="dark"] #cms-blog .imm-article-body h4 a,
 html[data-theme="dark"] #cms-blog .imm-article-body h5 a,
-html[data-theme="dark"] #cms-blog .imm-article-body h6 a {
+html[data-theme="dark"] #cms-blog .imm-article-body h6 a,
+html[data-theme="dark"] #cms-blog .imm-article-body .imm-hl-3 a,
+html[data-theme="dark"] #cms-blog .imm-article-body .imm-hl-4 a,
+html[data-theme="dark"] #cms-blog .imm-article-body .imm-hl-5 a,
+html[data-theme="dark"] #cms-blog .imm-article-body .imm-hl-6 a {
   color:var(--imm-dark-link)!important;
   text-decoration-color:#8e7c75!important;
 }
@@ -441,7 +456,8 @@ html[data-theme="dark"] .imm-comment-write {
   color:var(--imm-dark-text);
 }
 html[data-theme="dark"] .imm-side-card h3,
-html[data-theme="dark"] .imm-comment--reply { border-color:var(--imm-dark-border); background:var(--imm-dark-surface-2); }
+html[data-theme="dark"] .imm-comment--reply,
+html[data-theme="dark"] .imm-side-card .imm-hl-3 { border-color:var(--imm-dark-border); background:var(--imm-dark-surface-2); }
 html[data-theme="dark"] .imm-comment-field label,
 html[data-theme="dark"] .imm-comment__author,
 html[data-theme="dark"] .imm-comment-write__title { color:var(--imm-dark-text); }
@@ -590,7 +606,8 @@ html[data-theme="dark"] #cms-blog .imm-article-body div[style*="border-left: 5px
   background: transparent !important;
   color: #f0ece7;
 }
-html[data-theme="dark"] #cms-blog .imm-article-body div[style*="border-left: 5px solid #1f7ae0"] > h4 { color: #f0ece7; }
+html[data-theme="dark"] #cms-blog .imm-article-body div[style*="border-left: 5px solid #1f7ae0"] > h4,
+html[data-theme="dark"] #cms-blog .imm-article-body div[style*="border-left: 5px solid #1f7ae0"] > .imm-hl-4 { color: #f0ece7; }
 html[data-theme="dark"] #cms-blog .imm-article-body div[style*="border-left: 5px solid #1f7ae0"] span[style*="Источник"] { color: #d7bfc2 !important; }
 /* Article body CTAs (Узнать стоимость etc.): quiet underline, no red frame. */
 html[data-theme="dark"] #cms-blog .imm-article-body .pagination_buttons a.btn.btn-primary,
@@ -696,11 +713,15 @@ html[data-theme="dark"] #product-category .product-thumb .price-old,
 html[data-theme="dark"] #product-category .product-thumb .description > p,
 html[data-theme="dark"] #product-category .product-thumb .description > p *,
 html[data-theme="dark"] #product-category .imm-store-card__button-title,
-html[data-theme="dark"] #product-category .imm-store-card__button-text {
+html[data-theme="dark"] #product-category .imm-store-card__button-text,
+html[data-theme="dark"] #product-category .product-thumb .imm-hl-4,
+html[data-theme="dark"] #product-category .product-thumb .imm-hl-4 a {
   color: #e5e2dc !important;
 }
 html[data-theme="dark"] #product-category .product-thumb h4 a:hover,
-html[data-theme="dark"] #product-category .product-thumb h4 a:focus-visible {
+html[data-theme="dark"] #product-category .product-thumb h4 a:focus-visible,
+html[data-theme="dark"] #product-category .product-thumb .imm-hl-4 a:hover,
+html[data-theme="dark"] #product-category .product-thumb .imm-hl-4 a:focus-visible {
   color: #fff7ef !important;
 }
 html[data-theme="dark"] #product-category .product-thumb .description > p,
@@ -725,7 +746,11 @@ html[data-theme="dark"] #product-info .imm-product__description h4,
 html[data-theme="dark"] #product-info .imm-product__description h5,
 html[data-theme="dark"] #product-info .imm-product__description h6,
 html[data-theme="dark"] #product-info .imm-product__description strong,
-html[data-theme="dark"] #product-info .imm-product__description b {
+html[data-theme="dark"] #product-info .imm-product__description b,
+html[data-theme="dark"] #product-info .imm-product__description .imm-hl-3,
+html[data-theme="dark"] #product-info .imm-product__description .imm-hl-4,
+html[data-theme="dark"] #product-info .imm-product__description .imm-hl-5,
+html[data-theme="dark"] #product-info .imm-product__description .imm-hl-6 {
   color: #f4f2ed !important;
 }
 html[data-theme="dark"] #product-info .imm-product__description a,
@@ -747,7 +772,11 @@ html[data-theme="dark"] #information-information .imm-info-page__content h2,
 html[data-theme="dark"] #information-information .imm-info-page__content h3,
 html[data-theme="dark"] #information-information .imm-info-page__content h4,
 html[data-theme="dark"] #information-information .imm-info-page__content h5,
-html[data-theme="dark"] #information-information .imm-info-page__content h6 {
+html[data-theme="dark"] #information-information .imm-info-page__content h6,
+html[data-theme="dark"] #information-information .imm-info-page__content .imm-hl-3,
+html[data-theme="dark"] #information-information .imm-info-page__content .imm-hl-4,
+html[data-theme="dark"] #information-information .imm-info-page__content .imm-hl-5,
+html[data-theme="dark"] #information-information .imm-info-page__content .imm-hl-6 {
   color: #f4f2ed !important;
 }
 html[data-theme="dark"] #information-information .imm-info-page__content p,

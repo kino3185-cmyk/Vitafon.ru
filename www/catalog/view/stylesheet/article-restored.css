@@ -787,7 +787,9 @@ html[data-theme="dark"] #cms-blog .imm-article-body a:visited:not(.btn):focus-vi
 }
 #cms-blog .imm-article-body .imm-info-callout__body h4,
 #cms-blog .imm-article-body .imm-info-callout__body h3,
-#cms-blog .imm-article-body .imm-info-callout__body p {
+#cms-blog .imm-article-body .imm-info-callout__body p,
+#cms-blog .imm-article-body .imm-info-callout__body .imm-hl-4,
+#cms-blog .imm-article-body .imm-info-callout__body .imm-hl-3 {
   text-align: left !important;
   line-height: 1.45;
 }
@@ -950,22 +952,30 @@ html[data-theme="dark"] #cms-blog .imm-article-body iframe[src*="youtube.com"] {
 #cms-blog .imm-article-body h5,
 #cms-blog .imm-article-body h6,
 #cms-blog .imm-article-body figcaption,
-#cms-blog .imm-article-body blockquote {
+#cms-blog .imm-article-body blockquote,
+#cms-blog .imm-article-body .imm-hl-4,
+#cms-blog .imm-article-body .imm-hl-5,
+#cms-blog .imm-article-body .imm-hl-6 {
   text-align:left;
 }
 #cms-blog .imm-article-body h2,
-#cms-blog .imm-article-body h3 {
+#cms-blog .imm-article-body h3,
+#cms-blog .imm-article-body .imm-hl-3 {
   text-align:center;
 }
 #cms-blog .imm-article-body h1,
 #cms-blog .imm-article-body h5,
-#cms-blog .imm-article-body h6 {
+#cms-blog .imm-article-body h6,
+#cms-blog .imm-article-body .imm-hl-5,
+#cms-blog .imm-article-body .imm-hl-6 {
   font-family: var(--imm-font-heading);
   line-height:1.12;
 }
 #cms-blog .imm-article-body h2,
 #cms-blog .imm-article-body h3,
-#cms-blog .imm-article-body h4 {
+#cms-blog .imm-article-body h4,
+#cms-blog .imm-article-body .imm-hl-3,
+#cms-blog .imm-article-body .imm-hl-4 {
   color:#171717;
   font-family: var(--imm-font-heading) !important;
   font-weight:500;
@@ -976,12 +986,14 @@ html[data-theme="dark"] #cms-blog .imm-article-body iframe[src*="youtube.com"] {
   font-size:clamp(36px,3.2vw,52px);
   line-height:1.05;
 }
-#cms-blog .imm-article-body h3 {
+#cms-blog .imm-article-body h3,
+#cms-blog .imm-article-body .imm-hl-3 {
   margin:2em 0 .65em;
   font-size:clamp(30px,2.6vw,42px);
   line-height:1.08;
 }
-#cms-blog .imm-article-body h4 {
+#cms-blog .imm-article-body h4,
+#cms-blog .imm-article-body .imm-hl-4 {
   margin:1.75em 0 .55em;
   font-size:clamp(26px,2.1vw,34px);
   line-height:1.1;
@@ -1031,7 +1043,27 @@ html[data-theme="dark"] #cms-blog .imm-article-body iframe[src*="youtube.com"] {
 #cms-blog .imm-article-body h4:has([style*="font-size:13px"]),
 #cms-blog .imm-article-body h4:has([style*="font-size: 13px"]),
 #cms-blog .imm-article-body h4:has([style*="font-size:14px"]),
-#cms-blog .imm-article-body h4:has([style*="font-size: 14px"]) {
+#cms-blog .imm-article-body h4:has([style*="font-size: 14px"]),
+#cms-blog .imm-article-body .imm-hl-3:has([style*="font-size:10px"]),
+#cms-blog .imm-article-body .imm-hl-3:has([style*="font-size: 10px"]),
+#cms-blog .imm-article-body .imm-hl-3:has([style*="font-size:11px"]),
+#cms-blog .imm-article-body .imm-hl-3:has([style*="font-size: 11px"]),
+#cms-blog .imm-article-body .imm-hl-3:has([style*="font-size:12px"]),
+#cms-blog .imm-article-body .imm-hl-3:has([style*="font-size: 12px"]),
+#cms-blog .imm-article-body .imm-hl-3:has([style*="font-size:13px"]),
+#cms-blog .imm-article-body .imm-hl-3:has([style*="font-size: 13px"]),
+#cms-blog .imm-article-body .imm-hl-3:has([style*="font-size:14px"]),
+#cms-blog .imm-article-body .imm-hl-3:has([style*="font-size: 14px"]),
+#cms-blog .imm-article-body .imm-hl-4:has([style*="font-size:10px"]),
+#cms-blog .imm-article-body .imm-hl-4:has([style*="font-size: 10px"]),
+#cms-blog .imm-article-body .imm-hl-4:has([style*="font-size:11px"]),
+#cms-blog .imm-article-body .imm-hl-4:has([style*="font-size: 11px"]),
+#cms-blog .imm-article-body .imm-hl-4:has([style*="font-size:12px"]),
+#cms-blog .imm-article-body .imm-hl-4:has([style*="font-size: 12px"]),
+#cms-blog .imm-article-body .imm-hl-4:has([style*="font-size:13px"]),
+#cms-blog .imm-article-body .imm-hl-4:has([style*="font-size: 13px"]),
+#cms-blog .imm-article-body .imm-hl-4:has([style*="font-size:14px"]),
+#cms-blog .imm-article-body .imm-hl-4:has([style*="font-size: 14px"]) {
   margin: 1.25em 0 .75em !important;
   color: #20242a !important;
   font-family: TildaSans, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif !important;
@@ -1051,7 +1083,17 @@ html[data-theme="dark"] #cms-blog .imm-article-body h3:has([style*="font-size: 1
 html[data-theme="dark"] #cms-blog .imm-article-body h3:has([style*="font-size:13px"]),
 html[data-theme="dark"] #cms-blog .imm-article-body h3:has([style*="font-size: 13px"]),
 html[data-theme="dark"] #cms-blog .imm-article-body h3:has([style*="font-size:14px"]),
-html[data-theme="dark"] #cms-blog .imm-article-body h3:has([style*="font-size: 14px"]) {
+html[data-theme="dark"] #cms-blog .imm-article-body h3:has([style*="font-size: 14px"]),
+html[data-theme="dark"] #cms-blog .imm-article-body .imm-hl-3:has([style*="font-size:12px"]),
+html[data-theme="dark"] #cms-blog .imm-article-body .imm-hl-3:has([style*="font-size: 12px"]),
+html[data-theme="dark"] #cms-blog .imm-article-body .imm-hl-4:has([style*="font-size:12px"]),
+html[data-theme="dark"] #cms-blog .imm-article-body .imm-hl-4:has([style*="font-size: 12px"]),
+html[data-theme="dark"] #cms-blog .imm-article-body .imm-hl-3:has([style*="font-size:11px"]),
+html[data-theme="dark"] #cms-blog .imm-article-body .imm-hl-3:has([style*="font-size: 11px"]),
+html[data-theme="dark"] #cms-blog .imm-article-body .imm-hl-3:has([style*="font-size:13px"]),
+html[data-theme="dark"] #cms-blog .imm-article-body .imm-hl-3:has([style*="font-size: 13px"]),
+html[data-theme="dark"] #cms-blog .imm-article-body .imm-hl-3:has([style*="font-size:14px"]),
+html[data-theme="dark"] #cms-blog .imm-article-body .imm-hl-3:has([style*="font-size: 14px"]) {
   color: #e8e6e1 !important;
 }
 /* FAQ accordion — hairline rows + Cormorant questions (site language, not cards). */
@@ -1495,12 +1537,14 @@ html[data-theme="dark"] #cms-blog .imm-article-share__status { color:#9a9390; }
     line-height:1.06 !important;
     font-family: var(--imm-font-heading) !important;
   }
-  #cms-blog .imm-article-body h3 {
+  #cms-blog .imm-article-body h3,
+#cms-blog .imm-article-body .imm-hl-3 {
     font-size:clamp(28px, 7.2vw, 35px) !important;
     line-height:1.08 !important;
     font-family: var(--imm-font-heading) !important;
   }
-  #cms-blog .imm-article-body h4 {
+  #cms-blog .imm-article-body h4,
+#cms-blog .imm-article-body .imm-hl-4 {
     font-size:clamp(22px,5.8vw,26px) !important;
     line-height:1.1 !important;
     font-family: var(--imm-font-heading) !important;
@@ -2318,7 +2362,8 @@ html[data-theme="dark"] #cms-blog .imm-comment-notice.is-error {
   box-shadow: 0 2px 10px rgba(90, 20, 30, .06);
 }
 #cms-blog .imm-article-body div[style*="border-left: 5px solid #1f7ae0"] > p { margin: 0; text-align: left; }
-#cms-blog .imm-article-body div[style*="border-left: 5px solid #1f7ae0"] > h4 {
+#cms-blog .imm-article-body div[style*="border-left: 5px solid #1f7ae0"] > h4,
+#cms-blog .imm-article-body div[style*="border-left: 5px solid #1f7ae0"] > .imm-hl-4 {
   margin: 0 0 .55rem;
   color: #2d3440;
   font-family: var(--imm-font-heading);
@@ -2453,7 +2498,11 @@ html[data-theme="dark"] #cms-blog .imm-comment-notice.is-error {
 #cms-blog .imm-article-body table:has(.pagination_buttons) h3,
 #cms-blog .imm-article-body table:has(a.btn.btn-primary) h3,
 #cms-blog .imm-article-body table[style*="border-style:none"] h3,
-#cms-blog .imm-article-body table[style*="border-style: none"] h3 {
+#cms-blog .imm-article-body table[style*="border-style: none"] h3,
+#cms-blog .imm-article-body table:has(.pagination_buttons) .imm-hl-3,
+#cms-blog .imm-article-body table:has(a.btn.btn-primary) .imm-hl-3,
+#cms-blog .imm-article-body table[style*="border-style:none"] .imm-hl-3,
+#cms-blog .imm-article-body table[style*="border-style: none"] .imm-hl-3 {
   margin: 0 0 .55em !important;
   color: #20242a !important;
   font-family: TildaSans, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif !important;
@@ -2470,7 +2519,15 @@ html[data-theme="dark"] #cms-blog .imm-comment-notice.is-error {
 #cms-blog .imm-article-body table[style*="border-style:none"] h3 span,
 #cms-blog .imm-article-body table[style*="border-style:none"] h3 strong,
 #cms-blog .imm-article-body table[style*="border-style: none"] h3 span,
-#cms-blog .imm-article-body table[style*="border-style: none"] h3 strong {
+#cms-blog .imm-article-body table[style*="border-style: none"] h3 strong,
+#cms-blog .imm-article-body table:has(.pagination_buttons) .imm-hl-3 span,
+#cms-blog .imm-article-body table:has(.pagination_buttons) .imm-hl-3 strong,
+#cms-blog .imm-article-body table:has(a.btn.btn-primary) .imm-hl-3 span,
+#cms-blog .imm-article-body table:has(a.btn.btn-primary) .imm-hl-3 strong,
+#cms-blog .imm-article-body table[style*="border-style:none"] .imm-hl-3 span,
+#cms-blog .imm-article-body table[style*="border-style:none"] .imm-hl-3 strong,
+#cms-blog .imm-article-body table[style*="border-style: none"] .imm-hl-3 span,
+#cms-blog .imm-article-body table[style*="border-style: none"] .imm-hl-3 strong {
   color: inherit !important;
   font-family: inherit !important;
   font-size: inherit !important;
@@ -2485,7 +2542,15 @@ html[data-theme="dark"] #cms-blog .imm-comment-notice.is-error {
 #cms-blog .imm-article-body table[style*="border-style:none"] h3 a:not(.btn),
 #cms-blog .imm-article-body table[style*="border-style:none"] h3 a:not(.btn) span,
 #cms-blog .imm-article-body table[style*="border-style: none"] h3 a:not(.btn),
-#cms-blog .imm-article-body table[style*="border-style: none"] h3 a:not(.btn) span {
+#cms-blog .imm-article-body table[style*="border-style: none"] h3 a:not(.btn) span,
+#cms-blog .imm-article-body table:has(.pagination_buttons) .imm-hl-3 a:not(.btn),
+#cms-blog .imm-article-body table:has(.pagination_buttons) .imm-hl-3 a:not(.btn) span,
+#cms-blog .imm-article-body table:has(a.btn.btn-primary) .imm-hl-3 a:not(.btn),
+#cms-blog .imm-article-body table:has(a.btn.btn-primary) .imm-hl-3 a:not(.btn) span,
+#cms-blog .imm-article-body table[style*="border-style:none"] .imm-hl-3 a:not(.btn),
+#cms-blog .imm-article-body table[style*="border-style:none"] .imm-hl-3 a:not(.btn) span,
+#cms-blog .imm-article-body table[style*="border-style: none"] .imm-hl-3 a:not(.btn),
+#cms-blog .imm-article-body table[style*="border-style: none"] .imm-hl-3 a:not(.btn) span {
   color: #243447 !important;
   font-family: inherit !important;
   font-size: inherit !important;
@@ -2502,14 +2567,26 @@ html[data-theme="dark"] #cms-blog .imm-comment-notice.is-error {
 #cms-blog .imm-article-body table[style*="border-style:none"] h3 a:not(.btn):hover,
 #cms-blog .imm-article-body table[style*="border-style:none"] h3 a:not(.btn):focus-visible,
 #cms-blog .imm-article-body table[style*="border-style: none"] h3 a:not(.btn):hover,
-#cms-blog .imm-article-body table[style*="border-style: none"] h3 a:not(.btn):focus-visible {
+#cms-blog .imm-article-body table[style*="border-style: none"] h3 a:not(.btn):focus-visible,
+#cms-blog .imm-article-body table:has(.pagination_buttons) .imm-hl-3 a:not(.btn):hover,
+#cms-blog .imm-article-body table:has(.pagination_buttons) .imm-hl-3 a:not(.btn):focus-visible,
+#cms-blog .imm-article-body table:has(a.btn.btn-primary) .imm-hl-3 a:not(.btn):hover,
+#cms-blog .imm-article-body table:has(a.btn.btn-primary) .imm-hl-3 a:not(.btn):focus-visible,
+#cms-blog .imm-article-body table[style*="border-style:none"] .imm-hl-3 a:not(.btn):hover,
+#cms-blog .imm-article-body table[style*="border-style:none"] .imm-hl-3 a:not(.btn):focus-visible,
+#cms-blog .imm-article-body table[style*="border-style: none"] .imm-hl-3 a:not(.btn):hover,
+#cms-blog .imm-article-body table[style*="border-style: none"] .imm-hl-3 a:not(.btn):focus-visible {
   color: #152535 !important;
   text-decoration-color: #243447 !important;
 }
 #cms-blog .imm-article-body table:has(.pagination_buttons) h3 u,
 #cms-blog .imm-article-body table:has(a.btn.btn-primary) h3 u,
 #cms-blog .imm-article-body table[style*="border-style:none"] h3 u,
-#cms-blog .imm-article-body table[style*="border-style: none"] h3 u {
+#cms-blog .imm-article-body table[style*="border-style: none"] h3 u,
+#cms-blog .imm-article-body table:has(.pagination_buttons) .imm-hl-3 u,
+#cms-blog .imm-article-body table:has(a.btn.btn-primary) .imm-hl-3 u,
+#cms-blog .imm-article-body table[style*="border-style:none"] .imm-hl-3 u,
+#cms-blog .imm-article-body table[style*="border-style: none"] .imm-hl-3 u {
   text-decoration: none !important;
 }
 #cms-blog .imm-article-body table:has(.pagination_buttons) .pagination_buttons,
@@ -2599,7 +2676,13 @@ html[data-theme="dark"] #cms-blog .imm-comment-notice.is-error {
 #cms-blog .imm-article-body table[style*="border-style:none"] h3 a.btn.btn-primary span,
 #cms-blog .imm-article-body table[style*="border-style: none"] a.btn.btn-primary span,
 #cms-blog .imm-article-body table[style*="border-style: none"] h3 a.btn.btn-primary,
-#cms-blog .imm-article-body table[style*="border-style: none"] h3 a.btn.btn-primary span {
+#cms-blog .imm-article-body table[style*="border-style: none"] h3 a.btn.btn-primary span,
+#cms-blog .imm-article-body table:has(a.btn.btn-primary) .imm-hl-3 a.btn.btn-primary,
+#cms-blog .imm-article-body table:has(a.btn.btn-primary) .imm-hl-3 a.btn.btn-primary span,
+#cms-blog .imm-article-body table[style*="border-style:none"] .imm-hl-3 a.btn.btn-primary,
+#cms-blog .imm-article-body table[style*="border-style:none"] .imm-hl-3 a.btn.btn-primary span,
+#cms-blog .imm-article-body table[style*="border-style: none"] .imm-hl-3 a.btn.btn-primary,
+#cms-blog .imm-article-body table[style*="border-style: none"] .imm-hl-3 a.btn.btn-primary span {
   color: inherit !important;
   font: inherit !important;
   font-size: inherit !important;
@@ -2625,7 +2708,10 @@ html[data-theme="dark"] #cms-blog .imm-comment-notice.is-error {
 }
 #cms-blog .imm-article-body table:has(a.btn.btn-primary) h3:has(> a.btn.btn-primary),
 #cms-blog .imm-article-body table[style*="border-style:none"] h3:has(> a.btn.btn-primary),
-#cms-blog .imm-article-body table[style*="border-style: none"] h3:has(> a.btn.btn-primary) {
+#cms-blog .imm-article-body table[style*="border-style: none"] h3:has(> a.btn.btn-primary),
+#cms-blog .imm-article-body table:has(a.btn.btn-primary) .imm-hl-3:has(> a.btn.btn-primary),
+#cms-blog .imm-article-body table[style*="border-style:none"] .imm-hl-3:has(> a.btn.btn-primary),
+#cms-blog .imm-article-body table[style*="border-style: none"] .imm-hl-3:has(> a.btn.btn-primary) {
   margin: .55rem 0 0 !important;
   text-align: center !important;
 }
@@ -2706,7 +2792,11 @@ html[data-theme="dark"] #cms-blog .imm-comment-notice.is-error {
   #cms-blog .imm-article-body table[style*="border-style:none"] .imm-offer-cta,
   #cms-blog .imm-article-body table[style*="border-style: none"] p,
   #cms-blog .imm-article-body table[style*="border-style: none"] .text-center,
-  #cms-blog .imm-article-body table[style*="border-style: none"] .imm-offer-cta {
+  #cms-blog .imm-article-body table[style*="border-style: none"] .imm-offer-cta,
+#cms-blog .imm-article-body table:has(.pagination_buttons) .imm-hl-3,
+#cms-blog .imm-article-body table:has(a.btn.btn-primary) .imm-hl-3,
+#cms-blog .imm-article-body table[style*="border-style:none"] .imm-hl-3,
+#cms-blog .imm-article-body table[style*="border-style: none"] .imm-hl-3 {
     text-align: center !important;
   }
   #cms-blog .imm-article-body table:has(.pagination_buttons) .pagination_buttons a.btn.btn-primary,
@@ -2731,7 +2821,11 @@ html[data-theme="dark"] #cms-blog .imm-article-body table[style*="border-style: 
 html[data-theme="dark"] #cms-blog .imm-article-body table:has(.pagination_buttons) h3,
 html[data-theme="dark"] #cms-blog .imm-article-body table:has(a.btn.btn-primary) h3,
 html[data-theme="dark"] #cms-blog .imm-article-body table[style*="border-style:none"] h3,
-html[data-theme="dark"] #cms-blog .imm-article-body table[style*="border-style: none"] h3 {
+html[data-theme="dark"] #cms-blog .imm-article-body table[style*="border-style: none"] h3,
+html[data-theme="dark"] #cms-blog .imm-article-body table:has(.pagination_buttons) .imm-hl-3,
+html[data-theme="dark"] #cms-blog .imm-article-body table:has(a.btn.btn-primary) .imm-hl-3,
+html[data-theme="dark"] #cms-blog .imm-article-body table[style*="border-style:none"] .imm-hl-3,
+html[data-theme="dark"] #cms-blog .imm-article-body table[style*="border-style: none"] .imm-hl-3 {
   color: #e8e6e1 !important;
   background: transparent !important;
 }
@@ -2742,7 +2836,15 @@ html[data-theme="dark"] #cms-blog .imm-article-body table:has(a.btn.btn-primary)
 html[data-theme="dark"] #cms-blog .imm-article-body table[style*="border-style:none"] h3 a:not(.btn),
 html[data-theme="dark"] #cms-blog .imm-article-body table[style*="border-style:none"] h3 a:not(.btn) span,
 html[data-theme="dark"] #cms-blog .imm-article-body table[style*="border-style: none"] h3 a:not(.btn),
-html[data-theme="dark"] #cms-blog .imm-article-body table[style*="border-style: none"] h3 a:not(.btn) span {
+html[data-theme="dark"] #cms-blog .imm-article-body table[style*="border-style: none"] h3 a:not(.btn) span,
+html[data-theme="dark"] #cms-blog .imm-article-body table:has(.pagination_buttons) .imm-hl-3 a:not(.btn),
+html[data-theme="dark"] #cms-blog .imm-article-body table:has(.pagination_buttons) .imm-hl-3 a:not(.btn) span,
+html[data-theme="dark"] #cms-blog .imm-article-body table:has(a.btn.btn-primary) .imm-hl-3 a:not(.btn),
+html[data-theme="dark"] #cms-blog .imm-article-body table:has(a.btn.btn-primary) .imm-hl-3 a:not(.btn) span,
+html[data-theme="dark"] #cms-blog .imm-article-body table[style*="border-style:none"] .imm-hl-3 a:not(.btn),
+html[data-theme="dark"] #cms-blog .imm-article-body table[style*="border-style:none"] .imm-hl-3 a:not(.btn) span,
+html[data-theme="dark"] #cms-blog .imm-article-body table[style*="border-style: none"] .imm-hl-3 a:not(.btn),
+html[data-theme="dark"] #cms-blog .imm-article-body table[style*="border-style: none"] .imm-hl-3 a:not(.btn) span {
   color: #c5d4de !important;
   text-decoration-color: #8eb4c9 !important;
 }
@@ -5924,7 +6026,9 @@ html[data-theme="dark"] #cms-blog .imm-article-body mark {
   }
   #cms-blog .imm-article-body h2,
   #cms-blog .imm-article-body h3,
-  #cms-blog .imm-article-body h4 {
+  #cms-blog .imm-article-body h4,
+#cms-blog .imm-article-body .imm-hl-3,
+#cms-blog .imm-article-body .imm-hl-4 {
     text-align: center !important;
   }
   #cms-blog .imm-article-body img,
@@ -6278,8 +6382,10 @@ html[data-theme="dark"] #cms-blog .imm-article-body > div[style*="border:"] {
     line-height: 1.74 !important;
   }
   #cms-blog .imm-article-body h2 { font-size: clamp(26px, 7vw, 36px) !important; }
-  #cms-blog .imm-article-body h3 { font-size: clamp(28px, 7.2vw, 35px) !important; }
-  #cms-blog .imm-article-body h4 { font-size: clamp(22px, 5.8vw, 28px) !important; }
+  #cms-blog .imm-article-body h3,
+#cms-blog .imm-article-body .imm-hl-3 { font-size: clamp(28px, 7.2vw, 35px) !important; }
+  #cms-blog .imm-article-body h4,
+#cms-blog .imm-article-body .imm-hl-4 { font-size: clamp(22px, 5.8vw, 28px) !important; }
   #cms-blog .imm-article-body img,
   #cms-blog .imm-article-body figure,
   #cms-blog .imm-article-body video,
@@ -6324,7 +6430,8 @@ html[data-theme="dark"] #cms-blog .imm-article-body > div[style*="border:"] {
 
 /* Article headings: center h2 / h3. */
 #cms-blog .imm-article-body h2,
-#cms-blog .imm-article-body h3 {
+#cms-blog .imm-article-body h3,
+#cms-blog .imm-article-body .imm-hl-3 {
   text-align: center !important;
 }
 
@@ -6370,7 +6477,9 @@ html[data-theme="dark"] #cms-blog .imm-article-body > div[style*="border:"] {
   font-weight: 500 !important;
 }
 #cms-blog .imm-article-body div[style*="border-left"] > h4,
-#cms-blog .imm-article-body div[style*="border-left"] > h3 {
+#cms-blog .imm-article-body div[style*="border-left"] > h3,
+#cms-blog .imm-article-body div[style*="border-left"] > .imm-hl-4,
+#cms-blog .imm-article-body div[style*="border-left"] > .imm-hl-3 {
   margin: 0 0 .55em !important;
   color: #1a1714 !important;
   font-family: var(--imm-font-heading) !important;
@@ -6403,7 +6512,9 @@ html[data-theme="dark"] #cms-blog .imm-article-body > div[style*="border-left"] 
 }
 html[data-theme="dark"] #cms-blog .imm-article-body div[style*="border-left"] > p:first-child:has(> strong:only-child),
 html[data-theme="dark"] #cms-blog .imm-article-body div[style*="border-left"] > h4,
-html[data-theme="dark"] #cms-blog .imm-article-body div[style*="border-left"] > h3 {
+html[data-theme="dark"] #cms-blog .imm-article-body div[style*="border-left"] > h3,
+html[data-theme="dark"] #cms-blog .imm-article-body div[style*="border-left"] > .imm-hl-4,
+html[data-theme="dark"] #cms-blog .imm-article-body div[style*="border-left"] > .imm-hl-3 {
   color: #f2f1ed !important;
 }
 html[data-theme="dark"] #cms-blog .imm-article-body div[style*="border-left"] > span {
@@ -9452,7 +9563,7 @@ html[data-theme="dark"] #cms-blog .imm-article-reading-layout .imm-article-meta 
   #cms-blog .imm-article-meta .imm-article-stats__value { font-size: 14px; }
   #cms-blog .imm-article-meta .imm-article-stats__label { font-size: 14px; }
 }
-#cms-blog .imm-article-body :is(h1,h2,h3,h4,h5,h6) + :is(h1,h2,h3,h4,h5,h6) { margin-top: .65em !important; }
+#cms-blog .imm-article-body :is(h1,h2,h3,h4,h5,h6,.imm-callout-title) + :is(h1,h2,h3,h4,h5,h6,.imm-callout-title) { margin-top: .65em !important; }
 #cms-blog .imm-article-body { display: flow-root; }
 @media (min-width: 768px) {
   #cms-blog .imm-article-body img:is([align="right"],[style*="float:right"],[style*="float: right"]):not([src*="info-78x70"]) { float: right !important; max-width: 42% !important; height: auto !important; margin: .25em 0 1em 1.5em !important; }
@@ -9462,12 +9573,12 @@ html[data-theme="dark"] #cms-blog .imm-article-reading-layout .imm-article-meta 
   #cms-blog .imm-article-body img:is([align="right"],[align="left"],[style*="float"]):not([src*="info-78x70"]) { float: none !important; max-width: 100% !important; margin: 1.2em auto !important; }
 }
 /* Tighter rhythm for headings inside editorial content. */
-#cms-blog .imm-article-body :is(h2,h3,h4,h5,h6),
-#product-info .imm-product__description :is(h2,h3,h4,h5,h6) {
+#cms-blog .imm-article-body :is(h2,h3,h4,h5,h6,.imm-callout-title),
+#product-info .imm-product__description :is(h2,h3,h4,h5,h6,.imm-callout-title) {
   margin-top: 1.3em !important;
   margin-bottom: .45em !important;
 }
-#cms-blog .imm-article-body :is(h2,h3,h4,h5,h6) + :is(h2,h3,h4,h5,h6),
-#product-info .imm-product__description :is(h2,h3,h4,h5,h6) + :is(h2,h3,h4,h5,h6) {
+#cms-blog .imm-article-body :is(h2,h3,h4,h5,h6,.imm-callout-title) + :is(h2,h3,h4,h5,h6,.imm-callout-title),
+#product-info .imm-product__description :is(h2,h3,h4,h5,h6,.imm-callout-title) + :is(h2,h3,h4,h5,h6,.imm-callout-title) {
   margin-top: .55em !important;
 }
