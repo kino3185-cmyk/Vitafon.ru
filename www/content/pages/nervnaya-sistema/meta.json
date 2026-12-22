@@ -11,7 +11,7 @@
    "date": "обновлено 24.09.2026",
    "datetime": "",
    "tag": "Деменция",
-   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/article-demencia-t-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/article-demencia-t-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Деменция: общие сведения и физиотерапия при хронической ишемии мозга\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/article-demencia-t-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/article-demencia-t-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/article-demencia-t-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Деменция: общие сведения и физиотерапия при хронической ишемии мозга\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/article-demencia-t-720x540-cover.webp\" width=\"720\"/>\n</source></picture>\n",
    "title": "Деменция: общие сведения и физиотерапия при хронической ишемии мозга",
    "excerpt": "Деменция, ухудшение памяти, снижение внимания, головокружение и когнитивные нарушения могут быть признаками серьезных нейродегенеративных и сосудистых процессов в головном мозге. Узнайте о современных методах поддержки работы мозга, стимуляции глимфатичес",
    "_tpl": "article/card"

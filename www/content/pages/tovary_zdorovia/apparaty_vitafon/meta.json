@@ -128,7 +128,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-5-bazovyj-matrac-orpo",
    "name": "Витафон-5 (стандартная комплектация) + Матрац ОРПО",
-   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-5-standart-ORPO-250x250.webp",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-5-standart-orpo-250x250.webp",
    "text": "Витафон-5 + виброакустический матрац общей ресурсной поддержки организма (ОРПО) – это оптимальная комплектация последнего поколения инновационных медицинских аппаратов \"Витафон\".",
    "rating_html": "<div aria-label=\"Рейтинг 4.8 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>4.8</span>\n</div>",
    "price": "29 500₽",
@@ -138,7 +138,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-5-rasshir-matrac-orpo",
    "name": "Витафон-5 (расширенная комплектация) + Матрац ОРПО",
-   "image": "{{B}}/image/cache/catalog/products-transparant/mr_vitafon-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/mr-vitafon-250x250.webp",
    "text": "Витафон-5 + матрац ОРПО – максимальная комплектация.",
    "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
    "price": "31 540₽",

@@ -8,7 +8,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/matrac-orpo",
    "name": "Матрац ОРПО",
-   "image": "{{B}}/image/cache/catalog/products-transparant/orpo_matras-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/orpo-matras-250x250.webp",
    "text": "Дополнительная комплектация аппарата \"Витафон-5\".  Применяется только совместно с блоком управления, входящим в комплект аппарата \"Витафон-5\".",
    "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
    "price": "15 250₽",
@@ -18,7 +18,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/polumatrac-orpo",
    "name": "Виброакустический корсет",
-   "image": "{{B}}/image/cache/catalog/products-transparant/mc_korset-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/mc-korset-250x250.webp",
    "text": "Дополнительная комплектация аппарата \"Витафон-5\".  Применяется только совместно с блоком управления, входящим в комплект аппарата \"Витафон-5\".",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
    "price": "9 400₽",
@@ -28,7 +28,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/blok_upravleniya_vitafon-5",
    "name": "Блок управления медицинского аппарата Витафон-5",
-   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon5-block-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon5-block-250x250.webp",
    "text": "Приобретение дополнительного блока управления Витафон-5 может позволить в два и более раза снизить время процедур.",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
    "price": "10 600₽",
@@ -38,7 +38,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/korset-i-blok-vitafon-5",
    "name": "Виброакустический корсет с блоком управления Витафон-5",
-   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-stripe-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-stripe-250x250.webp",
    "text": "Виброакустический корсет с блоком управления – комплект для тех, кто уже имеет аппарат Витафон-5, но хочет иметь дополнительный блок управления для использования отдельно с виброакустическим корсетом.",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
    "price": "17 500₽",
@@ -48,7 +48,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/vibroakusticheskij_matrac_dlya_vitafon-2",
    "name": "Виброакустический матрац для Витафон-2",
-   "image": "{{B}}/image/cache/catalog/products-transparant/weird-case-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/weird-case-250x250.webp",
    "text": "Использование виброакустического матраца с восемью виброфонами для Витафон-2 позволяет проводить процедуры для профилактики и лечения пролежней у лежачих больных.",
    "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
    "price": "2 300₽",
@@ -58,7 +58,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/manzheta_poyasnichno-grudnaya_s_vibrofonami-v1",
    "name": "Манжета для межпозвонковой грыжи c виброфонами В1+В1 к Витафону-5",
-   "image": "{{B}}/image/cache/catalog/products-transparant/different-sizes-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/different-sizes-250x250.webp",
    "text": "Пояснично-грудная манжета предназначена для фиксации виброфонов при лечении грыжи межпозвонкового диска.",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
    "price": "1 300₽",
@@ -68,7 +68,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/manzheta_fiksiruyushhaya_poyasnaya",
    "name": "Манжета фиксирующая поясная",
-   "image": "{{B}}/image/cache/catalog/products-transparant/strap-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/strap-250x250.webp",
    "text": "Манжета фиксирующая поясная подходит для всех аппаратов серии «Витафон» и применяется для установки виброфонов на область почек, а также в области поясницы.",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
    "price": "850₽",
@@ -78,7 +78,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/manzheta-fiksiruyushchaya-pozvonochnaya",
    "name": "Манжета позвоночная (для позвоночника и области почек)",
-   "image": "{{B}}/image/cache/catalog/products-transparant/shield-like-thingy-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/shield-like-thingy-250x250.webp",
    "text": "Манжета фиксирующая для позвоночника и области почек предназначена для фиксации виброфонов аппаратов серии «Витафон» в областях позвоночника, межпозвонковой грыжи и области почек (область K).",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
    "price": "850₽",
@@ -88,7 +88,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/manzheta_fiksiruyushhaya_kombinirovannaya",
    "name": "Манжета урологическая",
-   "image": "{{B}}/image/cache/catalog/products-transparant/butt-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/butt-250x250.webp",
    "text": "Манжета урологическая подходит для всех аппаратов серии «Витафон» и применяется преимущественно при лечении урологических заболеваний, простатите, аденоме, геморрое и запоре.",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
    "price": "850₽",
@@ -98,7 +98,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/manzheta-plechevaya",
    "name": "Манжета фиксирующая плечевая",
-   "image": "{{B}}/image/cache/catalog/products-transparant/armmmmmmhmhmhm-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/armmmmmmhmhmhm-250x250.webp",
    "text": "Манжета плечевая предназначена для удобства фиксации виброфонов аппаратов серии Витафон на плечевом суставе.  Возможна фиксация 2 и 4 виброфонов одновременно.",
    "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
    "price": "850₽",
@@ -108,7 +108,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/nabor_fiksiruyushhih_manzhet_dlya_ruk_i_nog",
    "name": "Набор фиксирующих манжет для рук и ног",
-   "image": "{{B}}/image/cache/catalog/products-transparant/many_straps-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/many-straps-250x250.webp",
    "text": "Набор фиксирующих манжет для рук и ног подходит для всех аппаратов серии «Витафон» и применяется для установки виброфонов на руки и ноги.",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
    "price": "850₽",
@@ -118,7 +118,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/mnogofunkcionalnyj-komplekt-manzhet",
    "name": "Многофункциональный комплект фиксирующих манжет: для рук, ног и пояса",
-   "image": "{{B}}/image/cache/catalog/products-transparant/lotta-straps-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/lotta-straps-250x250.webp",
    "text": "Многофункциональный комплект фиксирующих манжет предназначен для фиксации виброфонов аппаратов серии «Витафон» на туловище и конечностях взрослых и детей.",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
    "price": "950₽",
@@ -128,7 +128,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/manzheta-dlya-kolennogo-sustava",
    "name": "Манжета фиксирующая для коленного сустава",
-   "image": "{{B}}/image/cache/catalog/products-transparant/knee_pad_que_question_mark-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/knee-pad-que-question-mark-250x250.webp",
    "text": "Манжета предназначена для фиксации одновременно 4 виброфонов аппаратов \"Витафон-2\" и \"Витафон-5\" или двух аппаратов \"Витафон\" и \"Витафон-Т\".",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
    "price": "850₽",
@@ -138,7 +138,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/mini-manzheta",
    "name": "Мини-манжета",
-   "image": "{{B}}/image/cache/catalog/products-transparant/manzheta-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/manzheta-250x250.webp",
    "text": "Мини-манжета состоит из двух съемных небольших карманов, в которые вставляются виброфоны, а также элемента, который позволяет зафиксировать карманы.",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
    "price": "430₽",
@@ -158,7 +158,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/vibrofony-v1",
    "name": "Виброфоны В1",
-   "image": "{{B}}/image/cache/catalog/products-transparant/vibrofon-v1-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vibrofon-v1-250x250.webp",
    "text": "Дополнительные сдвоенные виброфоны В1 (белая маркировка) к аппарату «Витафон-5».",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
    "price": "890₽",
@@ -168,7 +168,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/vibrofony-v2",
    "name": "Виброфоны В2",
-   "image": "{{B}}/image/cache/catalog/products-transparant/vibrofon-v2-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vibrofon-v2-250x250.webp",
    "text": "Дополнительные сдвоенные виброфоны В2 (зеленая маркировка) к аппарату «Витафон-5».",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
    "price": "890₽",
@@ -228,7 +228,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/odinochnyj_vibrofon_s_povyshennoj_amplitudoj_mikrovibracii",
    "name": "Одиночный виброфон с повышенной амплитудой микровибрации",
-   "image": "{{B}}/image/cache/catalog/products-transparant/nosferatu-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/nosferatu-250x250.webp",
    "text": "",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
    "price": "390₽",
@@ -238,7 +238,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/termofon",
    "name": "Термофон инфракрасный одиночный",
-   "image": "{{B}}/image/cache/catalog/products-transparant/red-vibrofon-IR-que-question-mark-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/red-vibrofon-ir-que-question-mark-250x250.webp",
    "text": "Дополнительный термофон - одиночный инфракрасный излучатель к аппарату «Витафон-2».",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
    "price": "990₽",

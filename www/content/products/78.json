@@ -21,15 +21,15 @@
   "thumbs": [
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/78/product-78-01-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/78/product-78-01-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/78/product-78-01-74x74.webp"
    },
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/78/product-78-02-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/78/product-78-02-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/78/product-78-02-74x74.webp"
    },
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/78/product-78-03-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/78/product-78-03-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/78/product-78-03-74x74.webp"
    }
   ]
  },

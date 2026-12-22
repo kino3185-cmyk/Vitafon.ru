@@ -11,7 +11,7 @@
    "date": "обновлено 02.10.2026",
    "datetime": "",
    "tag": "Артрит / артроз",
-   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/artrit/article-arthritis-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/artrit/article-arthritis-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное лечение суставов, синовита, артрита и артроза\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/artrit/article-arthritis-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/artrit/article-arthritis-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/artrit/article-arthritis-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное лечение суставов, синовита, артрита и артроза\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/artrit/article-arthritis-720x540-cover.webp\" width=\"720\"/>\n</source></picture>\n",
    "title": "Эффективное лечение суставов, синовита, артрита и артроза",
    "excerpt": "Боль в суставах при артрите и артрозе: симптомы, причины, лечение без операции, фонирование и методы поддержки восстановления суставов.",
    "_tpl": "article/card"
@@ -22,7 +22,7 @@
    "date": "обновлено 24.09.2026",
    "datetime": "",
    "tag": "Пролежни",
-   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/prolezhni/prolegni-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/prolezhni/prolegni-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное средство от пролежней в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/prolezhni/prolegni-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/prolezhni/prolegni-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/prolezhni/prolegni-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное средство от пролежней в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/prolezhni/prolegni-720x540-cover.webp\" width=\"720\"/>\n</source></picture>\n",
    "title": "Эффективное средство от пролежней в домашних условиях",
    "excerpt": "Когда речь идет о лечении пролежней, часто возникающих на теле у лежачих больных, очень важно вовремя принять эффективные меры. Гораздо проще справиться с поверхностными повреждениями кожи, чем лечить глубокие язвы",
    "_tpl": "article/card"
@@ -33,7 +33,7 @@
    "date": "обновлено 09.09.2026",
    "datetime": "",
    "tag": "Синусит (гайморит)",
-   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/Gajmorit/lechenie-haimoritis-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Gajmorit/lechenie-haimoritis-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективные способы лечения гайморита\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/Gajmorit/lechenie-haimoritis-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/Gajmorit/lechenie-haimoritis-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Gajmorit/lechenie-haimoritis-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективные способы лечения гайморита\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/Gajmorit/lechenie-haimoritis-720x540-cover.webp\" width=\"720\"/>\n</source></picture>\n",
    "title": "Эффективные способы лечения гайморита",
    "excerpt": "Заболевание само по себе не пройдет, поэтому лечение гайморита является обязательным! Вылечить его без осложнений можно только применяя эффективные способы",
    "_tpl": "article/card"

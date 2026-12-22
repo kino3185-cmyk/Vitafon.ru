@@ -22,7 +22,7 @@
    "date": "обновлено 09.09.2026",
    "datetime": "",
    "tag": "Виброакустический метод",
-   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-freddie-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-freddie-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Система нейромышечной амортизации организма\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-freddie-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-freddie-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-freddie-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Система нейромышечной амортизации организма\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-freddie-720x540-cover.webp\" width=\"720\"/>\n</source></picture>\n",
    "title": "Система нейромышечной амортизации организма",
    "excerpt": "Нейромышечная амортизация - это система организма, защищающая суставы и позвоночник от разрушительного воздействия ударных нагрузок при повседневной жизни",
    "_tpl": "article/card"
@@ -33,7 +33,7 @@
    "date": "обновлено 09.09.2026",
    "datetime": "",
    "tag": "Об очищении организма",
-   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-cleanse-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-cleanse-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Что важно знать об очищении организма\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-cleanse-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-cleanse-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-cleanse-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Что важно знать об очищении организма\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-cleanse-720x540-cover.webp\" width=\"720\"/>\n</source></picture>\n",
    "title": "Что важно знать об очищении организма",
    "excerpt": "Что важно знать про очищение организма? Необходимо понимать, что очищение организма происходит на клеточном уровне. Наша задача помочь организму решить эту не простую проблему",
    "_tpl": "article/card"
@@ -44,7 +44,7 @@
    "date": "обновлено 09.09.2026",
    "datetime": "",
    "tag": "Об иммунитете",
-   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-bakterii-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-bakterii-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Что важно знать про иммунитет\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-bakterii-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-bakterii-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-bakterii-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Что важно знать про иммунитет\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-bakterii-720x540-cover.webp\" width=\"720\"/>\n</source></picture>\n",
    "title": "Что важно знать про иммунитет",
    "excerpt": "Что важно знать об иммунитете: функции иммунной системы, факторы снижения защиты организма и способы поддержать здоровье.",
    "_tpl": "article/card"
@@ -55,7 +55,7 @@
    "date": "обновлено 02.10.2026",
    "datetime": "",
    "tag": "Виброакустический метод",
-   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/phonirovanie-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/phonirovanie-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Что такое фонирование?\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/phonirovanie-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/phonirovanie-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/phonirovanie-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Что такое фонирование?\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/phonirovanie-720x540-cover.webp\" width=\"720\"/>\n</source></picture>\n",
    "title": "Что такое фонирование?",
    "excerpt": "Фонирование приборами Витафон: физиотерапевтические процедуры для улучшения лимфотока и кровотока при артрите, артрозе, болях в спине и реабилитации.",
    "_tpl": "article/card"
@@ -66,7 +66,7 @@
    "date": "обновлено 02.10.2026",
    "datetime": "",
    "tag": "Об иммунитете",
-   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet2-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet2-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное лечение вирусных инфекций в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet2-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet2-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet2-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное лечение вирусных инфекций в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet2-720x540-cover.webp\" width=\"720\"/>\n</source></picture>\n",
    "title": "Эффективное лечение вирусных инфекций в домашних условиях",
    "excerpt": "Смертность от вирусных заболеваний превышает смертность от всех войн и тоталитарных режимов вместе взятых за всю историю человечества. Только испанский грипп в начале 20 века унес около 100 млн. жизней.",
    "_tpl": "article/card"
@@ -77,7 +77,7 @@
    "date": "обновлено 09.09.2026",
    "datetime": "",
    "tag": "Об иммунитете",
-   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/article-immunity-adults-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/article-immunity-adults-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективные способы поднять иммунитет взрослому\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/article-immunity-adults-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/article-immunity-adults-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/article-immunity-adults-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективные способы поднять иммунитет взрослому\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/article-immunity-adults-720x540-cover.webp\" width=\"720\"/>\n</source></picture>\n",
    "title": "Эффективные способы поднять иммунитет взрослому",
    "excerpt": "Как поднять иммунитет взрослому? Такой вопрос возникает при постоянном ухудшении здоровья. Определенно можно сказать, что поднимать необходимо без таблеток",
    "_tpl": "article/card"
@@ -88,7 +88,7 @@
    "date": "обновлено 09.09.2026",
    "datetime": "",
    "tag": "Тонзиллит (ангина)",
-   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-angina-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-angina-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Ангина у ребенка - стоит задуматься!\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-angina-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-angina-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-angina-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Ангина у ребенка - стоит задуматься!\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-angina-720x540-cover.webp\" width=\"720\"/>\n</source></picture>\n",
    "title": "Ангина у ребенка - стоит задуматься!",
    "excerpt": "У ребенка болит горло, и мы думаем – опять ангина! Иногда даже начинаем самостоятельно лечить его антибиотиками, порой несколько раз в год. Хотя в большинстве случаев речь идет о банальной вирусной инфекции, при которой антибиотики не принесут ничего кром",
    "_tpl": "article/card"
@@ -99,7 +99,7 @@
    "date": "обновлено 24.09.2026",
    "datetime": "",
    "tag": "Тонзиллит (ангина)",
-   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-angina8-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-angina8-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Быстрое и безопасное лечение ангины в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-angina8-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-angina8-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-angina8-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Быстрое и безопасное лечение ангины в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-angina8-720x540-cover.webp\" width=\"720\"/>\n</source></picture>\n",
    "title": "Быстрое и безопасное лечение ангины в домашних условиях",
    "excerpt": "Как лечить ангину в домашних условиях? Могут ли помочь полоскания, ингаляции, компрессы и т.п.? Нередко можно читать в Интернет различные советы, благодаря которым люди справились с ангиной без обращения к врачам и назначения лекарств",
    "_tpl": "article/card"
@@ -110,7 +110,7 @@
    "date": "обновлено 16.09.2026",
    "datetime": "",
    "tag": "Тонзиллит (ангина)",
-   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-angina2-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-angina2-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Виды ангин и их лечение\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-angina2-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-angina2-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-angina2-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Виды ангин и их лечение\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-angina2-720x540-cover.webp\" width=\"720\"/>\n</source></picture>\n",
    "title": "Виды ангин и их лечение",
    "excerpt": "Ангина может погубить Ваше здоровье на всю жизнь своими последствиями, если ее не лечить или лечить недостаточно. Ангина может поразить сердце, разрушить суставы и почки",
    "_tpl": "article/card"

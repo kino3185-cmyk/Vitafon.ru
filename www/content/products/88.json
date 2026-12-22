@@ -15,49 +15,49 @@
  "gallery": {
   "main": {
    "href": "{{B}}/image/cache/catalog/products-transparant/vitafon5-block-800x800.png",
-   "src": "{{B}}/image/cache/catalog/products-transparant/vitafon5-block-500x500.png",
+   "src": "{{B}}/image/cache/catalog/products-transparant/vitafon5-block-500x500.webp",
    "title": "Блок управления медицинского аппарата Витафон-5"
   },
   "thumbs": [
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/88/product-88-02-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/88/product-88-02-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/88/product-88-02-74x74.webp"
    },
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/88/product-88-03-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/88/product-88-03-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/88/product-88-03-74x74.webp"
    },
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/88/product-88-04-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/88/product-88-04-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/88/product-88-04-74x74.webp"
    },
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/88/product-88-05-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/88/product-88-05-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/88/product-88-05-74x74.webp"
    },
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/88/product-88-06-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/88/product-88-06-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/88/product-88-06-74x74.webp"
    },
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/88/product-88-07-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/88/product-88-07-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/88/product-88-07-74x74.webp"
    },
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/88/product-88-08-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/88/product-88-08-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/88/product-88-08-74x74.webp"
    },
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/88/product-88-09-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/88/product-88-09-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/88/product-88-09-74x74.webp"
    },
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/88/product-88-10-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/88/product-88-10-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/88/product-88-10-74x74.webp"
    },
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/88/product-88-11-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/88/product-88-11-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/88/product-88-11-74x74.webp"
    }
   ]
  },
@@ -89,7 +89,7 @@
    "Отзывы (0)"
   ]
  ],
- "description": "<div id=\"hr2\">\n<style scoped=\"scoped\" type=\"text/css\">#hr2 hr {\n\n    border: 0;\n\n    height: 1px;\n\n    background-image: -webkit-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:    -moz-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:     -ms-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:      -o-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n}\n\n</style>\n<hr/>\n<p style=\"text-align: center;\"><span style=\"font-size:18px;\">Подробная информация об использовании аппарата Витафон-5 изложена в <a href=\"{{B}}/nauchnaya_osnova/vitafon_instrukciya_po_primeneniyu\" target=\"_blank\" title=\"Витафон-5 инструкция по применению\">инструкции и методиках фонирования</a>.</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size:18px;\">Гарантийный срок - 1 год.</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size:18px;\">Срок службы - не менее 5 лет.</span></p>\n<hr/>\n<p> </p>\n<p><span style=\"font-size:18px;\"><strong><img alt=\"Перезвоните мне!\" src=\"{{B}}/image/data/Posts/%20%D1%81%20%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D0%BE%D0%BC.jpg\" style=\"width: 200px; height: 179px; float: left;\" title=\"Перезвоните мне!\"/>          Если у Вас возникли вопросы</strong></span></p>\n<p><span style=\"font-size:18px;\"><strong>     оставьте заявку на обратный звонок</strong></span></p>\n<p> </p>\n<div id=\"callback\">\n<div><strong><strong><button class=\"btn-callback mmr-callback-trigger\" type=\"button\">Перезвоните мне!</button></strong></strong></div>\n</div>\n<p> </p>\n<p><span style=\"font-size:18px;\"><strong>      и мы обязательно перезвоним Вам!</strong></span></p>\n<p> </p>\n<hr/>\n<p> </p>\n</div>\n<p> </p>\n",
+ "description": "<div id=\"hr2\">\n<style scoped=\"scoped\" type=\"text/css\">#hr2 hr {\n\n    border: 0;\n\n    height: 1px;\n\n    background-image: -webkit-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:    -moz-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:     -ms-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:      -o-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n}\n\n</style>\n<hr/>\n<p style=\"text-align: center;\"><span style=\"font-size:18px;\">Подробная информация об использовании аппарата Витафон-5 изложена в <a href=\"{{B}}/nauchnaya_osnova/vitafon_instrukciya_po_primeneniyu\" target=\"_blank\" title=\"Витафон-5 инструкция по применению\">инструкции и методиках фонирования</a>.</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size:18px;\">Гарантийный срок - 1 год.</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size:18px;\">Срок службы - не менее 5 лет.</span></p>\n<hr/>\n<p> </p>\n<p><span style=\"font-size:18px;\"><strong><img alt=\"Перезвоните мне!\" src=\"{{B}}/image/data/Posts/s-telefonom.webp\" style=\"width: 200px; height: 179px; float: left;\" title=\"Перезвоните мне!\"/>          Если у Вас возникли вопросы</strong></span></p>\n<p><span style=\"font-size:18px;\"><strong>     оставьте заявку на обратный звонок</strong></span></p>\n<p> </p>\n<div id=\"callback\">\n<div><strong><strong><button class=\"btn-callback mmr-callback-trigger\" type=\"button\">Перезвоните мне!</button></strong></strong></div>\n</div>\n<p> </p>\n<p><span style=\"font-size:18px;\"><strong>      и мы обязательно перезвоним Вам!</strong></span></p>\n<p> </p>\n<hr/>\n<p> </p>\n</div>\n<p> </p>\n",
  "related": [
   {
    "href": "{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon",
@@ -129,7 +129,7 @@
   }
  ],
  "related_title": "С этим товаром также смотрят",
- "modal_image": "{{B}}/image/cache/catalog/products-transparant/vitafon5-block-500x500.png",
+ "modal_image": "{{B}}/image/cache/catalog/products-transparant/vitafon5-block-500x500.webp",
  "modal_price_html": "<p class=\"imm-product-order-dialog__price\">10 600₽</p>",
  "reviews_pages": {
   "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",

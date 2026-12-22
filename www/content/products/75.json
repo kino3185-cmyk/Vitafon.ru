@@ -15,25 +15,25 @@
  "gallery": {
   "main": {
    "href": "{{B}}/image/cache/catalog/products-transparant/many_straps-800x800.png",
-   "src": "{{B}}/image/cache/catalog/products-transparant/many_straps-500x500.png",
+   "src": "{{B}}/image/cache/catalog/products-transparant/many-straps-500x500.webp",
    "title": "Набор фиксирующих манжет для рук и ног"
   },
   "thumbs": [
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/75/product-75-01-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/75/product-75-01-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/75/product-75-01-74x74.webp"
    },
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/75/product-75-02-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/75/product-75-02-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/75/product-75-02-74x74.webp"
    },
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/75/product-75-03-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/75/product-75-03-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/75/product-75-03-74x74.webp"
    },
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/75/product-75-04-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/75/product-75-04-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/75/product-75-04-74x74.webp"
    }
   ]
  },
@@ -65,7 +65,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/matrac-orpo",
    "name": "Матрац ОРПО",
-   "image": "{{B}}/image/cache/catalog/products-transparant/orpo_matras-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/orpo-matras-250x250.webp",
    "text": "Матрац ОРПО является дополнением к аппарату Витафон-5, так как использует блок управления аппарата.\n..",
    "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
    "price": "15 250₽",
@@ -74,7 +74,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/manzheta_poyasnichno-grudnaya_s_vibrofonami-v1",
    "name": "Манжета для межпозвонковой грыжи c виброфонами В1+В1 к Витафону-5",
-   "image": "{{B}}/image/cache/catalog/products-transparant/different-sizes-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/different-sizes-250x250.webp",
    "text": "Пояснично-грудная манжета предназначена для фиксации виброфонов при лечении грыжи межпозвонкового ди..",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
    "price": "1 300₽",
@@ -83,7 +83,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/manzheta_fiksiruyushhaya_poyasnaya",
    "name": "Манжета фиксирующая поясная",
-   "image": "{{B}}/image/cache/catalog/products-transparant/strap-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/strap-250x250.webp",
    "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей.\n\n\n\nМанжета состоит из ремня..",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
    "price": "850₽",
@@ -92,7 +92,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/manzheta_fiksiruyushhaya_kombinirovannaya",
    "name": "Манжета урологическая",
-   "image": "{{B}}/image/cache/catalog/products-transparant/butt-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/butt-250x250.webp",
    "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей.\n\n\n\nМанжета состоит из трех ..",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
    "price": "850₽",
@@ -100,7 +100,7 @@
   }
  ],
  "related_title": "С этим товаром также смотрят",
- "modal_image": "{{B}}/image/cache/catalog/products-transparant/many_straps-500x500.png",
+ "modal_image": "{{B}}/image/cache/catalog/products-transparant/many-straps-500x500.webp",
  "modal_price_html": "<p class=\"imm-product-order-dialog__price\">850₽</p>",
  "reviews_pages": {
   "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",

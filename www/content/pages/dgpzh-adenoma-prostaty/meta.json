@@ -11,7 +11,7 @@
    "date": "обновлено 02.10.2026",
    "datetime": "",
    "tag": "ДГПЖ (аденома простаты)",
-   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/adenoma/article-lechenie-ademoni-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/adenoma/article-lechenie-ademoni-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения аденомы простаты Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/adenoma/article-lechenie-ademoni-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/adenoma/article-lechenie-ademoni-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/adenoma/article-lechenie-ademoni-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения аденомы простаты Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/adenoma/article-lechenie-ademoni-720x540-cover.webp\" width=\"720\"/>\n</source></picture>\n",
    "title": "Методика лечения аденомы простаты Витафоном",
    "excerpt": "Представляем официальную методику лечения аденомы простаты (доброкачественной гиперплазии предстательной железы (ДГПЖ)) при помощи медицинских аппаратов Витафон",
    "_tpl": "article/card"
@@ -22,7 +22,7 @@
    "date": "обновлено 02.10.2026",
    "datetime": "",
    "tag": "ДГПЖ (аденома простаты)",
-   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/adenoma/article-adenoma-prostati-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/adenoma/article-adenoma-prostati-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное лечение аденомы простаты (ДГПЖ) в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/adenoma/article-adenoma-prostati-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/adenoma/article-adenoma-prostati-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/adenoma/article-adenoma-prostati-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное лечение аденомы простаты (ДГПЖ) в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/adenoma/article-adenoma-prostati-720x540-cover.webp\" width=\"720\"/>\n</source></picture>\n",
    "title": "Эффективное лечение аденомы простаты (ДГПЖ) в домашних условиях",
    "excerpt": "Аденома простаты коварна тем, что опухоль может длительное время, иногда 10 лет, незаметно для человека расти, медленно ухудшая качество жизни, в частности, затрудняя мочеиспускание",
    "_tpl": "article/card"

@@ -11,7 +11,7 @@
    "date": "обновлено 02.10.2026",
    "datetime": "",
    "tag": "Раны",
-   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/Rany/obrabotka-ran-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Rany/obrabotka-ran-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Открытые раны: как обработать, избежать осложнений и ускорить заживление\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/Rany/obrabotka-ran-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/Rany/obrabotka-ran-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Rany/obrabotka-ran-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Открытые раны: как обработать, избежать осложнений и ускорить заживление\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/Rany/obrabotka-ran-720x540-cover.webp\" width=\"720\"/>\n</source></picture>\n",
    "title": "Открытые раны: как обработать, избежать осложнений и ускорить заживление",
    "excerpt": "Как правильно обработать рану, когда обращаться к хирургу, как понять, что началось нагноение, и как Витафон может применяться для поддержки заживления тканей.",
    "_tpl": "article/card"

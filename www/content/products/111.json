@@ -15,45 +15,45 @@
  "gallery": {
   "main": {
    "href": "{{B}}/image/cache/catalog/products-transparant/lotta-straps-800x800.png",
-   "src": "{{B}}/image/cache/catalog/products-transparant/lotta-straps-500x500.png",
+   "src": "{{B}}/image/cache/catalog/products-transparant/lotta-straps-500x500.webp",
    "title": "Многофункциональный комплект фиксирующих манжет: для рук, ног и пояса"
   },
   "thumbs": [
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/111/product-111-01-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/111/product-111-01-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/111/product-111-01-74x74.webp"
    },
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/111/product-111-02-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/111/product-111-02-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/111/product-111-02-74x74.webp"
    },
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/111/product-111-03-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/111/product-111-03-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/111/product-111-03-74x74.webp"
    },
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/111/product-111-04-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/111/product-111-04-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/111/product-111-04-74x74.webp"
    },
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/111/product-111-05-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/111/product-111-05-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/111/product-111-05-74x74.webp"
    },
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/111/product-111-06-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/111/product-111-06-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/111/product-111-06-74x74.webp"
    },
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/111/product-111-07-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/111/product-111-07-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/111/product-111-07-74x74.webp"
    },
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/111/product-111-08-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/111/product-111-08-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/111/product-111-08-74x74.webp"
    },
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/111/product-111-09-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/111/product-111-09-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/111/product-111-09-74x74.webp"
    }
   ]
  },
@@ -80,12 +80,12 @@
    "Отзывы (0)"
   ]
  ],
- "description": "<p style=\"text-align: justify;\">Комплект манжет подойдет для фиксации преобразователей на руках, ногах, а также над такими точками, как M4, M3, M2, M1 (со стороны живота), К, F, E3, E4 (со стороны спины). Манжеты надеваются непосредственно на тело.</p>\n<p style=\"text-align: center;\"><img alt=\"Многофункциональный комплект фиксирующих манжет: для рук, ног и пояса\" src=\"{{B}}/image/data/products/manzhety/komplekt.jpg\" style=\"width: 481px; height: 181px;\" title=\"Многофункциональный комплект фиксирующих манжет: для рук, ног и пояса\"/></p>\n<p style=\"text-align: justify;\">Манжеты легко комбинировать между собой для получения необходимых размеров.</p>\n<p style=\"text-align: center;\"><img alt=\"Объединение ремней манжет многофункционально комплекта\" src=\"{{B}}/image/data/products/manzhety/soedinennye.jpg\" style=\"width: 1024px; height: 177px;\" title=\"Как соединить ремни манжет многофункционального комплекта\"/></p>\n<p style=\"text-align: justify;\">Кармашки можно расположить на одном из ремней или на разных ремнях. Это зависит от конкретной области и индивидуальных размеров пользователя. Положение кармашков выбирают так, чтобы виброфоны оказались в нужном месте конечности или на теле и не мешали зафиксировать манжету. Для хорошего прилегания виброфонов к телу, к конечности, необходимо выполнить легкое натяжение ремня.</p>\n<div id=\"hr2\">\n<style scoped=\"scoped\" type=\"text/css\">#hr2 hr {\n\n    border: 0;\n\n    height: 1px;\n\n    background-image: -webkit-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:    -moz-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:     -ms-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:      -o-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n}\n\n</style>\n<hr/>\n<p style=\"text-align: center;\"><span style=\"font-size:18px;\">Гарантийный срок эксплуатации - 6 месяцев (<a href=\"{{B}}/garantia_remont\" target=\"_blank\" title=\"Гарантия и ремонт\">подробнее о гарантийном обслуживании</a>).</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size:18px;\">Срок службы - не менее 1 года.</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size:18px;\"><a href=\"{{B}}/download/instrukcii/Komplekt-manzhet-mnogofunkcionalnyj-2020.pdf\" target=\"_blank\" title=\"Посмотреть и скачать - Руководство по эксплуатации - Многофункциональный комплект фиксирующих манжет: для рук, ног и пояса\">Посмотреть и скачать Руководство по эксплуатации</a>.</span></p>\n<hr/></div>\n<p> </p>\n",
+ "description": "<p style=\"text-align: justify;\">Комплект манжет подойдет для фиксации преобразователей на руках, ногах, а также над такими точками, как M4, M3, M2, M1 (со стороны живота), К, F, E3, E4 (со стороны спины). Манжеты надеваются непосредственно на тело.</p>\n<p style=\"text-align: center;\"><img alt=\"Многофункциональный комплект фиксирующих манжет: для рук, ног и пояса\" src=\"{{B}}/image/data/products/manzhety/komplekt.webp\" style=\"width: 481px; height: 181px;\" title=\"Многофункциональный комплект фиксирующих манжет: для рук, ног и пояса\"/></p>\n<p style=\"text-align: justify;\">Манжеты легко комбинировать между собой для получения необходимых размеров.</p>\n<p style=\"text-align: center;\"><img alt=\"Объединение ремней манжет многофункционально комплекта\" src=\"{{B}}/image/data/products/manzhety/soedinennye.webp\" style=\"width: 1024px; height: 177px;\" title=\"Как соединить ремни манжет многофункционального комплекта\"/></p>\n<p style=\"text-align: justify;\">Кармашки можно расположить на одном из ремней или на разных ремнях. Это зависит от конкретной области и индивидуальных размеров пользователя. Положение кармашков выбирают так, чтобы виброфоны оказались в нужном месте конечности или на теле и не мешали зафиксировать манжету. Для хорошего прилегания виброфонов к телу, к конечности, необходимо выполнить легкое натяжение ремня.</p>\n<div id=\"hr2\">\n<style scoped=\"scoped\" type=\"text/css\">#hr2 hr {\n\n    border: 0;\n\n    height: 1px;\n\n    background-image: -webkit-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:    -moz-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:     -ms-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n    background-image:      -o-linear-gradient(left, rgba(0,0,0,0), rgba(0,0,0,0.75), rgba(0,0,0,0)); \n\n}\n\n</style>\n<hr/>\n<p style=\"text-align: center;\"><span style=\"font-size:18px;\">Гарантийный срок эксплуатации - 6 месяцев (<a href=\"{{B}}/garantia_remont\" target=\"_blank\" title=\"Гарантия и ремонт\">подробнее о гарантийном обслуживании</a>).</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size:18px;\">Срок службы - не менее 1 года.</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size:18px;\"><a href=\"{{B}}/download/instrukcii/Komplekt-manzhet-mnogofunkcionalnyj-2020.pdf\" target=\"_blank\" title=\"Посмотреть и скачать - Руководство по эксплуатации - Многофункциональный комплект фиксирующих манжет: для рук, ног и пояса\">Посмотреть и скачать Руководство по эксплуатации</a>.</span></p>\n<hr/></div>\n<p> </p>\n",
  "related": [
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/matrac-orpo",
    "name": "Матрац ОРПО",
-   "image": "{{B}}/image/cache/catalog/products-transparant/orpo_matras-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/orpo-matras-250x250.webp",
    "text": "Матрац ОРПО является дополнением к аппарату Витафон-5, так как использует блок управления аппарата.\n..",
    "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
    "price": "15 250₽",
@@ -94,7 +94,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/nabor_fiksiruyushhih_manzhet_dlya_ruk_i_nog",
    "name": "Набор фиксирующих манжет для рук и ног",
-   "image": "{{B}}/image/cache/catalog/products-transparant/many_straps-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/many-straps-250x250.webp",
    "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей.\n\n\n\nКомплект состоит:\n\n\n\n\n\n\t..",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
    "price": "850₽",
@@ -103,7 +103,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/manzheta_fiksiruyushhaya_poyasnaya",
    "name": "Манжета фиксирующая поясная",
-   "image": "{{B}}/image/cache/catalog/products-transparant/strap-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/strap-250x250.webp",
    "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей.\n\n\n\nМанжета состоит из ремня..",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
    "price": "850₽",
@@ -112,7 +112,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/manzheta_fiksiruyushhaya_kombinirovannaya",
    "name": "Манжета урологическая",
-   "image": "{{B}}/image/cache/catalog/products-transparant/butt-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/butt-250x250.webp",
    "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей.\n\n\n\nМанжета состоит из трех ..",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
    "price": "850₽",
@@ -120,7 +120,7 @@
   }
  ],
  "related_title": "С этим товаром также смотрят",
- "modal_image": "{{B}}/image/cache/catalog/products-transparant/lotta-straps-500x500.png",
+ "modal_image": "{{B}}/image/cache/catalog/products-transparant/lotta-straps-500x500.webp",
  "modal_price_html": "<p class=\"imm-product-order-dialog__price\">950₽</p>",
  "reviews_pages": {
   "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",

@@ -15,21 +15,21 @@
  "gallery": {
   "main": {
    "href": "{{B}}/image/cache/catalog/products-transparant/manzheta-800x800.png",
-   "src": "{{B}}/image/cache/catalog/products-transparant/manzheta-500x500.png",
+   "src": "{{B}}/image/cache/catalog/products-transparant/manzheta-500x500.webp",
    "title": "Мини-манжета"
   },
   "thumbs": [
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/114/product-114-01-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/114/product-114-01-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/114/product-114-01-74x74.webp"
    },
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/114/product-114-02-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/114/product-114-02-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/114/product-114-02-74x74.webp"
    },
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/114/product-114-03-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/114/product-114-03-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/114/product-114-03-74x74.webp"
    }
   ]
  },
@@ -61,7 +61,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/matrac-orpo",
    "name": "Матрац ОРПО",
-   "image": "{{B}}/image/cache/catalog/products-transparant/orpo_matras-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/orpo-matras-250x250.webp",
    "text": "Матрац ОРПО является дополнением к аппарату Витафон-5, так как использует блок управления аппарата.\n..",
    "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
    "price": "15 250₽",
@@ -70,7 +70,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/nabor_fiksiruyushhih_manzhet_dlya_ruk_i_nog",
    "name": "Набор фиксирующих манжет для рук и ног",
-   "image": "{{B}}/image/cache/catalog/products-transparant/many_straps-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/many-straps-250x250.webp",
    "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей.\n\n\n\nКомплект состоит:\n\n\n\n\n\n\t..",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
    "price": "850₽",
@@ -79,7 +79,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/manzheta_fiksiruyushhaya_kombinirovannaya",
    "name": "Манжета урологическая",
-   "image": "{{B}}/image/cache/catalog/products-transparant/butt-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/butt-250x250.webp",
    "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей.\n\n\n\nМанжета состоит из трех ..",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
    "price": "850₽",
@@ -88,7 +88,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/vibroakusticheskij_matrac_dlya_vitafon-2",
    "name": "Виброакустический матрац для Витафон-2",
-   "image": "{{B}}/image/cache/catalog/products-transparant/weird-case-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/weird-case-250x250.webp",
    "text": "#hr2 hr {\n\n    border: 0;\n\n    height: 1px;\n\n    background-image: -webkit-linear-gradient(left, rgb..",
    "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
    "price": "2 300₽",
@@ -96,7 +96,7 @@
   }
  ],
  "related_title": "С этим товаром также смотрят",
- "modal_image": "{{B}}/image/cache/catalog/products-transparant/manzheta-500x500.png",
+ "modal_image": "{{B}}/image/cache/catalog/products-transparant/manzheta-500x500.webp",
  "modal_price_html": "<p class=\"imm-product-order-dialog__price\">430₽</p>",
  "reviews_pages": {
   "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",

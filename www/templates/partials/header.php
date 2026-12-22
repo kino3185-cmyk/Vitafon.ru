@@ -14,8 +14,8 @@
 </div>
 <div class="mmr-brand" id="logo">
 <a href="<?= B ?>/">
-<img alt="ИММУНИТЕТ.ОРГ" class="mmr-brand__logo mmr-brand__logo--light" src="<?= B ?>/image/catalog/immunitet-logo-logotypus.png" title="ИММУНИТЕТ.ОРГ"/>
-<img alt="" aria-hidden="true" class="mmr-brand__logo mmr-brand__logo--dark" src="<?= B ?>/image/catalog/immunitet-logo-logotypus-dark.png"/>
+<img alt="ИММУНИТЕТ.ОРГ" class="mmr-brand__logo mmr-brand__logo--light" src="<?= B ?>/image/catalog/immunitet-logo-logotypus.webp" title="ИММУНИТЕТ.ОРГ"/>
+<img alt="" aria-hidden="true" class="mmr-brand__logo mmr-brand__logo--dark" src="<?= B ?>/image/catalog/immunitet-logo-logotypus-dark.webp"/>
 <span>ИММУНИТЕТ.ОРГ</span>
 </a>
 </div>

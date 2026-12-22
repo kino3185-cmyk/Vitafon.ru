@@ -76,3 +76,21 @@ function fix_heading_levels($html)
         return '<h' . $new . $attrs . '>' . $m[4] . '</h' . $new . '>';
     }, $html);
 }
+
+/**
+ * Ленивая загрузка картинок (ТЗ, п. 42): у <img> без атрибута loading ставим
+ * loading="lazy" и decoding="async". Не трогаем то, что видно сразу при открытии:
+ * логотип, главное фото товара и картинки с fetchpriority (обложки статей).
+ */
+function fix_images($html)
+{
+    return preg_replace_callback('#<img\b[^>]*>#i', function ($m) {
+        $tag = $m[0];
+        if (stripos($tag, ' loading=') !== false || stripos($tag, 'fetchpriority') !== false
+            || preg_match('/class="[^"]*(?:mmr-brand__logo|imm-product__gallery-image)/', $tag)) {
+            return $tag;
+        }
+        $add = ' loading="lazy"' . (stripos($tag, ' decoding=') === false ? ' decoding="async"' : '');
+        return preg_replace('#\s*/?>$#', $add . (substr($tag, -2) === '/>' ? '/>' : '>'), $tag, 1);
+    }, $html);
+}

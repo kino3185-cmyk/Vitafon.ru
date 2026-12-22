@@ -21,11 +21,11 @@
   "thumbs": [
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/90/product-90-01-800x800.png",
-    "src": "{{B}}/image/cache/catalog/product-market-full/90/product-90-01-74x74.png"
+    "src": "{{B}}/image/cache/catalog/product-market-full/90/product-90-01-74x74.webp"
    },
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/90/product-90-02-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/90/product-90-02-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/90/product-90-02-74x74.webp"
    }
   ]
  },

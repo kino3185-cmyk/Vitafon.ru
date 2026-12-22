@@ -15,21 +15,21 @@
  "gallery": {
   "main": {
    "href": "{{B}}/image/cache/catalog/products-transparant/nosferatu-800x800.png",
-   "src": "{{B}}/image/cache/catalog/products-transparant/nosferatu-500x500.png",
+   "src": "{{B}}/image/cache/catalog/products-transparant/nosferatu-500x500.webp",
    "title": "Одиночный виброфон с повышенной амплитудой микровибрации"
   },
   "thumbs": [
    {
     "href": "{{B}}/image/cache/data/products/vitafon-2/Vitafon-2_apparat_549x496px-800x800.jpg",
-    "src": "{{B}}/image/cache/data/products/vitafon-2/Vitafon-2_apparat_549x496px-74x74.jpg"
+    "src": "{{B}}/image/cache/data/products/vitafon-2/vitafon-2-apparat-549x496px-74x74.webp"
    },
    {
     "href": "{{B}}/image/cache/data/products/vitafon-2/udostoverenie_vitafon-2_566x800px-800x800.jpg",
-    "src": "{{B}}/image/cache/data/products/vitafon-2/udostoverenie_vitafon-2_566x800px-74x74.jpg"
+    "src": "{{B}}/image/cache/data/products/vitafon-2/udostoverenie-vitafon-2-566x800px-74x74.webp"
    },
    {
     "href": "{{B}}/image/cache/data/products/vitafon-2/deklaraciya-2020-Vitafon-2-800x800.jpg",
-    "src": "{{B}}/image/cache/data/products/vitafon-2/deklaraciya-2020-Vitafon-2-74x74.jpg"
+    "src": "{{B}}/image/cache/data/products/vitafon-2/deklaraciya-2020-vitafon-2-74x74.webp"
    }
   ]
  },
@@ -61,7 +61,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/termofon",
    "name": "Термофон инфракрасный одиночный",
-   "image": "{{B}}/image/cache/catalog/products-transparant/red-vibrofon-IR-que-question-mark-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/red-vibrofon-ir-que-question-mark-250x250.webp",
    "text": "#hr2 hr {\n\n    border: 0;\n\n    height: 1px;\n\n    background-image: -webkit-linear-gradient(left, rgb..",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
    "price": "990₽",
@@ -96,7 +96,7 @@
   }
  ],
  "related_title": "С этим товаром также смотрят",
- "modal_image": "{{B}}/image/cache/catalog/products-transparant/nosferatu-500x500.png",
+ "modal_image": "{{B}}/image/cache/catalog/products-transparant/nosferatu-500x500.webp",
  "modal_price_html": "<p class=\"imm-product-order-dialog__price\">390₽</p>",
  "reviews_pages": {
   "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",

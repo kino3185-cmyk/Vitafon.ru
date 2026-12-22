@@ -15,13 +15,13 @@
  "gallery": {
   "main": {
    "href": "{{B}}/image/cache/catalog/products-transparant/weird-case-800x800.png",
-   "src": "{{B}}/image/cache/catalog/products-transparant/weird-case-500x500.png",
+   "src": "{{B}}/image/cache/catalog/products-transparant/weird-case-500x500.webp",
    "title": "Виброакустический матрац для Витафон-2"
   },
   "thumbs": [
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/89/product-89-01-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/89/product-89-01-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/89/product-89-01-74x74.webp"
    }
   ]
  },
@@ -53,7 +53,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/matrac-orpo",
    "name": "Матрац ОРПО",
-   "image": "{{B}}/image/cache/catalog/products-transparant/orpo_matras-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/orpo-matras-250x250.webp",
    "text": "Матрац ОРПО является дополнением к аппарату Витафон-5, так как использует блок управления аппарата.\n..",
    "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
    "price": "15 250₽",
@@ -62,7 +62,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/manzheta_poyasnichno-grudnaya_s_vibrofonami-v1",
    "name": "Манжета для межпозвонковой грыжи c виброфонами В1+В1 к Витафону-5",
-   "image": "{{B}}/image/cache/catalog/products-transparant/different-sizes-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/different-sizes-250x250.webp",
    "text": "Пояснично-грудная манжета предназначена для фиксации виброфонов при лечении грыжи межпозвонкового ди..",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
    "price": "1 300₽",
@@ -71,7 +71,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/nabor_fiksiruyushhih_manzhet_dlya_ruk_i_nog",
    "name": "Набор фиксирующих манжет для рук и ног",
-   "image": "{{B}}/image/cache/catalog/products-transparant/many_straps-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/many-straps-250x250.webp",
    "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей.\n\n\n\nКомплект состоит:\n\n\n\n\n\n\t..",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
    "price": "850₽",
@@ -80,7 +80,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/manzheta_fiksiruyushhaya_poyasnaya",
    "name": "Манжета фиксирующая поясная",
-   "image": "{{B}}/image/cache/catalog/products-transparant/strap-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/strap-250x250.webp",
    "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей.\n\n\n\nМанжета состоит из ремня..",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
    "price": "850₽",
@@ -88,7 +88,7 @@
   }
  ],
  "related_title": "С этим товаром также смотрят",
- "modal_image": "{{B}}/image/cache/catalog/products-transparant/weird-case-500x500.png",
+ "modal_image": "{{B}}/image/cache/catalog/products-transparant/weird-case-500x500.webp",
  "modal_price_html": "<p class=\"imm-product-order-dialog__price\">2 300₽</p>",
  "reviews_pages": {
   "2": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",

@@ -11,7 +11,7 @@
    "date": "обновлено 02.10.2026",
    "datetime": "",
    "tag": "Боль в спине",
-   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-back-pain-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-back-pain-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения боли в спине Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-back-pain-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-back-pain-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-back-pain-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения боли в спине Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-back-pain-720x540-cover.webp\" width=\"720\"/>\n</source></picture>\n",
    "title": "Методика лечения боли в спине Витафоном",
    "excerpt": "Представляем официальную методику лечения боли в спине при помощи медицинских аппаратов Витафон",
    "_tpl": "article/card"
@@ -22,7 +22,7 @@
    "date": "обновлено 02.10.2026",
    "datetime": "",
    "tag": "Боль в спине",
-   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/bol-v-spine/bol-v-spine-lechenie-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/bol-v-spine/bol-v-spine-lechenie-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное лечение боли в спине\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/bol-v-spine/bol-v-spine-lechenie-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/bol-v-spine/bol-v-spine-lechenie-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/bol-v-spine/bol-v-spine-lechenie-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное лечение боли в спине\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/bol-v-spine/bol-v-spine-lechenie-720x540-cover.webp\" width=\"720\"/>\n</source></picture>\n",
    "title": "Эффективное лечение боли в спине",
    "excerpt": "В данной статье мы рассмотрим наиболее частые причины возникновения болей в спине, а также современные возможности их эффективного лечения.",
    "_tpl": "article/card"

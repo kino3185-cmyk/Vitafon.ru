@@ -11,7 +11,7 @@
    "date": "обновлено 01.09.2026",
    "datetime": "",
    "tag": "Гастрит",
-   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/methodica-lechenia-gastrita-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/methodica-lechenia-gastrita-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения хронического гастрита Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/methodica-lechenia-gastrita-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/methodica-lechenia-gastrita-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/methodica-lechenia-gastrita-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения хронического гастрита Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/methodica-lechenia-gastrita-720x540-cover.webp\" width=\"720\"/>\n</source></picture>\n",
    "title": "Методика лечения хронического гастрита Витафоном",
    "excerpt": "Эффективность лечения хронического гастрита при помощи аппаратов Витафон подтверждена исследованиями",
    "_tpl": "article/card"
@@ -22,7 +22,7 @@
    "date": "обновлено 24.09.2026",
    "datetime": "",
    "tag": "Геморрой",
-   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/Hemorrhoids/article-hemorroids-lechenie-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Hemorrhoids/article-hemorroids-lechenie-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Геморрой без стеснения: причины, методы самопомощи и лечение\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/Hemorrhoids/article-hemorroids-lechenie-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/Hemorrhoids/article-hemorroids-lechenie-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Hemorrhoids/article-hemorroids-lechenie-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Геморрой без стеснения: причины, методы самопомощи и лечение\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/Hemorrhoids/article-hemorroids-lechenie-720x540-cover.webp\" width=\"720\"/>\n</source></picture>\n",
    "title": "Геморрой без стеснения: причины, методы самопомощи и лечение",
    "excerpt": "Геморрой часто начинается с запоров, натуживания и венозного застоя. Разбираем, как снизить риск обострений, облегчить симптомы и не затягивать с лечением.",
    "_tpl": "article/card"

@@ -11,7 +11,7 @@
    "date": "обновлено 02.10.2026",
    "datetime": "",
    "tag": "Сахарный диабет",
-   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/diabet/article-diabetis-lechenie-vitafon-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/diabet/article-diabetis-lechenie-vitafon-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения сахарного диабета Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/diabet/article-diabetis-lechenie-vitafon-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/diabet/article-diabetis-lechenie-vitafon-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/diabet/article-diabetis-lechenie-vitafon-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения сахарного диабета Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/diabet/article-diabetis-lechenie-vitafon-720x540-cover.webp\" width=\"720\"/>\n</source></picture>\n",
    "title": "Методика лечения сахарного диабета Витафоном",
    "excerpt": "Представляем официальную методику лечения сахарного диабета при помощи медицинских аппаратов Витафон",
    "_tpl": "article/card"
@@ -22,7 +22,7 @@
    "date": "обновлено 02.10.2026",
    "datetime": "",
    "tag": "Сахарный диабет",
-   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/diabet/diabetis-militus-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/diabet/diabetis-militus-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное лечение сахарного диабета в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/diabet/diabetis-militus-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/diabet/diabetis-militus-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/diabet/diabetis-militus-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Эффективное лечение сахарного диабета в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/diabet/diabetis-militus-720x540-cover.webp\" width=\"720\"/>\n</source></picture>\n",
    "title": "Эффективное лечение сахарного диабета в домашних условиях",
    "excerpt": "Лечение сахарного диабета в домашних условиях: контроль сахара, питание, физическая активность, препараты, инсулин и применение Витафона как вспомогательного метода.",
    "_tpl": "article/card"

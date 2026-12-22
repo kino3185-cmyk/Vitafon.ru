@@ -11,7 +11,7 @@
    "date": "обновлено 02.10.2026",
    "datetime": "",
    "tag": "Серозный мастит",
-   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/Mastit/lechenie-mastita-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Mastit/lechenie-mastita-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения серозного мастита Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/Mastit/lechenie-mastita-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/Mastit/lechenie-mastita-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Mastit/lechenie-mastita-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения серозного мастита Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/Mastit/lechenie-mastita-720x540-cover.webp\" width=\"720\"/>\n</source></picture>\n",
    "title": "Методика лечения серозного мастита Витафоном",
    "excerpt": "Представляем официальную методику лечения серозного мастита при помощи медицинских аппаратов Витафон, Витафон-Т, Витафон-2 и Витафон-5.",
    "_tpl": "article/card"
@@ -22,7 +22,7 @@
    "date": "обновлено 09.09.2026",
    "datetime": "",
    "tag": "Серозный мастит",
-   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/Mastit/lechenie-mastita-serosnogo-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Mastit/lechenie-mastita-serosnogo-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Симптомы и лечение серозного мастита\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/Mastit/lechenie-mastita-serosnogo-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/Mastit/lechenie-mastita-serosnogo-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Mastit/lechenie-mastita-serosnogo-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Симптомы и лечение серозного мастита\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/Mastit/lechenie-mastita-serosnogo-720x540-cover.webp\" width=\"720\"/>\n</source></picture>\n",
    "title": "Симптомы и лечение серозного мастита",
    "excerpt": "Серозный мастит – послеродовое воспаление молочной железы у женщин, возникающее с частотой до 20% от общего числа родов по данным профессора Л.Н. Бисенкова",
    "_tpl": "article/card"

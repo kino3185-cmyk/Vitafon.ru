@@ -11,7 +11,7 @@
    "date": "обновлено 02.10.2026",
    "datetime": "",
    "tag": "Лактостаз (застой молока)",
-   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-zshenzchina-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-zshenzchina-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения лактостаза Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-zshenzchina-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-zshenzchina-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-zshenzchina-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Методика лечения лактостаза Витафоном\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-zshenzchina-720x540-cover.webp\" width=\"720\"/>\n</source></picture>\n",
    "title": "Методика лечения лактостаза Витафоном",
    "excerpt": "Представляем официальную методику лечения лактостаза (застоя молока) у кормящей матери при помощи медицинских аппаратов Витафон",
    "_tpl": "article/card"
@@ -22,7 +22,7 @@
    "date": "обновлено 02.10.2026",
    "datetime": "",
    "tag": "Лактостаз (застой молока)",
-   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-laktozz-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-laktozz-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Симптомы и лечение лактостаза у кормящей матери в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-laktozz-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-laktozz-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-laktozz-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Симптомы и лечение лактостаза у кормящей матери в домашних условиях\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-laktozz-720x540-cover.webp\" width=\"720\"/>\n</source></picture>\n",
    "title": "Симптомы и лечение лактостаза у кормящей матери в домашних условиях",
    "excerpt": "Радость грудного вскармливания может омрачиться лактостазом. Если срочно не предпринять эффективных мер, то можно лишить ребенка молока",
    "_tpl": "article/card"

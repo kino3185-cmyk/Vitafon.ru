@@ -11,7 +11,7 @@
    "date": "обновлено 24.09.2026",
    "datetime": "",
    "tag": "Хронический гепатит",
-   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/Hepatitis/pechen-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Hepatitis/pechen-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Вирусные гепатиты В и С: симптомы, диагностика и подходы к лечению\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/Hepatitis/pechen-720x540-cover.jpg\" width=\"720\"/>\n</source></picture>\n",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/data/Posts/Hepatitis/pechen-480x360-cover.webp 480w, {{B}}/image/cache/data/Posts/Hepatitis/pechen-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Вирусные гепатиты В и С: симптомы, диагностика и подходы к лечению\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/data/Posts/Hepatitis/pechen-720x540-cover.webp\" width=\"720\"/>\n</source></picture>\n",
    "title": "Вирусные гепатиты В и С: симптомы, диагностика и подходы к лечению",
    "excerpt": "Хронические вирусные гепатиты В и С могут долго протекать без симптомов и приводить к фиброзу, циррозу и раку печени. Разбираем причины, диагностику, осложнения, современные методы лечения в комплексной поддержке организма.",
    "_tpl": "article/card"

@@ -21,7 +21,7 @@
   "thumbs": [
    {
     "href": "{{B}}/image/cache/catalog/product-market-full/82/product-82-01-800x800.jpg",
-    "src": "{{B}}/image/cache/catalog/product-market-full/82/product-82-01-74x74.jpg"
+    "src": "{{B}}/image/cache/catalog/product-market-full/82/product-82-01-74x74.webp"
    }
   ]
  },
@@ -62,7 +62,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/vibrofony-v2",
    "name": "Виброфоны В2",
-   "image": "{{B}}/image/cache/catalog/products-transparant/vibrofon-v2-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vibrofon-v2-250x250.webp",
    "text": "#hr2 hr {\n\n    border: 0;\n\n    height: 1px;\n\n    background-image: -webkit-linear-gradient(left, rgb..",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
    "price": "890₽",
@@ -71,7 +71,7 @@
   {
    "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon/vibrofony-v1",
    "name": "Виброфоны В1",
-   "image": "{{B}}/image/cache/catalog/products-transparant/vibrofon-v1-250x250.png",
+   "image": "{{B}}/image/cache/catalog/products-transparant/vibrofon-v1-250x250.webp",
    "text": "#hr2 hr {\n\n    border: 0;\n\n    height: 1px;\n\n    background-image: -webkit-linear-gradient(left, rgb..",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
    "price": "890₽",

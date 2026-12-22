@@ -191,8 +191,8 @@ $tabs[] = array('tab-review', $review_tab[1]);
 <label class="imm-comment-captcha__label" for="input-captcha"></label>
 <div class="imm-comment-captcha__box">
 <div class="imm-comment-captcha__visual">
-<img alt="" class="imm-comment-captcha__image" height="48" id="review-captcha-img" src="<?= B ?>/index.php" width="168"/>
-<button aria-label="" class="imm-comment-captcha__refresh" data-captcha-refresh="review-captcha-img" type="button">
+<img alt="Символы с картинки" class="imm-comment-captcha__image" height="48" id="review-captcha-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="168"/>
+<button aria-label="Обновить код" class="imm-comment-captcha__refresh" data-captcha-refresh="review-captcha-img" type="button">
 <svg aria-hidden="true" focusable="false" height="18" viewbox="0 0 24 24" width="18"><path d="M17.65 6.35A7.958 7.958 0 0012 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08a5.99 5.99 0 01-5.65 4c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z" fill="currentColor"></path></svg>
 </button>
 </div>
