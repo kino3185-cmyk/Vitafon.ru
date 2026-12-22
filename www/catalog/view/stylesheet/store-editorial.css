@@ -5419,7 +5419,7 @@ html[data-theme="dark"] #product-info.imm-product--editorial .imm-product__side-
 #product-category .product-thumb .description > p,
 #product-info .imm-product-related .product-thumb .description > p {
   display: -webkit-box;
-  min-height: calc(2 * 1.45em);
+  min-height: calc(3 * 1.45em);
   margin: 8px 0 10px;
   overflow: hidden;
   color: var(--imm-store-muted, #5f646b);
@@ -5427,7 +5427,7 @@ html[data-theme="dark"] #product-info.imm-product--editorial .imm-product__side-
   line-height: 1.45;
   text-align: center;
   -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
+  -webkit-line-clamp: 3; /* три строки: анонс помещается целыми словами (п. 9) */
 }
 #product-category .imm-store-card__actions,
 #product-info .imm-product-related .imm-store-card__actions {

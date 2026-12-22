@@ -500,3 +500,168 @@ function sitemap_html()
     }
     return $html . '</div></section>';
 }
+
+/* ---------- Анонсы статей целыми предложениями (ТЗ, п. 9) ---------- */
+
+/** Описание страницы из её meta.json (meta description), без разметки. */
+function page_description($path)
+{
+    static $cache = array();
+    if (!array_key_exists($path, $cache)) {
+        $cache[$path] = null;
+        $file = ROOT . '/content/pages' . $path . '/meta.json';
+        if (is_file($file)) {
+            $meta = json_decode(file_get_contents($file), true);
+            if (isset($meta['meta']) && preg_match('#<meta content="([^"]*)" name="description"#', $meta['meta'], $d)) {
+                $text = trim(html_entity_decode($d[1], ENT_QUOTES, 'UTF-8'));
+                $cache[$path] = $text !== '' ? $text : null;
+            }
+        }
+    }
+    return $cache[$path];
+}
+
+/**
+ * Текст анонса: без сносок, целыми предложениями (одно-два), без обрыва на полуслове.
+ * Обрезанный текст ("...и на…") теряет недописанное предложение.
+ */
+function teaser_text($text, $max = 230, $fit = false)
+{
+    $t = html_entity_decode(strip_tags((string) $text), ENT_QUOTES, 'UTF-8');
+    $t = preg_replace('/&[a-z]{0,6}(?=\.\.|…|$)/u', '', $t);
+    $t = preg_replace('/\[\d{1,3}\]|(?<=[\p{L}\)»"])\d{1,2}(?=[\s,.;:!?]|$)/u', '', $t);
+    $t = trim(preg_replace('/\s+/u', ' ', $t));
+    if ($t === '') {
+        return null;
+    }
+    $cut = (bool) preg_match('/(…|\.\.)$/u', $t) && !preg_match('/[.!?]\s*(…|\.\.\.?)$/u', $t);
+    $t = preg_replace('/\s*(…|\.\.\.?)$/u', '', $t);
+    $sentences = preg_split('/(?<=[.!?])\s+(?=[«"„(\p{Lu}\d])/u', $t);
+    if ($cut && count($sentences) > 1) {
+        array_pop($sentences);
+    }
+    if ($fit) {
+        // карточка с местом на две-три строки: столько целых предложений, сколько влезает,
+        // а если не влезает и первое, режем по целому слову
+        $out = '';
+        foreach ($sentences as $sentence) {
+            $next = $out === '' ? $sentence : $out . ' ' . $sentence;
+            if (mb_strlen($next, 'UTF-8') > $max) {
+                break;
+            }
+            $out = $next;
+        }
+        if ($out === '') {
+            $out = mb_substr($sentences[0], 0, $max, 'UTF-8');
+            $out = rtrim(preg_replace('/\s+\S*$/u', '', $out), " ,;:—–-(«\"") . '…';
+            return $out;
+        }
+        return preg_match('/[.!?…»")]$/u', $out) ? $out : $out . '.';
+    }
+    $out = array_shift($sentences);
+    while ($sentences && mb_strlen($out, 'UTF-8') < 90
+        && mb_strlen($out . ' ' . $sentences[0], 'UTF-8') <= $max) {
+        $out .= ' ' . array_shift($sentences);
+    }
+    $out = rtrim($out, " ,;:—–-");
+    if ($cut && !$sentences && !preg_match('/[.!?]$/u', $out)) {
+        // одно оборванное предложение: убираем недописанное слово
+        $out = rtrim(preg_replace('/\s+\S*$/u', '', $out), " ,;:—–-") . '…';
+    } elseif (!preg_match('/[.!?…»")]$/u', $out)) {
+        $out .= '.';
+    }
+    return $out;
+}
+
+/**
+ * Лучший исходный текст для анонса страницы: описание, лид статьи или первый абзац,
+ * первый из них, который не оборван на полуслове.
+ */
+function page_teaser_source($path)
+{
+    static $cache = array();
+    if (array_key_exists($path, $cache)) {
+        return $cache[$path];
+    }
+    $candidates = array(page_description($path));
+    $file = ROOT . '/content/pages' . $path . '/main.html';
+    if (is_file($file)) {
+        $main = file_get_contents($file);
+        if (preg_match('#<p class="imm-article-dek">(.*?)</p>#s', $main, $m)) {
+            $candidates[] = $m[1];
+        }
+        if (preg_match('#<p data-audio-segment="paragraph-\d+">(.*?)</p>#s', $main, $m)) {
+            $candidates[] = $m[1];
+        }
+    }
+    $first = null;
+    foreach ($candidates as $text) {
+        $text = trim(preg_replace('/\s+/u', ' ', html_entity_decode(strip_tags((string) $text), ENT_QUOTES, 'UTF-8')));
+        if ($text === '') {
+            continue;
+        }
+        // все оборваны: берём самый длинный, в нём больше целых предложений
+        if ($first === null || mb_strlen($text, 'UTF-8') > mb_strlen($first, 'UTF-8')) {
+            $first = $text;
+        }
+        if (!preg_match('/(…|\.\.\.)$/u', $text) || preg_match('/[.!?]\s*(…|\.\.\.)$/u', $text)) {
+            return $cache[$path] = $text;
+        }
+    }
+    return $cache[$path] = $first;
+}
+
+/** Анонс статьи по ссылке на неё: из её описания; нет описания — чистим то, что было. */
+function article_teaser($href, $fallback = null, $max = 230, $fit = false)
+{
+    $path = preg_replace('#^(\{\{B\}\}|' . preg_quote(B, '#') . ')#', '', html_entity_decode((string) $href, ENT_QUOTES, 'UTF-8'));
+    $path = '/' . trim(parse_url($path, PHP_URL_PATH), '/');
+    $target = blog_card_target($path);
+    $desc = $target ? page_teaser_source($target) : null;
+    return teaser_text($desc !== null ? $desc : $fallback, $max, $fit);
+}
+
+/** Анонсы в карточках-ссылках внутри готовой разметки страницы (главная, "Читайте также"). */
+function fix_card_teasers($html, $fit = false)
+{
+    return preg_replace_callback(
+        '#(<a class="imm-outline-card([^"]*)" href="([^"]+)">(?:(?!</a>).)*?<span class="imm-outline-card__text">)(.*?)(</span>)#s',
+        function ($m) use ($fit) {
+            // на главной у обычной карточки место на две строки, у главной карточки больше
+            $short = $fit && strpos($m[2], '--lead') === false;
+            $text = article_teaser($m[3], html_entity_decode($m[4], ENT_QUOTES, 'UTF-8'), $short ? 64 : 230, $short);
+            return $text === null ? $m[0] : $m[1] . htmlspecialchars($text, ENT_QUOTES, 'UTF-8') . $m[5];
+        },
+        $html
+    );
+}
+
+/** Короткое описание товара для карточки: из content/card-text.json, иначе из данных карточки. */
+function product_card_text($href, $text)
+{
+    static $texts = null;
+    if ($texts === null) {
+        $file = ROOT . '/content/card-text.json';
+        $texts = is_file($file) ? json_decode(file_get_contents($file), true) : array();
+    }
+    static $ids = null;
+    if ($ids === null) {
+        $file = ROOT . '/content/product-urls.json';
+        $ids = is_file($file) ? array_flip(json_decode(file_get_contents($file), true)) : array();
+    }
+    $path = preg_replace('#^(\{\{B\}\}|' . preg_quote(B, '#') . ')#', '', (string) $href);
+    if (isset($texts[$path])) {
+        return (string) teaser_text($texts[$path], 72, true);
+    }
+    // нет короткого описания: начало описания со страницы товара, целыми предложениями
+    if (isset($ids[$path]) && is_file($file = ROOT . '/content/products/' . $ids[$path] . '.json')) {
+        $product = json_decode(file_get_contents($file), true);
+        foreach (array('intro', 'description') as $key) {
+            if (!empty($product[$key]) && preg_match('#<p[^>]*>(.*?)</p>#s', $product[$key], $m)
+                && trim(strip_tags($m[1])) !== '') {
+                return (string) teaser_text($m[1], 72, true);
+            }
+        }
+    }
+    return (string) teaser_text($text, 72, true);
+}

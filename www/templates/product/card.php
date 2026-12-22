@@ -3,12 +3,8 @@
  * Карточка товара в каталоге и в "Дополнениях" (ТЗ, п. 19): фото, название,
  * короткое описание, цена и кнопка "Заказать", как на текущем immunitet.org.
  */
-$text = trim(strip_tags($card['text']));
-if (preg_match('/(\.\.|…)$/u', $text)) {
-    // описание обрезано: заканчиваем на целом слове (ТЗ, п. 9)
-    $text = preg_replace('/[.…]+$/u', '', $text);
-    $text = preg_replace('/[\s,;:—-]+$/u', '', preg_replace('/\s+\S*$/u', '', $text)) . '…';
-}
+// короткое описание целыми предложениями, без обрыва на полуслове (ТЗ, п. 9)
+$text = product_card_text($card['href'], $card['text']);
 ?>
 <div class="product-thumb">
 <div class="image"><a href="<?= e(with_base($card['href'])) ?>"><img alt="<?= e($card['name']) ?>" class="img-fluid" loading="lazy" src="<?= e(with_base($card['image'])) ?>" title="<?= e($card['name']) ?>"/></a></div>

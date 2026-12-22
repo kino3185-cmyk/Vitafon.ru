@@ -4408,7 +4408,7 @@ html[data-theme="dark"] #cms-blog .imm-article-newsletter__btn:focus-visible {
   display: -webkit-box;
   overflow: hidden;
   -webkit-box-orient: vertical;
-  -webkit-line-clamp: 3;
+  -webkit-line-clamp: unset;
   margin-top: 12px !important;
   color: #5a5450 !important;
   font-family: TildaSans, "Tilda Sans", Arial, sans-serif !important;

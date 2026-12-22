@@ -1083,7 +1083,7 @@ html[data-theme="dark"] #imm-homepage .imm-outline-card__price del { color: #757
     display: -webkit-box;
     overflow: hidden;
     -webkit-box-orient: vertical;
-    -webkit-line-clamp: 3;
+    -webkit-line-clamp: unset; /* анонс целиком (п. 9) */
     font-size: 16px;
     line-height: 1.5;
   }
@@ -2465,7 +2465,7 @@ html[data-theme="dark"] #imm-homepage .imm-outline-product:focus-within .imm-out
   }
 
   #imm-homepage .imm-outline-card:not(.imm-outline-card--lead) .imm-outline-card__text {
-    -webkit-line-clamp: 2;
+    -webkit-line-clamp: unset; /* на телефоне карточка-строка растёт под анонс целиком (п. 9) */
     margin-top: 8px;
     font-size: 16px;
     line-height: 1.5;

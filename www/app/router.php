@@ -198,6 +198,17 @@ function load_page($path, $page_no)
                 return ob_get_clean();
             }, $page['main']);
         }
+        // анонсы статей целыми предложениями, без сносок (п. 9)
+        if (strpos($page['main'], 'imm-outline-card__text') !== false) {
+            $page['main'] = fix_card_teasers($page['main'], $path === '/');
+        }
+        if ($page['type'] === 'article') {
+            $own = page_teaser_source($path);
+            $page['main'] = preg_replace_callback('#(<p class="imm-article-dek">)(.*?)(</p>)#s', function ($m) use ($own) {
+                $text = teaser_text($own !== null ? $own : $m[2], 400);
+                return $text === null ? $m[0] : $m[1] . e($text) . $m[3];
+            }, $page['main'], 1);
+        }
     }
     return $page;
 }
