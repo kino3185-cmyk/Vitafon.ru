@@ -82,6 +82,52 @@ function fix_heading_levels($html)
  * loading="lazy" и decoding="async". Не трогаем то, что видно сразу при открытии:
  * логотип, главное фото товара и картинки с fetchpriority (обложки статей).
  */
+/**
+ * Встроенные видео (п. 72 и битые плееры из старого сайта):
+ * - у старых плееров адрес лежал в data-src и подставлялся скриптом OpenCart,
+ *   которого больше нет, поэтому рамка была пустой: переносим адрес в src;
+ * - плеер грузится, только когда до него долистали (loading="lazy"),
+ *   иначе Rutube и VK тянут около мегабайта скриптов при открытии страницы;
+ * - у рамки без подписи появляется title для экранного диктора.
+ */
+function fix_iframes($html)
+{
+    return preg_replace_callback('#<iframe\b[^>]*>#i', function ($m) {
+        $tag = $m[0];
+        if (!preg_match('/\ssrc=/i', $tag) && preg_match('/\sdata-src=/i', $tag)) {
+            $tag = preg_replace('/\sdata-src=/i', ' src=', $tag, 1);
+        }
+        $add = '';
+        if (stripos($tag, ' loading=') === false) $add .= ' loading="lazy"';
+        if (stripos($tag, ' title=') === false) $add .= ' title="Видео"';
+        return $add === '' ? $tag : preg_replace('#\s*>$#', $add . '>', $tag, 1);
+    }, $html);
+}
+
+/**
+ * п. 72: скрипты сайта не задерживают первую отрисовку страницы.
+ * Свои файлы (src="/...") получают defer: браузер качает их параллельно
+ * и запускает по порядку, когда страница разобрана. Встроенные куски кода,
+ * которым нужен jQuery, запускаются по DOMContentLoaded, то есть уже после
+ * отложенных файлов. Сторонние счётчики не трогаем.
+ */
+function defer_scripts($html)
+{
+    $html = preg_replace_callback('#<script\b([^>]*)>#i', function ($m) {
+        $attrs = $m[1];
+        if (!preg_match('#\ssrc="/(?!/)#i', $attrs) || preg_match('#\s(?:defer|async)\b|type="module"#i', $attrs)) {
+            return $m[0];
+        }
+        return '<script' . $attrs . ' defer>';
+    }, $html);
+    return preg_replace_callback('#<script\b((?:(?!\ssrc=)[^>])*)>(.*?)</script>#is', function ($m) {
+        if (preg_match('#type="(?!text/javascript)#i', $m[1]) || !preg_match('#\$\(|\$\.|jQuery#', $m[2])) {
+            return $m[0];
+        }
+        return '<script' . $m[1] . ">document.addEventListener('DOMContentLoaded', function () {\n" . $m[2] . "\n});</script>";
+    }, $html);
+}
+
 function fix_images($html)
 {
     return preg_replace_callback('#<img\b[^>]*>#i', function ($m) {

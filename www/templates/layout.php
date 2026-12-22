@@ -31,4 +31,4 @@ if (isset($page['template'])) {
 ?>
 <?php render('partials/footer'); ?>
 </body></html>
-<?php echo asset_versions(fix_images(fix_heading_levels(ob_get_clean()))); ?>
+<?php echo asset_versions(defer_scripts(fix_iframes(fix_images(fix_heading_levels(ob_get_clean()))))); ?>
