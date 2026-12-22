@@ -258,7 +258,7 @@ document.addEventListener('DOMContentLoaded', function () {
     scrollTicking = true;
     window.requestAnimationFrame(function () {
       const currentY = window.scrollY;
-      const mobileNavigation = window.innerWidth < 1270;
+      const mobileNavigation = window.innerWidth < 1440;
       const mobileDrawerOpen = document.body.classList.contains('mmr-nav-drawer-open');
       if (stickyMenu && (mobileNavigation || mobileDrawerOpen)) {
         stickyMenu.classList.remove('mmr-nav-hidden');
@@ -392,7 +392,7 @@ document.addEventListener('DOMContentLoaded', function () {
   const nav = document.querySelector('#menu .navbar-nav');
   const menuBar = document.querySelector('#menu');
 
-  function isDesktopNav() { return window.innerWidth >= 1270; }
+  function isDesktopNav() { return window.innerWidth >= 1440; }
 
   function setMobileNavTop() {
     if (!stickyHeader) return;

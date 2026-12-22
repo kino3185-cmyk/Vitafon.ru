@@ -202,7 +202,7 @@
   box-shadow: none;
   color: #303640;
   font-family: TildaSans, "Tilda Sans", Arial, sans-serif;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 600;
   letter-spacing: .14em;
   line-height: 1.35;
@@ -274,7 +274,7 @@
   margin-bottom: 7px;
   color: #5a5450;
   font-family: TildaSans, "Tilda Sans", "Segoe UI", system-ui, sans-serif;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 700;
   letter-spacing: .06em;
   text-transform: uppercase;
@@ -307,7 +307,7 @@
 .imm-contact-form .imm-comment-captcha__label {
   color: #5a5450;
   font-family: TildaSans, "Tilda Sans", "Segoe UI", system-ui, sans-serif;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 700;
   letter-spacing: .06em;
   text-transform: uppercase;
@@ -344,7 +344,7 @@
   margin-top: 18px;
   color: #5a5450;
   font-family: TildaSans, "Tilda Sans", "Segoe UI", system-ui, sans-serif;
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.45;
   cursor: pointer;
 }

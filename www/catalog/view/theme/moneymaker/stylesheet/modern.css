@@ -2617,7 +2617,7 @@ footer,
   }
   /* Compact tables on mobile */
   #content table {
-    font-size: 12px !important;
+    font-size: 14px !important;
     line-height: 1.35 !important;
     max-width: 100%;
     zoom: 0.94;
@@ -2625,7 +2625,7 @@ footer,
   #content table td,
   #content table th {
     padding: 4px 6px !important;
-    font-size: 12px !important;
+    font-size: 14px !important;
     line-height: 1.35 !important;
     word-break: break-word;
   }
@@ -2633,7 +2633,7 @@ footer,
   #content table span,
   #content table div,
   #content table li {
-    font-size: 12px !important;
+    font-size: 14px !important;
     line-height: 1.35 !important;
   }
   #content table img {

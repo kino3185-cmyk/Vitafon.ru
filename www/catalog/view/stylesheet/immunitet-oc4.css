@@ -35,7 +35,7 @@ html[data-theme="dark"] ::-moz-selection {
 }
 
 /* Reusable quiz preview: article rail and HTML embeds share one component. */
-.imm-quiz-preview{display:flex;min-width:0;flex-direction:column;gap:10px;padding:22px;border:1px solid #ddd8cf;border-radius:14px;background:#f7f5f1;color:#1d2228;text-decoration:none;transition:border-color .2s,background-color .2s}.imm-quiz-preview:hover{border-color:#a99f92;background:#f2eee8;color:#1d2228}.imm-quiz-preview__eyebrow{display:none!important}.imm-quiz-preview__title{font:28px/1.08 var(--imm-font-heading)}.imm-quiz-preview__text{color:#5f646b;font:14px/1.55 Arial,sans-serif}.imm-quiz-preview__action{display:flex;align-items:center;justify-content:space-between;margin-top:4px;font:700 13px/1.2 Arial,sans-serif}.imm-quiz-preview__action::after{content:'\2192';color:#c92335;font-size:20px}.imm-quiz-preview[data-quiz-loading="true"]{opacity:.72}.imm-article-rail-callback+.imm-quiz-preview{margin-top:18px}
+.imm-quiz-preview{display:flex;min-width:0;flex-direction:column;gap:10px;padding:22px;border:1px solid #ddd8cf;border-radius:14px;background:#f7f5f1;color:#1d2228;text-decoration:none;transition:border-color .2s,background-color .2s}.imm-quiz-preview:hover{border-color:#a99f92;background:#f2eee8;color:#1d2228}.imm-quiz-preview__eyebrow{display:none!important}.imm-quiz-preview__title{font:28px/1.08 var(--imm-font-heading)}.imm-quiz-preview__text{color:#5f646b;font:14px/1.55 Arial,sans-serif}.imm-quiz-preview__action{display:flex;align-items:center;justify-content:space-between;margin-top:4px;font:700 14px/1.2 Arial,sans-serif}.imm-quiz-preview__action::after{content:'\2192';color:#c92335;font-size:20px}.imm-quiz-preview[data-quiz-loading="true"]{opacity:.72}.imm-article-rail-callback+.imm-quiz-preview{margin-top:18px}
 html[data-theme="dark"] .imm-quiz-preview{border-color:#363b42;background:#1c1f23;color:#f1eee8}html[data-theme="dark"] .imm-quiz-preview:hover{border-color:#5c626b;background:#22262b;color:#fff}html[data-theme="dark"] .imm-quiz-preview__text{color:#b9bdc3}
 @media(max-width:1199px){.imm-quiz-preview{padding:18px}.imm-quiz-preview__title{font-size:24px}}
 
@@ -88,7 +88,7 @@ html[data-theme="dark"] .mmr-brand__logo--dark { display: block; }
 .mmr-callback { border: 0; border-radius: 0; box-shadow: none; background: transparent; color: #303640; font-size: 14px; font-weight: 600; padding: 10px 12px; white-space: nowrap; text-decoration: none; transition: color .18s ease; cursor: pointer; }
 .mmr-callback:hover,
 .mmr-callback:focus-visible { color: #b62532; }
-@media (min-width: 1180px) {
+@media (min-width: 1440px) {
 /* Subscribe stays a quiet text link; callback is an oval outline button. */
 .mmr-head-right > .mmr-callback,
 .mmr-head-right > .mmr-head-newsletter {
@@ -99,7 +99,7 @@ html[data-theme="dark"] .mmr-brand__logo--dark { display: block; }
   max-width: none;
   box-shadow: none;
   font-family: TildaSans, Arial, sans-serif;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 600;
   letter-spacing: .04em;
   line-height: 1.35;
@@ -273,7 +273,7 @@ html[data-theme="dark"] .mmr-head-right > .mmr-head-newsletter:focus-visible {
 
 /* Desktop: the existing navigation is moved into the real header row.
    Tablet and mobile keep the original DOM position and drawer behaviour. */
-@media (min-width: 1180px) {
+@media (min-width: 1440px) {
 .header-container {
   min-height: 96px;
   border-bottom-color: var(--imm-border) !important;
@@ -341,7 +341,7 @@ html[data-theme="dark"] .mmr-head-right > .mmr-head-newsletter:focus-visible {
   .mmr-head-row > #menu .mmr-newsletter-nav > .imm-newsletter-trigger {
   padding: 38px clamp(5px, .55vw, 10px) 35px;
   font-family: Arial, sans-serif;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 600;
   line-height: 18px;
   text-shadow: none !important;
@@ -771,7 +771,7 @@ html body #container #menu.navbar .nav.navbar-nav > li.dropdown.open > a {
 #menu .mmr-simple-mega > a:hover,
 #menu .mmr-simple-mega > a:focus { color: #b62532 !important; background: transparent; }
 
-@media (max-width: 1179px) {
+@media (max-width: 1439px) {
 #menu .imm-mega-editorial__inner {
   display: block !important;
   max-width: none;
@@ -779,7 +779,7 @@ html body #container #menu.navbar .nav.navbar-nav > li.dropdown.open > a {
 }
 
 /* Mobile drawer labels use the same regular weight as the desktop navbar. */
-@media (max-width: 1179px) {
+@media (max-width: 1439px) {
   html body #container #menu.navbar .nav.navbar-nav > li > a,
   html body #container #menu.navbar .mmr-newsletter-nav > .imm-newsletter-trigger,
   html body #container #menu.navbar .mmr-mobile-nav-action {
@@ -797,7 +797,7 @@ html body #container #menu.navbar .nav.navbar-nav > li.dropdown.open > a {
   border: 0 !important;
 }
 
-@media (max-width: 1179px) {
+@media (max-width: 1439px) {
   .mmr-head-right .mmr-callback,
   .mmr-head-right .mmr-head-newsletter {
     display: none;
@@ -1023,8 +1023,8 @@ footer,
 .imm-footer__column h2 {
   margin: 0 0 18px;
   color: #76726b;
-  font: 700 11px/1.2 Arial, sans-serif;
-  letter-spacing: .15em;
+  font: 700 14px/1.2 Arial, sans-serif;
+  letter-spacing: .08em;
   text-transform: uppercase;
 }
 .imm-footer__column ul { margin: 0; padding: 0; list-style: none; }
@@ -1060,6 +1060,7 @@ footer,
   margin: 0 0 12px;
   color: #565854;
   font-style: normal;
+  font-size: 14px;
   line-height: 1.55;
 }
 .imm-footer__column address a { font-family: Arial, sans-serif; font-size: 14px; }
@@ -1073,9 +1074,9 @@ footer,
   border-top: 1px solid #cfcac1;
 }
 .imm-footer__legal p { margin: 0; }
-.imm-footer__disclaimer { max-width: 920px; color: #686661; font-size: 12px; line-height: 1.55; }
+.imm-footer__disclaimer { max-width: 920px; color: #686661; font-size: 14px; line-height: 1.55; }
 .imm-footer__disclaimer strong { color: #31322f; }
-.imm-footer__copyright { color: #555550; font-size: 12px; white-space: nowrap; }
+.imm-footer__copyright { color: #555550; font-size: 14px; white-space: nowrap; }
 body.mmr-modal-open { overflow: hidden; }
 .mmr-nav-link-btn {
   display: block;
@@ -1344,7 +1345,7 @@ body.mmr-modal-open { overflow: hidden; }
 .imm-feedback-consent a:focus-visible {
   color: #b62532;
 }
-@media (max-width: 1179px) {
+@media (max-width: 1439px) {
   #menu {
     position: static !important;
     top: auto !important;
@@ -1482,7 +1483,7 @@ body.mmr-modal-open { overflow: hidden; }
 }
 .imm-comment__date {
   color: var(--imm-muted, #6b7280);
-  font-size: 12px;
+  font-size: 14px;
 }
 .imm-comment__body {
   font-size: 15px;
@@ -1497,7 +1498,7 @@ body.mmr-modal-open { overflow: hidden; }
   flex-wrap: wrap;
 }
 .imm-comment-reply-btn {
-  font-size: 12px;
+  font-size: 14px;
   padding: 3px 10px;
   border-radius: 20px;
   border: 1px solid var(--imm-border, #e2e8f0);
@@ -1511,7 +1512,7 @@ body.mmr-modal-open { overflow: hidden; }
   border-color: var(--imm-accent, #0d6efd);
 }
 .imm-comment-show-replies {
-  font-size: 12px;
+  font-size: 14px;
   color: var(--imm-accent, #0d6efd);
   padding: 3px 6px;
 }
@@ -1562,7 +1563,7 @@ body.mmr-modal-open { overflow: hidden; }
   gap: 14px;
 }
 .imm-comment-field { display: flex; flex-direction: column; gap: 5px; }
-.imm-comment-field label { font-size: 13px; font-weight: 500; color: var(--imm-dark, #1e293b); }
+.imm-comment-field label { font-size: 14px; font-weight: 500; color: var(--imm-dark, #1e293b); }
 .imm-comment-field--full { grid-column: 1 / -1; }
 .imm-comment-captcha { grid-column: 1 / -1; flex-direction: row; align-items: center; flex-wrap: wrap; gap: 10px; }
 .imm-comment-captcha label { margin-bottom: 0; flex-shrink: 0; }
@@ -2207,7 +2208,7 @@ main.content-container:has(#imm-homepage) {
 
 /* Compact mobile navigation ? in-place expanding sections, full viewport width. */
 .mmr-mobile-callback { display: none; }
-@media (max-width: 1179px) {
+@media (max-width: 1439px) {
 #menu .navbar-nav,
   #menu .nav.navbar-nav.navbar-left {
   display: flex;
@@ -2595,7 +2596,7 @@ html[data-theme="dark"] html body #container #menu.navbar .dropdown-menu.mmr-meg
 }
 
 /* Final mobile-drawer overrides: beat Bootstrap/modern hover, focus and desktop megamenu positioning. */
-@media (max-width: 1179px) {
+@media (max-width: 1439px) {
   html body #container #menu.navbar .nav.navbar-nav,
   html body #container #menu.navbar .nav.navbar-nav.navbar-left {
     display: flex !important;
@@ -2698,7 +2699,7 @@ html[data-theme="dark"] html body #container #menu.navbar .dropdown-menu.mmr-meg
 }
 
 /* Adaptive desktop header: keep the premium one-line nav down to 1180px. */
-@media (min-width: 1180px) and (max-width: 1573px) {
+@media (min-width: 1440px) and (max-width: 1573px) {
   .header-container {
     min-height: 82px;
   }
@@ -2740,7 +2741,7 @@ html[data-theme="dark"] html body #container #menu.navbar .dropdown-menu.mmr-meg
     padding: 9px 8px;
     border-color: transparent;
     background: transparent;
-    font-size: 13px;
+    font-size: 14px;
     box-shadow: none;
   }
 
@@ -2766,9 +2767,9 @@ html[data-theme="dark"] html body #container #menu.navbar .dropdown-menu.mmr-meg
   .mmr-head-row > #menu .navbar-nav > li > a,
   .mmr-head-row > #menu .mmr-newsletter-nav > .imm-newsletter-trigger {
     padding: 31px clamp(4px, .42vw, 7px) 28px;
-    font-size: 11px;
+    font-size: 14px;
     line-height: 16px;
-    letter-spacing: .04em;
+    letter-spacing: .01em;
   }
 
   .mmr-head-row > #menu .navbar-nav > li > a::after,
@@ -2845,7 +2846,7 @@ html[data-theme="dark"] html body #container #menu.navbar .dropdown-menu.mmr-meg
 }
 
 /* Tablet drawer polish under the desktop breakpoint. */
-@media (min-width: 768px) and (max-width: 1179px) {
+@media (min-width: 768px) and (max-width: 1439px) {
   #menu .navbar-nav,
   #menu .nav.navbar-nav.navbar-left {
     right: clamp(18px, 4vw, 46px);
@@ -2922,7 +2923,7 @@ html[data-theme="dark"] html body #container #menu.navbar .dropdown-menu.mmr-meg
   margin: 0;
   color: #20242a;
   font-family: TildaSans, Arial, sans-serif;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 800;
   letter-spacing: .04em;
 }
@@ -3070,7 +3071,7 @@ html[data-theme="dark"] .imm-comment-captcha__input::placeholder {
     max-width: 100%;
   }
 }
-@media (max-width: 1179px) {
+@media (max-width: 1439px) {
   html body #container #menu.navbar .nav.navbar-nav > li > a,
   html body #container #menu.navbar .mmr-newsletter-nav > .imm-newsletter-trigger,
   html body #container #menu.navbar .mmr-mobile-nav-action {
@@ -3096,7 +3097,7 @@ html[data-theme="dark"] .imm-comment-captcha__input::placeholder {
 }
 
 /* Mobile/tablet drawer: keep simple mega menus in an editorial center column */
-@media (max-width: 1179px) {
+@media (max-width: 1439px) {
   html body #container #menu.navbar .dropdown.open > .dropdown-menu.mmr-mega-panel:has(.imm-mega-editorial__inner--simple) {
     padding-left: clamp(18px, 4vw, 44px) !important;
     padding-right: clamp(18px, 4vw, 44px) !important;
@@ -3139,7 +3140,7 @@ html[data-theme="dark"] .imm-comment-captcha__input::placeholder {
 }
 
 /* Desktop mega menu is hover/focus driven from the one-line header. */
-@media (min-width: 1180px) {
+@media (min-width: 1440px) {
   html body #container #menu.navbar .nav.navbar-nav > li.dropdown.open > .dropdown-menu.mmr-mega-panel,
   html body #container #menu.navbar .nav.navbar-nav > li.dropdown:has(:focus-visible) > .dropdown-menu.mmr-mega-panel {
     visibility: visible !important;
@@ -3156,7 +3157,7 @@ html[data-theme="dark"] .imm-comment-captcha__input::placeholder {
 }
 
 /* Final mobile-drawer override: keep labels regular after all navigation rules. */
-@media (max-width: 1179px) {
+@media (max-width: 1439px) {
   html body #container #menu.navbar .nav.navbar-nav > li > a,
   html body #container #menu.navbar .mmr-newsletter-nav > .imm-newsletter-trigger,
   html body #container #menu.navbar .mmr-mobile-nav-action {
@@ -3167,7 +3168,7 @@ html[data-theme="dark"] .imm-comment-captcha__input::placeholder {
 
 
 /* imm-mega-menu-compact-desktop-20260715 */
-@media (min-width: 1180px) and (max-width: 1573px) {
+@media (min-width: 1440px) and (max-width: 1573px) {
   #menu .imm-mega-editorial__topics {
     max-height: min(calc(100vh - 210px), 520px);
   }
@@ -3176,7 +3177,7 @@ html[data-theme="dark"] .imm-comment-captcha__input::placeholder {
     max-width: 1240px;
   }
 }
-@media (min-width: 1180px) and (max-width: 1350px) {
+@media (min-width: 1440px) and (max-width: 1350px) {
   #menu .imm-mega-editorial__inner {
     padding-left: clamp(24px, 2.5vw, 36px);
     padding-right: clamp(24px, 2.5vw, 36px);
@@ -3202,7 +3203,7 @@ html[data-theme="dark"] .imm-comment-captcha__input::placeholder {
 }
 
 /* imm-mega-menu-three-columns-six-20260715 */
-@media (min-width: 1180px) {
+@media (min-width: 1440px) {
   #menu .imm-mega-editorial__grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
@@ -3228,7 +3229,7 @@ html[data-theme="dark"] .imm-comment-captcha__input::placeholder {
     margin-bottom: 13px;
   }
 }
-@media (min-width: 1180px) and (max-width: 1350px) {
+@media (min-width: 1440px) and (max-width: 1350px) {
   #menu .imm-mega-editorial__topics {
     max-height: min(calc(100vh - 300px), 320px);
   }
@@ -3259,7 +3260,7 @@ html[data-theme="dark"] .imm-comment-captcha__input::placeholder {
   }
 }
 
-@media (min-width: 1180px) and (max-width: 1573px) {
+@media (min-width: 1440px) and (max-width: 1573px) {
   #menu .imm-mega-editorial__topics {
     max-height: min(calc(100vh - 260px), 360px);
   }
@@ -3273,7 +3274,7 @@ html[data-theme="dark"] .imm-comment-captcha__input::placeholder {
 .mmr-callback__icon { display: none; }
 .mmr-callback__label { display: inline; }
 
-@media (max-width: 1179px) {
+@media (max-width: 1439px) {
   .mmr-head-right > .mmr-head-newsletter,
   .mmr-head-right .mmr-head-newsletter {
     display: none !important;
@@ -3359,14 +3360,14 @@ html[data-theme="dark"] .imm-comment-captcha__input::placeholder {
   }
 }
 
-@media (min-width: 1180px) and (max-width: 1573px) {
+@media (min-width: 1440px) and (max-width: 1573px) {
   .mmr-head-right > .mmr-head-newsletter {
     display: inline-flex !important;
     max-width: none;
     min-height: 44px;
     padding: 0 8px;
     border-radius: 0;
-    font-size: 12px;
+    font-size: 14px;
     line-height: 1;
     white-space: nowrap;
   }
@@ -3415,7 +3416,7 @@ html[data-theme="dark"] .imm-comment-captcha__input::placeholder {
 
 
 /* Compact desktop: oval outline callback. */
-@media (min-width: 1180px) and (max-width: 1573px) {
+@media (min-width: 1440px) and (max-width: 1573px) {
   .mmr-head-right > .mmr-callback {
     display: inline-flex !important;
     visibility: visible !important;
@@ -3432,7 +3433,7 @@ html[data-theme="dark"] .imm-comment-captcha__input::placeholder {
     background: transparent !important;
     box-shadow: none !important;
     color: #1a1714 !important;
-    font-size: 12px !important;
+    font-size: 14px !important;
     font-weight: 600 !important;
     letter-spacing: .04em;
     line-height: 1 !important;
@@ -3471,7 +3472,7 @@ html[data-theme="dark"] .imm-comment-captcha__input::placeholder {
 }
 
 /* imm-header-tablet-and-compact-recommendations-20260715 */
-@media (min-width: 1180px) {
+@media (min-width: 1440px) {
   #menu .imm-mega-editorial__recommend-list {
     width: min(100%, 200px);
   }
@@ -3493,7 +3494,7 @@ html[data-theme="dark"] .imm-comment-captcha__input::placeholder {
   }
 }
 
-@media (max-width: 1179px) {
+@media (max-width: 1439px) {
   .header-container {
     border-bottom-color: var(--imm-border) !important;
   }
@@ -3618,7 +3619,7 @@ html[data-theme="dark"] .imm-comment-captcha__input::placeholder {
 }
 
 /* imm-header-final-responsive-20260716 */
-@media (min-width: 1180px) {
+@media (min-width: 1440px) {
   .mmr-head-row > .mmr-brand,
   .mmr-head-row > .mmr-head-right {
     width: auto !important;
@@ -3630,7 +3631,7 @@ html[data-theme="dark"] .imm-comment-captcha__input::placeholder {
 }
 
 /* Mid-range: keep desktop nav, hide newsletter so language does not collide. */
-@media (min-width: 1180px) and (max-width: 1350px) {
+@media (min-width: 1440px) and (max-width: 1350px) {
   .mmr-head-row {
     gap: 10px;
   }
@@ -3641,7 +3642,7 @@ html[data-theme="dark"] .imm-comment-captcha__input::placeholder {
 }
 
 /* Keep the search sheet flush with the 83px adaptive desktop header. */
-@media (min-width: 1180px) and (max-width: 1573px) {
+@media (min-width: 1440px) and (max-width: 1573px) {
   .mmr-search-panel {
     top: 83px;
     max-height: calc(100vh - 83px);
@@ -3658,7 +3659,7 @@ html[data-theme="dark"] .imm-comment-captcha__input::placeholder {
 /* Drawer widths use the round phone icon above; do not restyle callback as a text CTA here. */
 
 /* Desktop: oval callback + quiet newsletter text. */
-@media (min-width: 1180px) {
+@media (min-width: 1440px) {
   .mmr-head-right > .mmr-callback {
     border: 1px solid #c9c4bb !important;
     border-radius: 50% !important;
@@ -3856,7 +3857,7 @@ html[data-theme="dark"] #cms-blog .imm-article-newsletter__btn:focus-visible {
 }
 
 /* Final override: mobile phone icon uses outline CTA (same as desktop language). */
-@media (max-width: 1179px) {
+@media (max-width: 1439px) {
   html[data-theme="dark"] .mmr-head-right > .mmr-callback,
   html[data-theme="dark"] .mmr-head-right .mmr-callback {
     border-color: #5a616a !important;
@@ -3874,7 +3875,7 @@ html[data-theme="dark"] #cms-blog .imm-article-newsletter__btn:focus-visible {
   }
 }
 
-@media (min-width: 1180px) {
+@media (min-width: 1440px) {
   html[data-theme="dark"] .mmr-head-right > .mmr-callback,
   html[data-theme="dark"] .mmr-head-right .mmr-callback {
     border: 1px solid #5a616a !important;
@@ -3947,7 +3948,7 @@ html[data-theme="dark"] #cms-blog .imm-article-newsletter__btn:focus-visible {
   box-shadow: none !important;
   color: #1a1714 !important;
   font-family: TildaSans, "Tilda Sans", Arial, sans-serif !important;
-  font-size: 12px !important;
+  font-size: 14px !important;
   font-weight: 600 !important;
   letter-spacing: .04em !important;
   line-height: 1.2 !important;
@@ -4004,7 +4005,7 @@ html[data-theme="dark"] .imm-cookie__button:focus-visible {
    >= 1180px keeps the established full desktop header unchanged;
    1080-1179px uses a compact one-line desktop header;
    below 1080px uses the centered-brand drawer header. */
-@media (min-width: 1080px) and (max-width: 1179px) {
+@media (min-width: 1440px) and (max-width: 1439px) {
   .header-container {
     min-height: 78px;
     border-bottom: 1px solid var(--imm-border) !important;
@@ -4222,7 +4223,7 @@ html[data-theme="dark"] .imm-cookie__button:focus-visible {
   }
 }
 
-@media (min-width: 768px) and (max-width: 1079px) {
+@media (min-width: 768px) and (max-width: 1439px) {
   .header-container {
     border-bottom: 1px solid var(--imm-border) !important;
   }
@@ -4444,7 +4445,7 @@ html[data-theme="dark"] .imm-cookie__button:focus-visible {
   .mmr-head-right > .mmr-callback .mmr-callback__icon,
   .mmr-head-right .mmr-callback .mmr-callback__icon {
     display: inline-flex !important;
-    font-size: 13px;
+    font-size: 14px;
   }
 
   .mmr-head-right > .mmr-search-toggle {
@@ -4487,7 +4488,7 @@ html[data-theme="dark"] .imm-cookie__button:focus-visible {
 }
 
 /* 2026-07-28: final desktop/tablet header corrections. */
-@media (min-width: 1080px) {
+@media (min-width: 1440px) {
   body #container .mmr-head-row > #menu.navbar .nav.navbar-nav > li.dropdown.open > .dropdown-menu.mmr-mega-panel,
   body #container .mmr-head-row > #menu.navbar .nav.navbar-nav > li.dropdown:has(:focus-visible) > .dropdown-menu.mmr-mega-panel {
     display: block !important;
@@ -4535,7 +4536,7 @@ html[data-theme="dark"] .mmr-head-right > .mmr-callback:focus-visible {
 }
 
 /* 2026-07-29: header callback — black oval outline, no fill (desktop). */
-@media (min-width: 1180px) {
+@media (min-width: 1440px) {
   .mmr-head-right > .mmr-callback,
   .mmr-head-right > .mmr-callback:link,
   .mmr-head-right > .mmr-callback:visited {
@@ -4572,7 +4573,7 @@ html[data-theme="dark"] .mmr-head-right > .mmr-callback:focus-visible {
 }
 
 /* Tablet/phone icon callback: round outline. */
-@media (max-width: 1179px) {
+@media (max-width: 1439px) {
   .mmr-head-right > .mmr-callback,
   .mmr-head-right > .mmr-callback:link,
   .mmr-head-right > .mmr-callback:visited,
@@ -4583,7 +4584,7 @@ html[data-theme="dark"] .mmr-head-right > .mmr-callback:focus-visible {
 
 /* Desktop callback interaction: keep the resting state as a black outline,
    then invert the outline on hover/focus without moving the header layout. */
-@media (min-width: 1180px) {
+@media (min-width: 1440px) {
   .mmr-head-right > .mmr-callback {
     transition: background-color .18s ease, border-color .18s ease,
       color .18s ease, box-shadow .18s ease;
@@ -4608,7 +4609,7 @@ html[data-theme="dark"] .mmr-head-right > .mmr-callback:focus-visible {
 
 /* Compact header callback: preserve the desktop interaction without changing
    the circular mobile/tablet geometry. */
-@media (max-width: 1179px) {
+@media (max-width: 1439px) {
   html:not([data-theme="dark"]) .mmr-head-right > .mmr-callback,
   html:not([data-theme="dark"]) .mmr-head-right > .mmr-callback:link,
   html:not([data-theme="dark"]) .mmr-head-right > .mmr-callback:visited {
@@ -4638,7 +4639,7 @@ html[data-theme="dark"] .mmr-head-right > .mmr-callback:focus-visible {
 }
 
 /* Brand-forward callback CTA: softly rounded rectangle, transparent at rest. */
-@media (min-width: 1180px) {
+@media (min-width: 1440px) {
   html body #container .mmr-head-right > .mmr-callback {
     display: inline-flex !important;
     align-items: center;
@@ -4652,7 +4653,7 @@ html[data-theme="dark"] .mmr-head-right > .mmr-callback:focus-visible {
     background: transparent !important;
     color: #303640 !important;
     font-family: TildaSans, Arial, sans-serif;
-    font-size: 12px !important;
+    font-size: 14px !important;
     font-weight: 600;
     letter-spacing: .045em;
     line-height: 1.2;
@@ -4721,7 +4722,7 @@ html[data-theme="dark"] .mmr-head-right > .mmr-callback:focus-visible {
 }
 
 /* Compact header: a larger bare phone icon, with an accessible focus indicator. */
-@media (max-width: 1179px) {
+@media (max-width: 1439px) {
   html body #container .mmr-head-right > .mmr-callback {
     border: 0 !important;
     border-radius: 8px !important;

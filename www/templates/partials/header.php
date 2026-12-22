@@ -284,7 +284,7 @@
     var anchor = document.getElementById('mmr-nav-anchor');
     var row = document.querySelector('.mmr-head-row');
     var actions = row ? row.querySelector('.mmr-head-right') : null;
-    var desktop = window.matchMedia('(min-width: 1080px)');
+    var desktop = window.matchMedia('(min-width: 1440px)');
 
     if (!menu || !anchor || !row || !actions) return;
 
@@ -312,7 +312,7 @@
     if (!toggle || !nav) return;
 
     toggle.addEventListener('click', function (event) {
-      if (window.innerWidth >= 1080) return;
+      if (window.innerWidth >= 1440) return;
       event.preventDefault();
       event.stopImmediatePropagation();
       var open = nav.classList.toggle('mmr-open');

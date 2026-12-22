@@ -115,7 +115,7 @@
 .imm-quiz-stepmeta {
   margin: 0;
   color: #8f887d;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 600;
   letter-spacing: .06em;
   text-transform: uppercase;
@@ -182,7 +182,7 @@
   box-shadow: none;
   color: #303640 !important;
   font-family: TildaSans, "Tilda Sans", Arial, sans-serif;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 600;
   letter-spacing: .04em;
   line-height: 1.35;
@@ -217,7 +217,7 @@ a.imm-quiz-btn--ghost::after,
   background: #1a1714;
   color: #fff !important;
   letter-spacing: .06em;
-  font-size: 13px;
+  font-size: 14px;
 }
 .imm-quiz-btn--primary:hover,
 .imm-quiz-btn--primary:focus-visible {

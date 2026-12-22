@@ -201,7 +201,7 @@
   margin: 0;
   color: rgba(247, 244, 239, .82);
   font-family: TildaSans, Arial, sans-serif;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 500;
   letter-spacing: .02em;
   line-height: 1.4;
@@ -218,7 +218,7 @@
   font-weight: 600;
   letter-spacing: .06em;
   text-transform: uppercase;
-  font-size: 10px;
+  font-size: 14px;
 }
 .imm-ny-editor-choice p {
   max-width: 34ch;
@@ -404,7 +404,7 @@ html[data-theme="dark"] #imm-homepage .imm-home-articles-cta a:hover {
   margin-bottom: 10px;
   color: #b62532;
   font-family: "TildaSans", "Segoe UI", system-ui, sans-serif;
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 800;
   letter-spacing: .14em;
   text-transform: uppercase;
@@ -912,7 +912,7 @@ html[data-theme="dark"] #imm-homepage .imm-outline-product__more:hover { color: 
     -webkit-line-clamp: 2;
     max-height: calc(1.4em * 2);
     line-height: 1.4;
-    font-size: 13px;
+    font-size: 14px;
   }
   html[data-theme="dark"] #imm-homepage .imm-outline-card--lead,
   html[data-theme="dark"] #imm-homepage .imm-outline-card--lead .imm-outline-card__body {
@@ -2396,7 +2396,7 @@ html[data-theme="dark"] #imm-homepage .imm-outline-product:focus-within .imm-out
 
   #imm-homepage .imm-ny-editor-choice__meta {
     gap: 4px 10px;
-    font-size: 11px;
+    font-size: 14px;
   }
 
   #imm-homepage .imm-ny-editor-choice p {

@@ -399,7 +399,7 @@ html[data-theme="dark"] .imm-search-page__submit:focus-visible {
 }
 /* Tablet/compact desktop headers are 76px high.  Keeping the sheet at the
    old 88px offset created the visible strip between the header and search. */
-@media (min-width: 992px) and (max-width: 1179px) {
+@media (min-width: 992px) and (max-width: 1439px) {
   .mmr-search-panel {
     top: 76px;
     max-height: calc(100vh - 76px);
@@ -436,7 +436,7 @@ html[data-theme="dark"] .imm-search-page__submit:focus-visible {
 
 /* Match the adaptive desktop header's 83px border box exactly. The mobile
    76px sheet remains controlled by the earlier max-width rule. */
-@media (min-width: 1180px) and (max-width: 1573px) {
+@media (min-width: 1440px) and (max-width: 1573px) {
   .mmr-search-panel {
     top: 83px;
     max-height: calc(100vh - 83px);

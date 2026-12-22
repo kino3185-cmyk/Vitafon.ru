@@ -157,7 +157,7 @@ html[data-theme=dark] :is(#checkout-checkout, #checkout-cart, #checkout-result) 
 :is(#checkout-checkout, #checkout-cart, #checkout-result) .imm-co-item__name:hover { color: var(--co-accent); }
 :is(#checkout-checkout, #checkout-cart, #checkout-result) .imm-co-item__body p { margin: 0; }
 :is(#checkout-checkout, #checkout-cart, #checkout-result) .imm-co-item__option, :is(#checkout-checkout, #checkout-cart, #checkout-result) .imm-co-item__unit { color: var(--co-muted); font-size: 14px; }
-:is(#checkout-checkout, #checkout-cart, #checkout-result) .imm-co-item__body .imm-co-badge { display: inline-flex; align-items: center; gap: 6px; margin-top: 6px; white-space: nowrap; padding: 4px 10px; border-radius: 999px; background: var(--co-ok-bg); color: var(--co-ok); font-size: 13px; font-weight: 500; }
+:is(#checkout-checkout, #checkout-cart, #checkout-result) .imm-co-item__body .imm-co-badge { display: inline-flex; align-items: center; gap: 6px; margin-top: 6px; white-space: nowrap; padding: 4px 10px; border-radius: 999px; background: var(--co-ok-bg); color: var(--co-ok); font-size: 14px; font-weight: 500; }
 :is(#checkout-checkout, #checkout-cart, #checkout-result) .imm-co-item__body .imm-co-badge--manual { background: var(--co-warn-bg); color: var(--co-warn); }
 :is(#checkout-checkout, #checkout-cart, #checkout-result) .imm-co-item .imm-stepper { border-color: var(--co-line); border-radius: var(--co-radius-sm); }
 :is(#checkout-checkout, #checkout-cart, #checkout-result) .imm-co-item__total { font-size: 18px; font-weight: 500; text-align: right; white-space: nowrap; }

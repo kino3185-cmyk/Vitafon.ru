@@ -71,7 +71,7 @@ html[data-theme="dark"] .imm-lang-link:focus-visible {
   letter-spacing: .06em;
 }
 
-@media (min-width: 1180px) {
+@media (min-width: 1440px) {
   .imm-lang-desktop {
     display: inline-flex;
   }
@@ -81,7 +81,7 @@ html[data-theme="dark"] .imm-lang-link:focus-visible {
   }
 }
 
-@media (max-width: 1179px) {
+@media (max-width: 1439px) {
   .imm-lang-desktop {
     display: none !important;
   }

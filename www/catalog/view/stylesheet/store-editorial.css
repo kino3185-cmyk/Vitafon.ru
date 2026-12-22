@@ -261,7 +261,7 @@
   display:block;
   margin-bottom:10px;
   color:#b62532;
-  font-size:11px;
+  font-size:14px;
   font-weight:800;
   letter-spacing:.12em;
   text-transform:uppercase;
@@ -490,7 +490,7 @@ html[data-theme="dark"] .imm-product-order-dialog__price { color:#f2f0eb; }
   border-radius:999px;
   background:#fff;
   color:#34383e;
-  font-size:13px;
+  font-size:14px;
   font-weight:700;
   cursor:pointer;
   transition:border-color .18s ease,color .18s ease,background .18s ease;
@@ -942,7 +942,7 @@ html[data-theme="dark"] .imm-product-review-original__body {
   margin: 0 auto !important;
   padding: 8px 0 !important;
   color: #1a1714 !important;
-  font: 600 13px/1.3 TildaSans, "Tilda Sans", "Segoe UI", system-ui, sans-serif !important;
+  font: 600 14px/1.3 TildaSans, "Tilda Sans", "Segoe UI", system-ui, sans-serif !important;
   letter-spacing: .03em !important;
   text-transform: uppercase !important;
 }
@@ -1011,7 +1011,7 @@ html[data-theme="dark"] #product-category .imm-store__hero > .imm-quiz-star.imm-
 .imm-product-review-field__label,
 #product-info .imm-comment-captcha__label {
   color:#31322f;
-  font-size:13px;
+  font-size:14px;
   font-weight:700;
 }
 .imm-product-review-field--full,
@@ -1517,7 +1517,7 @@ html[data-theme="dark"] .imm-product-review-pagination__results {
 }
 .imm-store-filter__reset {
   color:#6b665e;
-  font-size:13px;
+  font-size:14px;
   font-weight:700;
   text-decoration:underline;
   text-decoration-color:#cfc7bb;
@@ -1622,7 +1622,7 @@ html[data-theme="dark"] .imm-store-filter--price-only { border-color:#383e46; ba
 .imm-store .product-thumb .rating__label {
   margin-right:7px;
   color:#8f887d;
-  font-size:11px;
+  font-size:14px;
   font-weight:800;
   letter-spacing:.09em;
   text-transform:uppercase;
@@ -1876,7 +1876,7 @@ a.imm-product__eyebrow:hover {
   padding:16px 18px 15px;
   color:#686661;
   font-family:TildaSans,Arial,sans-serif;
-  font-size:13px;
+  font-size:14px;
   font-weight:800;
   letter-spacing:.035em;
   text-align:center;
@@ -2141,7 +2141,7 @@ html[data-theme="dark"] .imm-product__stars--empty {
   margin: 0;
   color: #20242a;
   font-family: TildaSans, Arial, sans-serif;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 800;
   letter-spacing: .04em;
 }
@@ -2853,7 +2853,7 @@ html[data-theme="dark"] #product-category .product-thumb h4 a.is-title-clamped::
   margin: 0 !important;
   color: var(--imm-store-soft);
   font-family: TildaSans, Arial, sans-serif;
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 600;
   background: transparent !important;
 }
@@ -3265,7 +3265,7 @@ html[data-theme="dark"] #product-category .imm-store-card__eyebrow { color: #ff8
   border: 0;
   color: var(--imm-store-soft);
   font-family: TildaSans, Arial, sans-serif;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 500;
   letter-spacing: .01em;
   line-height: 1;
@@ -3416,7 +3416,7 @@ html[data-theme="dark"] #product-category .imm-store-card__eyebrow { color: #ff8
   padding: 0;
   color: var(--imm-store-soft);
   font-family: TildaSans, Arial, sans-serif;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 500;
   letter-spacing: 0;
   line-height: 1.3;
@@ -3618,7 +3618,7 @@ html[data-theme="dark"] #product-category .imm-store-filter__ranges input::-moz-
 #product-info.imm-product--editorial .imm-product__order-title {
   color: inherit;
   font-family: TildaSans, "Tilda Sans", Arial, sans-serif;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 600;
   letter-spacing: .06em;
   text-transform: uppercase;
@@ -3800,7 +3800,7 @@ html[data-theme="dark"] #product-category .imm-store-filter__ranges input::-moz-
   background: transparent;
   color: #8f887d;
   font-family: TildaSans, "Tilda Sans", Arial, sans-serif;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 600;
   letter-spacing: .04em;
   line-height: 1.2;
@@ -3979,7 +3979,7 @@ html[data-theme="dark"] #product-info.imm-product--editorial .imm-product__tab.i
 #product-info.imm-product--editorial .imm-comment-captcha__label {
   color: #5a5450;
   font-family: TildaSans, "Tilda Sans", Arial, sans-serif;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 700;
   letter-spacing: .06em;
   text-transform: uppercase;

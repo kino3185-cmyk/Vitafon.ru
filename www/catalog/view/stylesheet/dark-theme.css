@@ -16,6 +16,10 @@
   font-weight: 600;
   letter-spacing: .035em;
 }
+/* на узком ноутбуке название чуть меньше, чтобы меню 14 px не прилипало к логотипу */
+@media (min-width: 1440px) and (max-width: 1573px) {
+  .mmr-brand span { font-size: 24px; }
+}
 
 .imm-theme-toggle {
   display:inline-flex;
@@ -141,7 +145,7 @@ html[data-theme="dark"] body #container #menu.navbar .nav.navbar-nav > li.dropdo
 }
 /* Desktop only: strip chrome from top-level nav items. On mobile this same
    transparent border rule was wiping drawer separators (and hover removed them). */
-@media (min-width: 1180px) {
+@media (min-width: 1440px) {
   html[data-theme="dark"] body #container nav#menu.navbar ul.nav.navbar-nav > li,
   html[data-theme="dark"] body #container nav#menu.navbar ul.nav.navbar-nav > li:hover,
   html[data-theme="dark"] body #container nav#menu.navbar ul.nav.navbar-nav > li:focus,
@@ -920,7 +924,7 @@ html[data-theme="dark"] #cms-blog .imm-article-newsletter__btn:focus-visible {
 }
 
 /* imm-responsive-header-final-20260715 */
-@media (max-width: 1179px) {
+@media (max-width: 1439px) {
   .header-container {
     border-bottom-color: var(--imm-border) !important;
   }
@@ -1084,7 +1088,7 @@ html[data-theme="dark"] #imm-homepage .imm-home-editorial::after {
 
 /* Mobile dropdown drawer: opaque panel, stable separators (including callback /
    newsletter / language), and hover must NOT wipe the horizontal rules. */
-@media (max-width: 1179px) {
+@media (max-width: 1439px) {
   html[data-theme="dark"] #menu .navbar-nav,
   html[data-theme="dark"] #menu .nav.navbar-nav,
   html[data-theme="dark"] #menu .navbar-nav.mmr-open,

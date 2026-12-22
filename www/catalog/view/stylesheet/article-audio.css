@@ -98,12 +98,12 @@
   border-radius: 0;
   background: transparent;
   color: inherit;
-  font: 600 12px/1.3 Inter, system-ui, sans-serif;
+  font: 600 14px/1.3 Inter, system-ui, sans-serif;
   cursor: pointer;
 }
 
 .imm-article-audio__pick[aria-pressed="true"] { color: #c92335; }
-.imm-article-audio__follow { display: inline-flex; margin: 12px 0 0 14px; padding: 5px 0; border: 0; border-bottom: 1px solid currentColor; border-radius: 0; background: transparent; color: inherit; font: 600 12px/1.3 Inter, system-ui, sans-serif; cursor: pointer; }
+.imm-article-audio__follow { display: inline-flex; margin: 12px 0 0 14px; padding: 5px 0; border: 0; border-bottom: 1px solid currentColor; border-radius: 0; background: transparent; color: inherit; font: 600 14px/1.3 Inter, system-ui, sans-serif; cursor: pointer; }
 .imm-article-audio__follow[aria-pressed="true"] { color: #c92335; }
 .imm-article-audio__close { display: none; }
 
@@ -147,7 +147,7 @@
   #cms-blog .imm-article-reading-rail .imm-article-audio__top { gap: 10px; }
   #cms-blog .imm-article-reading-rail .imm-article-audio__play { width: 42px; height: 42px; }
   #cms-blog .imm-article-reading-rail .imm-article-audio__title { font-size: 22px; }
-  #cms-blog .imm-article-reading-rail .imm-article-audio__time { font-size: 11px; }
+  #cms-blog .imm-article-reading-rail .imm-article-audio__time { font-size: 14px; }
 }
 
 @media (max-width: 1099px) {
@@ -171,7 +171,7 @@
   #cms-blog .imm-article-reading-rail .imm-article-audio.is-mobile-docked { position: fixed; z-index: 101; top: calc(env(safe-area-inset-top) + 78px); right: 10px; left: 10px; width: auto; max-width: none; margin: 0; padding: 10px 12px; border-radius: 14px; box-shadow: 0 12px 30px rgba(15,18,22,.2); }
   .imm-article-audio.is-mobile-docked .imm-article-audio__pick-hint { display: none; }
   .imm-article-audio.is-mobile-docked .imm-article-audio__pick,
-  .imm-article-audio.is-mobile-docked .imm-article-audio__follow { margin-top: 7px; font-size: 11px; }
+  .imm-article-audio.is-mobile-docked .imm-article-audio__follow { margin-top: 7px; font-size: 14px; }
   .imm-article-audio.is-mobile-docked .imm-article-audio__close { display: grid; place-items: center; width: 28px; height: 28px; flex: 0 0 auto; border: 0; border-radius: 50%; background: transparent; color: inherit; }
 }
 
