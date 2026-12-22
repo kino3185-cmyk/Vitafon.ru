@@ -1074,16 +1074,21 @@ footer,
   justify-content: center;
   min-height: 44px;
   margin: 0 0 10px;
-  padding: 0 24px;
+  padding: 0 20px;
   border: 1px solid currentColor;
   border-radius: 50%;
   font: 600 14px/1.35 TildaSans, Arial, sans-serif;
-  letter-spacing: .04em;
+  letter-spacing: .03em;
   text-transform: uppercase;
-  white-space: nowrap;
+  max-width: 100%;
+  text-align: center;
   cursor: pointer;
 }
 .imm-footer__callback + .imm-footer__callback { margin-bottom: 0; }
+/* 768-1023px: колонка контактов узкая, кнопка помещается в одну строку */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .imm-footer__callback { padding: 0 14px; letter-spacing: .02em; }
+}
 .imm-footer__legal {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
@@ -3304,36 +3309,38 @@ html[data-theme="dark"] .imm-comment-captcha__input::placeholder {
     display: inline-flex !important;
     visibility: visible !important;
     opacity: 1 !important;
-    flex: 0 0 40px !important;
+    flex: 0 0 auto !important;
     align-items: center !important;
     justify-content: center !important;
     box-sizing: border-box !important;
-    width: 40px !important;
-    min-width: 40px !important;
-    max-width: 40px !important;
+     width: auto !important;
+    min-width: 0 !important;
+    max-width: none !important;
     height: 40px !important;
     min-height: 40px !important;
     max-height: 40px !important;
     margin: 0 !important;
-    padding: 0 !important;
-    border: 1px solid #c9c4bb !important;
-    border-radius: 50% !important;
+    padding: 0 14px !important;
+    border: 1px solid #c92335 !important;
+    border-radius: 10px !important;
     background: transparent !important;
     box-shadow: none !important;
     color: #1a1714 !important;
-    font-size: 15px !important;
-    line-height: 1 !important;
+    font: 600 14px/1 TildaSans, Arial, sans-serif !important;
+    letter-spacing: .03em;
+    text-transform: uppercase;
+    white-space: nowrap;
     overflow: hidden !important;
   }
 
   .mmr-head-right > .mmr-callback .mmr-callback__label,
   .mmr-head-right .mmr-callback .mmr-callback__label {
-    display: none !important;
+    display: inline !important;
   }
 
   .mmr-head-right > .mmr-callback .mmr-callback__icon,
   .mmr-head-right .mmr-callback .mmr-callback__icon {
-    display: inline-flex !important;
+    display: none !important;
     align-items: center;
     justify-content: center;
     width: 1em;
@@ -3355,15 +3362,15 @@ html[data-theme="dark"] .imm-comment-captcha__input::placeholder {
   .mmr-head-right > .mmr-callback:focus-visible,
   .mmr-head-right .mmr-callback:hover,
   .mmr-head-right .mmr-callback:focus-visible {
-    border-color: #1a1714 !important;
-    background: transparent !important;
-    color: #1a1714 !important;
+    border-color: #c92335 !important;
+    background: #c92335 !important;
+    color: #fff !important;
     box-shadow: none !important;
   }
 
   html[data-theme="dark"] .mmr-head-right > .mmr-callback,
   html[data-theme="dark"] .mmr-head-right .mmr-callback {
-    border-color: #5a616a !important;
+    border-color: rgba(255, 139, 144, .58) !important;
     background: transparent !important;
     color: #f2f1ed !important;
     box-shadow: none !important;
@@ -3373,9 +3380,9 @@ html[data-theme="dark"] .imm-comment-captcha__input::placeholder {
   html[data-theme="dark"] .mmr-head-right > .mmr-callback:focus-visible,
   html[data-theme="dark"] .mmr-head-right .mmr-callback:hover,
   html[data-theme="dark"] .mmr-head-right .mmr-callback:focus-visible {
-    border-color: #f2f1ed !important;
-    background: transparent !important;
-    color: #fff !important;
+    border-color: var(--imm-red-fill-hover) !important;
+    background: var(--imm-red-fill-hover) !important;
+    color: #17191c !important;
   }
 }
 
@@ -3418,10 +3425,10 @@ html[data-theme="dark"] .imm-comment-captcha__input::placeholder {
 @media (max-width: 575px) {
   .mmr-head-right > .mmr-callback,
   .mmr-head-right .mmr-callback {
-    flex-basis: 36px !important;
-    width: 36px !important;
-    min-width: 36px !important;
-    max-width: 36px !important;
+    flex-basis: auto !important;
+     width: auto !important;
+    min-width: 0 !important;
+    max-width: none !important;
     height: 36px !important;
     min-height: 36px !important;
     max-height: 36px !important;
@@ -4283,9 +4290,9 @@ html[data-theme="dark"] .imm-cookie__button:focus-visible {
   .mmr-head-right .mmr-callback,
   .mmr-head-right > .imm-theme-toggle,
   .mmr-head-right > .mmr-search-toggle {
-    width: 44px !important;
-    min-width: 44px !important;
-    max-width: 44px !important;
+     width: auto !important;
+    min-width: 0 !important;
+    max-width: none !important;
     height: 44px !important;
     min-height: 44px !important;
     max-height: 44px !important;
@@ -4366,16 +4373,21 @@ html[data-theme="dark"] .imm-cookie__button:focus-visible {
   display: none !important;
 }
 
-/* ≤479px: equal side columns → brand centered; theme after burger */
-@media (max-width: 479px) {
+/* до 767px: бургер, тема и знак логотипа слева, справа корзина, "Заказать звонок" и поиск (п. 66) */
+@media (max-width: 767px) {
   .mmr-head-row {
     position: relative !important;
     display: grid !important;
-    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) !important;
+    grid-template-columns: auto auto minmax(0, 1fr) !important;
     grid-template-rows: minmax(44px, auto) !important;
     align-items: center !important;
     column-gap: 4px !important;
     row-gap: 0 !important;
+  }
+
+  .mmr-head-row > .mmr-head-left {
+    width: auto;
+    min-width: 0;
   }
 
   .mmr-head-left {
@@ -4421,7 +4433,7 @@ html[data-theme="dark"] .imm-cookie__button:focus-visible {
     transform: none !important;
     grid-column: 2 !important;
     grid-row: 1 !important;
-    justify-self: center !important;
+    justify-self: start !important;
     width: max-content !important;
     max-width: min(100%, 200px) !important;
     min-width: 0 !important;
@@ -4438,9 +4450,7 @@ html[data-theme="dark"] .imm-cookie__button:focus-visible {
   }
 
   .mmr-header .mmr-brand span {
-    min-width: 0;
-    overflow: hidden;
-    text-overflow: ellipsis;
+    display: none;
   }
 
   .mmr-head-right > .mmr-callback,
@@ -4448,10 +4458,10 @@ html[data-theme="dark"] .imm-cookie__button:focus-visible {
     display: inline-flex !important;
     visibility: visible !important;
     opacity: 1 !important;
-    flex-basis: 34px !important;
-    width: 34px !important;
-    min-width: 34px !important;
-    max-width: 34px !important;
+    flex-basis: auto !important;
+     width: auto !important;
+    min-width: 0 !important;
+    max-width: none !important;
     height: 34px !important;
     min-height: 34px !important;
     max-height: 34px !important;
@@ -4460,13 +4470,12 @@ html[data-theme="dark"] .imm-cookie__button:focus-visible {
 
   .mmr-head-right > .mmr-callback .mmr-callback__label,
   .mmr-head-right .mmr-callback .mmr-callback__label {
-    display: none !important;
+    display: inline !important;
   }
 
   .mmr-head-right > .mmr-callback .mmr-callback__icon,
   .mmr-head-right .mmr-callback .mmr-callback__icon {
-    display: inline-flex !important;
-    font-size: 14px;
+    display: none !important;
   }
 
   .mmr-head-right > .mmr-search-toggle {
@@ -4496,7 +4505,7 @@ html[data-theme="dark"] .imm-cookie__button:focus-visible {
   }
 
   .mmr-header .mmr-brand span {
-    display: inline-block;
+    display: none;
     font-size: 13px;
     letter-spacing: .01em;
   }
@@ -4742,28 +4751,27 @@ html[data-theme="dark"] .mmr-head-right > .mmr-callback:focus-visible {
   }
 }
 
-/* Compact header: a larger bare phone icon, with an accessible focus indicator. */
+/* п. 66: на телефоне и планшете вместо значка телефона кнопка "Заказать звонок"
+   в том же виде, что "Заказать звонок" на компьютере. */
 @media (max-width: 1439px) {
   html body #container .mmr-head-right > .mmr-callback {
-    border: 0 !important;
-    border-radius: 8px !important;
+    height: 40px !important;
+    min-height: 40px !important;
+    max-height: 40px !important;
+    padding: 0 14px !important;
+    border: 1px solid #c92335 !important;
+    border-radius: 10px !important;
     background: transparent !important;
-    color: #c92335 !important;
+    color: #303640 !important;
     box-shadow: none !important;
-    transition: color .2s ease;
-  }
-  html body #container .mmr-head-right > .mmr-callback .mmr-callback__icon {
-    width: 1em;
-    height: 1em;
-    font-size: 22px !important;
-    line-height: 1;
-    color: inherit !important;
+    letter-spacing: .03em;
+    transition: color .2s ease, background-color .2s ease;
   }
   html body #container .mmr-head-right > .mmr-callback:hover,
   html body #container .mmr-head-right > .mmr-callback:focus-visible {
-    border: 0 !important;
-    background: transparent !important;
-    color: #c92335 !important;
+    border: 1px solid #c92335 !important;
+    background: #c92335 !important;
+    color: #fff !important;
     box-shadow: none !important;
   }
   html body #container .mmr-head-right > .mmr-callback:focus-visible {
@@ -4771,17 +4779,32 @@ html[data-theme="dark"] .mmr-head-right > .mmr-callback:focus-visible {
     outline-offset: 3px;
   }
   html[data-theme="dark"] body #container .mmr-head-right > .mmr-callback {
-    border: 0 !important;
+    border: 1px solid rgba(255, 139, 144, .58) !important;
     background: transparent !important;
-    color: var(--imm-red) !important;
+    color: #f2f1ed !important;
   }
   html[data-theme="dark"] body #container .mmr-head-right > .mmr-callback:hover,
   html[data-theme="dark"] body #container .mmr-head-right > .mmr-callback:focus-visible {
-    border: 0 !important;
-    background: transparent !important;
-    color: var(--imm-red) !important;
+    border: 1px solid var(--imm-red-fill-hover) !important;
+    background: var(--imm-red-fill-hover) !important;
+    color: #17191c !important;
     outline-color: var(--imm-red) !important;
   }
+}
+/* на узком телефоне строчными: прописные не помещаются рядом со знаком логотипа */
+@media (max-width: 479px) {
+  html body #container .mmr-head-right > .mmr-callback { padding: 0 12px !important; letter-spacing: 0; text-transform: none; }
+}
+@media (max-width: 389px) {
+  html body #container .mmr-head-right > .mmr-callback { padding: 0 10px !important; }
+}
+/* 320-359px: знак логотипа не помещается рядом с кнопкой, остаются меню, тема, корзина, звонок и поиск */
+@media (max-width: 359px) {
+  .mmr-head-row > .mmr-brand { display: none; }
+}
+/* 768-1023px: в центре только знак логотипа, чтобы справа поместилась кнопка */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .mmr-header .mmr-brand span { display: none; }
 }
 
 /* Меню "Лечение заболеваний": все 11 групп раздела, на компьютере без обрезки списка. */

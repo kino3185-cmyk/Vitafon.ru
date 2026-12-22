@@ -24,9 +24,9 @@
 <i aria-hidden="true" class="fa-solid fa-bag-shopping"></i>
 <span class="imm-header-cart__count" data-imm-cart-count="" hidden="">0</span>
 </a>
-<button aria-label="Перезвоните мне" class="mmr-callback mmr-callback-trigger" type="button">
+<button class="mmr-callback mmr-callback-trigger" type="button">
 <i aria-hidden="true" class="fa-solid fa-phone mmr-callback__icon"></i>
-<span class="mmr-callback__label">Перезвоните мне</span>
+<span class="mmr-callback__label">Заказать звонок</span>
 </button>
 <button class="mmr-head-newsletter imm-newsletter-trigger" type="button">Подписаться</button>
 <button aria-label="Включить тёмную тему" aria-pressed="false" class="imm-theme-toggle imm-theme-toggle--bar" data-label-dark="Включить тёмную тему" data-label-light="Включить светлую тему" data-title-dark="Тёмная тема" data-title-light="Светлая тема" type="button">
@@ -265,7 +265,7 @@
 <li class="mmr-mobile-callback">
 <button class="mmr-mobile-nav-action mmr-callback-trigger" type="button">
 <i aria-hidden="true" class="fa-solid fa-phone"></i>
-<span>Перезвоните мне</span>
+<span>Заказать звонок</span>
 </button>
 </li>
 <li class="mmr-newsletter-nav">

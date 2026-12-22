@@ -33,7 +33,7 @@
 <a href="mailto:info@immunitet.org">info@immunitet.org</a>
 </address>
 <button class="imm-footer__callback mmr-question-trigger" type="button">Задать вопрос</button>
-<button class="imm-footer__callback mmr-callback-trigger" type="button">Заказать обратный звонок</button>
+<button class="imm-footer__callback mmr-callback-trigger" type="button">Заказать звонок</button>
 </section>
 </div>
 <div class="imm-footer__legal">
