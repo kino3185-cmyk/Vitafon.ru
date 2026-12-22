@@ -92,6 +92,40 @@ function fix_heading_levels($html)
  */
 function fix_iframes($html)
 {
+    static $thumbs = null;
+    if ($thumbs === null) {
+        $file = ROOT . '/content/rutube-thumbs.json';
+        $thumbs = is_file($file) ? (json_decode(file_get_contents($file), true) ?: []) : [];
+    }
+    $facades = 0;
+    $html = preg_replace_callback('#<iframe\b[^>]*>\s*</iframe>#i', function ($m) use ($thumbs, &$facades) {
+        // Rutube: вместо плеера обложка с кнопкой, плеер грузится по нажатию.
+        $tag = $m[0];
+        if (!preg_match('#\s(?:data-)?src="(https://rutube\.ru/play/embed/([0-9a-f]{32})[^"]*)"#i', $tag, $v) || empty($thumbs[$v[2]])) {
+            return $tag;
+        }
+        $style = preg_match('#\sstyle="([^"]*)"#i', $tag, $st) ? $st[1] : '';
+        if (stripos($style, 'aspect-ratio') === false) {
+            $w = preg_match('#\swidth="(\d+)"#i', $tag, $wm) ? (int) $wm[1] : 640;
+            $style = 'width:100%; max-width:' . $w . 'px; aspect-ratio:16/9;';
+        }
+        $style = trim(preg_replace('#border\s*:\s*0;?#i', '', $style));
+        $title = preg_match('#\stitle="([^"]*)"#i', $tag, $tm) ? $tm[1] : e($thumbs[$v[2]]['title']);
+        $allow = preg_match('#\sallow="([^"]*)"#i', $tag, $am) ? $am[1] : 'autoplay; fullscreen';
+        $facades++;
+        return '<span class="imm-video" style="' . $style . '">'
+            . '<button class="imm-video__play" type="button" data-imm-video="' . $v[1] . '" data-allow="' . $allow . '" data-title="' . $title . '" aria-label="Смотреть видео: ' . $title . '">'
+            . '<img alt="" decoding="async" loading="lazy" src="' . e($thumbs[$v[2]]['thumb']) . '?size=m"/>'
+            . '<span aria-hidden="true" class="imm-video__icon"><svg viewBox="0 0 64 64" width="64" height="64"><circle cx="32" cy="32" r="32"/><path d="M26 20.5v23l18-11.5z"/></svg></span>'
+            . '</button></span>';
+    }, $html);
+    if ($facades) {
+        $js = "<script>document.addEventListener('click',function(e){var b=e.target.closest('[data-imm-video]');if(!b)return;"
+            . "var f=document.createElement('iframe');var s=b.getAttribute('data-imm-video');f.src=s+(s.indexOf('?')<0?'?':'&')+'autoplay=1';"
+            . "f.allow=b.getAttribute('data-allow');f.allowFullscreen=true;f.title=b.getAttribute('data-title');f.className='imm-video__frame';"
+            . "b.replaceWith(f);f.focus();});</script>";
+        $html = preg_replace('#</body>#i', $js . '</body>', $html, 1);
+    }
     return preg_replace_callback('#<iframe\b[^>]*>#i', function ($m) {
         $tag = $m[0];
         if (!preg_match('/\ssrc=/i', $tag) && preg_match('/\sdata-src=/i', $tag)) {

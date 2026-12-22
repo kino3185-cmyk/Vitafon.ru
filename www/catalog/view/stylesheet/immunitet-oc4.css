@@ -4790,3 +4790,48 @@ html[data-theme="dark"] .mmr-head-right > .mmr-callback:focus-visible {
   #menu .imm-mega-editorial__topics.imm-mega-editorial__topics--all { max-height: none; overflow: visible; }
   #menu .imm-mega-editorial__topics.imm-mega-editorial__topics--all a { padding: 4px 0; font-size: 15px; line-height: 1.3; }
 }
+
+/* п. 72: обложка видео Rutube вместо плеера, плеер грузится по нажатию */
+.imm-video {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  margin: 0 0 16px;
+  background: #17191c;
+}
+.imm-video__play,
+.imm-video__frame {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.imm-video__play { position: relative; background: transparent; cursor: pointer; }
+.imm-video__play img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  margin: 0;
+  object-fit: cover;
+}
+.imm-video__icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 64px;
+  height: 64px;
+  transform: translate(-50%, -50%);
+  transition: transform .18s ease;
+}
+.imm-video__icon svg { display: block; width: 100%; height: 100%; }
+.imm-video__icon circle { fill: rgba(16, 18, 22, .72); transition: fill .18s ease; }
+.imm-video__icon path { fill: #fff; }
+.imm-video__play:hover .imm-video__icon circle,
+.imm-video__play:focus-visible .imm-video__icon circle { fill: #c92335; }
+.imm-video__play:focus-visible { outline: 2px solid #c92335; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  .imm-video__icon, .imm-video__icon circle { transition: none; }
+}
