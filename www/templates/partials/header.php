@@ -1,3 +1,6 @@
+<?php require_once ROOT . '/app/menu.php'; ?>
+<link href="<?= B ?>/catalog/view/stylesheet/header-menu.css" rel="stylesheet"/>
+<script src="<?= B ?>/catalog/view/javascript/header-menu.js"></script>
 <div id="container">
 <div id="alert"></div>
 <div class="header-container mmr-header">
@@ -69,58 +72,15 @@
 <button aria-label="Назад к меню" class="mmr-mobile-back" type="button"><i aria-hidden="true" class="fa-solid fa-arrow-left"></i><span>Назад</span></button>
 <span class="mmr-mobile-panel-title">Научная основа</span>
 </div>
-<div class="imm-mega-editorial__inner">
-<div class="imm-mega-editorial__col imm-mega-editorial__col--topics">
+<div class="imm-mega-editorial__inner imm-menu" data-imm-menu>
+<div class="imm-menu__topics-col">
 <span class="imm-mega-editorial__label">Разделы</span>
-<ul class="imm-mega-editorial__topics">
-<li><a href="<?= B ?>/estestvennye-metody-ozdorovleniya">Естественные методы оздоровления</a></li>
-<li><a href="<?= B ?>/vibroakusticheskiy-metod">Виброакустический метод</a></li>
-<li><a href="<?= B ?>/ob_immunitete">Об иммунитете</a></li>
-<li><a href="<?= B ?>/o_zakalivanii">О закаливании</a></li>
-<li><a href="<?= B ?>/ob-ochischenii-organizma">Об очищении организма</a></li>
+<ul class="imm-menu__topics">
+<?= menu_topics_html('/nauchnaya_osnova') ?>
 </ul>
-<a class="imm-intro-hero__button imm-intro-hero__button--primary imm-mega-editorial__all" href="<?= B ?>/nauchnaya_osnova">
-<span class="imm-intro-hero__button-body">
-<span class="imm-intro-hero__button-title">Весь раздел</span>
-</span>
-</a>
+<a class="imm-menu__all" href="<?= B ?>/nauchnaya_osnova">Весь раздел</a>
 </div>
-<div class="imm-mega-editorial__col imm-mega-editorial__col--latest">
-<span class="imm-mega-editorial__label">Новые статьи</span>
-<div class="imm-mega-editorial__grid">
-<a class="imm-mega-editorial__card" href="<?= B ?>/nauchnaya_osnova/voprosi-vitafon">
-<span class="imm-mega-editorial__thumb">
-<img alt="Как выбрать аппарат?" loading="lazy" src="<?= B ?>/image/cache/catalog/articles/immunitet-vitafon5-300x220-cover.webp"/> </span>
-<span class="imm-mega-editorial__card-title">Как выбрать аппарат?</span>
-</a>
-<a class="imm-mega-editorial__card" href="<?= B ?>/nauchnaya_osnova/chto-takoe-immunitet">
-<span class="imm-mega-editorial__thumb">
-<img alt="Что важно знать про иммунитет" loading="lazy" src="<?= B ?>/image/cache/catalog/articles/immunitet-bakterii-300x220-cover.webp"/> </span>
-<span class="imm-mega-editorial__card-title">Что важно знать про иммунитет</span>
-</a>
-<a class="imm-mega-editorial__card" href="<?= B ?>/nauchnaya_osnova/vitafon-fonirovanie">
-<span class="imm-mega-editorial__thumb">
-<img alt="Что такое фонирование?" loading="lazy" src="<?= B ?>/image/cache/data/Posts/phonirovanie-300x220-cover.webp"/> </span>
-<span class="imm-mega-editorial__card-title">Что такое фонирование?</span>
-</a>
-<a class="imm-mega-editorial__card" href="<?= B ?>/nauchnaya_osnova/pribor-vitafon-protivopokazaniya">
-<span class="imm-mega-editorial__thumb">
-<img alt="Противопоказания для фонирования аппаратом Витафон" loading="lazy" src="<?= B ?>/image/cache/data/Posts/protivopokazania-300x220-cover.webp"/> </span>
-<span class="imm-mega-editorial__card-title">Противопоказания для фонирования аппаратом Витафон</span>
-</a>
-<a class="imm-mega-editorial__card" href="<?= B ?>/licenses">
-<span class="imm-mega-editorial__thumb">
-<img alt="Разрешительная документация на продукцию ООО Витафон" loading="lazy" src="<?= B ?>/image/cache/catalog/articles/immunitet-dokumentacia-300x220-cover.webp"/> </span>
-<span class="imm-mega-editorial__card-title">Разрешительная документация на продукцию ООО Витафон</span>
-</a>
-<a class="imm-mega-editorial__card" href="<?= B ?>/nauchnaya_osnova/nejromyshechnaya-amortizaciya">
-<span class="imm-mega-editorial__thumb">
-<img alt="Система нейромышечной амортизации организма" loading="lazy" src="<?= B ?>/image/cache/catalog/articles/immunitet-freddie-300x220-cover.webp"/> </span>
-<span class="imm-mega-editorial__card-title">Система нейромышечной амортизации организма</span>
-</a>
-</div>
-</div>
-<div class="imm-mega-editorial__col imm-mega-editorial__col--recommend">
+<div class="imm-mega-editorial__col imm-mega-editorial__col--recommend imm-menu__side">
 <span class="imm-mega-editorial__label">Рекомендуем</span>
 <div class="imm-mega-editorial__recommend-list">
 <a class="imm-mega-editorial__feature" href="<?= B ?>/nauchnaya_osnova/apparati_vitafon">
@@ -146,64 +106,15 @@
 <button aria-label="Назад к меню" class="mmr-mobile-back" type="button"><i aria-hidden="true" class="fa-solid fa-arrow-left"></i><span>Назад</span></button>
 <span class="mmr-mobile-panel-title">Лечение заболеваний</span>
 </div>
-<div class="imm-mega-editorial__inner">
-<div class="imm-mega-editorial__col imm-mega-editorial__col--topics">
+<div class="imm-mega-editorial__inner imm-menu" data-imm-menu>
+<div class="imm-menu__topics-col">
 <span class="imm-mega-editorial__label">Разделы</span>
-<ul class="imm-mega-editorial__topics imm-mega-editorial__topics--all">
-<li><a href="<?= B ?>/oporno-dvigatelnyy-apparat">Опорно-двигательный аппарат</a></li>
-<li><a href="<?= B ?>/serdce-i-sosudy">Сердце и сосуды</a></li>
-<li><a href="<?= B ?>/lor-organy">ЛОР-органы</a></li>
-<li><a href="<?= B ?>/pishchevaritelnaya-sistema">Пищеварительная система</a></li>
-<li><a href="<?= B ?>/muzhskoe-zdorove">Мужское здоровье</a></li>
-<li><a href="<?= B ?>/zhenskoe-zdorove">Женское здоровье</a></li>
-<li><a href="<?= B ?>/travmy-i-vosstanovlenie">Травмы и восстановление</a></li>
-<li><a href="<?= B ?>/zuby-i-desny">Зубы и десны</a></li>
-<li><a href="<?= B ?>/nervnaya-sistema">Нервная система</a></li>
-<li><a href="<?= B ?>/diabet">Сахарный диабет</a></li>
-<li><a href="<?= B ?>/gepatit">Гепатит</a></li>
+<ul class="imm-menu__topics">
+<?= menu_topics_html('/lechenie-zabolevanij') ?>
 </ul>
-<a class="imm-intro-hero__button imm-intro-hero__button--primary imm-mega-editorial__all" href="<?= B ?>/lechenie-zabolevanij">
-<span class="imm-intro-hero__button-body">
-<span class="imm-intro-hero__button-title">Весь раздел</span>
-</span>
-</a>
+<a class="imm-menu__all" href="<?= B ?>/lechenie-zabolevanij">Весь раздел</a>
 </div>
-<div class="imm-mega-editorial__col imm-mega-editorial__col--latest">
-<span class="imm-mega-editorial__label">Новые статьи</span>
-<div class="imm-mega-editorial__grid">
-<a class="imm-mega-editorial__card" href="<?= B ?>/lechenie-zabolevanij/effektivnoe-lechenie-gemorroja">
-<span class="imm-mega-editorial__thumb">
-<img alt="Геморрой без стеснения: причины, методы самопомощи и лечение" loading="lazy" src="<?= B ?>/image/cache/data/Posts/Hemorrhoids/article-hemorroids-lechenie-300x220-cover.webp"/> </span>
-<span class="imm-mega-editorial__card-title">Геморрой без стеснения: причины, методы самопомощи и лечение</span>
-</a>
-<a class="imm-mega-editorial__card" href="<?= B ?>/lechenie-zabolevanij/effektivnoe-lechenie-hronicheskih-virusnyh-gepatitov">
-<span class="imm-mega-editorial__thumb">
-<img alt="Вирусные гепатиты В и С: симптомы, диагностика и подходы к лечению" loading="lazy" src="<?= B ?>/image/cache/data/Posts/Hepatitis/pechen-300x220-cover.webp"/> </span>
-<span class="imm-mega-editorial__card-title">Вирусные гепатиты В и С: симптомы, диагностика и подходы к лечению</span>
-</a>
-<a class="imm-mega-editorial__card" href="<?= B ?>/lechenie-zabolevanij/dementia-simptomy-i-lechenie">
-<span class="imm-mega-editorial__thumb">
-<img alt="Деменция: общие сведения и физиотерапия при хронической ишемии мозга" loading="lazy" src="<?= B ?>/image/cache/data/Posts/article-demencia-t-300x220-cover.webp"/> </span>
-<span class="imm-mega-editorial__card-title">Деменция: общие сведения и физиотерапия при хронической ишемии мозга</span>
-</a>
-<a class="imm-mega-editorial__card" href="<?= B ?>/lechenie-zabolevanij/posleoperatsionnye-shvy">
-<span class="imm-mega-editorial__thumb">
-<img alt="Послеоперационные швы: как ускорить заживление и избежать осложнений" loading="lazy" src="<?= B ?>/image/cache/data/Posts/Shvy/article-shvy-kak-lechit-300x220-cover.webp"/> </span>
-<span class="imm-mega-editorial__card-title">Послеоперационные швы: как ускорить заживление и избежать осложнений</span>
-</a>
-<a class="imm-mega-editorial__card" href="<?= B ?>/lechenie-zabolevanij/effektivnoe-lechenie-ran">
-<span class="imm-mega-editorial__thumb">
-<img alt="Открытые раны: как обработать, избежать осложнений и ускорить заживление" loading="lazy" src="<?= B ?>/image/cache/data/Posts/Rany/obrabotka-ran-300x220-cover.webp"/> </span>
-<span class="imm-mega-editorial__card-title">Открытые раны: как обработать, избежать осложнений и ускорить заживление</span>
-</a>
-<a class="imm-mega-editorial__card" href="<?= B ?>/lechenie-zabolevanij/chto-delat-pri-boli-v-spine-v-domashnih-usloviyah">
-<span class="imm-mega-editorial__thumb">
-<img alt="Эффективное лечение боли в спине" loading="lazy" src="<?= B ?>/image/cache/data/Posts/bol-v-spine/bol-v-spine-lechenie-300x220-cover.webp"/> </span>
-<span class="imm-mega-editorial__card-title">Эффективное лечение боли в спине</span>
-</a>
-</div>
-</div>
-<div class="imm-mega-editorial__col imm-mega-editorial__col--recommend">
+<div class="imm-mega-editorial__col imm-mega-editorial__col--recommend imm-menu__side">
 <span class="imm-mega-editorial__label">Рекомендуем</span>
 <div class="imm-mega-editorial__recommend-list">
 <a class="imm-mega-editorial__feature" href="<?= B ?>/lechenie-zabolevanij/ehffektivnoe-lechenie-artrita-artroza">

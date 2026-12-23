@@ -1,0 +1,225 @@
+/* Меню шапки "Научная основа" и "Лечение заболеваний" (ТЗ, п. 75):
+   слева подразделы, справа статьи выбранного подраздела.
+   Список статей лежит в разметке сразу за своим подразделом: на компьютере он
+   встает в соседнюю колонку, на телефоне раскрывается под нажатой строкой. */
+#menu .imm-menu {
+  --menu-ink: #1a1714;
+  --menu-soft: #6f6960;
+  --menu-line: #e3ddd0;
+  --menu-accent: #b62532;
+  --menu-tile: #f5f1e8;
+  --menu-thumb: #e9e4d9;
+  --menu-font: var(--imm-font-heading, Manrope, "Segoe UI", Arial, sans-serif);
+}
+html[data-theme="dark"] #menu .imm-menu {
+  --menu-ink: var(--imm-dark-text, #f1f0ed);
+  --menu-soft: var(--imm-dark-muted, #b4b8bd);
+  --menu-line: var(--imm-dark-border, #343940);
+  --menu-accent: var(--imm-dark-link, #ff969c);
+  --menu-tile: #22262c;
+  --menu-thumb: #22262c;
+}
+
+#menu .imm-menu__topics,
+#menu .imm-menu__articles {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#menu .imm-menu__topic {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: var(--menu-ink);
+  font-family: var(--menu-font);
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: left;
+  text-decoration: none;
+  transition: color .15s ease, background-color .15s ease;
+}
+/* стрелка: на компьютере вправо, на телефоне вниз */
+#menu .imm-menu__topic::after {
+  content: "";
+  flex: none;
+  width: 12px;
+  height: 12px;
+  background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M4 2l4 4-4 4' fill='none' stroke='%23000' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M4 2l4 4-4 4' fill='none' stroke='%23000' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+  transition: transform .2s ease, opacity .15s ease;
+}
+#menu .imm-menu__topic:hover,
+#menu .imm-menu__item.is-current > .imm-menu__topic { color: var(--menu-accent); }
+
+#menu .imm-menu__article {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr);
+  align-items: center;
+  gap: 14px;
+  color: var(--menu-ink);
+  text-align: left;
+  text-decoration: none;
+}
+#menu .imm-menu__thumb {
+  display: block;
+  overflow: hidden;
+  width: 72px;
+  height: 54px;
+  border-radius: 4px;
+  background: var(--menu-thumb);
+}
+#menu .imm-menu__thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+#menu .imm-menu__title {
+  font-family: var(--menu-font);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.3;
+  transition: color .15s ease;
+}
+#menu .imm-menu__article:hover .imm-menu__title { color: var(--menu-accent); }
+#menu .imm-menu__all {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  color: var(--menu-accent);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.3;
+  text-decoration: none;
+}
+#menu .imm-menu__all:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+#menu .imm-menu__count {
+  color: var(--menu-soft);
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+#menu .imm-menu__note {
+  margin: 0;
+  color: var(--menu-soft);
+  font-size: 15px;
+}
+#menu .imm-menu__topic:focus-visible,
+#menu .imm-menu__article:focus-visible,
+#menu .imm-menu__all:focus-visible {
+  outline: 2px solid var(--menu-accent);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* ---------- Компьютер: три колонки ---------- */
+@media (min-width: 1440px) {
+  #menu .imm-mega-editorial__inner.imm-menu {
+    --menu-pad: 42px;
+    --menu-topics: 250px;
+    --menu-gap: 36px;
+    --menu-side: 200px;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    overflow-y: auto;
+    max-width: 1240px;
+    max-height: calc(100vh - 96px);
+    padding: 30px var(--menu-pad) 28px;
+  }
+  #menu .imm-menu__topics-col {
+    flex: 0 0 var(--menu-topics);
+    box-sizing: content-box;
+    min-height: var(--menu-list-height, 0);
+    padding-right: var(--menu-gap);
+    border-right: 1px solid var(--menu-line);
+  }
+  #menu .imm-mega-editorial__col.imm-menu__side {
+    flex: 0 0 var(--menu-side);
+    box-sizing: content-box;
+    max-width: none;
+    padding-left: var(--menu-gap);
+    border-left: 1px solid var(--menu-line);
+  }
+  #menu .imm-menu__topics { margin: 0 0 10px -12px; }
+  #menu .imm-menu__topic {
+    padding: 7px 12px;
+    border-radius: 8px;
+    font-size: 15px;
+  }
+  #menu .imm-menu__topic::after { opacity: 0; }
+  #menu .imm-menu__item.is-current > .imm-menu__topic { background: var(--menu-tile); }
+  #menu .imm-menu__item.is-current > .imm-menu__topic::after { opacity: 1; }
+  #menu .imm-menu__list {
+    position: absolute;
+    top: 30px;
+    right: calc(var(--menu-pad) + var(--menu-side) + var(--menu-gap) * 2 + 1px);
+    left: calc(var(--menu-pad) + var(--menu-topics) + var(--menu-gap) * 2 + 1px);
+    visibility: hidden;
+    opacity: 0;
+  }
+  #menu .dropdown.open .imm-menu__item.is-current > .imm-menu__list,
+  #menu .dropdown:not(.is-dismissed):has(:focus-visible) .imm-menu__item.is-current > .imm-menu__list {
+    visibility: visible;
+    opacity: 1;
+    transition: opacity .18s ease;
+  }
+  #menu .imm-menu__articles {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 28px;
+    margin-bottom: 14px;
+  }
+  #menu .imm-menu__article { align-items: start; }
+}
+
+/* ---------- Телефон и планшет: статьи раскрываются под подразделом ---------- */
+@media (max-width: 1439px) {
+  #menu .imm-mega-editorial__inner.imm-menu {
+    grid-template-columns: minmax(0, 1fr) 240px;
+    gap: 16px 32px;
+    padding: 14px 24px 18px;
+  }
+  #menu .imm-menu__topics { margin-bottom: 6px; }
+  #menu .imm-menu__item { border-bottom: 1px solid var(--menu-line); }
+  #menu .imm-menu__topic {
+    min-height: 48px;
+    padding: 10px 0;
+    font-size: 16px;
+    touch-action: manipulation;
+  }
+  #menu .imm-menu__topic::after { transform: rotate(90deg); }
+  #menu .imm-menu__item.is-current > .imm-menu__topic::after { transform: rotate(-90deg); }
+  #menu .imm-menu__side .imm-mega-editorial__recommend-list { display: grid; gap: 14px; }
+  #menu .imm-menu__list > .imm-mega-editorial__label { display: none; }
+  #menu .imm-menu__list { display: none; padding: 4px 0 8px; }
+  #menu .imm-menu__item.is-current > .imm-menu__list { display: block; }
+  #menu .imm-menu__articles {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px 20px;
+  }
+  #menu .imm-menu__article { min-height: 62px; padding: 4px 0; }
+}
+@media (max-width: 1023px) {
+  #menu .imm-menu__articles { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 767px) {
+  #menu .imm-mega-editorial__inner.imm-menu {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 12px 18px 16px;
+  }
+  /* на телефоне пять статей, остальные по ссылке "Все статьи раздела" */
+  #menu .imm-menu__articles > li:nth-child(n+6) { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #menu .imm-menu__topic,
+  #menu .imm-menu__topic::after,
+  #menu .imm-menu__title,
+  #menu .imm-menu__list { transition: none; }
+}
