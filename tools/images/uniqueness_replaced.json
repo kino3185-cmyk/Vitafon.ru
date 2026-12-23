@@ -57,7 +57,7 @@
   ]
  },
  "image/data/Posts/vibration2.webp": {
-  "new": "image/cache/data/Posts/phonirovanie-1140x380.webp",
+  "new": "image/cache/data/Posts/phonirovanie-768x512-cover.webp",
   "pages": [
    "chto-delat-pri-saharnom-diabete-v-domashnih-usloviyah"
   ]
@@ -162,12 +162,6 @@
   "new": "image/data/Posts/gipertoniya/issledovaniya-po-gipertonii.webp",
   "pages": [
    "simptomy-i-lechenie-seroznogo-mastita"
-  ]
- },
- "image/data/Posts/gipertoniya/suzhennyj-sosud.webp": {
-  "new": "image/data/Posts/gipertoniya/sosudy.webp",
-  "pages": [
-   "simptomy-lechenie-gipertonii"
   ]
  },
  "image/data/Posts/Gajmorit/sinusit-u-vzroslyh-400x261.webp": {

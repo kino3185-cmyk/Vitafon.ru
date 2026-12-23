@@ -1,14 +1,14 @@
 # Уникальность изображений (п. 41)
 
-Картинок на главной и в статьях без повторов: 777. Проверено поиском Яндекса по картинке: 768.
+Картинок на главной и в статьях без повторов: 777. Проверено поиском Яндекса по картинке: 777.
 
 | Итог | Сколько |
 |---|---|
-| уникальная | 437 |
+| уникальная | 446 |
 | есть копии | 35 |
 | неуникальная | 296 |
 | не найдена | 0 |
-| не проверена | 9 |
+| не проверена | 0 |
 
 Как читать:
 
@@ -17,6 +17,10 @@
 - **неуникальная**: картинка есть на многих сайтах или у кого-то лежит крупнее нашей. Скорее всего, это фотобанк или чужой рисунок.
 - **не найдена**: поиск не дал ни одного совпадения.
 - Стоки и чужие картинки не скачивали. Замены только из картинок самого проекта.
+
+Осторожно с тем, что похоже на материалы самого производителя: termofon, demonstraciya-rabota-korset, gangrena, fedorov-kurtov-avtori, kurtov, faina, fedorov-v-a. Они есть на сайтах продавцов и на чужих страницах, но, возможно, это ваши фото. Без ответа клиента не менять.
+
+Главная: неуникальны две обложки, immunitet-man-n-boy (советский плакат) и immunitet-pinky (розовые перчатки со щетками). Те же обложки стоят в статьях vidy-zakalivanija и kak-ochistit-organizm, менять их нужно сразу везде.
 
 Не входят в проверку: логотипы, иконки, фото товаров, снимки отзывов, сканы документов.
 
@@ -31,7 +35,7 @@
 | bol-v-spine/ofisnaya-rabota-web.webp | osteohondroz/bol-v-spine-gipodinamia.webp | chto-delat-pri-boli-v-spine-v-domashnih-usloviyah |
 | gipertoniya/issledovaniya-gipertoniya.webp | gipertoniya/issledovaniya-po-gipertonii.webp | chto-delat-pri-osteohondroze-v-domashnih-usloviyah, chto-delat-pri-prostatite-v-domashnih-usloviyah, chto-delat-pri-saharnom-diabete-v-domashnih-usloviyah |
 | osteohondroz/bolit-poyasnica-osteo-web.webp | osteohondroz/bol-v-spine-gipodinamia.webp | chto-delat-pri-osteohondroze-v-domashnih-usloviyah |
-| vibration2.webp | phonirovanie-1140x380.webp | chto-delat-pri-saharnom-diabete-v-domashnih-usloviyah |
+| vibration2.webp | phonirovanie-768x512-cover.webp | chto-delat-pri-saharnom-diabete-v-domashnih-usloviyah |
 | rinit/lechenie-nasmorka-400x264.webp | rinit/sinusitis-768x512-cover.webp | ehffektivnye-sredstva-lecheniya-nasmorka-rinita |
 | gipertoniya/problema-sheynogo-otdela.webp | osteohondroz/article-methodic-osteo-768x512-cover.webp | gipertoniya-lechenie-v-domashnih-usloviyah |
 | gipertoniya/vysokoe-davlenie.webp | gipertoniya/article-symproms-of-hypertension-768x512-cover.webp | gipertoniya-stadii-stepeni-risk-klassifikaciya |
@@ -49,7 +53,6 @@
 | shpora/pyatochnaya-chpora.webp | shpora/plantarnaya-fasciya.webp | pyatochnaya-shpora-plantarnyj-fasciit-prichiny-simptomy |
 | Mastit/materinstvo.webp | article-breeding-768x512-cover.webp | simptomy-i-lechenie-seroznogo-mastita |
 | Mastit/diagnostika-mastita.webp | gipertoniya/issledovaniya-po-gipertonii.webp | simptomy-i-lechenie-seroznogo-mastita |
-| gipertoniya/suzhennyj-sosud.webp | gipertoniya/sosudy.webp | simptomy-lechenie-gipertonii |
 | Gajmorit/sinusit-u-vzroslyh-400x261.webp | rinit/haimoritis-768x512-cover.webp | sinusit-simptomy-lechenie |
 | prolezhni/zony.webp | prolezhni/prolezni-lechenie-doma.webp | stadii-stepeni-vidy-klassifikaciya-prolezhnej |
 | osteohondroz/obostrenie.webp | gryzha/article-method-of-treatment-grizha-768x512-cover.webp | vidy-klassifikaciya-stadii-i-stepeni-osteohondroza |
@@ -333,7 +336,7 @@
 | data/Posts/gipertoniya/tabletki-ot-gipertonii.webp | 400x213 | profilaktika-lechenie-gipertonii, simptomy-lechenie-gipertonii | cf2.ppt-online.org, diagnoza.net.ua, ehalov.ru, garynevillegasm.com и еще 6 | https://cf2.ppt-online.org/files2/slide/m/mVsyHoIAaj1r0BT9eC57NDqPSOuYtJFbkhXn6Gpdv8/slide-13.jpg | нужна своя картинка: съемка, рисунок или купленная в фотобанке |
 | data/Posts/gipertoniya/bez-gipertonii.webp | 292x198 | profilaktika-lechenie-gipertonii | avatars.dzeninfra.ru, blogger.googleusercontent.com, cdn4.slideserve.com, image.shutterstock.com и еще 6 | https://image.shutterstock.com/shutterstock/photos/123119098/display_1500/stock-vector-red-medical-heart-mo... | нужна своя картинка: съемка, рисунок или купленная в фотобанке |
 | data/Posts/gipertoniya/kardiolog.webp | 350x347 | simptomy-lechenie-gipertonii | 4vsar.ru, careerist.ru, med-advisor.ru, otzyv.pro и еще 6 | https://careerist.ru/news/wp-content/uploads/2017/12/kakoj-vrach-mozhet-vylechit-gipertoniyu-2.jpg | нужна своя картинка: съемка, рисунок или купленная в фотобанке |
-| data/Posts/gipertoniya/suzhennyj-sosud.webp | 391x273 | simptomy-lechenie-gipertonii | avatars.dzeninfra.ru, cf2.ppt-online.org, dnk-center-saratov.ru, fsd.multiurok.ru и еще 13 | https://sun9-62.userapi.com/c854016/v854016747/d2752/4PWKC-JqZ1M.jpg | заменено |
+| data/Posts/gipertoniya/suzhennyj-sosud.webp | 391x273 | simptomy-lechenie-gipertonii | avatars.dzeninfra.ru, cf2.ppt-online.org, dnk-center-saratov.ru, fsd.multiurok.ru и еще 13 | https://sun9-62.userapi.com/c854016/v854016747/d2752/4PWKC-JqZ1M.jpg | нужна своя картинка: съемка, рисунок или купленная в фотобанке |
 | data/Posts/gipertoniya/zar-pri-klimakse.webp | 293x239 | simptomy-lechenie-gipertonii | i.okcdn.ru, i.pinimg.com, i.ytimg.com, iv.okcdn.ru и еще 1 | https://i.ytimg.com/vi/S7H0NbKjIhM/maxresdefault.jpg | нужна своя картинка: съемка, рисунок или купленная в фотобанке |
 | data/Posts/rinit/lazer.webp | 343x359 | ehffektivnye-sredstva-lecheniya-nasmorka-rinita | ae-pic-a1.aliexpress-media.com, ae01.alicdn.com, ae04.alicdn.com, cdn.shopify.com и еще 5 | https://nabzema.com/wp-content/uploads/2016/11/Free-shipping-New-products-on-china-market-Laser-rhinitis-tr... | нужна своя картинка: съемка, рисунок или купленная в фотобанке |
 | data/Posts/rinit/lechenie-nasmorka-400x264.webp | 400x265 | ehffektivnye-sredstva-lecheniya-nasmorka-rinita | aircheck24.com, allergiaszures.hu, allergycliniclondon.co.uk, assets.website-files.com и еще 14 | https://allergiaszures.hu/img/blogs/allergia_tavasz.jpg | заменено |
@@ -396,21 +399,7 @@
 | data/Posts/gipertoniya/tendencii-smertnosti.webp | 643x358 | profilaktika-lechenie-gipertonii | ehalov.ru, s3.prgapp.kz | https://s3.prgapp.kz/prg-document-objects/040779/40779336.jpg | уточнить у клиента, чья картинка; если наша, оставить |
 | data/Posts/rinit/medikamentoznyj-rinit.webp | 367x378 | ehffektivnye-sredstva-lecheniya-nasmorka-rinita | argumentiru.com, medotvet.com.ua, zavorota.ru | http://medotvet.com.ua/wp-content/uploads/medotvet.com.ua/2012/12/kak-pravilno-zakapyvat-kapli.jpg | уточнить у клиента, чья картинка; если наша, оставить |
 
-## Не проверены (9)
-
-| Файл | Где стоит |
-|---|---|
-| data/Posts/Hemorrhoids/shema-phonirovania-gemorroya-vitafon-5.webp | effektivnoe-lechenie-gemorroja |
-| data/Posts/Hemorrhoids/massazh-ilu.webp | effektivnoe-lechenie-gemorroja |
-| data/Posts/Hemorrhoids/urologicheskaya-mangeta.webp | effektivnoe-lechenie-gemorroja |
-| data/Posts/Hemorrhoids/pravilnaya-poza-pri-defekacii.webp | effektivnoe-lechenie-gemorroja |
-| data/Posts/Hemorrhoids/shema-phonirovania-gemorroya-vitafon-2.webp | effektivnoe-lechenie-gemorroja |
-| data/Posts/Hemorrhoids/stadii-vnutrennego-gemorroya.webp | effektivnoe-lechenie-gemorroja |
-| data/Posts/Hemorrhoids/shema-phonirovania-gemorroya-vitafon.webp | effektivnoe-lechenie-gemorroja |
-| data/Posts/Hemorrhoids/gemorroy-norma-i-patologiya.webp | effektivnoe-lechenie-gemorroja |
-| data/Posts/Hemorrhoids/oblasti-vozdeystviya-pri-gemorroe.webp | effektivnoe-lechenie-gemorroja |
-
-## Уникальные: ничего не делать (437)
+## Уникальные: ничего не делать (446)
 
 | Файл | Где стоит |
 |---|---|
@@ -851,3 +840,12 @@
 | data/Posts/Hepatitis/chronic-hepatitis-cirrhosis-hepatocellular-carcinoma.webp | effektivnoe-lechenie-hronicheskih-virusnyh-gepatitov |
 | data/Posts/Hepatitis/fibroz-pecheni.webp | effektivnoe-lechenie-hronicheskih-virusnyh-gepatitov |
 | cache/data/Posts/Hemorrhoids/article-hemorroids-lechenie-1440x960-cover.webp | effektivnoe-lechenie-gemorroja |
+| data/Posts/Hemorrhoids/shema-phonirovania-gemorroya-vitafon-5.webp | effektivnoe-lechenie-gemorroja |
+| data/Posts/Hemorrhoids/massazh-ilu.webp | effektivnoe-lechenie-gemorroja |
+| data/Posts/Hemorrhoids/urologicheskaya-mangeta.webp | effektivnoe-lechenie-gemorroja |
+| data/Posts/Hemorrhoids/pravilnaya-poza-pri-defekacii.webp | effektivnoe-lechenie-gemorroja |
+| data/Posts/Hemorrhoids/shema-phonirovania-gemorroya-vitafon-2.webp | effektivnoe-lechenie-gemorroja |
+| data/Posts/Hemorrhoids/stadii-vnutrennego-gemorroya.webp | effektivnoe-lechenie-gemorroja |
+| data/Posts/Hemorrhoids/shema-phonirovania-gemorroya-vitafon.webp | effektivnoe-lechenie-gemorroja |
+| data/Posts/Hemorrhoids/gemorroy-norma-i-patologiya.webp | effektivnoe-lechenie-gemorroja |
+| data/Posts/Hemorrhoids/oblasti-vozdeystviya-pri-gemorroe.webp | effektivnoe-lechenie-gemorroja |

@@ -70,8 +70,8 @@
   null
  ],
  "image/data/Posts/vibration2.webp": [
-  "image/cache/data/Posts/phonirovanie-1140x380.webp",
-  null,
+  "image/cache/data/Posts/phonirovanie-768x512-cover.webp",
+  600,
   null
  ],
  "image/data/Posts/Mastit/materinstvo.webp": [
@@ -147,11 +147,6 @@
  "image/data/Posts/Angina/bol-v-gorle.webp": [
   "image/cache/catalog/articles/immunitet-angina-768x512-cover.webp",
   null,
-  null
- ],
- "image/data/Posts/gipertoniya/suzhennyj-sosud.webp": [
-  "image/data/Posts/gipertoniya/sosudy.webp",
-  300,
   null
  ]
 }
