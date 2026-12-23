@@ -11,7 +11,7 @@ if ($message !== '') {
     $state = 'ok';
     $title = 'Спасибо, заказ оплачен';
     $number = $order['id'];
-    $text = 'Чек придет на ' . $order['contact']['email'] . '. ' . (!empty($order['delivery_ozon'])
+    $text = 'Чек придет на ' . ($order['contact']['email'] !== '' ? $order['contact']['email'] : 'почту, указанную в заказе') . '. ' . (!empty($order['delivery_ozon'])
         ? 'Когда заказ поступит в пункт выдачи, Ozon пришлет уведомление.'
         : 'Скоро позвоним и согласуем доставку.');
 } elseif ($order && $success) {

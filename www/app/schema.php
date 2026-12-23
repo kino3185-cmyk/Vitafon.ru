@@ -144,6 +144,7 @@ function schema_article_fix($main, $page, $path)
         if (!is_array($article)) {
             return $m[0];
         }
+        $article['headline'] = html_entity_decode((string) $article['headline'], ENT_QUOTES, 'UTF-8');
         // картинка статьи та, что стоит в обложке: старые файлы из разметки убраны с сайта (п. 41)
         if (($image = page_image($page)) !== null) {
             $article['image'] = array($image);
@@ -289,6 +290,10 @@ function schema_product($p, $path, $reviews_html)
 function schema_faq($html)
 {
     preg_match_all('#<summary class="imm-article-faq__question">(.*?)</summary>(.*?)</details>#s', $html, $m, PREG_SET_ORDER);
+    // три старые статьи: вопросы стоят подзаголовками после строки "Часто задаваемые вопросы"
+    if (!$m && preg_match('#Часто задаваемые вопросы:?\s*(?:</strong>)?\s*</(?:h2|p)>(.*?)(?=<h2\b|<section\b|$)#su', $html, $block)) {
+        preg_match_all('#<h3[^>]*>([^<]*\?)\s*</h3>(.*?)(?=<h3\b|<hr\b|\{\{part|$)#s', $block[1], $m, PREG_SET_ORDER);
+    }
     if (!$m) {
         return null;
     }

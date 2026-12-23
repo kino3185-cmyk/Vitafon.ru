@@ -67,6 +67,7 @@ $name_size = $name_len > 62 ? ' imm-product__title--xs' : ($name_len > 44 ? ' im
 <div class="imm-product__price-block"><?= $p['price_block'] ?></div>
 <div class="imm-product__actions" id="product">
 <form id="form-product"><?= $p['options_html'] ?>
+<?php $sold_out = schema_availability($p) === 'OutOfStock'; if (!$sold_out): ?>
 <div class="imm-product-purchase">
 <div class="imm-product-purchase__controls">
 <input name="product_id" type="hidden" value="<?= (int) $p['id'] ?>"/>
@@ -86,8 +87,9 @@ $name_size = $name_len > 62 ? ' imm-product__title--xs' : ($name_len > 44 ? ' im
 <li class="imm-product-purchase__badge"><span aria-hidden="true" class="imm-product-purchase__badge-icon"><svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 24 24" width="24"><path d="M3 6.5h11v9H3z"></path><path d="M14 9.5h3.6l3.4 3.4v2.6h-7z"></path><circle cx="7" cy="17.5" r="1.8"></circle><circle cx="17" cy="17.5" r="1.8"></circle></svg></span><span class="imm-product-purchase__badge-body"><span class="imm-product-purchase__badge-title"><?= shop_ozon_sku($p['id']) ? 'Доставка Ozon' : 'Доставка' ?></span><span class="imm-product-purchase__badge-text"><?= shop_ozon_sku($p['id']) ? 'В пункт выдачи по всей России' : 'Способ доставки подтвердит оператор' ?></span></span></li>
 </ul>
 </div>
+<?php endif; ?>
 <div class="imm-product__order-actions">
-<?php if ($p['order_url'] !== ''): ?><a class="imm-product__order" href="<?= e($p['order_url']) ?>" rel="noopener" target="_blank">
+<?php if ($p['order_url'] !== '' && !$sold_out): ?><a class="imm-product__order" href="<?= e($p['order_url']) ?>" rel="noopener" target="_blank">
 <span aria-hidden="true" class="imm-product__order-icon"><i class="fa-solid fa-bag-shopping"></i></span>
 <span class="imm-product__order-body">
 <span class="imm-product__order-title">Заказать у производителя</span>

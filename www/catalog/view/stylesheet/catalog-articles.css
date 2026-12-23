@@ -5,7 +5,7 @@
   --imm-cat-line: #e4dfd7;
   --imm-cat-ink: #1a1714;
   --imm-cat-muted: #5a5450;
-  --imm-cat-soft: #8f887d;
+  --imm-cat-soft: #736d64;
   --imm-cat-accent: #b62532;
   background: #fff;
 }
@@ -777,6 +777,8 @@ html[data-theme="dark"] #imm-catalog { --imm-cat-panel: #1a1e23; --imm-cat-tile:
 /* Подраздел: текущий раздел отмечен акцентом, заголовок подложки скромнее, чем на "Статьях". */
 #imm-catalog .imm-blog-dir__chip.is-current { background: var(--imm-cat-accent); color: #fff; }
 #imm-catalog .imm-blog-dir__chip.is-current .imm-blog-dir__icon, #imm-catalog .imm-blog-dir__chip.is-current .imm-blog-dir__count { color: rgba(255, 255, 255, .8); }
+html[data-theme="dark"] #imm-catalog .imm-blog-dir__chip.is-current,
+html[data-theme="dark"] #imm-catalog .imm-blog-dir__chip.is-current :is(.imm-blog-dir__icon, .imm-blog-dir__count) { color: #14171a; }
 #imm-catalog .imm-blog-dir--sub .imm-blog-dir__title { font-size: 18px; white-space: normal; }
 
 /* телефон: длинное слово в заголовке («Виброакустический», «Разрешительная») помещается целиком */

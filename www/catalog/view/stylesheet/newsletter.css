@@ -97,7 +97,7 @@
   border: 0;
   border-radius: 50%;
   background: transparent;
-  color: #8f887d;
+  color: #736d64;
   font-size: 22px;
   line-height: 1;
   cursor: pointer;
@@ -123,7 +123,7 @@
   text-align: center;
 }
 .imm-newsletter-modal h2,
-.imm-newsletter-modal__title {
+.imm-newsletter-modal .imm-newsletter-modal__title {
   font-size: clamp(28px, 3.4vw, 38px);
 }
 .imm-newsletter-modal__lead,
@@ -171,7 +171,7 @@
 }
 .imm-newsletter-field input::placeholder,
 .imm-newsletter-form__row input::placeholder {
-  color: #8f887d;
+  color: #736d64;
 }
 .imm-newsletter-field input:focus,
 .imm-newsletter-form__row input:focus {
@@ -253,7 +253,7 @@
   align-items: flex-start;
   gap: 8px;
   margin-top: 16px;
-  color: #8f887d;
+  color: #736d64;
   font-family: TildaSans, "Tilda Sans", "Segoe UI", system-ui, sans-serif;
   font-size: 14px;
   line-height: 1.45;
@@ -378,4 +378,9 @@ html[data-theme="dark"] .imm-newsletter-check a:hover { color: #ff8b90; }
   .imm-newsletter-modal,
   .imm-newsletter-submit::after,
   #menu .mmr-newsletter-nav > .imm-newsletter-trigger::after { transition: none; }
+}
+
+/* телефон: заголовок окна не подходит вплотную к крестику */
+@media (max-width: 480px) {
+  .imm-newsletter-modal .imm-newsletter-modal__title { padding: 0 28px; font-size: 24px; }
 }

@@ -6,7 +6,7 @@
   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon"
  },
  "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"imm-product__stars imm-product__stars--empty\">\n<span>Пока нет оценок</span>\n</div>",
- "options_html": "<div class=\"imm-product__options\">\n<h2 class=\"imm-product__options-title\">Доступные варианты</h2>\n<div class=\"imm-product__option required\">\n<label for=\"input-option-232\">Размер</label>\n<select class=\"imm-product__select\" id=\"input-option-232\" name=\"option[232]\">\n<option value=\"\">Выберите вариант</option>\n<option value=\"34\">L</option>\n<option value=\"36\">XL</option>\n<option value=\"33\">M</option>\n</select>\n<div class=\"imm-product__error\" id=\"error-option-232\"></div>\n</div>\n</div>",
+ "options_html": "<div class=\"imm-product__options\">\n<h2 class=\"imm-product__options-title\">Доступные варианты</h2>\n<div class=\"imm-product__option required\">\n<label for=\"input-option-232\">Размер</label>\n<select class=\"imm-product__select\" id=\"input-option-232\" name=\"option[232]\">\n<option value=\"\">Выберите вариант</option>\n<option value=\"33\">M</option>\n<option value=\"34\">L</option>\n<option value=\"36\">XL</option>\n</select>\n<div class=\"imm-product__error\" id=\"error-option-232\"></div>\n</div>\n</div>",
  "market_reviews": "",
  "reviews_link": "0 отзывов",
  "price": "9 400₽",
@@ -84,7 +84,7 @@
   {
    "title": "Заказ и доставка",
    "open": true,
-   "html": "<p>Заказ оформляется у производителя или через оператора. Срок и способ доставки уточняются при подтверждении.</p>"
+   "html": "<p>Заказать можно через корзину на сайте, у производителя или через оператора. Срок и способ доставки уточняются при подтверждении.</p>"
   }
  ],
  "tabs": [

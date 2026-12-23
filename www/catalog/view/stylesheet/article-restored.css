@@ -4896,7 +4896,7 @@ html[data-theme="dark"] #cms-blog .imm-related-articles .imm-outline-tag {
   border-radius: 0 !important;
   background: transparent !important;
   box-shadow: none !important;
-  color: #8f887d !important;
+  color: #736d64 !important;
   font-family: TildaSans, "Tilda Sans", "Segoe UI", system-ui, sans-serif !important;
   font-size: 14px !important;
   font-weight: 500 !important;
@@ -5069,7 +5069,7 @@ html[data-theme="dark"] #cms-blog .imm-related-articles .imm-outline-tag {
 }
 #cms-blog .imm-comment-pagination__results {
   order: 2 !important;
-  color: #8f887d !important;
+  color: #736d64 !important;
   font-family: TildaSans, "Tilda Sans", "Segoe UI", system-ui, sans-serif !important;
   font-size: 14px !important;
   letter-spacing: .01em !important;
@@ -5322,7 +5322,7 @@ html[data-theme="dark"] #cms-blog .imm-comment-pagination .page-item.disabled > 
   border: 0 !important;
   border-radius: 50% !important;
   background: transparent !important;
-  color: #8f887d !important;
+  color: #736d64 !important;
   font-size: 22px !important;
   line-height: 1 !important;
 }
@@ -6983,7 +6983,7 @@ html[data-theme="dark"] #cms-blog .imm-article-body table[style*="border-style: 
     content: attr(data-label) !important;
     display: block !important;
     margin: 0 0 8px !important;
-    color: #8f887d !important;
+    color: #736d64 !important;
     font-family: TildaSans, "Tilda Sans", "Segoe UI", system-ui, sans-serif !important;
     font-size: 11px !important;
     font-weight: 600 !important;
@@ -6992,7 +6992,7 @@ html[data-theme="dark"] #cms-blog .imm-article-body table[style*="border-style: 
     text-transform: uppercase !important;
   }
   #cms-blog .imm-article-body table:has(td[data-label]) td:first-child::before {
-    color: #8f887d !important;
+    color: #736d64 !important;
   }
   #cms-blog .imm-article-body table:has(td[data-label]) td p {
     margin: 0 0 .65em !important;

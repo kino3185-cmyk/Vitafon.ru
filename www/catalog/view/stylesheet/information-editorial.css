@@ -714,9 +714,9 @@ html[data-theme="dark"] .imm-info-page__content th { background: transparent; co
   box-shadow: none !important;
   color: #303640 !important;
   font-family: TildaSans, "Tilda Sans", Arial, sans-serif !important;
-  font-size: 12px !important;
+  font-size: 14px !important;
   font-weight: 600 !important;
-  letter-spacing: .14em !important;
+  letter-spacing: .06em !important;
   line-height: 1.35 !important;
   text-align: center !important;
   text-decoration: none !important;
@@ -808,8 +808,8 @@ html[data-theme="dark"] .imm-contact-page__header {
     height: auto !important;
     min-height: 44px !important;
     padding: 0 10px !important;
-    font-size: 11px !important;
-    letter-spacing: .12em !important;
+    font-size: 14px !important;
+    letter-spacing: .04em !important;
   }
 }
 
@@ -839,3 +839,12 @@ html[data-theme="dark"] .imm-contact-page__header {
     line-height: 1.02;
   }
 }
+
+/* узкий телефон: таблица политики помещается целиком, длинные слова переносятся */
+@media (max-width: 389px) {
+  .imm-info-page__content :is(th, td) { padding: .9rem .4rem; }
+  .imm-info-page__content table, .imm-info-page__content :is(tbody, tr, td) { display: block; }
+}
+
+/* карта сайта: список, разбитый на колонки, при переносе колонок идет без пустот */
+.imm-info-page__content.imm-sitemap .imm-sitemap__grid.imm-sitemap__grid--flat { row-gap: 0; }

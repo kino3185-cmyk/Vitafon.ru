@@ -552,7 +552,8 @@ function teaser_text($text, $max = 230, $fit = false)
     }
     $cut = (bool) preg_match('/(…|\.\.)$/u', $t) && !preg_match('/[.!?]\s*(…|\.\.\.?)$/u', $t);
     $t = preg_replace('/\s*(…|\.\.\.?)$/u', '', $t);
-    $sentences = preg_split('/(?<=[.!?])\s+(?=[«"„(\p{Lu}\d])/u', $t);
+    // точка после инициала ("профессора Л.Н. Бисенкова") предложение не заканчивает
+    $sentences = preg_split('/(?<=[.!?])(?<!\b\p{Lu}\.)\s+(?=[«"„(\p{Lu}\d])/u', $t);
     if ($cut && count($sentences) > 1) {
         array_pop($sentences);
     }

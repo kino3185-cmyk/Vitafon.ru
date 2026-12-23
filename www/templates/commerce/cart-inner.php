@@ -51,7 +51,9 @@ $gaps = shop_delivery_gaps($items);
     <a class="imm-commerce-button imm-co-cta" href="<?= B ?>/?route=checkout/checkout"><span>Оформить заказ</span><?= co_icon('next', 20) ?></a>
     <ul class="imm-co-trust">
       <li><?= co_icon('lock', 18) ?><span>Оплата на защищенной странице Ozon&nbsp;Pay</span></li>
+<?php if (!$gaps): ?>
       <li><?= co_icon('pin', 18) ?><span>Пункт выдачи Ozon выбираете при оплате</span></li>
+<?php endif; ?>
     </ul>
   </aside>
 </div>

@@ -161,3 +161,8 @@ html[data-theme="dark"] #cms-blog .imm-article-reading-layout .imm-article-hero.
     box-shadow: 0 12px 30px rgba(15,18,22,.2) !important;
   }
 }
+
+/* компьютер: автора и даты в правую колонку переносит скрипт; до переноса их не показываем, иначе они мелькают поверх заголовка */
+@media (min-width: 1024px) and (scripting: enabled) {
+  #cms-blog .imm-article-hero:has(.imm-article-expert-panel) :not(.imm-article-expert-panel) > :is(.imm-article-folio, .imm-article-meta) { visibility: hidden; }
+}

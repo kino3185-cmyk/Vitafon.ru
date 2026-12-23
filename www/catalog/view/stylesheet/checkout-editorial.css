@@ -217,7 +217,7 @@ html[data-theme=dark] :is(#checkout-checkout, #checkout-cart, #checkout-result) 
   :is(#checkout-checkout, #checkout-cart, #checkout-result) .imm-co-item__body { grid-column: 2; padding-right: 36px; }
   :is(#checkout-checkout, #checkout-cart, #checkout-result) .imm-co-item__remove { position: absolute; top: 6px; right: 6px; }
   :is(#checkout-checkout, #checkout-cart, #checkout-result) .imm-co-item__qty { grid-column: 1 / 3; grid-row: 2; justify-self: start; }
-  :is(#checkout-checkout, #checkout-cart, #checkout-result) .imm-co-item__total { grid-column: 2; grid-row: 2; align-self: center; }
+  :is(#checkout-checkout, #checkout-cart, #checkout-result) .imm-co-item__total { grid-column: 2; grid-row: 2; align-self: center; justify-self: end; }
   :is(#checkout-checkout, #checkout-cart, #checkout-result) .imm-co-item__name { font-size: 16px; overflow-wrap: anywhere; }
   :is(#checkout-checkout, #checkout-cart, #checkout-result) .imm-co-steps { gap: 8px 18px; font-size: 14px; }
 }

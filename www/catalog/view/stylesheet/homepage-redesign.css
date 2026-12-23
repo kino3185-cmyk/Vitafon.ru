@@ -3022,3 +3022,8 @@ html[data-theme="dark"] #imm-homepage .imm-product-card {
 @media (min-width: 421px) and (max-width: 540px) {
   body #imm-homepage .imm-outline-section--products .imm-outline-card:not(.imm-outline-card--lead) .imm-outline-card__title { font-size: 16px; }
 }
+
+/* узкий телефон: длинное слово в названии карточки переносится, а не обрезается */
+@media (max-width: 359px) {
+  #imm-homepage .imm-outline-card__title { overflow-wrap: anywhere; hyphens: auto; }
+}

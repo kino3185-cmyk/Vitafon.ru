@@ -250,6 +250,10 @@ function shop_cart_add()
         shop_json(array('error' => 'Товар недоступен для заказа.'));
         return;
     }
+    if (schema_availability($p) === 'OutOfStock') {
+        shop_json(array('error' => 'Этого товара сейчас нет в наличии.'));
+        return;
+    }
     $chosen = shop_selected_options($p);
     $errors = array();
     foreach (shop_options($p) as $id => $o) {
@@ -528,6 +532,7 @@ function shop_pay()
         'utm' => shop_utm(), 'consent' => isset($_SESSION['consent']) ? $_SESSION['consent'] : null,
     );
     shop_order_save($order);
+    $_SESSION['orders'][] = $id;
     shop_notify($order, 'Новый заказ ' . $id . ' на ' . shop_money($total) . ', ждет оплаты');
     $_SESSION['cart'] = array();
     $_SESSION['contact_ok'] = false;
@@ -976,6 +981,11 @@ function shop_result_page($success, $message = '')
         if ($status !== '') {
             $order = shop_order_update($order, $status);
         }
+    }
+    // почту и ссылку на оплату видит только тот, кто оформлял: номер заказа можно подобрать
+    if ($order && !in_array($order['id'], isset($_SESSION['orders']) ? $_SESSION['orders'] : array(), true)) {
+        $order['contact']['email'] = '';
+        $order['pay_link'] = '';
     }
     shop_page($success ? 'Спасибо за заказ' : 'Оплата не прошла', 'commerce/result',
         array('order' => $order, 'success' => $success, 'message' => $message));

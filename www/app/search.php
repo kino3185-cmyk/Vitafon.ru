@@ -123,12 +123,49 @@ function search_index()
     return $memo = $index;
 }
 
+/** Опечатка: такого слова на сайте нет, берём самое близкое из заголовков и анонсов. */
+function search_fix_typo($word)
+{
+    $len = mb_strlen($word, 'UTF-8');
+    if ($len < 4 || preg_match('/\d/u', $word)) {
+        return $word;
+    }
+    $names = '';
+    foreach (search_index() as $item) {
+        if (strpos($item['title_n'], $word) !== false || strpos($item['desc_n'], $word) !== false || strpos($item['text_n'], $word) !== false) {
+            return $word;
+        }
+        $names .= ' ' . $item['title_n'] . ' ' . $item['desc_n'];
+    }
+    // levenshtein() считает байты, поэтому сравниваем в однобайтовой кодировке
+    $one = function ($s) {
+        return mb_convert_encoding($s, 'Windows-1251', 'UTF-8');
+    };
+    $best = $word;
+    $min = $len > 6 ? 3 : 2;
+    $needle = $one($word);
+    foreach (array_unique(preg_split('/[^\p{L}]+/u', $names)) as $candidate) {
+        if (mb_strlen($candidate, 'UTF-8') < 4) {
+            continue;
+        }
+        $candidate = mb_substr($candidate, 0, $len, 'UTF-8');
+        $distance = levenshtein($needle, $one($candidate));
+        if ($distance < $min) {
+            $min = $distance;
+            $best = $candidate;
+        }
+    }
+    return $best;
+}
+
 /**
  * Поиск: каждое слово запроса должно найтись в заголовке, анонсе или тексте.
  * Выше те, где совпал заголовок, потом анонс, потом популярные статьи.
  */
 function search_run($query)
 {
+    // "витафон 5", "Витафон5" и "витафон-5" это одна модель
+    $query = preg_replace('/(витафон)[\s-]*(ик|т|\d)(?![\p{L}\d])/u', '$1-$2', search_norm($query));
     $words = array();
     foreach (preg_split('/[^\p{L}\p{N}-]+/u', search_norm($query)) as $word) {
         $word = trim($word, '-');
@@ -139,6 +176,7 @@ function search_run($query)
     if (!$words) {
         return array();
     }
+    $words = array_map('search_fix_typo', $words);
     $phrase = search_norm($query);
     $found = array();
     foreach (search_index() as $item) {
@@ -156,7 +194,7 @@ function search_run($query)
             $score += ($in_title ? 100 : 0) + ($in_desc ? 30 : 0) + min($hits, 20);
         }
         if (strpos($item['title_n'], $phrase) !== false) {
-            $score += 200;
+            $score += 200 + ($item['title_n'] === $phrase ? 300 : 0) + (strpos($item['title_n'], $phrase) === 0 ? 100 : 0);
         }
         $item['score'] = $score;
         $found[] = $item;

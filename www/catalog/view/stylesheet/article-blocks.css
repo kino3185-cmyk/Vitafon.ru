@@ -34,6 +34,7 @@ html[data-theme="dark"] #cms-blog {
   --imm-ab-surface: #1b1e22;
   --imm-ab-line: #383e46;
   --imm-ab-card-line: #5a616a;
+  --imm-ab-media: transparent;
   --imm-ab-accent: #ff8b90;
   --imm-ab-accent-soft: #302027;
   --imm-ab-focus: #ffb0b3;

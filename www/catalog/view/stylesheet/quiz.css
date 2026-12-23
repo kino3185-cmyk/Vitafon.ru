@@ -26,7 +26,7 @@
   align-items: center;
   justify-content: center;
   margin: 0 0 28px;
-  color: #8f887d;
+  color: #736d64;
   font-size: 12px;
   font-weight: 600;
   letter-spacing: .06em;
@@ -115,7 +115,7 @@
 
 .imm-quiz-stepmeta {
   margin: 0;
-  color: #8f887d;
+  color: #736d64;
   font-size: 14px;
   font-weight: 600;
   letter-spacing: .06em;
@@ -564,4 +564,11 @@ html[data-theme="dark"] .imm-quiz-restart { color: #f2f1ed; }
   .imm-quiz-btn--ghost::after,
   .imm-quiz-option,
   .imm-quiz-restart::after { transition: none; }
+}
+
+.imm-quiz-question__error {
+  margin: 14px 0 0;
+  color: var(--quiz-red);
+  font-size: 15px;
+  line-height: 1.4;
 }

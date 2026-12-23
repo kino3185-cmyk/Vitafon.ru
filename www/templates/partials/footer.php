@@ -147,12 +147,20 @@ document.addEventListener('DOMContentLoaded', function () {
   const searchPanel = document.querySelector('.mmr-search-panel');
   const liveResults = document.querySelector('#imm-live-results');
   const searchForm = document.querySelector('.imm-global-search');
+  // Окно проявляется плавно и первые мгновения еще скрыто: курсор ставим, как только поле его примет.
+  function focusWhenReady(field, tries) {
+    if (!field) return;
+    field.focus({ preventScroll: true });
+    if (document.activeElement !== field && tries > 0) {
+      window.requestAnimationFrame(function () { focusWhenReady(field, tries - 1); });
+    }
+  }
   function openSearch() {
     document.body.classList.add('mmr-search-open');
     searchPanel?.setAttribute('aria-hidden', 'false');
     searchToggle?.setAttribute('aria-expanded', 'true');
     document.querySelectorAll('#menu .dropdown.open').forEach(function (item) { item.classList.remove('open'); });
-    window.requestAnimationFrame(function () { searchInput?.focus(); });
+    focusWhenReady(searchInput, 40);
     suggestFor(searchInput?.value || '');
   }
   function closeSearch() {
@@ -313,7 +321,14 @@ document.addEventListener('DOMContentLoaded', function () {
     document.body.classList.add('mmr-modal-open');
     const pageUrlField = modal.querySelector('input[name="page_url"]');
     if (pageUrlField) pageUrlField.value = window.location.href;
-    window.requestAnimationFrame(function () { focusTarget?.focus(); });
+    // после отправленной заявки окно открывается заново чистым
+    const form = modal.querySelector('form');
+    if (form && modal.querySelector('.imm-feedback-result .alert-success')) {
+      form.reset();
+      modal.querySelector('.imm-feedback-result').innerHTML = '';
+      modal.querySelector('[type="submit"]').disabled = false;
+    }
+    focusWhenReady(focusTarget, 40);
   }
   function openCallback() {
     openFeedbackModal(callbackModal, callbackPhone);
@@ -343,9 +358,19 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
   document.addEventListener('keydown', function (event) {
-    if (event.key !== 'Escape') return;
     const openModal = feedbackModals.find(function (modal) { return modal.classList.contains('is-open'); });
-    if (openModal) closeFeedbackModal(openModal);
+    if (!openModal) return;
+    if (event.key === 'Escape') closeFeedbackModal(openModal);
+    if (event.key !== 'Tab') return;
+    // Tab ходит по кругу внутри окна, на страницу под ним не уходит
+    const fields = Array.from(openModal.querySelectorAll('a[href], button, input, textarea')).filter(function (el) {
+      return !el.disabled && el.type !== 'hidden' && el.getClientRects().length;
+    });
+    const edge = event.shiftKey ? fields[0] : fields[fields.length - 1];
+    if (document.activeElement === edge || !openModal.contains(document.activeElement)) {
+      event.preventDefault();
+      (event.shiftKey ? fields[fields.length - 1] : fields[0])?.focus();
+    }
   });
   function submitFeedbackForm(form, resultEl, submitBtn, payload) {
     resultEl.innerHTML = '<div class="alert alert-info">' + "\u041e\u0442\u043f\u0440\u0430\u0432\u043b\u044f\u0435\u043c\u2026" + '</div>';

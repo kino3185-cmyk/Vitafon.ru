@@ -20,7 +20,7 @@ $star = '<span class="imm-co-req" aria-hidden="true">*</span>';
     <div class="imm-co-head"><h1>Оформление заказа</h1></div>
     <ol class="imm-co-steps" aria-label="Шаги оформления">
       <li class="is-current" aria-current="step"><span class="imm-co-steps__num">1</span><span>Контакты</span></li>
-      <li><span class="imm-co-steps__num">2</span><span>Пункт выдачи и оплата на Ozon</span></li>
+      <li><span class="imm-co-steps__num">2</span><span><?= $gaps ? 'Оплата на Ozon' : 'Пункт выдачи и оплата на Ozon' ?></span></li>
     </ol>
     <div class="imm-co-layout">
       <div class="imm-co-main">
@@ -35,7 +35,7 @@ $star = '<span class="imm-co-req" aria-hidden="true">*</span>';
 <?php endif; ?>
         <section class="imm-co-panel imm-co-contact" aria-labelledby="imm-checkout-contact-title">
           <div class="imm-co-contact__head"><h2 id="imm-checkout-contact-title">Ваши контакты</h2><p class="imm-co-legend"><?= $star ?> Обязательные поля</p></div>
-          <p class="imm-co-muted">Отправим подтверждение заказа и сообщим, когда он прибудет в пункт выдачи.</p>
+          <p class="imm-co-muted">По этим контактам свяжемся с вами, если появятся вопросы по заказу.</p>
 <form id="imm-contact-form" action="<?= B ?>/?route=checkout/imm_contact.save" method="post" novalidate>
   <input type="hidden" name="token" value="<?= e($token) ?>"/>
   <div class="imm-co-fields">
