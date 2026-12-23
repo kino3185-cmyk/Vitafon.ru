@@ -19,6 +19,9 @@ function schema_extra($page, $path)
     if ($html !== '' && ($faq = schema_faq($html)) !== null) {
         $blocks[] = $faq;
     }
+    if (isset($page['type']) && $page['type'] === 'authors') {
+        $blocks[] = schema_author_page($path);
+    }
     $out = '';
     foreach ($blocks as $b) {
         $out .= '<script type="application/ld+json">' . json_encode($b, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . "</script>\n";
@@ -38,7 +41,125 @@ function schema_fix_ld($ld, $path)
     if ($path === '/') {
         $ld = preg_replace('#<script type="application/ld\+json">\{"@context":"https://schema.org","@type":"Organization".*?</script>#s', '', $ld, 1);
     }
+    // страница статьи: авторы и проверивший врач, те же, что в блоке автора (п. 62)
+    $meta_file = ROOT . '/content/pages' . $path . '/meta.json';
+    if ($path !== '/' && is_file($meta_file)) {
+        $meta = json_decode(file_get_contents($meta_file), true);
+        if (isset($meta['type']) && $meta['type'] === 'article') {
+            $ld = preg_replace_callback('#(<script type="application/ld\+json">)(\{"@context":"https://schema.org","@type":"(?:Medical)?WebPage".*?)(</script>)#s', function ($m) use ($meta) {
+                $page = json_decode($m[2], true);
+                if (!is_array($page)) {
+                    return $m[0];
+                }
+                $page['author'] = array_map(function ($a) {
+                    return isset($a['@id']) ? array('@id' => $a['@id']) : $a;
+                }, schema_article_authors($meta));
+                if (($reviewer = schema_reviewer($meta)) !== null) {
+                    $page['reviewedBy'] = $reviewer;
+                }
+                return $m[1] . json_encode($page, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . $m[3];
+            }, $ld, 1);
+        }
+    }
     return $ld;
+}
+
+/** Person по данным из content/authors.json (п. 64). $full: со всеми сведениями, для страницы автора. */
+function schema_person($slug, $full = false)
+{
+    $people = authors_all();
+    $a = $people[$slug];
+    $url = SITE_URL . '/avtory/' . $slug;
+    $person = array('@type' => 'Person', '@id' => $url . '#person', 'name' => author_title($a), 'url' => $url, 'jobTitle' => $a['role']);
+    if (!$full) {
+        return $person;
+    }
+    if (!empty($a['full_name'])) {
+        $person['alternateName'] = $a['name'];
+    }
+    if (!empty($a['org'])) {
+        $person['worksFor'] = array('@type' => 'Organization', 'name' => $a['org']);
+    }
+    if (!empty($a['city'])) {
+        $person['address'] = array('@type' => 'PostalAddress', 'addressLocality' => $a['city']);
+    }
+    if (!empty($a['photo']['src'])) {
+        $person['image'] = SITE_URL . $a['photo']['src'];
+    }
+    if (!empty($a['bio'])) {
+        $person['description'] = $a['bio'];
+    }
+    foreach (isset($a['links']) ? $a['links'] : array() as $l) {
+        if (preg_match('#^https?://#', $l['href'])) {
+            $person['sameAs'][] = $l['href'];
+        }
+    }
+    return $person;
+}
+
+/** Авторы статьи для разметки: люди со страницами, без автора — сам сайт. */
+function schema_article_authors($meta)
+{
+    $list = array();
+    foreach (isset($meta['authors']) ? $meta['authors'] : array() as $a) {
+        $slug = author_slug($a['name']);
+        $list[] = $slug !== null ? schema_person($slug) : array('@type' => 'Person', 'name' => $a['name']);
+    }
+    if (!$list) {
+        $list[] = array('@type' => 'Organization', '@id' => SITE_URL . '/#organization', 'name' => 'Иммунитет', 'url' => SITE_URL . '/');
+    }
+    return $list;
+}
+
+/** Проверивший врач для разметки или null. */
+function schema_reviewer($meta)
+{
+    if (empty($meta['reviewer']['name'])) {
+        return null;
+    }
+    $slug = author_slug($meta['reviewer']['name']);
+    return $slug !== null ? schema_person($slug) : array('@type' => 'Person', 'name' => $meta['reviewer']['name']);
+}
+
+/**
+ * Разметка Article из текста статьи: автор был строкой подписи целиком
+ * ("врач Климова В.В."), теперь это Person со ссылкой на страницу автора (п. 62).
+ */
+function schema_article_fix($main, $page, $path)
+{
+    return preg_replace_callback('#(<script type="application/ld\+json">)(\{"@context":"https://schema.org","@type":"Article".*?)(</script>)#s', function ($m) use ($page) {
+        $article = json_decode($m[2], true);
+        if (!is_array($article)) {
+            return $m[0];
+        }
+        $authors = schema_article_authors($page);
+        $article['author'] = count($authors) === 1 ? $authors[0] : $authors;
+        $article['publisher'] = array('@type' => 'Organization', '@id' => SITE_URL . '/#organization', 'name' => 'Иммунитет', 'url' => SITE_URL . '/');
+        return $m[1] . json_encode($article, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . $m[3];
+    }, $main, 1);
+}
+
+/** Страница автора (ProfilePage с Person, п. 64) или список авторов (CollectionPage). */
+function schema_author_page($path)
+{
+    $url = SITE_URL . $path;
+    $page = array('@context' => 'https://schema.org', '@id' => $url . '#webpage', 'url' => $url, 'inLanguage' => 'ru-RU', 'isPartOf' => array('@id' => SITE_URL . '/#website'));
+    $slug = basename($path);
+    $people = authors_all();
+    if ($path !== '/avtory' && isset($people[$slug])) {
+        $page['@type'] = 'ProfilePage';
+        $page['name'] = author_title($people[$slug]);
+        $page['mainEntity'] = schema_person($slug, true);
+        return $page;
+    }
+    $page['@type'] = 'CollectionPage';
+    $page['name'] = 'Авторы и эксперты';
+    $items = array();
+    foreach (array_keys($people) as $n => $s) {
+        $items[] = array('@type' => 'ListItem', 'position' => $n + 1, 'item' => schema_person($s));
+    }
+    $page['mainEntity'] = array('@type' => 'ItemList', 'itemListElement' => $items);
+    return $page;
 }
 
 /** Organization на главной (п. 63). Телефон и соцсети добавим, когда пришлет клиент. */

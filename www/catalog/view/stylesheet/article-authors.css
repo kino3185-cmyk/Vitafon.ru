@@ -1,0 +1,310 @@
+/*
+ * Страницы авторов (ТЗ п. 35): список /avtory и страница каждого человека.
+ * Разметку собирает app/blog.php из content/authors.json и статей.
+ * Плашки и кружок со стетоскопом повторяют блок "Автор статьи" (article-blocks.css),
+ * карточки статей и крошки взяты из разделов блога (catalog-articles.css).
+ * Своя тёмная палитра: общие тёмные правила информационных страниц привязаны
+ * к #information-information и сюда не попадают.
+ */
+#authors-page {
+  --imm-au-ink: #1a1714;
+  --imm-au-text: #33302c;
+  --imm-au-muted: #5a5450;
+  --imm-au-soft: #8f887d;
+  --imm-au-line: #e4dfd7;
+  --imm-au-surface: #fafafa;
+  --imm-au-accent: #b62532;
+  --imm-au-accent-soft: #fcebed;
+  --imm-au-focus: #8d3945;
+  --imm-au-radius: 6px;
+  --imm-au-gap: 16px;
+  --imm-au-pad: 24px;
+  --imm-au-mark: 56px;
+  --imm-au-mark-icon: 26px;
+  --imm-au-avatar: 160px;
+  --imm-au-avatar-icon: 64px;
+  --imm-au-font: TildaSans, "Tilda Sans", "Segoe UI", system-ui, sans-serif;
+  --imm-au-text-size: 16px;
+  --imm-au-small: 14px;
+  --imm-cat-line: var(--imm-au-line);
+  --imm-cat-ink: var(--imm-au-ink);
+  --imm-cat-muted: var(--imm-au-muted);
+  --imm-cat-soft: var(--imm-au-soft);
+  --imm-cat-accent: var(--imm-au-accent);
+  color: var(--imm-au-text);
+  font-family: var(--imm-au-font);
+}
+html[data-theme="dark"] #authors-page {
+  --imm-au-ink: #f4f2ed;
+  --imm-au-text: #d7d9dc;
+  --imm-au-muted: #b8bcc2;
+  --imm-au-soft: #9aa0a8;
+  --imm-au-line: #3a4048;
+  --imm-au-surface: #1b1e22;
+  --imm-au-accent: #ff8b90;
+  --imm-au-accent-soft: #302027;
+  --imm-au-focus: #ffb0b3;
+}
+#authors-page h1,
+#authors-page h2 {
+  color: var(--imm-au-ink);
+}
+#authors-page a:focus-visible {
+  outline: 2px solid var(--imm-au-focus);
+  outline-offset: 3px;
+}
+
+/* ---- список авторов ---- */
+#authors-page .imm-authors__header {
+  margin-right: auto;
+  margin-left: auto;
+}
+#authors-page .imm-authors__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--imm-au-gap);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#authors-page .imm-authors__item {
+  display: flex;
+  min-width: 0;
+}
+#authors-page .imm-authors__card {
+  display: grid;
+  flex: 1 1 auto;
+  grid-template-columns: var(--imm-au-mark) minmax(0, 1fr);
+  column-gap: var(--imm-au-gap);
+  align-items: start;
+  padding: var(--imm-au-pad);
+  border: 1px solid var(--imm-au-line);
+  border-radius: var(--imm-au-radius);
+  background: var(--imm-au-surface);
+  color: var(--imm-au-text);
+  text-decoration: none;
+  transition: border-color .2s ease;
+}
+#authors-page .imm-authors__card:hover {
+  border-color: var(--imm-au-accent);
+}
+#authors-page .imm-authors__avatar,
+#authors-page .imm-author__avatar {
+  display: grid;
+  overflow: hidden;
+  width: var(--imm-au-mark);
+  height: var(--imm-au-mark);
+  place-items: center;
+  border-radius: 50%;
+  background: var(--imm-au-accent-soft);
+  color: var(--imm-au-accent);
+}
+#authors-page .imm-authors__avatar svg {
+  display: block;
+  width: var(--imm-au-mark-icon);
+  height: var(--imm-au-mark-icon);
+}
+#authors-page :is(.imm-authors__avatar, .imm-author__avatar) img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+#authors-page .imm-authors__info {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 4px;
+}
+#authors-page .imm-authors__name {
+  color: var(--imm-au-ink);
+  font-family: var(--imm-font-heading);
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: var(--imm-heading-tracking);
+  line-height: 1.25;
+  transition: color .2s ease;
+}
+#authors-page .imm-authors__card:hover .imm-authors__name {
+  color: var(--imm-au-accent);
+}
+#authors-page .imm-authors__role {
+  font-size: var(--imm-au-text-size);
+  line-height: 1.45;
+}
+#authors-page .imm-authors__place {
+  color: var(--imm-au-muted);
+  font-size: var(--imm-au-small);
+  line-height: 1.45;
+}
+#authors-page .imm-authors__count {
+  margin-top: 8px;
+  color: var(--imm-au-accent);
+  font-size: var(--imm-au-small);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+/* ---- страница автора ---- */
+#authors-page .imm-authors__crumbs {
+  margin-bottom: 28px;
+}
+#authors-page .imm-authors__crumbs ol {
+  justify-content: flex-start;
+}
+#authors-page .imm-author__hero {
+  display: grid;
+  grid-template-columns: var(--imm-au-avatar) minmax(0, 1fr);
+  column-gap: 40px;
+  align-items: start;
+  max-width: 980px;
+  margin-bottom: 48px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid var(--imm-au-line);
+}
+#authors-page .imm-author__avatar {
+  width: var(--imm-au-avatar);
+  height: var(--imm-au-avatar);
+}
+#authors-page .imm-author__avatar svg {
+  display: block;
+  width: var(--imm-au-avatar-icon);
+  height: var(--imm-au-avatar-icon);
+}
+#authors-page .imm-author__intro {
+  min-width: 0;
+}
+#authors-page .imm-author__eyebrow {
+  margin: 0 0 12px;
+  color: var(--imm-au-accent);
+  font-size: var(--imm-au-small);
+  font-weight: 700;
+  letter-spacing: .08em;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+#authors-page .imm-author__name {
+  margin: 0;
+  font-size: clamp(36px, 5vw, 60px);
+  line-height: 1.02;
+  text-align: left;
+}
+#authors-page .imm-author__role {
+  margin: 16px 0 0;
+  font-size: 18px;
+  line-height: 1.5;
+}
+#authors-page .imm-author__facts {
+  display: grid;
+  gap: 8px;
+  margin: 20px 0 0;
+}
+#authors-page .imm-author__fact {
+  display: grid;
+  grid-template-columns: 140px minmax(0, 1fr);
+  column-gap: var(--imm-au-gap);
+}
+#authors-page .imm-author__fact dt {
+  color: var(--imm-au-muted);
+  font-size: var(--imm-au-small);
+  font-weight: 500;
+  line-height: 1.6;
+}
+#authors-page .imm-author__fact dd {
+  margin: 0;
+  font-size: var(--imm-au-text-size);
+  line-height: 1.5;
+}
+#authors-page .imm-author__about {
+  max-width: 860px;
+  margin-bottom: 48px;
+  padding: var(--imm-au-pad);
+  border: 1px solid var(--imm-au-line);
+  border-radius: var(--imm-au-radius);
+  background: var(--imm-au-surface);
+}
+#authors-page .imm-author__about .imm-author__title {
+  margin-bottom: 12px;
+  font-size: 26px;
+}
+#authors-page .imm-author__bio {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.6;
+}
+#authors-page .imm-author__source {
+  margin: 10px 0 0;
+  font-size: var(--imm-au-small);
+}
+#authors-page .imm-author__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+#authors-page .imm-author__bio + .imm-author__links,
+#authors-page .imm-author__title + .imm-author__links {
+  margin-top: 0;
+}
+#authors-page .imm-author__link:is(:link, :visited) {
+  color: var(--imm-au-accent);
+  font-size: var(--imm-au-text-size);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+#authors-page .imm-author__source .imm-author__link:is(:link, :visited) {
+  color: var(--imm-au-muted);
+  font-size: var(--imm-au-small);
+}
+#authors-page .imm-author__link:hover {
+  text-decoration-thickness: 2px;
+}
+#authors-page .imm-author__articles + .imm-author__articles {
+  margin-top: 56px;
+}
+#authors-page .imm-author__title {
+  margin: 0 0 24px;
+  font-family: var(--imm-font-heading);
+  font-size: clamp(28px, 3vw, 38px);
+  font-weight: 500;
+  letter-spacing: var(--imm-heading-tracking);
+  line-height: 1.1;
+  text-align: left;
+}
+#authors-page .imm-author__total {
+  color: var(--imm-au-soft);
+  font-family: var(--imm-au-font);
+  font-size: .6em;
+  font-weight: 500;
+  vertical-align: middle;
+}
+
+@media (max-width: 1023px) {
+  #authors-page .imm-authors__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 767px) {
+  #authors-page {
+    --imm-au-pad: 20px;
+    --imm-au-mark: 48px;
+    --imm-au-mark-icon: 22px;
+    --imm-au-avatar: 112px;
+    --imm-au-avatar-icon: 48px;
+  }
+  #authors-page .imm-authors__grid { grid-template-columns: 1fr; }
+  #authors-page .imm-author__hero {
+    grid-template-columns: 1fr;
+    row-gap: 20px;
+    margin-bottom: 36px;
+    padding-bottom: 28px;
+  }
+  #authors-page .imm-author__role { font-size: 17px; }
+  #authors-page .imm-author__fact { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #authors-page :is(.imm-authors__card, .imm-authors__name) { transition: none; }
+}

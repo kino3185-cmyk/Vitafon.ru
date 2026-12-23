@@ -469,6 +469,20 @@ function sitemap_html()
         $html .= '</div></section>';
     }
 
+    // авторы статей (п. 35): каждый со своей страницей
+    $people = array();
+    foreach (authors_all() as $slug => $a) {
+        $people[] = array('/avtory/' . $slug, author_title($a));
+    }
+    if ($people) {
+        usort($people, function ($a, $b) { return strcmp($a[1], $b[1]); });
+        $html .= '<section class="imm-sitemap__section"><h2><a href="{{B}}/avtory">Авторы</a></h2><div class="imm-sitemap__grid imm-sitemap__grid--flat">';
+        foreach (array_chunk($people, (int) ceil(count($people) / 3)) as $chunk) {
+            $html .= sitemap_group('', '', $chunk);
+        }
+        $html .= '</div></section>';
+    }
+
     $cats = array();
     $products = array();
     $pages = array();
@@ -664,4 +678,299 @@ function product_card_text($href, $text)
         }
     }
     return (string) teaser_text($text, 72, true);
+}
+
+/* ---------- Авторы статей (ТЗ, п. 35) ---------- */
+
+/**
+ * Люди из content/authors.json: [адрес страницы => данные]. Статьи каждого
+ * собираются из полей authors и reviewer в meta.json статей, поэтому новая статья
+ * с автором сама попадает на его страницу.
+ */
+function authors_all()
+{
+    static $all = null;
+    if ($all === null) {
+        $file = ROOT . '/content/authors.json';
+        $all = is_file($file) ? (json_decode(file_get_contents($file), true) ?: array()) : array();
+    }
+    return $all;
+}
+
+/**
+ * Ключ человека по любому написанию имени: фамилия и инициалы строчными.
+ * "Климова В.В.", "В.В. Климова" и "Климова Вера Викторовна" дают один ключ.
+ */
+function author_key($name)
+{
+    $name = trim(preg_replace('/\s+/u', ' ', html_entity_decode(strip_tags((string) $name), ENT_QUOTES, 'UTF-8')));
+    $name = str_replace(array('ё', 'Ё'), array('е', 'Е'), $name);
+    if (preg_match('/^([А-ЯЕ][а-яе-]+) ([А-ЯЕ])\. ?([А-ЯЕ])\.?$/u', $name, $m)
+        || preg_match('/^([А-ЯЕ][а-яе-]+) ([А-ЯЕ])[а-яе]+ ([А-ЯЕ])[а-яе]+$/u', $name, $m)) {
+        return mb_strtolower($m[1] . ' ' . $m[2] . $m[3], 'UTF-8');
+    }
+    if (preg_match('/^([А-ЯЕ])\. ?([А-ЯЕ])\. ?([А-ЯЕ][а-яе-]+)$/u', $name, $m)) {
+        return mb_strtolower($m[3] . ' ' . $m[1] . $m[2], 'UTF-8');
+    }
+    return mb_strtolower($name, 'UTF-8');
+}
+
+/** Адрес страницы человека (klimova-v-v) по имени из статьи; null, если такого нет. */
+function author_slug($name)
+{
+    static $index = null;
+    if ($index === null) {
+        $index = array();
+        foreach (authors_all() as $slug => $a) {
+            foreach (array('name', 'full_name') as $field) {
+                if (!empty($a[$field])) {
+                    $index[author_key($a[$field])] = $slug;
+                }
+            }
+        }
+    }
+    $key = author_key($name);
+    return isset($index[$key]) ? $index[$key] : null;
+}
+
+/** Имя для заголовка: полное, если оно есть на сайте, иначе как в статьях. */
+function author_title(array $a)
+{
+    return !empty($a['full_name']) ? $a['full_name'] : $a['name'];
+}
+
+/** Статьи каждого человека: [slug => ['written' => [адрес...], 'reviewed' => [адрес...]]]. */
+function author_articles()
+{
+    static $map = null;
+    if ($map !== null) {
+        return $map;
+    }
+    $map = array();
+    foreach (glob(ROOT . '/content/pages/{*,*/*,*/*/*}/meta.json', GLOB_BRACE) as $file) {
+        $meta = json_decode(file_get_contents($file), true);
+        if (!isset($meta['type']) || $meta['type'] !== 'article') {
+            continue;
+        }
+        $path = str_replace('\\', '/', substr(dirname($file), strlen(ROOT . '/content/pages')));
+        foreach (isset($meta['authors']) ? $meta['authors'] : array() as $a) {
+            if (($slug = author_slug($a['name'])) !== null) {
+                $map[$slug]['written'][$path] = true;
+            }
+        }
+        if (!empty($meta['reviewer']['name']) && ($slug = author_slug($meta['reviewer']['name'])) !== null) {
+            $map[$slug]['reviewed'][$path] = true;
+        }
+    }
+    foreach ($map as $slug => $lists) {
+        foreach ($lists as $kind => $paths) {
+            $map[$slug][$kind] = array_keys($paths);
+        }
+    }
+    return $map;
+}
+
+/** Число и слово: "12 статей", "1 статья". */
+function author_count($n, $one, $few, $many)
+{
+    return $n . ' ' . blog_plural($n, $one, $few, $many);
+}
+
+/**
+ * Карточка статьи для страницы автора: та же, что в разделах блога (обложка,
+ * дата, анонс). Статья без карточки в разделах получает карточку без обложки.
+ */
+function author_article_card($path)
+{
+    static $cards = null;
+    if ($cards === null) {
+        $cards = array();
+        foreach (glob(ROOT . '/content/pages/*/{meta.json,meta.page-*.json}', GLOB_BRACE) as $file) {
+            $meta = json_decode(file_get_contents($file), true);
+            foreach (isset($meta['cards']) ? $meta['cards'] : array() as $card) {
+                if (!isset($card['_tpl']) || $card['_tpl'] !== 'article/card') {
+                    continue;
+                }
+                $href = blog_card_target(str_replace('{{B}}', '', $card['href']));
+                if ($href !== null && !isset($cards[$href])) {
+                    $cards[$href] = $card;
+                }
+            }
+        }
+    }
+    $card = isset($cards[$path]) ? $cards[$path] : array('date' => null, 'media' => null, 'excerpt' => null, 'title' => page_h1($path));
+    $card['href'] = '{{B}}' . $path;
+    $card['section_id'] = '';
+    $card['datetime'] = isset($card['datetime']) ? $card['datetime'] : '';
+    $card['tag'] = null;
+    $card['excerpt'] = article_teaser($path, $card['excerpt'], 160);
+    unset($card['views']);
+    return $card;
+}
+
+/** Значок у человека без фото: стетоскоп, как в блоке автора в статье. */
+function author_mark_svg()
+{
+    return '<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M5 3v5a4 4 0 0 0 8 0V3M3.5 3h3M11.5 3h3M9 12v3a5 5 0 0 0 10 0v-2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><circle cx="19" cy="10.5" fill="none" r="2.5" stroke="currentColor" stroke-width="1.5"/></svg>';
+}
+
+/** Фото человека или значок вместо него. */
+function author_avatar(array $a, $class)
+{
+    if (!empty($a['photo']['src'])) {
+        return '<span class="' . $class . ' ' . $class . '--photo"><img alt="' . e(author_title($a)) . '" height="' . (int) $a['photo']['height'] . '" src="{{B}}' . e($a['photo']['src']) . '" width="' . (int) $a['photo']['width'] . '"/></span>';
+    }
+    return '<span class="' . $class . '">' . author_mark_svg() . '</span>';
+}
+
+/** Ссылка: своя страница через {{B}}, чужой сайт в новой вкладке. */
+function author_link_html($href, $label, $class)
+{
+    if (preg_match('#^https?://#', $href)) {
+        return '<a class="' . $class . '" href="' . e($href) . '" rel="noopener" target="_blank">' . e($label) . '</a>';
+    }
+    return '<a class="' . $class . '" href="{{B}}' . e($href) . '">' . e($label) . '</a>';
+}
+
+/** Список авторов на странице /avtory. */
+function authors_list_html()
+{
+    $articles = author_articles();
+    $people = authors_all();
+    uksort($people, function ($a, $b) use ($articles, $people) {
+        $na = isset($articles[$a]['written']) ? count($articles[$a]['written']) : 0;
+        $nb = isset($articles[$b]['written']) ? count($articles[$b]['written']) : 0;
+        return $nb - $na ?: strcmp($people[$a]['name'], $people[$b]['name']);
+    });
+    $html = '<ul class="imm-authors__grid">';
+    foreach ($people as $slug => $a) {
+        $written = isset($articles[$slug]['written']) ? count($articles[$slug]['written']) : 0;
+        $reviewed = isset($articles[$slug]['reviewed']) ? count($articles[$slug]['reviewed']) : 0;
+        if (!$written && !$reviewed) {
+            continue;
+        }
+        $counts = array();
+        if ($written) {
+            $counts[] = author_count($written, 'статья', 'статьи', 'статей');
+        }
+        if ($reviewed) {
+            // пол проверяющего на сайте не указан: формулировка без "проверил/проверила"
+            $counts[] = 'проверено статей: ' . $reviewed;
+        }
+        $where = array_filter(array(isset($a['org']) ? $a['org'] : '', isset($a['city']) ? $a['city'] : ''));
+        $html .= '<li class="imm-authors__item"><a class="imm-authors__card" href="{{B}}/avtory/' . e($slug) . '">'
+            . author_avatar($a, 'imm-authors__avatar')
+            . '<span class="imm-authors__info">'
+            . '<span class="imm-authors__name">' . e(author_title($a)) . '</span>'
+            . '<span class="imm-authors__role">' . e($a['role']) . '</span>'
+            . ($where ? '<span class="imm-authors__place">' . e(implode(', ', $where)) . '</span>' : '')
+            . '<span class="imm-authors__count">' . e(implode(' · ', $counts)) . '</span>'
+            . '</span></a></li>';
+    }
+    return $html . '</ul>';
+}
+
+/** Страница одного человека: кто он, его статьи и статьи, которые он проверил. */
+function author_page_html($slug)
+{
+    $people = authors_all();
+    if (!isset($people[$slug])) {
+        return '';
+    }
+    $a = $people[$slug];
+    $articles = author_articles();
+    $written = isset($articles[$slug]['written']) ? $articles[$slug]['written'] : array();
+    $reviewed = isset($articles[$slug]['reviewed']) ? $articles[$slug]['reviewed'] : array();
+
+    $html = breadcrumbs_html(array(array('/', 'Главная'), array('/avtory', 'Авторы'), array('', e(author_title($a)))), 'imm-authors__crumbs');
+    $html .= '<header class="imm-author__hero">' . author_avatar($a, 'imm-author__avatar')
+        . '<div class="imm-author__intro">'
+        . '<p class="imm-author__eyebrow">' . ($written ? 'Автор статей' : 'Проверяет статьи') . '</p>'
+        . '<h1 class="imm-author__name">' . e(author_title($a)) . '</h1>'
+        . '<p class="imm-author__role">' . e($a['role']) . '</p>';
+    $facts = array();
+    if (!empty($a['org'])) {
+        $facts[] = array('Место работы', $a['org']);
+    }
+    if (!empty($a['city'])) {
+        $facts[] = array('Город', $a['city']);
+    }
+    if ($facts) {
+        $html .= '<dl class="imm-author__facts">';
+        foreach ($facts as $f) {
+            $html .= '<div class="imm-author__fact"><dt>' . e($f[0]) . '</dt><dd>' . e($f[1]) . '</dd></div>';
+        }
+        $html .= '</dl>';
+    }
+    $html .= '</div></header>';
+
+    if (!empty($a['bio']) || !empty($a['links'])) {
+        $html .= '<section aria-labelledby="author-about" class="imm-author__about"><h2 class="imm-author__title" id="author-about">Об авторе</h2>';
+        if (!empty($a['bio'])) {
+            $html .= '<p class="imm-author__bio">' . e($a['bio']) . '</p>';
+            if (!empty($a['bio_source'])) {
+                $html .= '<p class="imm-author__source">' . author_link_html($a['bio_source']['href'], $a['bio_source']['label'], 'imm-author__link') . '</p>';
+            }
+        }
+        if (!empty($a['links'])) {
+            $html .= '<ul class="imm-author__links">';
+            foreach ($a['links'] as $l) {
+                $html .= '<li>' . author_link_html($l['href'], $l['label'], 'imm-author__link') . '</li>';
+            }
+            $html .= '</ul>';
+        }
+        $html .= '</section>';
+    }
+
+    $lists = array(
+        array('author-written', 'Статьи автора', $written),
+        array('author-reviewed', 'Проверенные статьи', $reviewed),
+    );
+    foreach ($lists as $list) {
+        if (!$list[2]) {
+            continue;
+        }
+        $html .= '<section aria-labelledby="' . $list[0] . '" class="imm-author__articles"><h2 class="imm-author__title" id="' . $list[0] . '">' . $list[1]
+            . ' <span class="imm-author__total">' . count($list[2]) . '</span></h2><div class="imm-catalog__grid">';
+        foreach ($list[2] as $path) {
+            ob_start();
+            render('article/card', array('card' => author_article_card($path)));
+            $html .= ob_get_clean();
+        }
+        $html .= '</div></section>';
+    }
+    return $html;
+}
+
+/** Подставляет {{authors}} и {{author:адрес}} в середину страницы. */
+function authors_fill($main)
+{
+    $main = str_replace('{{authors}}', authors_list_html(), $main);
+    return preg_replace_callback('/\{\{author:([a-z0-9-]+)\}\}/', function ($m) {
+        return author_page_html($m[1]);
+    }, $main);
+}
+
+/**
+ * Имена авторов в статье становятся ссылками на их страницы: в шапке статьи,
+ * в блоке "Автор статьи" и в строке "Проверил".
+ */
+function article_author_links($main)
+{
+    $name = '[А-ЯЁ][а-яё-]+ [А-ЯЁ]\.\s?[А-ЯЁ]\.?|[А-ЯЁ]\.\s?[А-ЯЁ]\.\s?[А-ЯЁ][а-яё-]+|[А-ЯЁ][а-яё-]+ [А-ЯЁ][а-яё]+ [А-ЯЁ][а-яё]+(?:вич|вна|ична|чна)';
+    $wrap = function ($text) use ($name) {
+        return preg_replace_callback('/(?<![\p{L}.])(' . $name . ')(?![\p{L}])/u', function ($m) {
+            $slug = author_slug($m[1]);
+            return $slug === null ? $m[0] : '<a class="imm-author-link" href="{{B}}/avtory/' . $slug . '">' . $m[1] . '</a>';
+        }, $text);
+    };
+    $main = preg_replace_callback('#(<span class="imm-article-byline__name">)([^<]*)(</span>)#u', function ($m) use ($wrap) {
+        return $m[1] . $wrap($m[2]) . $m[3];
+    }, $main, 1);
+    $main = preg_replace_callback('#(<p class="imm-article-author__name">)([^<]*)(</p>)#u', function ($m) use ($wrap) {
+        return $m[1] . $wrap($m[2]) . $m[3];
+    }, $main);
+    return preg_replace_callback('#(<span class="imm-article-author__reviewer-label">Проверил:</span> )([^<,]*)#u', function ($m) use ($wrap) {
+        return $m[1] . $wrap($m[2]);
+    }, $main, 1);
 }

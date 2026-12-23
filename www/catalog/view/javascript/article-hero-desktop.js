@@ -19,9 +19,20 @@
       if (!author || !authorMatch) return;
       if (desktop.matches && !author.classList.contains('has-profile')) {
         var name = document.createElement('span');
-        name.className = 'imm-author-displayname'; name.textContent = authorMatch[1];
+        name.className = 'imm-author-displayname';
+        // имя-ссылка на страницу автора (п. 35) остаётся ссылкой
+        var links = originalAuthor.filter(function (node) { return node.nodeName === 'A'; });
+        var link = links.length && links[links.length - 1].textContent.trim() === authorMatch[1] ? links[links.length - 1] : null;
+        if (link) name.appendChild(link.cloneNode(true)); else name.textContent = authorMatch[1];
         var bio = document.createElement('span');
-        bio.className = 'imm-author-bio'; bio.textContent = authorText.slice(0, authorMatch.index).replace(/[,;\s]+$/, '');
+        bio.className = 'imm-author-bio';
+        if (link) {
+          originalAuthor.slice(0, originalAuthor.indexOf(link)).forEach(function (node) { bio.appendChild(node.cloneNode(true)); });
+          var tail = bio.lastChild;
+          if (tail && tail.nodeType === 3) tail.textContent = tail.textContent.replace(/[,;\s]+$/, '');
+        } else {
+          bio.textContent = authorText.slice(0, authorMatch.index).replace(/[,;\s]+$/, '');
+        }
         author.replaceChildren(name, bio);
         author.classList.add('has-profile');
       } else if (!desktop.matches && author.classList.contains('has-profile')) {

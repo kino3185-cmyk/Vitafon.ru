@@ -352,3 +352,29 @@ html[data-theme="dark"] #cms-blog {
     height: 48px;
   }
 }
+
+/* ---- п.35 имя автора ведет на его страницу ---- */
+#cms-blog .imm-article-body .imm-article-author__name .imm-author-link:is(:link, :visited) {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--imm-ab-card-line);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+#cms-blog .imm-article-body .imm-article-author__reviewer .imm-author-link:is(:link, :visited) {
+  color: var(--imm-ab-ink);
+  text-decoration-color: var(--imm-ab-card-line);
+  text-underline-offset: 3px;
+}
+#cms-blog .imm-article-byline__name .imm-author-link:is(:link, :visited) {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: currentColor;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+#cms-blog .imm-article-body .imm-author-link:hover,
+#cms-blog .imm-article-byline__name .imm-author-link:hover {
+  color: var(--imm-ab-accent);
+  text-decoration-color: currentColor;
+}

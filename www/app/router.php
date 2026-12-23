@@ -233,6 +233,18 @@ function load_page($path, $page_no)
         $page['main'] = preg_replace_callback('/\{\{part:([a-z0-9\/-]+)\}\}\n?/', function ($m) {
             return file_get_contents(ROOT . '/templates/parts/' . $m[1] . '.html');
         }, $page['main']);
+        if (strpos($page['main'], '{{author') !== false) {
+            // страницы авторов собираются из статей и меняются вместе с любой из них (п. 35)
+            $page['main'] = authors_fill($page['main']);
+            $page['mtime'] = max($page['mtime'], content_mtime());
+        }
+        if ($page['type'] === 'article') {
+            // имена авторов ведут на их страницы, в разметке Article автор со ссылкой (п. 35, 62)
+            $page['main'] = schema_article_fix(article_author_links($page['main']), $page, $path);
+            if (is_file(ROOT . '/content/authors.json')) {
+                $page['mtime'] = max($page['mtime'], filemtime(ROOT . '/content/authors.json'));
+            }
+        }
         if ($page['type'] === 'article' && preg_match('#<h1 data-audio-segment="article-title">(.*?)</h1>#s', $page['main'], $h)) {
             // крошки над заголовком статьи (п. 14)
             $crumbs = article_breadcrumbs($path, html_entity_decode(strip_tags($h[1]), ENT_QUOTES, 'UTF-8'));
