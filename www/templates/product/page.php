@@ -195,6 +195,8 @@ $tabs[] = array('tab-review', $review_tab[1]);
 </div>
 <input aria-hidden="true" autocomplete="off" class="imm-newsletter-honeypot" name="website" tabindex="-1" type="text"/>
 </div>
+<label class="imm-feedback-consent"><input aria-describedby="error-privacy-consent" id="input-privacy-consent" name="privacy_consent" required="" type="checkbox" value="1"/><span><?php render('partials/consent-text', array('publish' => true)); ?></span></label>
+<div class="imm-product-review-error" id="error-privacy-consent"></div>
 <div class="imm-product-review-notice" hidden="" id="review-notice" role="status">
 <strong class="imm-product-review-notice__title"></strong>
 <span class="imm-product-review-notice__text"></span>
@@ -357,7 +359,7 @@ $tabs[] = array('tab-review', $review_tab[1]);
 <button class="imm-feedback-submit mmr-product-order-submit" type="submit"><i aria-hidden="true" class="fa-solid fa-reply"></i> Заказать</button>
 <a class="imm-feedback-catalog" href="<?= B ?>/tovary_zdorovia">Перейти в каталог товаров</a>
 </div>
-<label class="imm-feedback-consent"><input name="personal" required="" type="checkbox" value="agree"/> Нажимая кнопку «Заказать», я даю своё согласие на обработку персональных данных</label>
+<label class="imm-feedback-consent"><input name="personal" required="" type="checkbox" value="agree"/><span><?php render('partials/consent-text'); ?></span></label>
 </form>
 </div>
 </div>
@@ -459,6 +461,7 @@ $tabs[] = array('tab-review', $review_tab[1]);
     var params = new URLSearchParams();
     params.append('page_url', window.location.href);
     params.append('product', '<?= (int) $p['id'] ?>');
+    params.append('privacy_consent', orderForm.elements.personal.checked ? '1' : '');
     params.append('fields[]', document.getElementById('mmr_product_order_name').value);
     params.append('fields[]', orderPhone.value);
     params.append('labels[]', 'Имя');

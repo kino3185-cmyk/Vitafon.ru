@@ -929,7 +929,7 @@ html[data-theme="dark"] .imm-product-review-original__body {
 }
 .imm-product-review-input.is-invalid { border-color:#c0392b; }
 .imm-product-review-hint { margin:0; color:#9298a0; font-size:12px; }
-.imm-product-review-error { min-height:16px; color:#c0392b; font-size:12px; }
+.imm-product-review-error { min-height:16px; color:#c0392b; font-size:14px; }
 .imm-product-review-stars {
   display:flex;
   gap:6px;

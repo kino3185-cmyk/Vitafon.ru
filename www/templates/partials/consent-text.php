@@ -1,0 +1,2 @@
+<?php /** Текст у галочки согласия, один на все формы. $publish: форма публикует имя и текст на сайте (отзыв). */ ?>
+Я даю <a href="<?= B ?>/soglasie-na-obrabotku-personalnyh-dannyh" rel="noopener" target="_blank">согласие на обработку персональных данных</a><?= empty($publish) ? '' : ' и на публикацию имени и текста на сайте' ?> и принимаю <a href="<?= B ?>/policy" rel="noopener" target="_blank">политику обработки персональных данных</a>.

@@ -256,11 +256,11 @@
 <input aria-hidden="true" autocomplete="off" class="imm-newsletter-honeypot" name="website" tabindex="-1" type="text"/>
 <label class="imm-newsletter-check">
 <input name="privacy_consent" required="" type="checkbox" value="1"/>
-<span>Я принимаю <a href="<?= B ?>/soglasie-na-obrabotku-personalnyh-dannyh" target="_blank">согласие на обработку персональных данных</a> и ознакомлен(а) с <a href="<?= B ?>/policy" target="_blank">политикой конфиденциальности</a>.</span>
+<span><?php render('partials/consent-text'); ?></span>
 </label>
 <label class="imm-newsletter-check">
 <input name="newsletter_consent" required="" type="checkbox" value="1"/>
-<span>Я согласен(на) получать информационную рассылку о новых статьях. Отписаться можно из любого письма.</span>
+<span>Я даю <a href="<?= B ?>/soglasie-na-rassylku" rel="noopener" target="_blank">согласие на рассылку</a> о новых статьях. Отписаться можно в любой момент.</span>
 </label>
 <p aria-live="polite" class="imm-newsletter-form__message" hidden=""></p>
 </form>

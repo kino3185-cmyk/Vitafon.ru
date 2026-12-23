@@ -9,13 +9,22 @@
 
 function route_request()
 {
-    $uri = parse_url($_SERVER['REQUEST_URI']);
-    $path = rawurldecode(isset($uri['path']) ? $uri['path'] : '/');
+    // адрес разбираем сами: parse_url() принимает "//x/y" за домен x, а на "/:/..." отдаёт false
+    $parts = explode('?', preg_replace('#^https?://[^/]+#i', '', $_SERVER['REQUEST_URI']), 2);
+    $path = rawurldecode($parts[0]);
     if (B !== '' && strpos($path, B) === 0) {
         $path = substr($path, strlen(B));
     }
     if ($path === '' || $path === false) {
         $path = '/';
+    }
+    $query = isset($parts[1]) ? $parts[1] : '';
+    $route = isset($_GET['route']) && is_string($_GET['route']) ? $_GET['route'] : '';
+
+    // Копия сайта на любом другом адресе (стенд) закрыта от поиска целиком. Привязано
+    // к домену, поэтому на рабочем сайте включиться не может.
+    if (!is_live_host()) {
+        header('X-Robots-Tag: noindex, nofollow');
     }
 
     // Старые адреса страниц в ссылках ответа меняются на новые (ТЗ, п. 54, app/bootstrap.php).
@@ -23,54 +32,31 @@ function route_request()
         return public_urls($out);
     });
 
+    // Все переезды адреса за один 301: http, www, слеши, старые адреса, дубли (ТЗ, п. 2, 46-50, 54).
+    // Отправку форм и уведомления Ozon (POST) не перенаправляем: при 301 данные теряются.
+    $target = in_array($route, SHOP_ROUTES, true) ? null : redirect_target($path, $route, $query);
+    if ($target === null && !is_main_address() && $_SERVER['REQUEST_METHOD'] !== 'POST') {
+        $target = array($path, $query);
+    }
+    if ($target !== null) {
+        $url = '/' . ltrim(implode('/', array_map('rawurlencode', explode('/', $target[0]))), '/');
+        redirect((is_live_host() ? SITE_URL : B) . $url . ($target[1] !== '' ? '?' . $target[1] : ''));
+        return;
+    }
+
     // Корзина и оформление заказа (app/shop.php).
-    if (isset($_GET['route']) && shop_dispatch((string) $_GET['route'])) {
-        return;
-    }
-
-    // Дубли главной: /index.php и ?route=common/home ведут на главную (ТЗ, п. 49).
-    if ($path === '/index.php' || (isset($_GET['route']) && $_GET['route'] === 'common/home')) {
-        redirect(B . '/');
-        return;
-    }
-
-    // Один адрес контактов (ТЗ, п. 50).
-    if (rtrim($path, '/') === '/contact-us') {
-        redirect(B . '/contacts');
-        return;
-    }
-
-    // Старая карта сайта OpenCart
-    if (isset($_GET['route']) && $_GET['route'] === 'information/sitemap') {
-        redirect(B . '/karta-sajta');
+    if ($route !== '' && shop_dispatch($route)) {
         return;
     }
 
     // Поиск по сайту: подсказки под полем в шапке и страница результатов.
-    if (isset($_GET['route']) && $_GET['route'] === 'common/site_search.suggest') {
+    if ($route === 'common/site_search.suggest') {
         search_suggest();
         return;
     }
-    if (isset($_GET['route']) && in_array($_GET['route'], array('common/site_search', 'product/search'), true)) {
-        redirect(B . '/poisk' . (isset($_GET['search']) ? '?search=' . rawurlencode((string) $_GET['search']) : ''));
-        return;
-    }
-    if (rtrim($path, '/') === '/poisk') {
+    if ($path === '/poisk') {
         search_page();
         return;
-    }
-
-    // Листалка комментариев и отзывов старого движка (?route=cms/comment.list&page=2 в статьях,
-    // ?route=product/review.list&page=2 у товаров): по прямой ссылке ведёт на саму страницу.
-    // Запрос из скрипта страницы (подгрузка списка) не перенаправляем, иначе он вставит
-    // в список комментариев всю страницу целиком.
-    $xhr = isset($_SERVER['HTTP_X_REQUESTED_WITH']) && strtolower($_SERVER['HTTP_X_REQUESTED_WITH']) === 'xmlhttprequest';
-    if (!$xhr && isset($_GET['route']) && in_array((string) $_GET['route'], array('cms/comment.list', 'product/review.list'), true)) {
-        $target = final_path('/' . trim(preg_replace('#/+#', '/', $path), '/'));
-        if (url_internal($target) !== null) {
-            redirect(B . ($target === '/' ? '/' : $target));
-            return;
-        }
     }
 
     // Прочие запросы к старому движку (капча, поиск OpenCart) не обслуживаются.
@@ -79,41 +65,18 @@ function route_request()
         return;
     }
 
-    // Адреса статической копии (/x/index.html, /x/index.page-2.html) ведут на обычные.
-    if (preg_match('#^(.*?)/index(?:\.page-(\d+))?\.html$#', $path, $m)) {
-        $target = $m[1] === '' ? '/' : final_path($m[1]);
-        redirect(B . $target . (isset($m[2]) && $m[2] !== '' ? '?page=' . $m[2] : ''));
-        return;
-    }
-
-    // Единый формат адресов без слеша на конце и без повторных слешей (ТЗ, п. 46-47).
-    // Старые адреса-дубли (content/redirects.json, ТЗ п. 2, 50-51) и адреса с подчёркиванием
-    // или заглавными (п. 54) ведут одним 301 сразу на конечный адрес, без цепочек.
-    $clean = '/' . trim(preg_replace('#/+#', '/', $path), '/');
-    $target = $clean === '/' ? '/' : final_path($clean);
-    if ($target !== $path && $path !== '/') {
-        $query = isset($uri['query']) ? '?' . $uri['query'] : '';
-        redirect(B . $target . $query);
-        return;
-    }
-
-    if ($clean === '/sitemap.xml') {
+    if ($path === '/sitemap.xml') {
         sitemap();
         return;
     }
-    if ($clean === '/robots.txt') {
+    if ($path === '/robots.txt') {
         robots();
         return;
     }
 
     // адрес с дефисами открывает папку страницы со старым именем: /o-nas → content/pages/o_nas
-    $internal = url_internal($clean);
+    $internal = $path === '/404' ? null : url_internal($path);
     $page = $internal === null ? null : load_page($internal, isset($_GET['page']) ? (int) $_GET['page'] : 0);
-    // разделы блога теперь целиком на одной странице (app/blog.php)
-    if ($page !== null && $page['type'] === 'blog-category' && isset($_GET['page'])) {
-        redirect(B . $clean);
-        return;
-    }
     if ($page === null) {
         not_found();
         return;
@@ -130,29 +93,101 @@ function route_request()
 }
 
 /**
+ * Куда переехал запрошенный адрес: array(конечный путь, параметры) или null, если адрес уже верный.
+ * Возвращает сразу последнюю точку, чтобы не было цепочек из нескольких 301.
+ */
+function redirect_target($path, $route, $query)
+{
+    // параметры запроса без перечисленных: метки рекламы при переезде адреса сохраняются
+    $without = function (array $drop) use ($query) {
+        return implode('&', array_filter(explode('&', $query), function ($pair) use ($drop) {
+            return $pair !== '' && !in_array(rawurldecode(explode('=', $pair, 2)[0]), $drop, true);
+        }));
+    };
+    $clean = '/' . trim(preg_replace('#/+#', '/', $path), '/');
+
+    if ($route !== '') {
+        switch ($route) {
+            case 'common/home': // дубли главной (ТЗ, п. 49)
+                return array('/', $without(array('route')));
+            case 'information/sitemap': // старая карта сайта OpenCart
+                return array('/karta-sajta', '');
+            case 'common/site_search':
+            case 'product/search':
+                $search = isset($_GET['search']) && is_string($_GET['search']) ? $_GET['search'] : '';
+                return array('/poisk', $search !== '' ? 'search=' . rawurlencode($search) : '');
+            case 'product/product': // товар по номеру: номера те же, что на старом сайте
+                $url = isset($_GET['product_id']) && is_string($_GET['product_id']) ? shop_product_url($_GET['product_id']) : '';
+                return $url === '' ? null : array(url_public(str_replace('{{B}}', '', $url)), $without(array('route', 'product_id', 'path', 'manufacturer_id')));
+            case 'product/category':
+            case 'product/manufacturer':
+            case 'product/special':
+                return array('/tovary-zdorovia', $without(array('route', 'path', 'manufacturer_id', 'page')));
+            case 'information/contact':
+                return array('/contacts', $without(array('route')));
+            case 'cms/comment.list':
+            case 'product/review.list':
+                // Листалка комментариев и отзывов старого движка: по прямой ссылке ведёт на саму страницу.
+                // Запрос из скрипта страницы (подгрузка списка) не перенаправляем, иначе он вставит
+                // в список комментариев всю страницу целиком.
+                $xhr = isset($_SERVER['HTTP_X_REQUESTED_WITH']) && strtolower($_SERVER['HTTP_X_REQUESTED_WITH']) === 'xmlhttprequest';
+                $target = $clean === '/' ? '/' : final_path($clean);
+                return !$xhr && url_internal($target) !== null ? array($target, '') : null;
+        }
+        return null;
+    }
+
+    // Дубли главной (ТЗ, п. 49): /index.php и /index — папка, в которой лежит сама главная.
+    if (in_array(strtolower($clean), array('/index.php', '/index'), true)) {
+        return array('/', $without(array()));
+    }
+
+    // Адреса статической копии (/x/index.html, /x/index.page-2.html) ведут на обычные.
+    $params = $without(array());
+    if (preg_match('#^(.*?)/index(?:\.page-(\d+))?\.html$#', $clean, $m)) {
+        $clean = $m[1] === '' ? '/' : $m[1];
+        $params = isset($m[2]) ? 'page=' . $m[2] : '';
+    }
+
+    // Единый формат адресов без слеша на конце и без повторных слешей (ТЗ, п. 46-47).
+    // Старые адреса-дубли (content/redirects.json, ТЗ п. 2, 50-51) и адреса с подчёркиванием
+    // или заглавными (п. 54) ведут сразу на конечный адрес.
+    $target = $clean === '/' ? '/' : final_path($clean);
+
+    // разделы блога теперь целиком на одной странице (app/blog.php), номер страницы не нужен
+    if (preg_match('/(^|&)page=/', $params) && ($internal = url_internal($target)) !== null) {
+        $meta = json_decode(file_get_contents(ROOT . '/content/pages' . ($internal === '/' ? '/index' : $internal) . '/meta.json'), true);
+        if (isset($meta['type']) && $meta['type'] === 'blog-category') {
+            return array($target, $without(array('page')));
+        }
+    }
+    return $target === $path ? null : array($target, $params);
+}
+
+/**
  * Конечный адрес для запрошенного: старый адрес из content/redirects.json → его страница,
  * адрес с подчёркиванием или заглавными → тот же с дефисами и строчными (ТЗ, п. 54).
  * Если менять нечего, возвращает адрес как есть.
  */
 function final_path($path)
 {
-    static $redirects = null;
+    static $redirects = null, $loose = array();
     if ($redirects === null) {
         $redirects = json_decode(file_get_contents(ROOT . '/content/redirects.json'), true);
+        foreach ($redirects as $from => $to) {
+            $loose[url_public($from)] = $to;
+        }
     }
     if (isset($redirects[$path])) {
-        return url_public($redirects[$path]);
+        // файлы (PDF) остаются со своим именем, адреса страниц переводятся в новый вид
+        return preg_match('/\.[a-z0-9]{2,5}$/i', $redirects[$path]) ? $redirects[$path] : url_public($redirects[$path]);
     }
     $public = url_public($path);
-    if ($public !== $path) {
-        if (isset($redirects[$public])) {
-            return url_public($redirects[$public]);
-        }
-        if (url_internal($public) !== null) {
-            return $public;
-        }
+    if (url_internal($public) !== null) {
+        return $public;
     }
-    return $path;
+    // старый адрес, набранный заглавными или с дефисами вместо подчёркиваний
+    return isset($loose[$public]) ? url_public($loose[$public]) : $path;
 }
 
 /**
@@ -349,13 +384,13 @@ function sitemap()
 function robots()
 {
     header('Content-Type: text/plain; charset=utf-8');
-    $host = isset($_SERVER['HTTP_HOST']) ? strtolower($_SERVER['HTTP_HOST']) : '';
-    if ($host !== 'immunitet.org') {
+    if (!is_live_host()) {
         echo "User-agent: *\nDisallow: /\n";
         return;
     }
-    $closed = "Disallow: /index.php\nDisallow: /*?route=\nDisallow: /*?sort=\nDisallow: /*&sort=\nDisallow: /*?search=\nDisallow: /*?price_min=\nDisallow: /*?price_max=\n";
+    // адреса, которые переезжают через 301 (/index.php, ?route=product/...), открыты: робот должен увидеть переезд
+    $closed = "Disallow: /*route=checkout/\nDisallow: /*route=common/cart\nDisallow: /*route=common/lead\nDisallow: /*route=common/newsletter\nDisallow: /*route=common/site_search\nDisallow: /*route=cms/\nDisallow: /*route=product/review\nDisallow: /*?sort=\nDisallow: /*&sort=\nDisallow: /*?search=\nDisallow: /*?price_min=\nDisallow: /*?price_max=\n";
     echo "User-agent: *\n" . $closed . "\n";
-    echo "User-agent: Yandex\n" . $closed . "Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&gclid&yclid&fbclid\n\n";
+    echo "User-agent: Yandex\n" . $closed . "Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&utm_id&utm_t&gclid&yclid&ymclid&ysclid&fbclid&etext&ybaip&yprqee&openstat&_openstat&from&referrer&campaign_id&ad_id&banner_id\n\n";
     echo "Sitemap: " . SITE_URL . "/sitemap.xml\n";
 }

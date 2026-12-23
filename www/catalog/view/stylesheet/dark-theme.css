@@ -476,16 +476,22 @@ html[data-theme="dark"] .imm-footer__column + .imm-footer__column,
 html[data-theme="dark"] .imm-footer__legal { border-color:#3a3d42; }
 html[data-theme="dark"] .imm-footer__brand,
 html[data-theme="dark"] .imm-footer__column a,
+html[data-theme="dark"] .imm-footer__settings,
 html[data-theme="dark"] .imm-footer__callback { color:#f1f0ed!important; }
 html[data-theme="dark"] .imm-footer__masthead p,
 html[data-theme="dark"] .imm-footer__column address,
 html[data-theme="dark"] .imm-footer__disclaimer,
+html[data-theme="dark"] .imm-footer__requisites,
 html[data-theme="dark"] .imm-footer__copyright { color:#aaa9a5; }
+html[data-theme="dark"] #footer .imm-footer__sign { color:#e6e4df; }
+html[data-theme="dark"] .imm-footer__sign .cs-sign__made { color:#aaa9a5; }
 html[data-theme="dark"] .imm-footer__column h2 { color:#888b90; }
 html[data-theme="dark"] .imm-footer__column .imm-footer__subsections { border-left-color:#3a3d42; }
 html[data-theme="dark"] .imm-footer__disclaimer strong { color:#e3e1dc; }
 html[data-theme="dark"] .imm-footer__column a:hover,
 html[data-theme="dark"] .imm-footer__column a:focus-visible,
+html[data-theme="dark"] .imm-footer__settings:hover,
+html[data-theme="dark"] .imm-footer__settings:focus-visible,
 html[data-theme="dark"] .imm-footer__callback:hover,
 html[data-theme="dark"] .imm-footer__callback:focus-visible { color:#ff8b90!important; }
 @media(max-width:767px) {
@@ -546,6 +552,11 @@ html[data-theme="dark"] .imm-feedback-catalog:focus-visible {
 }
 html[data-theme="dark"] .imm-feedback-consent {
   color: #c8ccd0;
+}
+html[data-theme="dark"] #cms-blog .imm-comment-error,
+html[data-theme="dark"] #imm-reply-modal .imm-comment-error,
+html[data-theme="dark"] #product-info .imm-product-review-error {
+  color: var(--imm-red, #ff8b90);
 }
 html[data-theme="dark"] .imm-feedback-consent a {
   color: #f2f1ed;

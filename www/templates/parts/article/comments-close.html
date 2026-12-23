@@ -134,7 +134,7 @@
   function clearErrors(prefix) {
     var root = prefix === 'reply-' ? '#form-reply' : '#form-comment';
     $(root).find('.is-invalid').removeClass('is-invalid');
-    $('#error-' + prefix + 'author, #error-' + prefix + 'comment, #error-' + prefix + 'warning').text('');
+    $('#error-' + prefix + 'author, #error-' + prefix + 'comment, #error-' + prefix + 'privacy-consent, #error-' + prefix + 'warning').text('');
   }
 
   function showNotice(title, message, isError) {
@@ -173,6 +173,7 @@
         if (json.success) {
           $('#input-comment').val('');
           $('#input-author').val('');
+          $('#input-privacy-consent').prop('checked', false);
           showNotice(
             json.success_title || i18n.success_title || '',
             json.success || i18n.queue || '',
@@ -192,6 +193,7 @@
     clearErrors('reply-');
     $('#input-reply-author').val('');
     $('#input-reply-comment').val('');
+    $('#input-reply-privacy-consent').prop('checked', false);
     $('#form-reply').attr('data-parent', $(this).val());
     openReplyModal();
   });

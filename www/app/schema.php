@@ -144,6 +144,10 @@ function schema_article_fix($main, $page, $path)
         if (!is_array($article)) {
             return $m[0];
         }
+        // картинка статьи та, что стоит в обложке: старые файлы из разметки убраны с сайта (п. 41)
+        if (($image = page_image($page)) !== null) {
+            $article['image'] = array($image);
+        }
         $authors = schema_article_authors($page);
         $article['author'] = count($authors) === 1 ? $authors[0] : $authors;
         $article['publisher'] = array('@type' => 'Organization', '@id' => SITE_URL . '/#organization', 'name' => 'Иммунитет', 'url' => SITE_URL . '/');
@@ -172,6 +176,29 @@ function schema_author_page($path)
     }
     $page['mainEntity'] = array('@type' => 'ItemList', 'itemListElement' => $items);
     return $page;
+}
+
+/** Главная картинка страницы полным адресом: обложка статьи, фото товара или автора. null, если своей нет. */
+function page_image($page, $path = '')
+{
+    $src = '';
+    if (isset($page['vars']['p']['gallery']['main']['href'])) {
+        $src = $page['vars']['p']['gallery']['main']['href'];
+    } elseif ($page['type'] === 'article' && preg_match('#<img[^>]*fetchpriority[^>]*>#', $page['main'], $img) && preg_match('#\ssrc="([^"]+)"#', $img[0], $m)) {
+        $src = $m[1];
+    } elseif ($page['type'] === 'authors') {
+        $people = authors_all();
+        $src = isset($people[basename($path)]['photo']['src']) ? $people[basename($path)]['photo']['src'] : '';
+    }
+    $src = str_replace('{{B}}', '', $src);
+    return $src !== '' && is_file(ROOT . rawurldecode($src)) ? SITE_URL . $src : null;
+}
+
+/** Мета-теги страницы: в og:image и twitter:image своя картинка вместо логотипа (ТЗ, п. 65). */
+function meta_with_image($page, $path)
+{
+    $image = page_image($page, $path);
+    return $image === null ? $page['meta'] : str_replace(SITE_URL . '/image/data/2immunitet-org-logotype.png', e($image), $page['meta']);
 }
 
 /** Organization на главной (п. 63). Телефон и соцсети добавим, когда пришлет клиент. */

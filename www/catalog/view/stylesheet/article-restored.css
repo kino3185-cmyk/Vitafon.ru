@@ -2139,7 +2139,7 @@ html[data-theme="dark"] #cms-blog .imm-article-share__status { color:#9a9390; }
   min-height:16px;
   color:#c0392b;
   font-family:"TildaSans","Segoe UI",system-ui,sans-serif;
-  font-size:12px;
+  font-size:14px;
   line-height:1.4;
 }
 #cms-blog .imm-comment-error--global { margin-top:2px; }

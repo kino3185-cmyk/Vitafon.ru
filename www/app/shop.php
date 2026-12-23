@@ -376,6 +376,7 @@ function shop_contact_save()
     }
     $v['newsletter'] = !empty($_POST['newsletter']);
     $_SESSION['contact'] = $v;
+    $_SESSION['consent'] = shop_consent_record(array('order-consent', 'policy', 'purchase-terms'));
     $_SESSION['contact_ok'] = true;
     shop_json(array('success' => true));
 }
@@ -524,7 +525,7 @@ function shop_pay()
     $order = array(
         'id' => $id, 'ozon_id' => (string) $res['order']['id'], 'created' => date('c'), 'status' => 'STATUS_PAYMENT_PENDING',
         'delivery_ozon' => $delivery, 'contact' => $contact, 'items' => $items, 'total' => $total, 'pay_link' => $link,
-        'utm' => shop_utm(),
+        'utm' => shop_utm(), 'consent' => isset($_SESSION['consent']) ? $_SESSION['consent'] : null,
     );
     shop_order_save($order);
     shop_notify($order, 'Новый заказ ' . $id . ' на ' . shop_money($total) . ', ждет оплаты');
@@ -681,7 +682,7 @@ function shop_lead()
         $lines[] = $label . ': ' . $value;
     }
     $digits = preg_replace('/\D/', '', $phone);
-    if (!isset($types[$type]) || strlen($digits) < 10 || strlen($digits) > 15 || !empty($_POST['website']) || !shop_lead_rate_ok()) {
+    if (!isset($types[$type]) || strlen($digits) < 10 || strlen($digits) > 15 || empty($_POST['privacy_consent']) || !empty($_POST['website']) || !shop_lead_rate_ok()) {
         echo '0';
         return;
     }
@@ -788,6 +789,9 @@ function shop_feedback($route)
     if ($review && ($rating < 1 || $rating > 5)) {
         $errors['rating'] = 'Поставьте оценку.';
     }
+    if (empty($_POST['privacy_consent'])) {
+        $errors['privacy_consent'] = 'Нужно согласие на обработку данных.';
+    }
     if (!$errors && !empty($_POST['website'])) {
         $errors['warning'] = 'Не удалось отправить. Обновите страницу и попробуйте еще раз.';
     }
@@ -830,7 +834,11 @@ function shop_lead_save($type, $subject, array $lines, $reply = '')
     if ($utm) {
         $lines[] = shop_utm_line($utm);
     }
-    $lead = array('type' => $type, 'at' => date('c'), 'lines' => $lines, 'utm' => $utm);
+    $documents = array('soglasie-na-obrabotku-personalnyh-dannyh', 'policy');
+    if ($type === 'subscribe') {
+        $documents[] = 'soglasie-na-rassylku';
+    }
+    $lead = array('type' => $type, 'at' => date('c'), 'lines' => $lines, 'utm' => $utm, 'consent' => shop_consent_record($documents));
     if (!is_dir(ROOT . '/storage/leads')) {
         mkdir(ROOT . '/storage/leads', 0750, true);
     }
@@ -842,6 +850,23 @@ function shop_lead_save($type, $subject, array $lines, $reply = '')
     }
     shop_send($subject, $lines, $reply);
     return true;
+}
+
+/**
+ * Подтверждение согласия: какие документы принял человек, их редакция, время, IP и браузер.
+ * Хранится рядом с заявкой или заказом, менеджеру в письме не уходит.
+ * Поменялся текст документа на сайте, поменяйте и дату редакции здесь.
+ */
+function shop_consent_record(array $documents)
+{
+    $editions = array('policy' => '23.12.2026', 'order-consent' => '14.10.2026', 'purchase-terms' => '14.10.2026',
+        'soglasie-na-obrabotku-personalnyh-dannyh' => '23.12.2026', 'soglasie-na-rassylku' => '23.12.2026');
+    return array(
+        'at' => date('c'),
+        'documents' => array_intersect_key($editions, array_flip($documents)),
+        'ip' => isset($_SERVER['REMOTE_ADDR']) ? $_SERVER['REMOTE_ADDR'] : '',
+        'browser' => isset($_SERVER['HTTP_USER_AGENT']) ? mb_substr((string) $_SERVER['HTTP_USER_AGENT'], 0, 300, 'UTF-8') : '',
+    );
 }
 
 /** Не больше 5 заявок за 10 минут с одного адреса: защита от спама. */
@@ -867,11 +892,20 @@ function shop_lead_rate_ok()
 
 /**
  * UTM-метки первого захода лежат в cookie imm_utm 90 дней и попадают в заявку и заказ.
+ * Только с согласия на cookie (плашка, imm-consent.js): без него метки не сохраняются,
+ * после отзыва согласия стираются.
  * Вызывается на каждой странице из templates/layout.php; уже сохранённые метки не меняются.
  */
 function shop_utm_remember()
 {
-    if (isset($_COOKIE['imm_utm']) || headers_sent()) {
+    if (headers_sent()) {
+        return;
+    }
+    $allowed = isset($_COOKIE['imm_consent']) && $_COOKIE['imm_consent'] === 'all';
+    if (!$allowed && isset($_COOKIE['imm_utm'])) {
+        setcookie('imm_utm', '', time() - 3600, B === '' ? '/' : B . '/');
+    }
+    if (!$allowed || isset($_COOKIE['imm_utm'])) {
         return;
     }
     $utm = shop_utm_clean($_GET);

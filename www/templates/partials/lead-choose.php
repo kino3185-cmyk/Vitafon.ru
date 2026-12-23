@@ -23,7 +23,7 @@
 <div aria-hidden="true" class="imm-choose__trap"><label for="imm-choose-website">Не заполняйте это поле</label><input autocomplete="off" id="imm-choose-website" name="website" tabindex="-1" type="text"/></div>
 <label class="imm-choose__consent">
 <input aria-describedby="imm-choose-consent-error" aria-required="true" name="privacy_consent" type="checkbox" value="1"/>
-<span>Нажимая кнопку «Перезвоните мне», я даю своё согласие на <a href="<?= B ?>/soglasie-na-obrabotku-personalnyh-dannyh" rel="noopener" target="_blank">обработку персональных данных</a> и принимаю <a href="<?= B ?>/policy" rel="noopener" target="_blank">политику конфиденциальности</a>.</span>
+<span><?php render('partials/consent-text'); ?></span>
 </label>
 <p class="imm-choose__error" data-lead-error="privacy_consent" id="imm-choose-consent-error"></p>
 <div class="imm-choose__actions">

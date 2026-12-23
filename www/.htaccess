@@ -6,16 +6,23 @@ Options -Indexes
 
 <IfModule mod_rewrite.c>
 RewriteEngine On
-# Рабочий домен: http и www одним 301 на https://immunitet.org (ТЗ, п. 48).
-# На стенде правила не срабатывают, там другой домен.
-RewriteCond %{HTTP_HOST} ^www\.immunitet\.org$ [NC]
-RewriteRule ^ https://immunitet.org%{REQUEST_URI} [R=301,L]
-RewriteCond %{HTTP_HOST} ^immunitet\.org$ [NC]
+# проверочные файлы сертификата SSL открываются без условий
+RewriteRule ^\.well-known/ - [L]
+# служебные папки и скрытые файлы снаружи не открываются
+RewriteRule ^(app|templates|content|config|storage)(/|$) - [F,L]
+RewriteRule (^|/)\. - [F,L]
+# Рабочий домен (ТЗ, п. 48): файлы с http и www ведут одним 301 на https://immunitet.org.
+# Страницы туда же ведет app/router.php: он заодно меняет старый адрес на новый, и вместо
+# цепочки получается один 301. На стенде правило не срабатывает, там другой домен.
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteCond %{HTTP_HOST} ^www\.immunitet\.org(:\d+)?$ [NC]
+RewriteRule !^index\.php$ https://immunitet.org%{REQUEST_URI} [R=301,L]
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteCond %{HTTP_HOST} ^immunitet\.org(:\d+)?$ [NC]
 RewriteCond %{HTTPS} !=on
 RewriteCond %{HTTP:X-Forwarded-Proto} !=https
-RewriteRule ^ https://immunitet.org%{REQUEST_URI} [R=301,L]
-# служебные папки снаружи не открываются
-RewriteRule ^(app|templates|content|config|storage)(/|$) - [F,L]
+RewriteCond %{SERVER_PORT} !=443
+RewriteRule !^index\.php$ https://immunitet.org%{REQUEST_URI} [R=301,L]
 RewriteCond %{REQUEST_FILENAME} -f
 RewriteRule ^ - [L]
 RewriteRule ^ index.php [L,QSA]
