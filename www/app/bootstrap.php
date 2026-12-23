@@ -190,6 +190,18 @@ function defer_scripts($html)
     }, $html);
 }
 
+/** Ширина и высота своей картинки по адресу от корня сайта, null для SVG и если файла нет. */
+function image_dims($path)
+{
+    static $cache = array();
+    if (!array_key_exists($path, $cache)) {
+        $file = ROOT . $path;
+        $size = strpos($path, '..') === false && is_file($file) ? @getimagesize($file) : false;
+        $cache[$path] = $size && $size[0] && $size[1] ? array($size[0], $size[1]) : null;
+    }
+    return $cache[$path];
+}
+
 function fix_images($html)
 {
     return preg_replace_callback('#<img\b[^>]*>#i', function ($m) {
@@ -199,6 +211,18 @@ function fix_images($html)
             return $tag;
         }
         $add = ' loading="lazy"' . (stripos($tag, ' decoding=') === false ? ' decoding="async"' : '');
+        // место под картинку известно заранее: текст не сдвигается, когда она догрузится,
+        // и переход по "Содержанию" попадает на нужный заголовок
+        if (!preg_match('/\swidth="/i', $tag) && preg_match('#\ssrc="(?:\{\{B\}\}|' . preg_quote(B, '#') . ')(/image/[^"?]+)#i', $tag, $src)
+            && ($size = image_dims(rawurldecode($src[1])))) {
+            $ratio = 'aspect-ratio: auto ' . $size[0] . ' / ' . $size[1] . '; --imm-iw: ' . $size[0] . 'px;';
+            if (preg_match('/\sstyle="([^"]*)"/i', $tag, $style)) {
+                $tag = str_replace($style[0], ' style="' . $ratio . ' ' . $style[1] . '"', $tag);
+                $add .= preg_match('/(?:^|[;\s])width\s*:/i', $style[1]) ? '' : ' width="' . $size[0] . '"';
+            } else {
+                $add .= ' width="' . $size[0] . '" style="' . $ratio . '"';
+            }
+        }
         return preg_replace('#\s*/?>$#', $add . (substr($tag, -2) === '/>' ? '/>' : '>'), $tag, 1);
     }, $html);
 }

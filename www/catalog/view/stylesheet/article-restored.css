@@ -6406,6 +6406,8 @@ html[data-theme="dark"] #cms-blog .imm-article-body > div[style*="border:"] {
     height: auto !important;
     margin: 2.8rem auto !important;
   }
+  /* та же ширина, что даст загруженная картинка: место занято заранее, текст не прыгает */
+  #cms-blog .imm-article-body img[style*="--imm-iw"] { width: min(100%, var(--imm-iw)) !important; }
   #cms-blog .imm-article-body iframe {
     width: 100% !important;
   }

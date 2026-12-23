@@ -422,3 +422,33 @@
 })();
 </script>
 </main>
+<script>
+/* Переход к главе или сноске: если по дороге догрузились картинки и заголовок уехал, доводим страницу до него. */
+(function () {
+  var run = 0;
+  function settle(id) {
+    var target = id && document.getElementById(id);
+    if (!target) return;
+    var mine = ++run, last = null, still = 0, tries = 0;
+    var gap = parseFloat(getComputedStyle(target).scrollMarginTop) || 0;
+    var timer = setInterval(function () {
+      if (mine !== run || ++tries > 60) return clearInterval(timer);
+      var top = target.getBoundingClientRect().top;
+      still = last !== null && Math.abs(top - last) < 1 ? still + 1 : 0;
+      last = top;
+      if (still < 2) return;
+      var bottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+      if (Math.abs(top - gap) < 4 || (bottom && top > gap)) { if (still > 6) clearInterval(timer); return; }
+      still = 0;
+      target.scrollIntoView({behavior: 'instant', block: 'start'});
+    }, 100);
+  }
+  function stop() { run++; }
+  document.addEventListener('click', function (event) {
+    var link = event.target.closest('a[href*="#"]');
+    if (link && link.hash.length > 1 && link.pathname === location.pathname) settle(decodeURIComponent(link.hash.slice(1)));
+  });
+  ['wheel', 'touchmove', 'keydown'].forEach(function (name) { window.addEventListener(name, stop, {passive: true}); });
+  window.addEventListener('load', function () { if (location.hash.length > 1) settle(decodeURIComponent(location.hash.slice(1))); });
+})();
+</script>
