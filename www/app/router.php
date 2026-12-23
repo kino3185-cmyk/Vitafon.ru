@@ -289,6 +289,12 @@ function load_page($path, $page_no)
             // крошки над заголовком статьи (п. 14)
             $crumbs = article_breadcrumbs($path, html_entity_decode(strip_tags($h[1]), ENT_QUOTES, 'UTF-8'));
             $page['main'] = preg_replace('#(<div class="imm-article-title-frame">\s*)#', '$1' . str_replace(array('\\', '$'), array('\\\\', '\\$'), $crumbs) . "\n", $page['main'], 1);
+            // длина самого длинного слова: по ней подбирается размер заголовка на телефоне
+            preg_match_all('/[^\s-]+/u', html_entity_decode(strip_tags($h[1]), ENT_QUOTES, 'UTF-8'), $words);
+            $longest = max(array_map(function ($w) {
+                return mb_strlen($w, 'UTF-8');
+            }, $words[0] ?: array('')));
+            $page['main'] = str_replace('<h1 data-audio-segment="article-title">', '<h1 data-audio-segment="article-title" style="--imm-title-word:' . max(1, $longest) . '">', $page['main']);
         }
         if (strpos($page['main'], '{{sitemap}}') !== false) {
             $page['main'] = str_replace('{{sitemap}}', sitemap_html(), $page['main']);
