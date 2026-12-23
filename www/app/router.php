@@ -278,6 +278,7 @@ function load_page($path, $page_no)
             $page['mtime'] = max($page['mtime'], content_mtime());
         }
         if ($page['type'] === 'article') {
+            $page['main'] = article_audio($page['main']);
             // имена авторов ведут на их страницы, в разметке Article автор со ссылкой (п. 35, 62)
             $page['main'] = schema_article_fix(article_author_links($page['main']), $page, $path);
             if (is_file(ROOT . '/content/authors.json')) {

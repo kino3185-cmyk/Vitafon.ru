@@ -999,3 +999,12 @@ function article_author_links($main)
         return $m[1] . $wrap($m[2]);
     }, $main, 1);
 }
+
+/** Озвучка статьи лежит в www/audio/<id статьи>.ogg. Пока файла нет, плеер не показываем. */
+function article_audio($html)
+{
+    return preg_replace_callback('#<div class="imm-article-audio-slot">\s*<section[^>]*data-article-id="(\d+)".*?</section>\s*</div>\s*#s', function ($m) {
+        $file = '/audio/' . $m[1] . '.ogg';
+        return is_file(ROOT . $file) ? str_replace('src="{{B}}/index.php"', 'src="{{B}}' . $file . '"', $m[0]) : '';
+    }, $html);
+}
