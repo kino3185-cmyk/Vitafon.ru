@@ -83,7 +83,7 @@ function search_index()
                 'group' => 'products',
                 'type' => 'Товар',
                 'title' => $title,
-                'description' => (string) teaser_text(product_card_text($path, $body), 230),
+                'description' => product_card_text($path, $body, 230, false),
                 'meta' => isset($p['price']) ? $p['price'] : '',
                 'views' => 0,
                 'title_n' => search_norm($title),
@@ -178,11 +178,23 @@ function search_run($query)
     return $groups;
 }
 
+/** Самые читаемые статьи: их видно под полем поиска, пока ничего не введено (ТЗ, п. 74). */
+function search_popular()
+{
+    $articles = array_filter(search_index(), function ($item) {
+        return $item['group'] === 'articles';
+    });
+    usort($articles, function ($a, $b) {
+        return $b['views'] - $a['views'];
+    });
+    return array('articles' => array('label' => 'Популярные статьи', 'items' => array_slice($articles, 0, 6)));
+}
+
 /** Подсказки под полем поиска: JSON в том формате, что ждёт скрипт шапки. */
 function search_suggest()
 {
     $query = isset($_GET['search']) ? trim((string) $_GET['search']) : '';
-    $groups = mb_strlen($query, 'UTF-8') >= 2 ? search_run($query) : array();
+    $groups = mb_strlen($query, 'UTF-8') >= 2 ? search_run($query) : search_popular();
     $limits = array('articles' => 6, 'products' => 3, 'other' => 3);
     $out = array();
     $total = 0;
@@ -206,7 +218,8 @@ function search_suggest()
         'query' => $query,
         'total' => $total,
         'groups' => $out,
-        'all_url' => B . '/poisk?search=' . rawurlencode($query),
+        'all_url' => mb_strlen($query, 'UTF-8') >= 2 ? B . '/poisk?search=' . rawurlencode($query) : B . '/stati',
+        'all_label' => mb_strlen($query, 'UTF-8') >= 2 ? 'Все результаты' : 'Все статьи',
     ), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
 }
 

@@ -1393,5 +1393,50 @@
   "image/data/Posts/gipertoniya/pobedi-sebya-n.webp",
   null,
   "Женщина в спортивной форме поднимается по лестнице на рассвете"
+ ],
+ "image/data/Posts/Angina/limfadenoidnoe-kolco.webp": [
+  "image/data/Posts/Angina/limfadenoidnoe-kolco-n.webp",
+  null,
+  "Рисунок: миндалины глоточного кольца, глоточная, трубная, небная и язычная"
+ ],
+ "image/data/Posts/Hepatitis/stroenie-pecheni-anatomiya.webp": [
+  "image/data/Posts/Hepatitis/stroenie-pecheni-anatomiya-n.webp",
+  null,
+  "Рисунок: строение печени, правая и левая доли, желчный пузырь, желчный проток, воротная вена, печеночная артерия и нижняя полая вена"
+ ],
+ "image/data/Posts/prolezhni/sims.webp": [
+  "image/data/Posts/prolezhni/sims-n.webp",
+  null,
+  "Рисунок: положение Симса, больной лежит полубоком на животе, подушки под головой, рукой и согнутой ногой"
+ ],
+ "image/data/Posts/prolezhni/smena-odezhdy.webp": [
+  "image/data/Posts/prolezhni/smena-odezhdy-n.webp",
+  null,
+  "Рисунок по шагам: как сменить кофту лежачему больному"
+ ],
+ "image/data/Posts/osteohondroz/za-chto-otvechaet.webp": [
+  "image/data/Posts/osteohondroz/za-chto-otvechaet-n.webp",
+  null,
+  "Отделы позвоночника и органы, с которыми они связаны"
+ ],
+ "image/data/Posts/gipertoniya/gormony.webp": [
+  "image/data/Posts/gipertoniya/gormony-n.webp",
+  null,
+  "Железы внутренней секреции: гипофиз, щитовидная железа, надпочечники, поджелудочная железа"
+ ],
+ "image/data/Posts/gipertoniya/sport-pozhilye.webp": [
+  "image/data/Posts/gipertoniya/sport-pozhilye-n.webp",
+  null,
+  "Пожилые мужчины занимаются скандинавской ходьбой"
+ ],
+ "image/data/Posts/gipertoniya/mozhno-li-sex.webp": [
+  "image/data/Posts/gipertoniya/mozhno-li-sex-n.webp",
+  null,
+  "Пара в возрасте сидит обнявшись и держится за руки"
+ ],
+ "image/data/Posts/osteohondroz/gryzha.webp": [
+  "image/data/Posts/osteohondroz/gryzha-n.webp",
+  null,
+  "Грыжа межпозвонкового диска, вид сверху: ядро давит на нервный корешок"
  ]
 }

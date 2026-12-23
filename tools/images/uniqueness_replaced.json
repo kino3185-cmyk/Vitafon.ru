@@ -1718,5 +1718,59 @@
   "pages": [
    "povrezhdajuschie-faktory-2-chast"
   ]
+ },
+ "image/data/Posts/Angina/limfadenoidnoe-kolco.webp": {
+  "new": "image/data/Posts/Angina/limfadenoidnoe-kolco-n.webp",
+  "pages": [
+   "angina-u-rebenka-simptomy-lechenie-oslozhneniya"
+  ]
+ },
+ "image/data/Posts/Hepatitis/stroenie-pecheni-anatomiya.webp": {
+  "new": "image/data/Posts/Hepatitis/stroenie-pecheni-anatomiya-n.webp",
+  "pages": [
+   "effektivnoe-lechenie-hronicheskih-virusnyh-gepatitov"
+  ]
+ },
+ "image/data/Posts/gipertoniya/gormony.webp": {
+  "new": "image/data/Posts/gipertoniya/gormony-n.webp",
+  "pages": [
+   "gipertonicheskaya-bolezn-gipertoniya-chto-ehto-takoe-prichiny"
+  ]
+ },
+ "image/data/Posts/gipertoniya/sport-pozhilye.webp": {
+  "new": "image/data/Posts/gipertoniya/sport-pozhilye-n.webp",
+  "pages": [
+   "gipertoniya-lechenie-v-domashnih-usloviyah"
+  ]
+ },
+ "image/data/Posts/gipertoniya/mozhno-li-sex.webp": {
+  "new": "image/data/Posts/gipertoniya/mozhno-li-sex-n.webp",
+  "pages": [
+   "gipertoniya-lechenie-v-domashnih-usloviyah"
+  ]
+ },
+ "image/data/Posts/prolezhni/sims.webp": {
+  "new": "image/data/Posts/prolezhni/sims-n.webp",
+  "pages": [
+   "kak-chem-lechit-prolezhni-u-lezhachih-bolnyh"
+  ]
+ },
+ "image/data/Posts/prolezhni/smena-odezhdy.webp": {
+  "new": "image/data/Posts/prolezhni/smena-odezhdy-n.webp",
+  "pages": [
+   "lechenie-i-profilaktika-prolezhnej"
+  ]
+ },
+ "image/data/Posts/osteohondroz/gryzha.webp": {
+  "new": "image/data/Posts/osteohondroz/gryzha-n.webp",
+  "pages": [
+   "prichiny-osteohondroza"
+  ]
+ },
+ "image/data/Posts/osteohondroz/za-chto-otvechaet.webp": {
+  "new": "image/data/Posts/osteohondroz/za-chto-otvechaet-n.webp",
+  "pages": [
+   "vidy-klassifikaciya-stadii-i-stepeni-osteohondroza"
+  ]
  }
 }

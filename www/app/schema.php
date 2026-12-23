@@ -217,6 +217,16 @@ function schema_organization()
     );
 }
 
+/** Наличие для разметки: то же, что написано у товара в "Обзоре". */
+function schema_availability($p)
+{
+    $text = json_encode($p['details'], JSON_UNESCAPED_UNICODE);
+    if (strpos($text, 'Нет в наличии') !== false) {
+        return 'OutOfStock';
+    }
+    return strpos($text, 'Предзаказ') !== false ? 'PreOrder' : 'InStock';
+}
+
 /** Product и Offer на странице товара (п. 59). */
 function schema_product($p, $path, $reviews_html)
 {
@@ -249,7 +259,7 @@ function schema_product($p, $path, $reviews_html)
             'url' => SITE_URL . $path,
             'price' => $price,
             'priceCurrency' => 'RUB',
-            'availability' => 'https://schema.org/InStock',
+            'availability' => 'https://schema.org/' . schema_availability($p),
             'itemCondition' => 'https://schema.org/NewCondition',
             'seller' => array('@id' => SITE_URL . '/#organization'),
         );
@@ -258,14 +268,16 @@ function schema_product($p, $path, $reviews_html)
     if (preg_match('#<span>([\d.,]+)</span>#', $p['rating_html'], $r) && preg_match('/(\d+)/', $p['reviews_link'], $n) && (int) $n[1] > 0) {
         $item['aggregateRating'] = array('@type' => 'AggregateRating', 'ratingValue' => str_replace(',', '.', $r[1]), 'reviewCount' => (int) $n[1], 'bestRating' => '5', 'worstRating' => '1');
     }
-    preg_match_all('#<span class="imm-product-review__author">(.*?)</span>\s*<time class="imm-product-review__date" datetime="(\d\d)\.(\d\d)\.(\d{4})">.*?aria-label="Оценка (\d) из 5".*?<div class="imm-product-review__body">(.*?)</div>#s', $reviews_html, $m, PREG_SET_ORDER);
+    preg_match_all('#<span class="imm-product-review__author">(.*?)</span>\s*<time class="imm-product-review__date" datetime="([\d.-]+)">.*?aria-label="Оценка (\d) из 5".*?<div class="imm-product-review__body">(.*?)</div>#s', $reviews_html, $m, PREG_SET_ORDER);
     foreach (array_slice($m, 0, 5) as $rv) {
+        // дата в данных бывает и 13.02.2021, и 2021-02-13
+        $date = preg_match('/^(\d\d)\.(\d\d)\.(\d{4})$/', $rv[2], $d) ? $d[3] . '-' . $d[2] . '-' . $d[1] : $rv[2];
         $item['review'][] = array(
             '@type' => 'Review',
             'author' => array('@type' => 'Person', 'name' => html_entity_decode(strip_tags($rv[1]), ENT_QUOTES, 'UTF-8')),
-            'datePublished' => $rv[4] . '-' . $rv[3] . '-' . $rv[2],
-            'reviewRating' => array('@type' => 'Rating', 'ratingValue' => $rv[5], 'bestRating' => '5'),
-            'reviewBody' => trim(preg_replace('/\s+/u', ' ', html_entity_decode(strip_tags($rv[6]), ENT_QUOTES, 'UTF-8'))),
+            'datePublished' => $date,
+            'reviewRating' => array('@type' => 'Rating', 'ratingValue' => $rv[3], 'bestRating' => '5'),
+            'reviewBody' => trim(preg_replace('/\s+/u', ' ', html_entity_decode(strip_tags($rv[4]), ENT_QUOTES, 'UTF-8'))),
         );
     }
     return $item;

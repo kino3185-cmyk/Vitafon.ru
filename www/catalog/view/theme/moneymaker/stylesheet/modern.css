@@ -2570,7 +2570,7 @@ footer,
     text-align: center;
   }
 
-  #content h1,
+  #content h1:not(:where([class*="imm-product__title--"])),
   #content #hr2 h1,
   #content .category-description h1,
   #content .basic h1,

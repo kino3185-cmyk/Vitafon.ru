@@ -3427,6 +3427,15 @@ html[data-theme="dark"] #product-category .imm-store-filter__ranges input::-moz-
   line-height: 1.08;
   letter-spacing: var(--imm-heading-tracking);
 }
+/* длинные названия товаров: 1-2 строки (ТЗ, п. 28) */
+#product-info.imm-product--editorial .imm-product__title--m { font-size: 26px; line-height: 1.16; }
+#product-info.imm-product--editorial .imm-product__title--s { font-size: 22px; line-height: 1.22; }
+#product-info.imm-product--editorial .imm-product__title--xs { font-size: 19px; line-height: 1.28; letter-spacing: -.01em; }
+@media (max-width: 767px) {
+  #product-info.imm-product--editorial .imm-product__title--m { font-size: 22px; }
+  #product-info.imm-product--editorial .imm-product__title--s { font-size: 18px; }
+  #product-info.imm-product--editorial .imm-product__title--xs { font-size: 17px; letter-spacing: -.025em; }
+}
 #product-info.imm-product--editorial .imm-product__rating { margin-bottom: 26px; }
 #product-info.imm-product--editorial .imm-product__price-block {
   display: flex;

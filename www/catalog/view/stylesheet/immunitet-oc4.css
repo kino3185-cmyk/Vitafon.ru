@@ -1009,7 +1009,8 @@ footer,
 .imm-footer__masthead p {
   margin: 0;
   color: #64625e;
-  font: italic 17px/1.4 Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  line-height: 1.4;
   text-align: right;
 }
 .imm-footer__navigation {

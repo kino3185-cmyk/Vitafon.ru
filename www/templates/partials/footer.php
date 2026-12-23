@@ -153,6 +153,7 @@ document.addEventListener('DOMContentLoaded', function () {
     searchToggle?.setAttribute('aria-expanded', 'true');
     document.querySelectorAll('#menu .dropdown.open').forEach(function (item) { item.classList.remove('open'); });
     window.requestAnimationFrame(function () { searchInput?.focus(); });
+    suggestFor(searchInput?.value || '');
   }
   function closeSearch() {
     document.body.classList.remove('mmr-search-open');
@@ -200,40 +201,47 @@ document.addEventListener('DOMContentLoaded', function () {
               '<span class="imm-live-item__title">' + escapeSearchHtml(item.title) + '</span>' +
               '<i class="fa-solid fa-arrow-right imm-live-item__arrow" aria-hidden="true"></i></a>';
           }).join('') + '</section>';
-      }).join('') + '<a class="imm-live-all" href="' + escapeSearchHtml(data.all_url) + '">' + searchAll + ' <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>';
+      }).join('') + '<a class="imm-live-all" href="' + escapeSearchHtml(data.all_url) + '">' + escapeSearchHtml(data.all_label || searchAll) + ' <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>';
     }
     activeSuggestion = -1;
     liveResults.classList.add('is-visible');
     searchInput?.setAttribute('aria-expanded', 'true');
   }
-  searchInput?.addEventListener('input', function () {
-    clearTimeout(searchTimer);
-    const query = searchInput.value.trim();
-    if (query.length < 2) {
-      searchController?.abort();
-      liveResults?.classList.remove('is-visible');
-      searchInput.setAttribute('aria-expanded', 'false');
+  let popularSuggestions = null;
+  function loadSuggestions(query) {
+    searchController?.abort();
+    if (!searchForm?.dataset?.suggestUrl || !liveResults) return;
+    if (!query && popularSuggestions) {
+      renderSuggestions(popularSuggestions);
       return;
     }
-    searchTimer = window.setTimeout(function () {
-      searchController?.abort();
-      searchController = new AbortController();
+    searchController = new AbortController();
+    if (query) {
       liveResults.innerHTML = '<p class="imm-live-results__status">' + searchLoading + '</p>';
       liveResults.classList.add('is-visible');
-      if (!searchForm?.dataset?.suggestUrl) return;
-      fetch(searchForm.dataset.suggestUrl + '&search=' + encodeURIComponent(query), {
-        signal: searchController.signal,
-        headers: { 'Accept': 'application/json' }
-      }).then(function (response) {
-        if (!response.ok) throw new Error('search');
-        return response.json();
-      }).then(renderSuggestions).catch(function (error) {
-        if (error.name !== 'AbortError') {
-          liveResults.innerHTML = '<p class="imm-live-results__status">' + searchUnavailable + '</p>';
-        }
-      });
-    }, 220);
-  });
+    }
+    fetch(searchForm.dataset.suggestUrl + '&search=' + encodeURIComponent(query), {
+      signal: searchController.signal,
+      headers: { 'Accept': 'application/json' }
+    }).then(function (response) {
+      if (!response.ok) throw new Error('search');
+      return response.json();
+    }).then(function (data) {
+      if (!query) popularSuggestions = data;
+      renderSuggestions(data);
+    }).catch(function (error) {
+      if (error.name !== 'AbortError' && query) {
+        liveResults.innerHTML = '<p class="imm-live-results__status">' + searchUnavailable + '</p>';
+      }
+    });
+  }
+  // Пустое поле показывает популярные статьи (ТЗ, п. 74), от двух букв идёт поиск.
+  function suggestFor(value) {
+    const query = value.trim();
+    clearTimeout(searchTimer);
+    searchTimer = window.setTimeout(function () { loadSuggestions(query.length < 2 ? '' : query); }, query ? 220 : 0);
+  }
+  searchInput?.addEventListener('input', function () { suggestFor(searchInput.value); });
   searchInput?.addEventListener('keydown', function (event) {
     const items = selectableSuggestions();
     if (event.key === 'ArrowDown' && items.length) {

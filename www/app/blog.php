@@ -32,6 +32,7 @@ function blog_category_prepare(array $page, $dir, $path)
             continue;
         }
         $card['href'] = '{{B}}' . $href;
+        $card['excerpt'] = article_teaser($href, $card['excerpt']);
         $card['views'] = isset($views[$href]) ? $views[$href] : 0;
         if (!isset($seen[$card['href']])) {
             $seen[$card['href']] = true;
@@ -631,6 +632,17 @@ function article_teaser($href, $fallback = null, $max = 230, $fit = false)
     $path = preg_replace('#^(\{\{B\}\}|' . preg_quote(B, '#') . ')#', '', html_entity_decode((string) $href, ENT_QUOTES, 'UTF-8'));
     $path = '/' . trim(parse_url($path, PHP_URL_PATH), '/');
     $target = blog_card_target($path);
+    if ($fit) {
+        // карточка на две строки: готовое короткое предложение, чтобы не обрывать длинное (ТЗ, п. 9)
+        static $short = null;
+        if ($short === null) {
+            $short = json_decode(file_get_contents(ROOT . '/content/article-teasers.json'), true);
+        }
+        $key = url_public($target ?: $path);
+        if (isset($short[$key])) {
+            return $short[$key];
+        }
+    }
     $desc = $target ? page_teaser_source($target) : null;
     return teaser_text($desc !== null ? $desc : $fallback, $max, $fit);
 }
@@ -650,8 +662,11 @@ function fix_card_teasers($html, $fit = false)
     );
 }
 
-/** Короткое описание товара для карточки: из content/card-text.json, иначе из данных карточки. */
-function product_card_text($href, $text)
+/**
+ * Короткое описание товара для карточки: из content/card-text.json, иначе из данных карточки.
+ * $max и $fit как у teaser_text(): в поиске места больше, там идёт целое предложение.
+ */
+function product_card_text($href, $text, $max = 72, $fit = true)
 {
     static $texts = null;
     if ($texts === null) {
@@ -665,7 +680,7 @@ function product_card_text($href, $text)
     }
     $path = preg_replace('#^(\{\{B\}\}|' . preg_quote(B, '#') . ')#', '', (string) $href);
     if (isset($texts[$path])) {
-        return (string) teaser_text($texts[$path], 72, true);
+        return (string) teaser_text($texts[$path], $max, $fit);
     }
     // нет короткого описания: начало описания со страницы товара, целыми предложениями
     if (isset($ids[$path]) && is_file($file = ROOT . '/content/products/' . $ids[$path] . '.json')) {
@@ -673,11 +688,11 @@ function product_card_text($href, $text)
         foreach (array('intro', 'description') as $key) {
             if (!empty($product[$key]) && preg_match('#<p[^>]*>(.*?)</p>#s', $product[$key], $m)
                 && trim(strip_tags($m[1])) !== '') {
-                return (string) teaser_text($m[1], 72, true);
+                return (string) teaser_text($m[1], $max, $fit);
             }
         }
     }
-    return (string) teaser_text($text, 72, true);
+    return (string) teaser_text($text, $max, $fit);
 }
 
 /* ---------- Авторы статей (ТЗ, п. 35) ---------- */

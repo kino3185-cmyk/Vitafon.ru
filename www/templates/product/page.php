@@ -56,7 +56,10 @@ $tabs[] = array('tab-review', $review_tab[1]);
 </div>
 <div class="imm-product__summary">
 <?php if ($p['category']): ?><a class="imm-product__eyebrow" href="<?= e($p['category']['href']) ?>"><?= e($p['category']['name']) ?></a><?php endif; ?>
-<h1 class="imm-product__title"><?= e($p['name']) ?></h1>
+<?php // длинное название набираем мельче, чтобы оно занимало 1-2 строки (ТЗ, п. 28)
+$name_len = mb_strlen($p['name'], 'UTF-8');
+$name_size = $name_len > 62 ? ' imm-product__title--xs' : ($name_len > 44 ? ' imm-product__title--s' : ($name_len > 28 ? ' imm-product__title--m' : '')); ?>
+<h1 class="imm-product__title<?= $name_size ?>"><?= e($p['name']) ?></h1>
 <div class="imm-product__rating">
 <?= $p['rating_html'] ?>
 <button class="imm-product__reviews-link" data-imm-tab="tab-review" type="button"><?= e($p['reviews_link']) ?></button>
