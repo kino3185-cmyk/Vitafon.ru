@@ -212,6 +212,18 @@
     showButton.addEventListener('click', function () { setExpanded(true); });
     hideButton.addEventListener('click', collapseSources);
     setExpanded(false);
+    // переход по сноске раскрывает список, иначе источник остается под сгибом
+    function openForHash(hash) {
+      var id = decodeURIComponent((hash || '').slice(1));
+      var target = id && document.getElementById(id);
+      if (target && target !== section && body.contains(target)) setExpanded(true);
+    }
+    document.addEventListener('click', function (event) {
+      var link = event.target.closest('a[href^="#"]');
+      if (link) openForHash(link.getAttribute('href'));
+    }, true);
+    window.addEventListener('hashchange', function () { openForHash(location.hash); });
+    openForHash(location.hash);
     return true;
   });
 })();
@@ -238,7 +250,7 @@
 
   var used = {};
   function slugify(text) {
-    var slug = text.toLowerCase().trim()
+    var slug = text.replace(/\u00ad/g, '').toLowerCase().trim()
       .replace(/ё/g, 'е')
       .replace(/[^a-zа-я0-9]+/gi, '-')
       .replace(/^-+|-+$/g, '');

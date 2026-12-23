@@ -16,7 +16,8 @@
     // Reorder only a clearly identifiable name already present in the source, never invent credentials.
     var authorMatch = authorText.match(/([А-ЯЁ][а-яё-]+\s+[А-ЯЁ]\.\s*[А-ЯЁ]\.)\s*$/u);
     function syncAuthor() {
-      if (!author || !authorMatch) return;
+      // двое и больше авторов: порядок и звания оставляем как в статье
+      if (!author || !authorMatch || (authorText.match(/[А-ЯЁ]\.\s*[А-ЯЁ]\./gu) || []).length > 1) return;
       if (desktop.matches && !author.classList.contains('has-profile')) {
         var name = document.createElement('span');
         name.className = 'imm-author-displayname';

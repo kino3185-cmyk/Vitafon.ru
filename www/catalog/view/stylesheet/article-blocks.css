@@ -379,3 +379,35 @@ html[data-theme="dark"] #cms-blog {
   color: var(--imm-ab-accent);
   text-decoration-color: currentColor;
 }
+
+/* Перепроверка 23.12: статьи */
+#cms-blog .imm-article-body [id^="_ftn"] { scroll-margin-top: 165px; }
+/* самые длинные слова в заголовке рядом с картинкой переносятся с дефисом */
+#cms-blog .imm-article-body :is(h2, h3, h4) { overflow-wrap: break-word !important; hyphens: auto !important; hyphenate-limit-chars: 15 6 4; }
+#cms-blog .imm-article-body a[style*="inline-block"] { text-indent: 0; }
+/* в узких колонках слова переносятся с дефисом, а не рвутся где попало */
+#cms-blog .imm-article-body :is(th, td) {
+  overflow-wrap: break-word;
+  word-break: normal;
+  hyphens: auto;
+  hyphenate-limit-chars: 7 3 3;
+}
+/* много узких столбцов: на компьютере таблица помещается целиком */
+@media (min-width: 1024px) {
+  #cms-blog .imm-article-body table:has(tr > :nth-child(6)) :is(th, td) { min-width: 0; font-size: 15px; padding-right: .5rem !important; padding-left: .5rem !important; }
+}
+/* две схемы рядом, на телефоне одна под другой */
+#cms-blog .imm-article-body .imm-figure-pair { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; margin: 2rem 0; }
+#cms-blog .imm-article-body .imm-figure-pair img { flex: 0 1 calc(50% - 12px); width: calc(50% - 12px) !important; min-width: 0; height: auto !important; margin: 0 !important; }
+@media (max-width: 767px) {
+  #cms-blog .imm-article-body .imm-figure-pair img { flex-basis: 100%; width: 100% !important; }
+}
+/* темная тема: кнопки и карточки не красятся как обычные ссылки */
+html[data-theme="dark"] body #cms-blog .imm-article-body a[style*="background"],
+html[data-theme="dark"] body #cms-blog .imm-article-body a[style*="background"] * { color: #fff !important; }
+html[data-theme="dark"] body #cms-blog .imm-article-body a[style*="#f5a623"],
+html[data-theme="dark"] body #cms-blog .imm-article-body a[style*="#f5a623"] * { color: #1a1714 !important; }
+html[data-theme="dark"] body #cms-blog .imm-article-body a:is(.imm-article-devices__card, .imm-article-purchase-options__card) { color: #f2f1ed !important; }
+html[data-theme="dark"] body #cms-blog .imm-article-body a:is(.imm-article-devices__card, .imm-article-purchase-options__card):not(#_) :is(.imm-article-devices__text, .imm-article-purchase-options__text) { color: #b8bcc2 !important; }
+html[data-theme="dark"] body #cms-blog :is(.imm-comment-field label, .imm-comment-captcha__label) { color: #ddd7cf !important; }
+html[data-theme="dark"] body #cms-blog .imm-comment-empty { color: #c8c2ba !important; }
