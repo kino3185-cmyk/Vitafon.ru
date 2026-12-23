@@ -893,6 +893,7 @@ function author_page_html($slug)
         'specialty' => 'Специальность',
         'org' => 'Место работы',
         'city' => 'Город',
+        'degree' => 'Ученая степень',
         'education' => 'Образование',
         'experience' => 'Опыт работы',
         'tenure' => 'Стаж',
@@ -911,7 +912,9 @@ function author_page_html($slug)
     }
     $html .= '</div></header>';
 
-    if (!empty($a['bio']) || !empty($a['links'])) {
+    // links: страницы самого человека (идут и в sameAs), sources: чем подтверждены сведения
+    $links = array_merge(isset($a['links']) ? $a['links'] : array(), isset($a['sources']) ? $a['sources'] : array());
+    if (!empty($a['bio']) || $links) {
         $html .= '<section aria-labelledby="author-about" class="imm-author__about"><h2 class="imm-author__title" id="author-about">Об авторе</h2>';
         if (!empty($a['bio'])) {
             $html .= '<p class="imm-author__bio">' . e($a['bio']) . '</p>';
@@ -919,9 +922,9 @@ function author_page_html($slug)
                 $html .= '<p class="imm-author__source">' . author_link_html($a['bio_source']['href'], $a['bio_source']['label'], 'imm-author__link') . '</p>';
             }
         }
-        if (!empty($a['links'])) {
+        if ($links) {
             $html .= '<ul class="imm-author__links">';
-            foreach ($a['links'] as $l) {
+            foreach ($links as $l) {
                 $html .= '<li>' . author_link_html($l['href'], $l['label'], 'imm-author__link') . '</li>';
             }
             $html .= '</ul>';
