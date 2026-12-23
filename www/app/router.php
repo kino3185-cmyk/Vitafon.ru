@@ -362,10 +362,10 @@ function sitemap()
         }
         $path = ($dir === '' || $dir === '/index') ? '/' : $dir;
         $meta = json_decode(file_get_contents($file->getPathname()), true);
-        $files = array($file->getPathname(), $file->getPath() . '/main.html');
-        if (!empty($meta['product'])) {
-            $files[] = ROOT . '/content/products/' . $meta['product'] . '.json';
-        }
+        // у товара содержимое в content/products, у остальных страниц рядом в main.html
+        $files = array($file->getPathname(), empty($meta['product'])
+            ? $file->getPath() . '/main.html'
+            : ROOT . '/content/products/' . $meta['product'] . '.json');
         $files = array_filter($files, 'is_file');
         $text = str_replace("\r", '', implode('', array_map('file_get_contents', $files)));
         if ($meta['type'] === 'article' && preg_match('/"dateModified"\s*:\s*"(\d{4}-\d\d-\d\d)/', $text, $m)) {

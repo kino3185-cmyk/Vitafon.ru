@@ -26,9 +26,11 @@ for line in git("log", "--format=@%ad", "--date=short", "--name-only", "--", "ww
 
 out = {}
 for meta in sorted(PAGES.rglob("meta.json")):
-    files = [meta, meta.with_name("main.html")]
+    files = [meta]
     product = json.loads(meta.read_text(encoding="utf8")).get("product")
-    if product:
+    if not product:
+        files.append(meta.with_name("main.html"))
+    else:
         files.append(ROOT / f"www/content/products/{product}.json")
     files = [f for f in files if f.is_file()]
     crc = 0
