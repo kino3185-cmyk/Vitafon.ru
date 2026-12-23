@@ -348,7 +348,8 @@ document.addEventListener('DOMContentLoaded', function () {
       headers: {'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8'},
       body: payload.toString()
     }).then(function (response) { return response.text(); }).then(function (data) {
-      if (data.trim() === '0') throw new Error('validation');
+      if (data.trim() !== '1') throw new Error('validation');
+      if (window.immGoal) window.immGoal(form.id === 'question_form' ? 'lead_question' : 'lead_callback');
       resultEl.innerHTML = '<div class="alert alert-success">' + "\u0421\u043f\u0430\u0441\u0438\u0431\u043e! \u041c\u044b \u0441\u0432\u044f\u0436\u0435\u043c\u0441\u044f \u0441 \u0432\u0430\u043c\u0438 \u043a\u0430\u043a \u043c\u043e\u0436\u043d\u043e \u0441\u043a\u043e\u0440\u0435\u0435." + '</div>';
     }).catch(function () {
       resultEl.innerHTML = '<div class="alert alert-danger">' + "\u041d\u0435 \u0443\u0434\u0430\u043b\u043e\u0441\u044c \u043e\u0442\u043f\u0440\u0430\u0432\u0438\u0442\u044c \u0437\u0430\u044f\u0432\u043a\u0443. \u041f\u0440\u043e\u0432\u0435\u0440\u044c\u0442\u0435 \u043e\u0431\u044f\u0437\u0430\u0442\u0435\u043b\u044c\u043d\u044b\u0435 \u043f\u043e\u043b\u044f \u0438 \u043f\u043e\u043f\u0440\u043e\u0431\u0443\u0439\u0442\u0435 \u0435\u0449\u0451 \u0440\u0430\u0437." + '</div>';

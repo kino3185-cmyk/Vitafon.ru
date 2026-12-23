@@ -109,6 +109,40 @@ html[data-theme="dark"] .imm-docs {
 }
 .imm-contact-card h2 a { overflow-wrap: anywhere; }
 
+/* Форма "Написать нам": ошибки у полей и итог. Рамка поля с ошибкой задана через
+   outline: у .form-control рамка в information-editorial.css закрыта !important. */
+.imm-contact-page { --pi-error: #a51f2d; }
+html[data-theme="dark"] .imm-contact-page { --pi-error: #ff9ba0; }
+.imm-contact-page .imm-contact-form__error {
+  color: var(--pi-error);
+  font-family: var(--pi-font-text);
+  font-size: 14px;
+  line-height: 1.4;
+}
+.imm-contact-form__error:empty { display: none; }
+.imm-contact-form [aria-invalid="true"] {
+  outline: 2px solid var(--pi-error);
+  outline-offset: -1px;
+}
+.imm-contact-page .imm-contact-form__result .alert { font-size: 15px; }
+html[data-theme="dark"] .imm-contact-form__result .alert-info { color: var(--pi-muted); }
+html[data-theme="dark"] .imm-contact-form__result .alert-success { color: #b8e0c0; }
+html[data-theme="dark"] .imm-contact-form__result .alert-danger { color: var(--pi-error); }
+.imm-contact-form__trap {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.imm-contact-form__consent input:focus-visible,
+.imm-contact-form__consent a:focus-visible {
+  outline: 2px solid var(--pi-accent);
+  outline-offset: 3px;
+}
+/* у кнопок outline выключен общим стилем (stylesheet.css, !important), поэтому кольцо тенью */
+.imm-contact-page .imm-contact-form__submit:focus-visible { box-shadow: 0 0 0 2px var(--pi-accent); }
+
 /* ---------- Документы и реквизиты ---------- */
 
 .imm-docs {

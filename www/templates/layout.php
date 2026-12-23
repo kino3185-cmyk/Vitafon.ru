@@ -4,6 +4,10 @@
  * $page — данные страницы из content/pages (см. app/router.php), $path — её адрес.
  */
 $canonical = SITE_URL . ($path === '/' ? '/' : $path);
+shop_utm_remember();
+// блок "Поможем выбрать аппарат" (ТЗ, п. 76): главная, каталог, блог и статьи
+$choose = in_array($page['type'], array('home', 'store-category', 'blog-category', 'article'), true);
+$order = isset($page['vars']['order']) ? $page['vars']['order'] : null;
 ob_start();
 ?><!DOCTYPE html>
 <html data-base="<?= e(B) ?>" data-language="ru-ru" dir="ltr" lang="ru">
@@ -29,6 +33,8 @@ if (isset($page['template'])) {
     echo with_base($page['main']);
 }
 ?>
+<?php if ($choose) { render('partials/lead-choose'); } ?>
 <?php render('partials/footer'); ?>
+<script src="<?= B ?>/catalog/view/javascript/imm-analytics.js"<?= shop_order_paid($order) ? ' data-order="' . e($order['id']) . '" data-total="' . (int) $order['total'] . '"' : '' ?>></script>
 </body></html>
 <?php echo asset_versions(defer_scripts(fix_iframes(fix_images(fix_heading_levels(ob_get_clean()))))); ?>

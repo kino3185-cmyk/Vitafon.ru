@@ -516,6 +516,7 @@ function shop_pay()
     $order = array(
         'id' => $id, 'ozon_id' => (string) $res['order']['id'], 'created' => date('c'), 'status' => 'STATUS_PAYMENT_PENDING',
         'delivery_ozon' => $delivery, 'contact' => $contact, 'items' => $items, 'total' => $total, 'pay_link' => $link,
+        'utm' => shop_utm(),
     );
     shop_order_save($order);
     shop_notify($order, 'Новый заказ ' . $id . ' на ' . shop_money($total) . ', ждет оплаты');
@@ -574,6 +575,12 @@ function shop_order_update($order, $status)
     return $order;
 }
 
+/** Заказ оплачен: по нему ставится цель order_paid в Метрике (templates/layout.php). */
+function shop_order_paid($order)
+{
+    return $order && in_array($order['status'], array('STATUS_PAID', 'STATUS_CONFIRMED', 'STATUS_HOLD', 'STATUS_AUTHORIZED'), true);
+}
+
 /** Уведомление менеджеру о заказе. */
 function shop_notify($order, $subject)
 {
@@ -589,6 +596,9 @@ function shop_notify($order, $subject)
     $lines[] = 'Итого за товары: ' . shop_money($order['total']);
     $lines[] = $order['delivery_ozon'] ? 'Доставка: пункт выдачи Ozon, выбирает покупатель при оплате.' : 'Доставка: не через Ozon, нужно связаться с покупателем.';
     $lines[] = 'Статус в Ozon: ' . $order['status'];
+    if (!empty($order['utm'])) {
+        $lines[] = shop_utm_line($order['utm']);
+    }
     shop_send($subject, $lines, $c['email']);
 }
 
@@ -641,6 +651,10 @@ function shop_log($message)
  */
 function shop_lead()
 {
+    if (isset($_GET['type']) && in_array($_GET['type'], array('choose', 'contact'), true)) {
+        shop_lead_form($_GET['type']);
+        return;
+    }
     $types = array('callback' => 'Обратный звонок', 'question' => 'Вопрос с сайта', 'product' => 'Заказ через оператора');
     $type = isset($_GET['type']) ? (string) $_GET['type'] : '';
     $fields = isset($_POST['fields']) && is_array($_POST['fields']) ? array_slice($_POST['fields'], 0, 6) : array();
@@ -669,17 +683,93 @@ function shop_lead()
             array_unshift($lines, 'Товар: ' . $p['name'] . ', ' . $p['price']);
         }
     }
+    echo shop_lead_save($type, $types[$type] . ': ' . $phone, $lines) ? '1' : '0';
+}
+
+/**
+ * Формы, где ошибка показывается у каждого поля: "Поможем выбрать аппарат" (п. 76)
+ * и "Написать нам" на странице контактов. Скрипт форм: catalog/view/javascript/imm-forms.js.
+ * Ответ JSON: {"success":true} или {"error":{"phone":"..."}}, общая ошибка в ключе warning.
+ */
+function shop_lead_form($type)
+{
+    $name = shop_lead_text('name', 100);
+    $phone = shop_lead_text('phone', 30);
+    $email = shop_lead_text('email', 96);
+    $enquiry = isset($_POST['enquiry']) && is_string($_POST['enquiry']) ? trim(mb_substr($_POST['enquiry'], 0, 2000, 'UTF-8')) : '';
+    $errors = array();
+    $digits = strlen(preg_replace('/\D/', '', $phone));
+    if ($type === 'choose' ? ($digits < 10 || $digits > 15) : ($phone !== '' && ($digits < 10 || $digits > 15))) {
+        $errors['phone'] = 'Введите телефон с кодом страны.';
+    }
+    if ($type === 'contact') {
+        if ($name === '') {
+            $errors['name'] = 'Введите имя.';
+        }
+        if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
+            $errors['email'] = 'Введите корректную электронную почту, например name@mail.ru.';
+        }
+        if ($enquiry === '') {
+            $errors['enquiry'] = 'Напишите ваш вопрос.';
+        }
+    }
+    if (empty($_POST['privacy_consent'])) {
+        $errors['privacy_consent'] = 'Нужно согласие на обработку данных.';
+    }
+    if (!$errors && !empty($_POST['website'])) {
+        $errors['warning'] = 'Не удалось отправить. Обновите страницу и попробуйте еще раз.';
+    }
+    if (!$errors && !shop_lead_rate_ok()) {
+        $errors['warning'] = 'Вы уже отправили несколько заявок. Попробуйте еще раз через 10 минут.';
+    }
+    if ($errors) {
+        shop_json(array('error' => $errors));
+        return;
+    }
+    $lines = array();
+    foreach (array('Имя' => $name, 'Телефон' => $phone, 'Email' => $email, 'Вопрос' => $enquiry) as $label => $value) {
+        if ($value !== '') {
+            $lines[] = $label . ': ' . $value;
+        }
+    }
+    $subject = $type === 'choose' ? 'Поможем выбрать аппарат: ' . $phone : 'Написать нам: ' . $email;
+    if (!shop_lead_save($type, $subject, $lines, $email)) {
+        shop_json(array('error' => array('warning' => 'Не удалось отправить. Попробуйте еще раз чуть позже.')));
+        return;
+    }
+    shop_json(array('success' => true));
+}
+
+/** Однострочное поле формы: без переносов и лишних пробелов. */
+function shop_lead_text($field, $max)
+{
+    $value = isset($_POST[$field]) && is_string($_POST[$field]) ? $_POST[$field] : '';
+    return trim(mb_substr((string) preg_replace('/\s+/u', ' ', $value), 0, $max, 'UTF-8'));
+}
+
+/** Записывает заявку в storage/leads и сообщает менеджеру. false, если записать не удалось. */
+function shop_lead_save($type, $subject, array $lines, $reply = '')
+{
     $page = isset($_POST['page_url']) ? mb_substr((string) $_POST['page_url'], 0, 500, 'UTF-8') : '';
     if ($page !== '') {
         $lines[] = 'Страница: ' . $page;
     }
-    $lead = array('type' => $type, 'at' => date('c'), 'lines' => $lines);
+    $utm = shop_utm();
+    if ($utm) {
+        $lines[] = shop_utm_line($utm);
+    }
+    $lead = array('type' => $type, 'at' => date('c'), 'lines' => $lines, 'utm' => $utm);
     if (!is_dir(ROOT . '/storage/leads')) {
         mkdir(ROOT . '/storage/leads', 0750, true);
     }
-    file_put_contents(ROOT . '/storage/leads/' . date('Ymd-His') . '-' . bin2hex(random_bytes(3)) . '.json', json_encode($lead, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT), LOCK_EX);
-    shop_send($types[$type] . ': ' . $phone, $lines);
-    echo '1';
+    $file = ROOT . '/storage/leads/' . date('Ymd-His') . '-' . bin2hex(random_bytes(3)) . '.json';
+    $saved = file_put_contents($file, json_encode($lead, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT | JSON_INVALID_UTF8_SUBSTITUTE), LOCK_EX);
+    if (!$saved) {
+        shop_log('lead not saved: ' . $type);
+        return false;
+    }
+    shop_send($subject, $lines, $reply);
+    return true;
 }
 
 /** Не больше 5 заявок за 10 минут с одного адреса: защита от спама. */
@@ -699,6 +789,56 @@ function shop_lead_rate_ok()
     $hits[] = $now;
     file_put_contents($file, json_encode($hits), LOCK_EX);
     return true;
+}
+
+/* ---------- Рекламные метки (ТЗ, п. 33) ---------- */
+
+/**
+ * UTM-метки первого захода лежат в cookie imm_utm 90 дней и попадают в заявку и заказ.
+ * Вызывается на каждой странице из templates/layout.php; уже сохранённые метки не меняются.
+ */
+function shop_utm_remember()
+{
+    if (isset($_COOKIE['imm_utm']) || headers_sent()) {
+        return;
+    }
+    $utm = shop_utm_clean($_GET);
+    if ($utm) {
+        setcookie('imm_utm', json_encode($utm, JSON_UNESCAPED_UNICODE), time() + 90 * 86400, B === '' ? '/' : B . '/', '', shop_https(), true);
+    }
+}
+
+/** Сохранённые метки посетителя: utm_source => yandex, ... или пустой массив. */
+function shop_utm()
+{
+    $saved = isset($_COOKIE['imm_utm']) && is_string($_COOKIE['imm_utm']) ? json_decode($_COOKIE['imm_utm'], true) : null;
+    return is_array($saved) ? shop_utm_clean($saved) : array();
+}
+
+/** Оставляет только пять меток, по 100 знаков: иначе cookie не поместится в браузер. */
+function shop_utm_clean(array $source)
+{
+    $utm = array();
+    foreach (array('utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term') as $key) {
+        if (!isset($source[$key]) || !is_string($source[$key])) {
+            continue;
+        }
+        $value = mb_convert_encoding($source[$key], 'UTF-8', 'UTF-8');
+        $value = trim(mb_substr(preg_replace('/[\p{C}\s]+/u', ' ', $value), 0, 100, 'UTF-8'));
+        if ($value !== '') {
+            $utm[$key] = $value;
+        }
+    }
+    return $utm;
+}
+
+function shop_utm_line(array $utm)
+{
+    $parts = array();
+    foreach ($utm as $key => $value) {
+        $parts[] = $key . '=' . $value;
+    }
+    return 'Реклама: ' . implode(', ', $parts);
 }
 
 /* ---------- Страницы и ответы ---------- */

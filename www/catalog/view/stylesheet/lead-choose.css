@@ -1,0 +1,228 @@
+/* Блок "Поможем выбрать аппарат" (ТЗ, п. 76). Разметка: templates/partials/lead-choose.php.
+   Та же система, что в корзине и блоге: светлая подложка, белые поля, акцент сайта.
+   Значения через переменные, тёмная тема меняет только их. */
+.imm-choose {
+  --ch-panel: #f5f3f0;
+  --ch-field: #fff;
+  --ch-ink: #1f2328;
+  --ch-muted: #5a5450;
+  --ch-line: #c9c4bb;
+  --ch-accent: #b62532;
+  --ch-btn: #c92335;
+  --ch-btn-hover: #ad1e2e;
+  --ch-btn-text: #fff;
+  --ch-error: #a51f2d;
+  --ch-ok: #2f6a3d;
+  --ch-font: TildaSans, "Tilda Sans", "Segoe UI", system-ui, sans-serif;
+  --ch-radius-panel: 24px;
+  --ch-radius-btn: 10px;
+  --ch-pad: clamp(24px, 4vw, 56px);
+  --ch-ease: .18s ease;
+  width: min(1320px, calc(100% - 48px));
+  margin: clamp(40px, 5vw, 72px) auto 0;
+  color: var(--ch-ink);
+  font-family: var(--ch-font);
+}
+html[data-theme="dark"] .imm-choose {
+  --ch-panel: #1a1e23;
+  --ch-field: #242a31;
+  --ch-ink: #eef0f2;
+  --ch-muted: #b8bdc3;
+  --ch-line: #6a727c;
+  --ch-check: #8a919a;
+  --ch-accent: #ff969c;
+  --ch-error: #ff9ba0;
+  --ch-ok: #7fd3a0;
+}
+
+/* Блок встал между страницей и подвалом: на главной подвал остаётся
+   в цвет страницы, как было (правило "main + #footer" в immunitet-oc4.css). */
+main.content-container:has(#imm-homepage) ~ #footer { background: #fff; }
+html[data-theme="dark"] main.content-container:has(#imm-homepage) ~ #footer { background: #1b1e22; }
+
+.imm-choose__panel {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(28px, 5vw, 72px);
+  padding: var(--ch-pad);
+  border-radius: var(--ch-radius-panel);
+  background: var(--ch-panel);
+}
+.imm-choose__title {
+  margin: 0 0 16px;
+  color: var(--ch-ink);
+  font-family: var(--imm-font-heading);
+  font-size: clamp(28px, 3.2vw, 42px);
+  font-weight: 500;
+  letter-spacing: var(--imm-heading-tracking);
+  line-height: 1.12;
+  text-wrap: balance;
+}
+.imm-choose__lead {
+  max-width: 44ch;
+  margin: 0;
+  color: var(--ch-muted);
+  font-size: 17px;
+  line-height: 1.5;
+}
+.imm-choose .imm-choose__catalog {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  margin-top: 12px;
+  color: var(--ch-ink);
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color var(--ch-ease);
+}
+.imm-choose__catalog svg { flex: none; color: var(--ch-accent); transition: transform var(--ch-ease); }
+.imm-choose .imm-choose__catalog:hover { color: var(--ch-accent); }
+.imm-choose__catalog:hover svg { transform: translateX(4px); }
+
+.imm-choose__form { min-width: 0; margin: 0; }
+.imm-choose__fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 18px;
+}
+.imm-choose__field label {
+  display: block;
+  margin: 0 0 7px;
+  color: var(--ch-muted);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+.imm-choose__required { color: var(--ch-accent); }
+.imm-choose .imm-choose__field input {
+  display: block;
+  width: 100%;
+  min-height: 52px;
+  padding: 12px 16px;
+  /* рамку полей задаёт modern.css: border-color: var(--im-border) !important; меняем саму переменную */
+  --im-border: var(--ch-line);
+  border: 1px solid var(--im-border);
+  background: var(--ch-field);
+  color: var(--ch-ink);
+  font-family: inherit;
+  font-size: 16px;
+  line-height: 1.4;
+  transition: border-color var(--ch-ease);
+}
+.imm-choose .imm-choose__field input:hover { --im-border: var(--ch-muted); }
+.imm-choose .imm-choose__field input:focus {
+  --im-border: var(--ch-ink);
+  outline: 1px solid var(--ch-ink);
+  outline-offset: 0;
+}
+.imm-choose .imm-choose__field input[aria-invalid="true"] { --im-border: var(--ch-error); outline-color: var(--ch-error); }
+.imm-choose .imm-choose__field input:-webkit-autofill {
+  -webkit-text-fill-color: var(--ch-ink);
+  caret-color: var(--ch-ink);
+  box-shadow: inset 0 0 0 100px var(--ch-field);
+}
+.imm-choose__error { margin: 6px 0 0; color: var(--ch-error); font-size: 14px; line-height: 1.4; }
+.imm-choose__error:empty { display: none; }
+.imm-choose__trap { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+.imm-choose__consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 18px 0 0;
+  padding: 4px 0;
+  color: var(--ch-muted);
+  font-size: 14px;
+  line-height: 1.5;
+  cursor: pointer;
+}
+.imm-choose .imm-choose__consent input[type="checkbox"] {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin: 1px 0 0;
+  border: 1px solid var(--ch-check, var(--ch-line));
+  border-radius: 5px;
+  background: var(--ch-field) center / 14px 14px no-repeat;
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+  transition: border-color var(--ch-ease), background-color var(--ch-ease);
+}
+.imm-choose .imm-choose__consent:hover input[type="checkbox"] { border-color: var(--ch-accent); }
+.imm-choose .imm-choose__consent input[type="checkbox"]:checked {
+  border-color: var(--ch-btn);
+  background-color: var(--ch-btn);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' d='M3.5 8.5l2.8 2.8 6.2-6.2'/%3E%3C/svg%3E");
+}
+.imm-choose .imm-choose__consent input[type="checkbox"][aria-invalid="true"] { border-color: var(--ch-error); }
+.imm-choose .imm-choose__consent a {
+  color: var(--ch-ink);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.imm-choose .imm-choose__consent a:hover { color: var(--ch-accent); }
+
+.imm-choose__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+  margin-top: 22px;
+}
+.imm-choose__submit {
+  min-height: 52px;
+  padding: 0 28px;
+  border: 0;
+  border-radius: var(--ch-radius-btn);
+  background: var(--ch-btn);
+  color: var(--ch-btn-text);
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+  transition: background-color var(--ch-ease);
+}
+.imm-choose__submit:hover { background: var(--ch-btn-hover); }
+.imm-choose__submit:disabled { opacity: .6; cursor: wait; }
+.imm-choose__result { flex: 1 1 220px; min-width: 0; }
+.imm-choose__result .alert {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--ch-muted);
+  font-size: 15px;
+  line-height: 1.45;
+}
+.imm-choose__result .alert-success { color: var(--ch-ok); font-weight: 600; }
+.imm-choose__result .alert-danger { color: var(--ch-error); }
+
+.imm-choose a:focus-visible,
+.imm-choose .imm-choose__consent input[type="checkbox"]:focus-visible {
+  outline: 2px solid var(--ch-accent);
+  outline-offset: 3px;
+}
+/* у кнопок outline выключен общим стилем (stylesheet.css, !important), поэтому кольцо тенью */
+.imm-choose__submit:focus-visible { box-shadow: 0 0 0 3px var(--ch-panel), 0 0 0 5px var(--ch-accent); }
+
+@media (max-width: 991px) {
+  .imm-choose__panel { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 575px) {
+  .imm-choose {
+    --ch-radius-panel: 18px;
+    width: calc(100% - 32px);
+  }
+  .imm-choose__fields { grid-template-columns: minmax(0, 1fr); }
+  .imm-choose__submit { width: 100%; }
+  .imm-choose__result { flex-basis: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .imm-choose *, .imm-choose { transition: none; }
+}

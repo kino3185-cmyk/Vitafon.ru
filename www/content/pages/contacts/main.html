@@ -28,45 +28,33 @@
 </section>
 </div>
 <div class="imm-contact-form-wrap">
-<form action="{{B}}/?route=information/contact.send" class="imm-contact-form" data-text-error="Проверьте поля формы и попробуйте ещё раз." data-text-fail="Не удалось отправить сообщение. Попробуйте позже." data-text-sending="Отправляем…" data-text-success="Сообщение отправлено. Спасибо!" id="form-contact" method="post" novalidate="">
+<form action="{{B}}/?route=common/lead&amp;type=contact" class="imm-contact-form" data-lead-form="contact" data-success="Сообщение отправлено, спасибо! Ответим на вашу почту." id="form-contact" method="post" novalidate>
 <h2 class="imm-contact-form__title">Написать нам</h2>
 <p class="imm-contact-form__lead">Заполните форму — мы ответим на указанный адрес электронной почты.</p>
 <div class="imm-contact-form__fields">
 <div class="imm-contact-form__field required">
 <label for="input-name">Имя</label>
-<input autocomplete="name" class="form-control" id="input-name" name="name" required="" type="text" value=""/>
-<div class="imm-contact-form__error" id="error-name"></div>
+<input aria-describedby="error-name" aria-required="true" autocomplete="name" class="form-control" id="input-name" maxlength="100" name="name" type="text"/>
+<div class="imm-contact-form__error" data-lead-error="name" id="error-name"></div>
 </div>
 <div class="imm-contact-form__field required">
 <label for="input-email">Ваш E-Mail</label>
-<input autocomplete="email" class="form-control" id="input-email" name="email" required="" type="email" value=""/>
-<div class="imm-contact-form__error" id="error-email"></div>
+<input aria-describedby="error-email" aria-required="true" autocomplete="email" class="form-control" id="input-email" maxlength="96" name="email" spellcheck="false" type="email"/>
+<div class="imm-contact-form__error" data-lead-error="email" id="error-email"></div>
 </div>
 <div class="imm-contact-form__field imm-contact-form__field--full required">
 <label for="input-enquiry">Вопрос</label>
-<textarea class="form-control" id="input-enquiry" name="enquiry" required="" rows="6"></textarea>
-<div class="imm-contact-form__error" id="error-enquiry"></div>
-</div>
-<div class="imm-comment-captcha">
-<label class="imm-comment-captcha__label" for="input-captcha">Проверка</label>
-<div class="imm-comment-captcha__box">
-<div class="imm-comment-captcha__visual">
-<img alt="Символы с картинки" class="imm-comment-captcha__image" height="48" id="contact-captcha-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="168"/>
-<button aria-label="Обновить код" class="imm-comment-captcha__refresh" data-captcha-refresh="contact-captcha-img" type="button">
-<svg aria-hidden="true" focusable="false" height="18" viewbox="0 0 24 24" width="18"><path d="M17.65 6.35A7.958 7.958 0 0012 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08a5.99 5.99 0 01-5.65 4c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z" fill="currentColor"></path></svg>
-</button>
-</div>
-<input autocapitalize="off" autocomplete="off" class="imm-comment-captcha__input" id="input-captcha" maxlength="6" name="captcha" placeholder="Введите символы с картинки" spellcheck="false" type="text" value=""/>
-</div>
-<div class="imm-comment-error" id="error-captcha"></div>
+<textarea aria-describedby="error-enquiry" aria-required="true" class="form-control" id="input-enquiry" maxlength="2000" name="enquiry" rows="6"></textarea>
+<div class="imm-contact-form__error" data-lead-error="enquiry" id="error-enquiry"></div>
 </div>
 </div>
+<div aria-hidden="true" class="imm-contact-form__trap"><label for="input-website">Не заполняйте это поле</label><input autocomplete="off" id="input-website" name="website" tabindex="-1" type="text"/></div>
 <label class="imm-contact-form__consent">
-<input name="privacy_consent" required="" type="checkbox" value="1"/>
+<input aria-describedby="error-privacy-consent" aria-required="true" name="privacy_consent" type="checkbox" value="1"/>
 <span>Я принимаю <a href="{{B}}/soglasie-na-obrabotku-personalnyh-dannyh" target="_blank">согласие на обработку персональных данных</a> и ознакомлен(а) с <a href="{{B}}/policy" target="_blank">политикой конфиденциальности</a>.</span>
 </label>
-<div class="imm-contact-form__error" id="error-privacy-consent"></div>
-<div aria-live="polite" class="imm-contact-form__result" id="contact-result"></div>
+<div class="imm-contact-form__error" data-lead-error="privacy_consent" id="error-privacy-consent"></div>
+<div aria-live="polite" class="imm-contact-form__result" data-lead-result></div>
 <div class="imm-contact-form__actions">
 <button class="imm-contact-form__submit" type="submit">Отправить</button>
 </div>
@@ -74,78 +62,5 @@
 </div>
 </div>
 </main>
-<script>
-(function () {
-  var form = document.getElementById('form-contact');
-  if (!form) return;
-
-  function t(key, fallback) {
-    return form.getAttribute('data-text-' + key) || fallback || '';
-  }
-
-  function refreshCaptcha(imgId) {
-    var img = document.getElementById(imgId);
-    if (!img) return;
-    img.src = 'index.php?route=extension/opencart/captcha/basic.captcha&refresh=1&t=' + Date.now();
-  }
-
-  document.querySelectorAll('#form-contact [data-captcha-refresh]').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      refreshCaptcha(btn.getAttribute('data-captcha-refresh'));
-    });
-  });
-
-  form.addEventListener('submit', function (event) {
-    event.preventDefault();
-    var submitBtn = form.querySelector('.imm-contact-form__submit');
-    var resultEl = document.getElementById('contact-result');
-
-    form.querySelectorAll('.is-invalid').forEach(function (el) { el.classList.remove('is-invalid'); });
-    form.querySelectorAll('.imm-contact-form__error, .imm-comment-error').forEach(function (el) { el.textContent = ''; });
-    resultEl.innerHTML = '';
-
-    if (!form.checkValidity()) {
-      form.reportValidity();
-      return;
-    }
-
-    submitBtn.disabled = true;
-    resultEl.innerHTML = '<div class="alert alert-info">' + t('sending') + '</div>';
-
-    fetch(form.action, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8' },
-      body: new URLSearchParams(new FormData(form)).toString(),
-      credentials: 'same-origin'
-    }).then(function (response) {
-      return response.json().catch(function () { throw new Error('invalid-json'); });
-    }).then(function (json) {
-      submitBtn.disabled = false;
-      refreshCaptcha('contact-captcha-img');
-
-      if (json.error) {
-        resultEl.innerHTML = '<div class="alert alert-danger">' + t('error') + '</div>';
-        Object.keys(json.error).forEach(function (key) {
-          var input = document.getElementById('input-' + key.replace(/_/g, '-'));
-          var errorEl = document.getElementById('error-' + key.replace(/_/g, '-'));
-          if (input) input.classList.add('is-invalid');
-          if (errorEl) errorEl.textContent = json.error[key];
-        });
-        return;
-      }
-
-      if (json.redirect) {
-        window.location.href = json.redirect;
-        return;
-      }
-
-      resultEl.innerHTML = '<div class="alert alert-success">' + t('success') + '</div>';
-      form.reset();
-    }).catch(function () {
-      submitBtn.disabled = false;
-      resultEl.innerHTML = '<div class="alert alert-danger">' + t('fail') + '</div>';
-    });
-  });
-})();
-</script>
+<script src="{{B}}/catalog/view/javascript/imm-forms.js"></script>
 </main>
