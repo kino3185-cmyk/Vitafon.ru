@@ -340,13 +340,16 @@ function not_found()
 
 /**
  * Карта сайта (ТЗ, п. 45): все страницы с кодом 200, без 404 и страниц ?page=N,
- * адреса https://immunitet.org без слеша на конце, lastmod — дата изменения файлов
- * страницы. Собирается из content/pages при каждом запросе, обновлять руками не нужно.
+ * адреса https://immunitet.org без слеша на конце. lastmod у статей — дата обновления
+ * со страницы, у остальных дата правки из content/lastmod.json (tools/data/lastmod.py),
+ * а если страницу с тех пор меняли, дата файла. Собирается из content/pages при каждом запросе, обновлять руками не нужно.
  */
 function sitemap()
 {
     $root = ROOT . '/content/pages';
     $urls = array();
+    $list = ROOT . '/content/lastmod.json';
+    $known = is_file($list) ? json_decode(file_get_contents($list), true) : array();
     $it = new RecursiveIteratorIterator(new RecursiveDirectoryIterator($root, FilesystemIterator::SKIP_DOTS));
     foreach ($it as $file) {
         if ($file->getFilename() !== 'meta.json') {
@@ -358,13 +361,19 @@ function sitemap()
             continue;
         }
         $path = ($dir === '' || $dir === '/index') ? '/' : $dir;
-        $time = max($file->getMTime(), is_file($file->getPath() . '/main.html') ? filemtime($file->getPath() . '/main.html') : 0);
         $meta = json_decode(file_get_contents($file->getPathname()), true);
+        $files = array($file->getPathname(), $file->getPath() . '/main.html');
         if (!empty($meta['product'])) {
-            $json = ROOT . '/content/products/' . $meta['product'] . '.json';
-            if (is_file($json)) {
-                $time = max($time, filemtime($json));
-            }
+            $files[] = ROOT . '/content/products/' . $meta['product'] . '.json';
+        }
+        $files = array_filter($files, 'is_file');
+        $text = str_replace("\r", '', implode('', array_map('file_get_contents', $files)));
+        if ($meta['type'] === 'article' && preg_match('/"dateModified"\s*:\s*"(\d{4}-\d\d-\d\d)/', $text, $m)) {
+            $time = $m[1]; // та же дата, что видна в статье
+        } elseif (isset($known[$dir]) && $known[$dir][0] === hash('crc32b', $text)) {
+            $time = $known[$dir][1];
+        } else {
+            $time = date('Y-m-d', max(array_map('filemtime', $files)));
         }
         $urls[$path] = $time;
     }
@@ -373,7 +382,7 @@ function sitemap()
     echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
     echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' . "\n";
     foreach ($urls as $path => $time) {
-        echo '<url><loc>' . e(SITE_URL . ($path === '/' ? '/' : url_public($path))) . '</loc><lastmod>' . date('Y-m-d', $time) . "</lastmod></url>\n";
+        echo '<url><loc>' . e(SITE_URL . ($path === '/' ? '/' : url_public($path))) . '</loc><lastmod>' . $time . "</lastmod></url>\n";
     }
     echo "</urlset>\n";
 }
