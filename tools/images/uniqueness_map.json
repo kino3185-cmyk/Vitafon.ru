@@ -963,5 +963,435 @@
   "image/data/Posts/gipertoniya/stol-nomer-10-n.webp",
   null,
   "Диетический обед: овощной суп, паровая рыба с картофелем, компот"
+ ],
+ "image/data/Posts/rinit/fizrastvor.webp": [
+  "image/data/Posts/rinit/fizrastvor-n.webp",
+  null,
+  "Флакон физраствора, шприц без иглы и пластиковые ампулы на столе"
+ ],
+ "image/data/Posts/laktaciya/laktaciya.webp": [
+  "image/data/Posts/laktaciya/laktaciya-n.webp",
+  null,
+  "Мама обнимает спящего малыша, сидя в кресле у окна"
+ ],
+ "image/data/Posts/Gajmorit/posev.webp": [
+  "image/data/Posts/Gajmorit/posev-n.webp",
+  null,
+  "Рисунок: проба на чувствительность микробов к антибиотикам в чашке Петри"
+ ],
+ "image/data/Posts/Gajmorit/obnimi-plechi.webp": [
+  "image/data/Posts/Gajmorit/obnimi-plechi-n.webp",
+  null,
+  "Упражнение «Обними плечи» дыхательной гимнастики: руки параллельно обнимают плечи"
+ ],
+ "image/data/Posts/rinit/sinusit-400x273.webp": [
+  "image/data/Posts/rinit/sinusit-400x273-n.webp",
+  null,
+  "Рисунок: гайморова пазуха при синусите и здоровая пазуха"
+ ],
+ "image/data/Posts/Angina/abscess.webp": [
+  "image/data/Posts/Angina/abscess-n.webp",
+  null,
+  "Рисунок: паратонзиллярный абсцесс, выбухание с одной стороны мягкого неба"
+ ],
+ "image/data/Posts/Angina/profilaktika-u-detej-pri-angine.webp": [
+  "image/data/Posts/Angina/profilaktika-u-detej-pri-angine-n.webp",
+  null,
+  "Девочка моет руки с мылом, мама помогает"
+ ],
+ "image/data/Posts/Angina/lechenie-anginy-v-domashnih-usloviyah.webp": [
+  "image/data/Posts/Angina/lechenie-anginy-v-domashnih-usloviyah-n.webp",
+  null,
+  "Мама смотрит на термометр, рядом в постели мальчик с шарфом на шее"
+ ],
+ "image/data/Posts/Angina/mestnye-ot-angini.webp": [
+  "image/data/Posts/Angina/mestnye-ot-angini-n.webp",
+  null,
+  "Спрей для горла, флакон, таблетки для рассасывания и стакан воды"
+ ],
+ "image/data/Posts/rinit/cu-dzhok.webp": [
+  "image/data/Posts/rinit/cu-dzhok-n.webp",
+  null,
+  "Схема Су-Джок: зона соответствия носу на большом пальце кисти и стопы"
+ ],
+ "image/data/Posts/Angina/gomeopatiya.webp": [
+  "image/data/Posts/Angina/gomeopatiya-n.webp",
+  null,
+  "Гомеопатические шарики в стеклянных флаконах"
+ ],
+ "image/data/Posts/Angina/grudnichok.webp": [
+  "image/data/Posts/Angina/grudnichok-n.webp",
+  null,
+  "Недовольный малыш на руках у мамы"
+ ],
+ "image/data/Posts/Angina/angina-3-goda.webp": [
+  "image/data/Posts/Angina/angina-3-goda-n.webp",
+  null,
+  "Девочка лежит в постели с плюшевым зайцем, на тумбочке термометр и лекарство"
+ ],
+ "image/data/Posts/Angina/pervaya-pomoshch.webp": [
+  "image/data/Posts/Angina/pervaya-pomoshch-n.webp",
+  null,
+  "Пожилая женщина измеряет давление тонометром дома"
+ ],
+ "image/data/Posts/Angina/angina-7-let.webp": [
+  "image/data/Posts/Angina/angina-7-let-n.webp",
+  null,
+  "Мальчик читает книгу в кресле, укрывшись пледом"
+ ],
+ "image/data/Posts/rinit/lazer.webp": [
+  "image/data/Posts/rinit/lazer-n.webp",
+  null,
+  "Рисунок: лазерное лечение насморка, световод направлен на нижнюю носовую раковину"
+ ],
+ "image/data/Posts/rinit/evstrahiit.webp": [
+  "image/data/Posts/rinit/evstrahiit-n.webp",
+  null,
+  "Рисунок: строение уха и евстахиева труба, которая соединяет его с носоглоткой"
+ ],
+ "image/data/Posts/rinit/fastfood.webp": [
+  "image/data/Posts/rinit/fastfood-n.webp",
+  null,
+  "Тарелка с рыбой, гречкой и овощами, стакан воды и яблоко"
+ ],
+ "image/data/Posts/laktaciya/pochemu-malo-moloka.webp": [
+  "image/data/Posts/laktaciya/pochemu-malo-moloka-n.webp",
+  null,
+  "Мама сидит на кровати и держит на руках запеленутого малыша"
+ ],
+ "image/data/Posts/laktaciya/pochemu-malo-moloka2.webp": [
+  "image/data/Posts/laktaciya/pochemu-malo-moloka2-n.webp",
+  null,
+  "Малыш сидит на ковре и вопросительно смотрит вверх"
+ ],
+ "image/data/Posts/virusy/vakcina.webp": [
+  "image/data/Posts/virusy/vakcina-n.webp",
+  null,
+  "Флаконы с вакциной и шприц в закрытом колпачке на лотке"
+ ],
+ "image/data/Posts/Hepatitis/model-virusa-gepatita-c.webp": [
+  "image/data/Posts/Hepatitis/model-virusa-gepatita-c-n.webp",
+  null,
+  "Рисунок: модель вируса гепатита C снаружи и в разрезе, белки E1 и E2, оболочка, капсид и РНК"
+ ],
+ "image/data/Posts/Hepatitis/hbv.webp": [
+  "image/data/Posts/Hepatitis/hbv-n.webp",
+  null,
+  "Рисунок: строение вируса гепатита B, оболочка с HBsAg, нуклеокапсид, ДНК и ДНК-полимераза"
+ ],
+ "image/data/Posts/prolezhni/jod-net.webp": [
+  "image/data/Posts/prolezhni/jod-net-n.webp",
+  null,
+  "Йод и зеленка перечеркнуты красным: эти средства не подходят для обработки пролежней"
+ ],
+ "image/data/Posts/prolezhni/ag.webp": [
+  "image/data/Posts/prolezhni/ag-n.webp",
+  null,
+  "Мазь в тубе без надписей, марлевая салфетка и кусочек серебра"
+ ],
+ "image/data/Posts/prolezhni/aktovegin-solko.webp": [
+  "image/data/Posts/prolezhni/aktovegin-solko-n.webp",
+  null,
+  "Две тубы с мазью, марлевые салфетки и медицинские перчатки"
+ ],
+ "image/data/Posts/prolezhni/cinkovaya-maz.webp": [
+  "image/data/Posts/prolezhni/cinkovaya-maz-n.webp",
+  null,
+  "Цинковая мазь в баночке, деревянный шпатель и марлевые салфетки"
+ ],
+ "image/data/Posts/prolezhni/kamfornyj-spirt.webp": [
+  "image/data/Posts/prolezhni/kamfornyj-spirt-n.webp",
+  null,
+  "Аптечный флакон из темного стекла и ватные диски"
+ ],
+ "image/data/Posts/prolezhni/lezhachij-bolnoj.webp": [
+  "image/data/Posts/prolezhni/lezhachij-bolnoj-n.webp",
+  null,
+  "Дочь поправляет подушку пожилой маме, которая лежит в постели"
+ ],
+ "image/data/Posts/prolezhni/prolezhni.webp": [
+  "image/data/Posts/prolezhni/prolezhni-n.webp",
+  null,
+  "Рисунок: места давления на тело, где чаще появляются пролежни, у стоящего, сидящего и лежащего человека"
+ ],
+ "image/data/Posts/prolezhni/gips.webp": [
+  "image/data/Posts/prolezhni/gips-n.webp",
+  null,
+  "Нога в гипсе лежит на подушке, рядом стоят костыли"
+ ],
+ "image/data/Posts/prolezhni/usi.webp": [
+  "image/data/Posts/prolezhni/usi-n.webp",
+  null,
+  "Врач проводит УЗИ мягких тканей лежащему пациенту"
+ ],
+ "image/data/Posts/prolezhni/bolshoj-vertel.webp": [
+  "image/data/Posts/prolezhni/bolshoj-vertel-n.webp",
+  null,
+  "Рисунок: большой вертел бедренной кости, место, где часто возникают пролежни"
+ ],
+ "image/data/Posts/prolezhni/1-stadiya.webp": [
+  "image/data/Posts/prolezhni/1-stadiya-n.webp",
+  null,
+  "Рисунок: слои кожи при 1 стадии пролежня, стойкое покраснение без повреждения кожи"
+ ],
+ "image/data/Posts/prolezhni/izmenenie-polozheniya.webp": [
+  "image/data/Posts/prolezhni/izmenenie-polozheniya-n.webp",
+  null,
+  "Рисунок: как менять положение лежачего больного, на спине, на боку, с подушками и сидя"
+ ],
+ "image/data/Posts/prolezhni/na-spine.webp": [
+  "image/data/Posts/prolezhni/na-spine-n.webp",
+  null,
+  "Рисунок: положение Фаулера, больной лежит на кровати с высоко и невысоко поднятым изголовьем"
+ ],
+ "image/data/Posts/prolezhni/yacheistyj-matrac.webp": [
+  "image/data/Posts/prolezhni/yacheistyj-matrac-n.webp",
+  null,
+  "Ячеистый противопролежневый матрац с компрессором на кровати"
+ ],
+ "image/data/Posts/prolezhni/na-zhivote.webp": [
+  "image/data/Posts/prolezhni/na-zhivote-n.webp",
+  null,
+  "Рисунок: положение лежа на животе, подушки под головой и животом, валик под голенями"
+ ],
+ "image/data/Posts/prolezhni/ballonnyj.webp": [
+  "image/data/Posts/prolezhni/ballonnyj-n.webp",
+  null,
+  "Противопролежневый матрац из надувных трубок на медицинской кровати"
+ ],
+ "image/data/Posts/prolezhni/kak-lechit.webp": [
+  "image/data/Posts/prolezhni/kak-lechit-n.webp",
+  null,
+  "Медсестра беседует с пожилым мужчиной в постели, рядом сидит его жена"
+ ],
+ "image/data/Posts/prolezhni/na-boku.webp": [
+  "image/data/Posts/prolezhni/na-boku-n.webp",
+  null,
+  "Рисунок: положение лежа на боку, подушки под головой, рукой и между ногами, валик за спиной"
+ ],
+ "image/data/Posts/prolezhni/smena-belya.webp": [
+  "image/data/Posts/prolezhni/smena-belya-n.webp",
+  null,
+  "Рисунок по шагам: как сменить простыню лежачему больному"
+ ],
+ "image/data/Posts/gipertoniya/k-1-u-8.webp": [
+  "image/data/Posts/gipertoniya/k-1-u-8-n.webp",
+  null,
+  "Упражнение лежа: согнутые колени опускают вправо, затем влево"
+ ],
+ "image/data/Posts/gipertoniya/kofe.webp": [
+  "image/data/Posts/gipertoniya/kofe-n.webp",
+  null,
+  "Чашка кофе и тонометр"
+ ],
+ "image/data/Posts/gipertoniya/dieta-stol-10.webp": [
+  "image/data/Posts/gipertoniya/dieta-stol-10-n.webp",
+  null,
+  "Морская рыба с овощами и растительным маслом"
+ ],
+ "image/data/Posts/gipertoniya/ozhirenie.webp": [
+  "image/data/Posts/gipertoniya/ozhirenie-n.webp",
+  null,
+  "Мужчина с лишним весом выбирает овощной салат вместо булочки"
+ ],
+ "image/data/Posts/gipertoniya/maggi.webp": [
+  "image/data/Posts/gipertoniya/maggi-n.webp",
+  null,
+  "Пряности, чеснок, лимон и зелень вместо соли"
+ ],
+ "image/data/Posts/gipertoniya/pitanie-pri-gipertonii.webp": [
+  "image/data/Posts/gipertoniya/pitanie-pri-gipertonii-n.webp",
+  null,
+  "Пара готовит овощной салат на кухне"
+ ],
+ "image/data/Posts/gipertoniya/vrednaya-pichsha.webp": [
+  "image/data/Posts/gipertoniya/vrednaya-pichsha-n.webp",
+  null,
+  "Продукты, которые вредны при гипертонии: колбаса, соленая рыба, чипсы, торт, газировка"
+ ],
+ "image/data/Posts/tabletkam-net.webp": [
+  "image/data/Posts/tabletkam-net-n.webp",
+  null,
+  "Женщина отодвигает таблетки и берет апельсин"
+ ],
+ "image/data/Posts/dvizhenie-zhizn.webp": [
+  "image/data/Posts/dvizhenie-zhizn-n.webp",
+  null,
+  "Мужчина и женщина на утренней пробежке в парке"
+ ],
+ "image/data/Posts/shlaki-2.webp": [
+  "image/data/Posts/shlaki-2-n.webp",
+  null,
+  "Продукты распада между клетками и лимфатический сосуд, который их выводит"
+ ],
+ "image/data/Posts/osteohondroz/nasledstvennost.webp": [
+  "image/data/Posts/osteohondroz/nasledstvennost-n.webp",
+  null,
+  "Дедушка, отец и сын: три поколения одной семьи"
+ ],
+ "image/data/Posts/organi.webp": [
+  "image/data/Posts/organi-n.webp",
+  null,
+  "Органы, которые участвуют в очищении организма: легкие, печень, почки, кишечник"
+ ],
+ "image/data/Posts/makrofag.webp": [
+  "image/data/Posts/makrofag-n.webp",
+  null,
+  "Макрофаг захватывает бактерии"
+ ],
+ "image/data/Posts/bez-sna.webp": [
+  "image/data/Posts/bez-sna-n.webp",
+  null,
+  "Женщина спокойно спит в светлой спальне"
+ ],
+ "image/data/Posts/zakalivanie.webp": [
+  "image/data/Posts/zakalivanie-n.webp",
+  null,
+  "Босые ноги на снегу рядом с ведром воды, закаливание"
+ ],
+ "image/data/Posts/umor.webp": [
+  "image/data/Posts/umor-n.webp",
+  null,
+  "Семья смеется за чаем"
+ ],
+ "image/data/Posts/sport.webp": [
+  "image/data/Posts/sport-n.webp",
+  null,
+  "Мужчина подтягивается на турнике во дворе"
+ ],
+ "image/data/Posts/eda.webp": [
+  "image/data/Posts/eda-n.webp",
+  null,
+  "Большой жирный бургер в руках"
+ ],
+ "image/data/Posts/osteohondroz/sol-dlya-vann.webp": [
+  "image/data/Posts/osteohondroz/sol-dlya-vann-n.webp",
+  null,
+  "Морская соль для лечебной ванны"
+ ],
+ "image/data/Posts/osteohondroz/fizkultura.webp": [
+  "image/data/Posts/osteohondroz/fizkultura-n.webp",
+  null,
+  "Лечебная гимнастика в группе: упражнение на четвереньках"
+ ],
+ "image/data/Posts/osteohondroz/uvenilnyj.webp": [
+  "image/data/Posts/osteohondroz/uvenilnyj-n.webp",
+  null,
+  "Врач-ортопед проверяет осанку подростка"
+ ],
+ "image/data/Posts/osteohondroz/poli.webp": [
+  "image/data/Posts/osteohondroz/poli-n.webp",
+  null,
+  "Боль сразу в двух отделах позвоночника: шейном и поясничном"
+ ],
+ "image/data/Posts/osteohondroz/pozvonochnik.webp": [
+  "image/data/Posts/osteohondroz/pozvonochnik-n.webp",
+  null,
+  "Отделы позвоночника: шейный, грудной, поясничный, крестцовый и копчик"
+ ],
+ "image/data/Posts/osteohondroz/krestcovyj.webp": [
+  "image/data/Posts/osteohondroz/krestcovyj-n.webp",
+  null,
+  "Грыжа диска между пятым поясничным позвонком и крестцом сужает позвоночный канал"
+ ],
+ "image/data/Posts/osteohondroz/lumbalizaciya.webp": [
+  "image/data/Posts/osteohondroz/lumbalizaciya-n.webp",
+  null,
+  "Крестец в норме, при люмбализации и при сакрализации"
+ ],
+ "image/data/Posts/buddha.webp": [
+  "image/data/Posts/buddha-n.webp",
+  null,
+  "Человек спокойно сидит у озера на рассвете"
+ ],
+ "image/data/Posts/voz.webp": [
+  "image/data/Posts/voz-n.webp",
+  null,
+  "Мама держит на руках спящего малыша"
+ ],
+ "image/data/Posts/rozovie-ochki.webp": [
+  "image/data/Posts/rozovie-ochki-n.webp",
+  null,
+  "Очки с розовыми стеклами на подоконнике"
+ ],
+ "image/data/Posts/gipertoniya/blood-gipertoniya-voprosy-500x248.webp": [
+  "image/data/Posts/gipertoniya/blood-gipertoniya-voprosy-500x248-n.webp",
+  null,
+  "Эритроциты движутся по артерии и давят на ее стенки"
+ ],
+ "image/data/Posts/gipertoniya/gipertoniya-chto-takoe.webp": [
+  "image/data/Posts/gipertoniya/gipertoniya-chto-takoe-n.webp",
+  null,
+  "Тонометр, фонендоскоп и красное сердце"
+ ],
+ "image/data/Posts/osteohondroz/osteohondroz-chto-eto-takoe.webp": [
+  "image/data/Posts/osteohondroz/osteohondroz-chto-eto-takoe-n.webp",
+  null,
+  "Здоровый позвоночник и остеохондроз: разрастание костной ткани и сужение диска"
+ ],
+ "image/data/Posts/gipertoniya/krovosnabzhenie-mozga.webp": [
+  "image/data/Posts/gipertoniya/krovosnabzhenie-mozga-n.webp",
+  null,
+  "Артерии, которые снабжают кровью головной мозг"
+ ],
+ "image/data/Posts/gipertoniya/vrachi-bessilny.webp": [
+  "image/data/Posts/gipertoniya/vrachi-bessilny-n.webp",
+  null,
+  "Врачи обсуждают сложный случай"
+ ],
+ "image/data/Posts/gipertoniya/gipodinamiya.webp": [
+  "image/data/Posts/gipertoniya/gipodinamiya-n.webp",
+  null,
+  "Мужчина лежит на диване с пультом, малоподвижный образ жизни"
+ ],
+ "image/data/Posts/gipertoniya/ateroskleroz-stadii.webp": [
+  "image/data/Posts/gipertoniya/ateroskleroz-stadii-n.webp",
+  null,
+  "Стадии роста атеросклеротической бляшки в артерии"
+ ],
+ "image/data/Posts/gipertoniya/ukreplenie-myshc-spiny.webp": [
+  "image/data/Posts/gipertoniya/ukreplenie-myshc-spiny-n.webp",
+  null,
+  "Упражнение для мышц спины лежа на животе"
+ ],
+ "image/data/Posts/gipertoniya/bez-gipertonii.webp": [
+  "image/data/Posts/gipertoniya/bez-gipertonii-n.webp",
+  null,
+  "Пара гуляет в парке"
+ ],
+ "image/data/Posts/gipertoniya/zar-pri-klimakse.webp": [
+  "image/data/Posts/gipertoniya/zar-pri-klimakse-n.webp",
+  null,
+  "Женщина обмахивается веером во время прилива жара"
+ ],
+ "image/data/Posts/gipertoniya/kardiolog.webp": [
+  "image/data/Posts/gipertoniya/kardiolog-n.webp",
+  null,
+  "Кардиолог слушает сердце пациента"
+ ],
+ "image/data/Posts/osteohondroz/pitanie.webp": [
+  "image/data/Posts/osteohondroz/pitanie-n.webp",
+  null,
+  "Свежие овощи в деревянном ящике"
+ ],
+ "image/data/Posts/osteohondroz/zaraydka.webp": [
+  "image/data/Posts/osteohondroz/zaraydka-n.webp",
+  null,
+  "Пожилой мужчина делает зарядку на коврике"
+ ],
+ "image/data/Posts/gipertoniya/suzhennyj-sosud.webp": [
+  "image/data/Posts/gipertoniya/suzhennyj-sosud-n.webp",
+  null,
+  "Нормальный сосуд и сосуд с утолщенной мышечной оболочкой"
+ ],
+ "image/data/Posts/gipertoniya/organy-misheni-pri-gipertonii.webp": [
+  "image/data/Posts/gipertoniya/organy-misheni-pri-gipertonii-n.webp",
+  null,
+  "Органы-мишени при гипертонии: головной мозг, сердце, почки, глаза, сосуды"
+ ],
+ "image/data/Posts/gipertoniya/pobedi-sebya.webp": [
+  "image/data/Posts/gipertoniya/pobedi-sebya-n.webp",
+  null,
+  "Женщина в спортивной форме поднимается по лестнице на рассвете"
  ]
 }

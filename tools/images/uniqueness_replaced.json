@@ -1201,5 +1201,522 @@
   "pages": [
    "vitafon-fonirovanie"
   ]
+ },
+ "image/data/Posts/Angina/abscess.webp": {
+  "new": "image/data/Posts/Angina/abscess-n.webp",
+  "pages": [
+   "angina-u-rebenka-simptomy-lechenie-oslozhneniya"
+  ]
+ },
+ "image/data/Posts/osteohondroz/osteohondroz-chto-eto-takoe.webp": {
+  "new": "image/data/Posts/osteohondroz/osteohondroz-chto-eto-takoe-n.webp",
+  "pages": [
+   "chto-ehto-takoe-osteohondroz"
+  ]
+ },
+ "image/data/Posts/Hepatitis/model-virusa-gepatita-c.webp": {
+  "new": "image/data/Posts/Hepatitis/model-virusa-gepatita-c-n.webp",
+  "pages": [
+   "effektivnoe-lechenie-hronicheskih-virusnyh-gepatitov"
+  ]
+ },
+ "image/data/Posts/Hepatitis/hbv.webp": {
+  "new": "image/data/Posts/Hepatitis/hbv-n.webp",
+  "pages": [
+   "effektivnoe-lechenie-hronicheskih-virusnyh-gepatitov"
+  ]
+ },
+ "image/data/Posts/rinit/lazer.webp": {
+  "new": "image/data/Posts/rinit/lazer-n.webp",
+  "pages": [
+   "ehffektivnye-sredstva-lecheniya-nasmorka-rinita"
+  ]
+ },
+ "image/data/Posts/rinit/evstrahiit.webp": {
+  "new": "image/data/Posts/rinit/evstrahiit-n.webp",
+  "pages": [
+   "ehffektivnye-sredstva-lecheniya-nasmorka-rinita"
+  ]
+ },
+ "image/data/Posts/rinit/fastfood.webp": {
+  "new": "image/data/Posts/rinit/fastfood-n.webp",
+  "pages": [
+   "ehffektivnye-sredstva-lecheniya-nasmorka-rinita"
+  ]
+ },
+ "image/data/Posts/gipertoniya/blood-gipertoniya-voprosy-500x248.webp": {
+  "new": "image/data/Posts/gipertoniya/blood-gipertoniya-voprosy-500x248-n.webp",
+  "pages": [
+   "gipertonicheskaya-bolezn-gipertoniya-chto-ehto-takoe-prichiny"
+  ]
+ },
+ "image/data/Posts/gipertoniya/gipertoniya-chto-takoe.webp": {
+  "new": "image/data/Posts/gipertoniya/gipertoniya-chto-takoe-n.webp",
+  "pages": [
+   "gipertonicheskaya-bolezn-gipertoniya-chto-ehto-takoe-prichiny"
+  ]
+ },
+ "image/data/Posts/gipertoniya/krovosnabzhenie-mozga.webp": {
+  "new": "image/data/Posts/gipertoniya/krovosnabzhenie-mozga-n.webp",
+  "pages": [
+   "gipertonicheskaya-bolezn-gipertoniya-chto-ehto-takoe-prichiny"
+  ]
+ },
+ "image/data/Posts/gipertoniya/ateroskleroz-stadii.webp": {
+  "new": "image/data/Posts/gipertoniya/ateroskleroz-stadii-n.webp",
+  "pages": [
+   "gipertonicheskaya-bolezn-gipertoniya-chto-ehto-takoe-prichiny"
+  ]
+ },
+ "image/data/Posts/Angina/pervaya-pomoshch.webp": {
+  "new": "image/data/Posts/Angina/pervaya-pomoshch-n.webp",
+  "pages": [
+   "gipertoniya-lechenie-v-domashnih-usloviyah"
+  ]
+ },
+ "image/data/Posts/gipertoniya/organy-misheni-pri-gipertonii.webp": {
+  "new": "image/data/Posts/gipertoniya/organy-misheni-pri-gipertonii-n.webp",
+  "pages": [
+   "gipertoniya-lechenie-v-domashnih-usloviyah"
+  ]
+ },
+ "image/data/Posts/gipertoniya/pobedi-sebya.webp": {
+  "new": "image/data/Posts/gipertoniya/pobedi-sebya-n.webp",
+  "pages": [
+   "gipertoniya-lechenie-v-domashnih-usloviyah"
+  ]
+ },
+ "image/data/Posts/rinit/fizrastvor.webp": {
+  "new": "image/data/Posts/rinit/fizrastvor-n.webp",
+  "pages": [
+   "kak-bystro-vylechit-nasmork-v-domashnih-usloviyah",
+   "kak-vylechit-nasmork-u-rebenka-bystro-i-ehffektivno"
+  ]
+ },
+ "image/data/Posts/rinit/cu-dzhok.webp": {
+  "new": "image/data/Posts/rinit/cu-dzhok-n.webp",
+  "pages": [
+   "kak-bystro-vylechit-nasmork-v-domashnih-usloviyah"
+  ]
+ },
+ "image/data/Posts/prolezhni/izmenenie-polozheniya.webp": {
+  "new": "image/data/Posts/prolezhni/izmenenie-polozheniya-n.webp",
+  "pages": [
+   "kak-chem-lechit-prolezhni-u-lezhachih-bolnyh"
+  ]
+ },
+ "image/data/Posts/prolezhni/na-spine.webp": {
+  "new": "image/data/Posts/prolezhni/na-spine-n.webp",
+  "pages": [
+   "kak-chem-lechit-prolezhni-u-lezhachih-bolnyh"
+  ]
+ },
+ "image/data/Posts/prolezhni/yacheistyj-matrac.webp": {
+  "new": "image/data/Posts/prolezhni/yacheistyj-matrac-n.webp",
+  "pages": [
+   "kak-chem-lechit-prolezhni-u-lezhachih-bolnyh"
+  ]
+ },
+ "image/data/Posts/prolezhni/na-zhivote.webp": {
+  "new": "image/data/Posts/prolezhni/na-zhivote-n.webp",
+  "pages": [
+   "kak-chem-lechit-prolezhni-u-lezhachih-bolnyh"
+  ]
+ },
+ "image/data/Posts/prolezhni/ballonnyj.webp": {
+  "new": "image/data/Posts/prolezhni/ballonnyj-n.webp",
+  "pages": [
+   "kak-chem-lechit-prolezhni-u-lezhachih-bolnyh"
+  ]
+ },
+ "image/data/Posts/prolezhni/kak-lechit.webp": {
+  "new": "image/data/Posts/prolezhni/kak-lechit-n.webp",
+  "pages": [
+   "kak-chem-lechit-prolezhni-u-lezhachih-bolnyh"
+  ]
+ },
+ "image/data/Posts/prolezhni/na-boku.webp": {
+  "new": "image/data/Posts/prolezhni/na-boku-n.webp",
+  "pages": [
+   "kak-chem-lechit-prolezhni-u-lezhachih-bolnyh"
+  ]
+ },
+ "image/data/Posts/Angina/gomeopatiya.webp": {
+  "new": "image/data/Posts/Angina/gomeopatiya-n.webp",
+  "pages": [
+   "kak-i-chem-lechit-anginu-u-detej"
+  ]
+ },
+ "image/data/Posts/Angina/grudnichok.webp": {
+  "new": "image/data/Posts/Angina/grudnichok-n.webp",
+  "pages": [
+   "kak-i-chem-lechit-anginu-u-detej"
+  ]
+ },
+ "image/data/Posts/Angina/angina-3-goda.webp": {
+  "new": "image/data/Posts/Angina/angina-3-goda-n.webp",
+  "pages": [
+   "kak-i-chem-lechit-anginu-u-detej"
+  ]
+ },
+ "image/data/Posts/Angina/angina-7-let.webp": {
+  "new": "image/data/Posts/Angina/angina-7-let-n.webp",
+  "pages": [
+   "kak-i-chem-lechit-anginu-u-detej"
+  ]
+ },
+ "image/data/Posts/prolezhni/jod-net.webp": {
+  "new": "image/data/Posts/prolezhni/jod-net-n.webp",
+  "pages": [
+   "kak-i-chem-obrabatyvat-prolezhni"
+  ]
+ },
+ "image/data/Posts/prolezhni/ag.webp": {
+  "new": "image/data/Posts/prolezhni/ag-n.webp",
+  "pages": [
+   "kak-i-chem-obrabatyvat-prolezhni"
+  ]
+ },
+ "image/data/Posts/prolezhni/aktovegin-solko.webp": {
+  "new": "image/data/Posts/prolezhni/aktovegin-solko-n.webp",
+  "pages": [
+   "kak-i-chem-obrabatyvat-prolezhni"
+  ]
+ },
+ "image/data/Posts/prolezhni/cinkovaya-maz.webp": {
+  "new": "image/data/Posts/prolezhni/cinkovaya-maz-n.webp",
+  "pages": [
+   "kak-i-chem-obrabatyvat-prolezhni"
+  ]
+ },
+ "image/data/Posts/prolezhni/kamfornyj-spirt.webp": {
+  "new": "image/data/Posts/prolezhni/kamfornyj-spirt-n.webp",
+  "pages": [
+   "kak-i-chem-obrabatyvat-prolezhni"
+  ]
+ },
+ "image/data/Posts/laktaciya/laktaciya.webp": {
+  "new": "image/data/Posts/laktaciya/laktaciya-n.webp",
+  "pages": [
+   "kak-uvelichit-laktaciyu-grudnogo-moloka"
+  ]
+ },
+ "image/data/Posts/Angina/profilaktika-u-detej-pri-angine.webp": {
+  "new": "image/data/Posts/Angina/profilaktika-u-detej-pri-angine-n.webp",
+  "pages": [
+   "lechenie-anginy-u-detej-v-domashnih-usloviyah"
+  ]
+ },
+ "image/data/Posts/Angina/lechenie-anginy-v-domashnih-usloviyah.webp": {
+  "new": "image/data/Posts/Angina/lechenie-anginy-v-domashnih-usloviyah-n.webp",
+  "pages": [
+   "lechenie-anginy-u-detej-v-domashnih-usloviyah"
+  ]
+ },
+ "image/data/Posts/Angina/mestnye-ot-angini.webp": {
+  "new": "image/data/Posts/Angina/mestnye-ot-angini-n.webp",
+  "pages": [
+   "lechenie-anginy-u-detej-v-domashnih-usloviyah"
+  ]
+ },
+ "image/data/Posts/Gajmorit/obnimi-plechi.webp": {
+  "new": "image/data/Posts/Gajmorit/obnimi-plechi-n.webp",
+  "pages": [
+   "lechenie-gajmorita-v-domashnih-usloviyah"
+  ]
+ },
+ "image/data/Posts/prolezhni/smena-belya.webp": {
+  "new": "image/data/Posts/prolezhni/smena-belya-n.webp",
+  "pages": [
+   "lechenie-i-profilaktika-prolezhnej"
+  ]
+ },
+ "image/data/Posts/osteohondroz/sol-dlya-vann.webp": {
+  "new": "image/data/Posts/osteohondroz/sol-dlya-vann-n.webp",
+  "pages": [
+   "lechenie-osteohondroza-v-domashnih-usloviyah"
+  ]
+ },
+ "image/data/Posts/osteohondroz/fizkultura.webp": {
+  "new": "image/data/Posts/osteohondroz/fizkultura-n.webp",
+  "pages": [
+   "lechenie-osteohondroza-v-domashnih-usloviyah"
+  ]
+ },
+ "image/data/Posts/gipertoniya/k-1-u-8.webp": {
+  "new": "image/data/Posts/gipertoniya/k-1-u-8-n.webp",
+  "pages": [
+   "lfk-pri-gipertonicheskoj-bolezni-kompleks-uprazhnenij"
+  ]
+ },
+ "image/data/Posts/gipertoniya/kofe.webp": {
+  "new": "image/data/Posts/gipertoniya/kofe-n.webp",
+  "pages": [
+   "pitanie-i-dieta-pri-gipertonii"
+  ]
+ },
+ "image/data/Posts/gipertoniya/dieta-stol-10.webp": {
+  "new": "image/data/Posts/gipertoniya/dieta-stol-10-n.webp",
+  "pages": [
+   "pitanie-i-dieta-pri-gipertonii"
+  ]
+ },
+ "image/data/Posts/gipertoniya/ozhirenie.webp": {
+  "new": "image/data/Posts/gipertoniya/ozhirenie-n.webp",
+  "pages": [
+   "pitanie-i-dieta-pri-gipertonii"
+  ]
+ },
+ "image/data/Posts/gipertoniya/maggi.webp": {
+  "new": "image/data/Posts/gipertoniya/maggi-n.webp",
+  "pages": [
+   "pitanie-i-dieta-pri-gipertonii"
+  ]
+ },
+ "image/data/Posts/gipertoniya/pitanie-pri-gipertonii.webp": {
+  "new": "image/data/Posts/gipertoniya/pitanie-pri-gipertonii-n.webp",
+  "pages": [
+   "pitanie-i-dieta-pri-gipertonii"
+  ]
+ },
+ "image/data/Posts/gipertoniya/vrednaya-pichsha.webp": {
+  "new": "image/data/Posts/gipertoniya/vrednaya-pichsha-n.webp",
+  "pages": [
+   "pitanie-i-dieta-pri-gipertonii"
+  ]
+ },
+ "image/data/Posts/laktaciya/pochemu-malo-moloka.webp": {
+  "new": "image/data/Posts/laktaciya/pochemu-malo-moloka-n.webp",
+  "pages": [
+   "pochemu-malo-moloka-u-kormyashchej-mamy"
+  ]
+ },
+ "image/data/Posts/laktaciya/pochemu-malo-moloka2.webp": {
+  "new": "image/data/Posts/laktaciya/pochemu-malo-moloka2-n.webp",
+  "pages": [
+   "pochemu-malo-moloka-u-kormyashchej-mamy"
+  ]
+ },
+ "image/data/Posts/osteohondroz/nasledstvennost.webp": {
+  "new": "image/data/Posts/osteohondroz/nasledstvennost-n.webp",
+  "pages": [
+   "prichiny-osteohondroza"
+  ]
+ },
+ "image/data/Posts/osteohondroz/pitanie.webp": {
+  "new": "image/data/Posts/osteohondroz/pitanie-n.webp",
+  "pages": [
+   "prichiny-osteohondroza"
+  ]
+ },
+ "image/data/Posts/osteohondroz/zaraydka.webp": {
+  "new": "image/data/Posts/osteohondroz/zaraydka-n.webp",
+  "pages": [
+   "prichiny-osteohondroza"
+  ]
+ },
+ "image/data/Posts/gipertoniya/vrachi-bessilny.webp": {
+  "new": "image/data/Posts/gipertoniya/vrachi-bessilny-n.webp",
+  "pages": [
+   "profilaktika-lechenie-gipertonii"
+  ]
+ },
+ "image/data/Posts/gipertoniya/gipodinamiya.webp": {
+  "new": "image/data/Posts/gipertoniya/gipodinamiya-n.webp",
+  "pages": [
+   "profilaktika-lechenie-gipertonii"
+  ]
+ },
+ "image/data/Posts/gipertoniya/ukreplenie-myshc-spiny.webp": {
+  "new": "image/data/Posts/gipertoniya/ukreplenie-myshc-spiny-n.webp",
+  "pages": [
+   "profilaktika-lechenie-gipertonii"
+  ]
+ },
+ "image/data/Posts/gipertoniya/bez-gipertonii.webp": {
+  "new": "image/data/Posts/gipertoniya/bez-gipertonii-n.webp",
+  "pages": [
+   "profilaktika-lechenie-gipertonii"
+  ]
+ },
+ "image/data/Posts/prolezhni/lezhachij-bolnoj.webp": {
+  "new": "image/data/Posts/prolezhni/lezhachij-bolnoj-n.webp",
+  "pages": [
+   "prolezhni-chto-ehto-takoe-foto"
+  ]
+ },
+ "image/data/Posts/prolezhni/prolezhni.webp": {
+  "new": "image/data/Posts/prolezhni/prolezhni-n.webp",
+  "pages": [
+   "prolezhni-chto-ehto-takoe-foto"
+  ]
+ },
+ "image/data/Posts/prolezhni/gips.webp": {
+  "new": "image/data/Posts/prolezhni/gips-n.webp",
+  "pages": [
+   "prolezhni-chto-ehto-takoe-foto"
+  ]
+ },
+ "image/data/Posts/prolezhni/usi.webp": {
+  "new": "image/data/Posts/prolezhni/usi-n.webp",
+  "pages": [
+   "prolezhni-chto-ehto-takoe-foto"
+  ]
+ },
+ "image/data/Posts/prolezhni/bolshoj-vertel.webp": {
+  "new": "image/data/Posts/prolezhni/bolshoj-vertel-n.webp",
+  "pages": [
+   "prolezhni-chto-ehto-takoe-foto"
+  ]
+ },
+ "image/data/Posts/prolezhni/1-stadiya.webp": {
+  "new": "image/data/Posts/prolezhni/1-stadiya-n.webp",
+  "pages": [
+   "prolezhni-chto-ehto-takoe-foto"
+  ]
+ },
+ "image/data/Posts/rinit/sinusit-400x273.webp": {
+  "new": "image/data/Posts/rinit/sinusit-400x273-n.webp",
+  "pages": [
+   "rinit-nasmork-vidy-simptomy-prichiny"
+  ]
+ },
+ "image/data/Posts/gipertoniya/zar-pri-klimakse.webp": {
+  "new": "image/data/Posts/gipertoniya/zar-pri-klimakse-n.webp",
+  "pages": [
+   "simptomy-lechenie-gipertonii"
+  ]
+ },
+ "image/data/Posts/gipertoniya/kardiolog.webp": {
+  "new": "image/data/Posts/gipertoniya/kardiolog-n.webp",
+  "pages": [
+   "simptomy-lechenie-gipertonii"
+  ]
+ },
+ "image/data/Posts/gipertoniya/suzhennyj-sosud.webp": {
+  "new": "image/data/Posts/gipertoniya/suzhennyj-sosud-n.webp",
+  "pages": [
+   "simptomy-lechenie-gipertonii"
+  ]
+ },
+ "image/data/Posts/Gajmorit/posev.webp": {
+  "new": "image/data/Posts/Gajmorit/posev-n.webp",
+  "pages": [
+   "sinusit-simptomy-lechenie"
+  ]
+ },
+ "image/data/Posts/osteohondroz/uvenilnyj.webp": {
+  "new": "image/data/Posts/osteohondroz/uvenilnyj-n.webp",
+  "pages": [
+   "vidy-klassifikaciya-stadii-i-stepeni-osteohondroza"
+  ]
+ },
+ "image/data/Posts/osteohondroz/poli.webp": {
+  "new": "image/data/Posts/osteohondroz/poli-n.webp",
+  "pages": [
+   "vidy-klassifikaciya-stadii-i-stepeni-osteohondroza"
+  ]
+ },
+ "image/data/Posts/osteohondroz/pozvonochnik.webp": {
+  "new": "image/data/Posts/osteohondroz/pozvonochnik-n.webp",
+  "pages": [
+   "vidy-klassifikaciya-stadii-i-stepeni-osteohondroza"
+  ]
+ },
+ "image/data/Posts/osteohondroz/krestcovyj.webp": {
+  "new": "image/data/Posts/osteohondroz/krestcovyj-n.webp",
+  "pages": [
+   "vidy-klassifikaciya-stadii-i-stepeni-osteohondroza"
+  ]
+ },
+ "image/data/Posts/osteohondroz/lumbalizaciya.webp": {
+  "new": "image/data/Posts/osteohondroz/lumbalizaciya-n.webp",
+  "pages": [
+   "vidy-klassifikaciya-stadii-i-stepeni-osteohondroza"
+  ]
+ },
+ "image/data/Posts/virusy/vakcina.webp": {
+  "new": "image/data/Posts/virusy/vakcina-n.webp",
+  "pages": [
+   "immunitet2"
+  ]
+ },
+ "image/data/Posts/organi.webp": {
+  "new": "image/data/Posts/organi-n.webp",
+  "pages": [
+   "kak-ochistit-organizm"
+  ]
+ },
+ "image/data/Posts/makrofag.webp": {
+  "new": "image/data/Posts/makrofag-n.webp",
+  "pages": [
+   "kak-ochistit-organizm"
+  ]
+ },
+ "image/data/Posts/voz.webp": {
+  "new": "image/data/Posts/voz-n.webp",
+  "pages": [
+   "kak_podnjat_immunitet_rebenku"
+  ]
+ },
+ "image/data/Posts/tabletkam-net.webp": {
+  "new": "image/data/Posts/tabletkam-net-n.webp",
+  "pages": [
+   "kak_podnyat_immunitet_vzroslomu"
+  ]
+ },
+ "image/data/Posts/dvizhenie-zhizn.webp": {
+  "new": "image/data/Posts/dvizhenie-zhizn-n.webp",
+  "pages": [
+   "kak_podnyat_immunitet_vzroslomu"
+  ]
+ },
+ "image/data/Posts/shlaki-2.webp": {
+  "new": "image/data/Posts/shlaki-2-n.webp",
+  "pages": [
+   "kak_podnyat_immunitet_vzroslomu"
+  ]
+ },
+ "image/data/Posts/rozovie-ochki.webp": {
+  "new": "image/data/Posts/rozovie-ochki-n.webp",
+  "pages": [
+   "kak_povysit_immunitet_narodnymi_sredstvami"
+  ]
+ },
+ "image/data/Posts/bez-sna.webp": {
+  "new": "image/data/Posts/bez-sna-n.webp",
+  "pages": [
+   "kak_povysit_immunitet_v_domashnikh_usloviyakh"
+  ]
+ },
+ "image/data/Posts/zakalivanie.webp": {
+  "new": "image/data/Posts/zakalivanie-n.webp",
+  "pages": [
+   "kak_povysit_immunitet_v_domashnikh_usloviyakh"
+  ]
+ },
+ "image/data/Posts/umor.webp": {
+  "new": "image/data/Posts/umor-n.webp",
+  "pages": [
+   "kak_povysit_immunitet_v_domashnikh_usloviyakh"
+  ]
+ },
+ "image/data/Posts/sport.webp": {
+  "new": "image/data/Posts/sport-n.webp",
+  "pages": [
+   "kak_povysit_immunitet_v_domashnikh_usloviyakh"
+  ]
+ },
+ "image/data/Posts/eda.webp": {
+  "new": "image/data/Posts/eda-n.webp",
+  "pages": [
+   "kak_povysit_immunitet_v_domashnikh_usloviyakh"
+  ]
+ },
+ "image/data/Posts/buddha.webp": {
+  "new": "image/data/Posts/buddha-n.webp",
+  "pages": [
+   "povrezhdajuschie-faktory-2-chast"
+  ]
  }
 }
