@@ -487,7 +487,7 @@
 <h3 class="imm-comment-write__title" id="imm-comment-write-title">Написать комментарий</h3>
 <p class="imm-comment-write__lead">Мы проверим текст перед публикацией.</p>
 </div>
-<form action="{{B}}/posleoperatsionnye-shvy?route=cms/comment.add&amp;comment_token=7dba162d2a18ccf781b3ffe4bdd445db" class="imm-comment-form" id="form-comment" novalidate="">
+<form action="{{B}}/?route=cms/comment.add" class="imm-comment-form" method="post" id="form-comment" novalidate="">
 <div class="imm-comment-write__fields">
 <div class="imm-comment-field imm-comment-field--name">
 <label for="input-author">Ваше имя</label>
@@ -506,19 +506,7 @@
 <span class="imm-comment-notice__text"></span>
 </div>
 <div class="imm-comment-write__footer">
-<div class="imm-comment-captcha">
-<label class="imm-comment-captcha__label" for="input-captcha">Подтверждение</label>
-<div class="imm-comment-captcha__box">
-<div class="imm-comment-captcha__visual">
-<img alt="Символы с картинки" class="imm-comment-captcha__image" height="48" id="comment-captcha-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="168"/>
-<button aria-label="Обновить код" class="imm-comment-captcha__refresh" data-captcha-refresh="comment-captcha-img" type="button">
-<svg aria-hidden="true" focusable="false" height="18" viewbox="0 0 24 24" width="18"><path d="M17.65 6.35A7.958 7.958 0 0012 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08a5.99 5.99 0 01-5.65 4c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z" fill="currentColor"></path></svg>
-</button>
-</div>
-<input autocapitalize="off" autocomplete="off" class="imm-comment-captcha__input" id="input-captcha" maxlength="6" name="captcha" placeholder="Введите код" spellcheck="false" type="text" value=""/>
-</div>
-<div class="imm-comment-error" id="error-captcha"></div>
-</div>
+<input aria-hidden="true" autocomplete="off" class="imm-newsletter-honeypot" name="website" tabindex="-1" type="text"/>
 <button class="imm-comment-submit" id="button-comment" type="submit">Отправить комментарий</button>
 </div>
 </form>
@@ -527,31 +515,42 @@
 <div class="imm-comments__list-head">
 <div aria-label="Сортировка" class="imm-comment-sort" role="group">
 <div class="imm-comment-sort__options">
-<button aria-pressed="false" class="imm-comment-sort__option" data-sort-href="{{B}}/lechenie-zabolevanij/posleoperatsionnye-shvy?route=cms/comment.list&amp;sort=date_added&amp;order=ASC" type="button">Сначала старые</button>
-<button aria-pressed="true" class="imm-comment-sort__option is-active" data-sort-href="{{B}}/lechenie-zabolevanij/posleoperatsionnye-shvy?route=cms/comment.list&amp;sort=date_added&amp;order=DESC" type="button">Сначала новые</button>
+<button aria-pressed="false" class="imm-comment-sort__option" type="button">Сначала старые</button>
+<button aria-pressed="true" class="imm-comment-sort__option is-active" type="button">Сначала новые</button>
 </div>
 </div>
 </div>
-<div id="comment"><div data-refresh="{{B}}/posleoperatsionnye-shvy?route=cms/comment.list&amp;page=1" id="comment-0">
+<div id="comment"><div id="comment-0">
 <div class="imm-comment-list">
 <article class="imm-comment" id="comment-2118">
 <header class="imm-comment__head">
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="15.03.2026">15.03.2026</time>
+<time class="imm-comment__date" datetime="2026-03-15">15.03.2026</time>
 </div>
 </header>
 <div class="imm-comment__body">Если вставлена пластинка на сломанной кости у локтя, можно ли использовать Витафон, если под ним металлическая пластинка?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../posleoperatsionnye-shvy?route=cms/comment.add&amp;parent_id=2118&amp;comment_token=7dba162d2a18ccf781b3ffe4bdd445db">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../posleoperatsionnye-shvy?route=cms/comment.reply&amp;parent_id=2118">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="2118">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-2118">
-<div id="reply-2118-0"></div>
-<button class="d-none" data-oc-target="#reply-2118-0" data-oc-toggle="refresh" id="button-refresh-2118" type="button" value="../../posleoperatsionnye-shvy?route=cms/comment.reply&amp;parent_id=2118"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2026-03-17">17.03.2026</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте.<br/>
+Наличие металлической пластины само по себе не является противопоказанием к применению аппарата «Витафон».</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-2109">
@@ -559,19 +558,30 @@
 <span aria-hidden="true" class="imm-comment__avatar">В</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Валентина Реут Валентина</span>
-<time class="imm-comment__date" datetime="02.02.2026">02.02.2026</time>
+<time class="imm-comment__date" datetime="2026-02-02">02.02.2026</time>
 </div>
 </header>
 <div class="imm-comment__body">Можно применять при онкологии после операции плохо заживляются   швы. гнойного отделяемого нет</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../posleoperatsionnye-shvy?route=cms/comment.add&amp;parent_id=2109&amp;comment_token=7dba162d2a18ccf781b3ffe4bdd445db">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../posleoperatsionnye-shvy?route=cms/comment.reply&amp;parent_id=2109">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="2109">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-2109">
-<div id="reply-2109-0"></div>
-<button class="d-none" data-oc-target="#reply-2109-0" data-oc-toggle="refresh" id="button-refresh-2109" type="button" value="../../posleoperatsionnye-shvy?route=cms/comment.reply&amp;parent_id=2109"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2026-02-02">02.02.2026</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте!<br/>
+При онкологических заболеваниях фонирование не проводится в области злокачественного новообразования и послеоперационного рубца, так как это относится к частным противопоказаниям. В Вашей ситуации рекомендуем обратиться за консультацией к лечащему врачу.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1760">
@@ -579,19 +589,31 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="22.05.2023">22.05.2023</time>
+<time class="imm-comment__date" datetime="2023-05-22">22.05.2023</time>
 </div>
 </header>
-<div class="imm-comment__body">Здравствуйте. Можно ли использовать Витафон на послеожоговом рубце  3-х летнему ребенку? Частота применения? </div>
+<div class="imm-comment__body">Здравствуйте. Можно ли использовать Витафон на послеожоговом рубце  3-х летнему ребенку? Частота применения?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../posleoperatsionnye-shvy?route=cms/comment.add&amp;parent_id=1760&amp;comment_token=7dba162d2a18ccf781b3ffe4bdd445db">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../posleoperatsionnye-shvy?route=cms/comment.reply&amp;parent_id=1760">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1760">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1760">
-<div id="reply-1760-0"></div>
-<button class="d-none" data-oc-target="#reply-1760-0" data-oc-toggle="refresh" id="button-refresh-1760" type="button" value="../../posleoperatsionnye-shvy?route=cms/comment.reply&amp;parent_id=1760"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2023-05-25">25.05.2023</time>
+</div>
+</header>
+<div class="imm-comment__body">Аппараты серии “Витафон” рекомендованы  в комплексном лечении детей  с  ожогами и при реабилитации их последствий (рубцов ,  контрактур). <br/>
+Фонирование  можно проводить как на открытых участках послеожоговых рубцов, так    и через   повязку, при наложении мазей, например, гель  Контратубекс.  Процедуры  проводят 2-4  раза в сутки по  предложенной схеме в «Методики  фонирования» к аппарату. <br/>
+По срокам: полная эволюция гипертрофических рубцов  длительный процесс  и может по времени занять от 6 и более месяцев ( зависит от формы, площади рубца).</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1679">
@@ -599,24 +621,38 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="16.12.2022">16.12.2022</time>
+<time class="imm-comment__date" datetime="2022-12-16">16.12.2022</time>
 </div>
 </header>
 <div class="imm-comment__body">Какие противопоказания к фонированию?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../posleoperatsionnye-shvy?route=cms/comment.add&amp;parent_id=1679&amp;comment_token=7dba162d2a18ccf781b3ffe4bdd445db">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../posleoperatsionnye-shvy?route=cms/comment.reply&amp;parent_id=1679">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1679">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1679">
-<div id="reply-1679-0"></div>
-<button class="d-none" data-oc-target="#reply-1679-0" data-oc-toggle="refresh" id="button-refresh-1679" type="button" value="../../posleoperatsionnye-shvy?route=cms/comment.reply&amp;parent_id=1679"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2022-12-19">19.12.2022</time>
+</div>
+</header>
+<div class="imm-comment__body">Общие противопоказания  https://immunitet.org/pribor-vitafon-protivopokazaniya;<br/>
+Местные противопоказания:<br/>
+  острые гнойно-воспалительные процессы, при которых не проведена адекватная хирургическая обработка гнойного очага и не обеспечен эффективный отток экссудата;<br/>
+  нарастание воспалительных явлений в зоне гнойно-воспалительного очага;<br/>
+  склонность к кровотечениям из раны;<br/>
+  тромбофлебиты вен  или угроза их возникновения.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 </div>
 </div>
-<button class="d-none" data-oc-target="#comment-0" data-oc-toggle="refresh" id="button-refresh" type="button" value="../../posleoperatsionnye-shvy?route=cms/comment.list&amp;page=1"></button>
 </div>
 </div>
 </div>

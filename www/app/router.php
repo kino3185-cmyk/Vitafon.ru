@@ -229,6 +229,10 @@ function load_page($path, $page_no)
     } else {
         $page['main'] = file_get_contents($dir . '/main' . $suffix . '.html');
         $page['mtime'] = max($page['mtime'], filemtime($dir . '/main' . $suffix . '.html'));
+        if ($page['type'] === 'store-category') {
+            // фильтр по заболеваниям лежит отдельным файлом (п. 78)
+            $page['mtime'] = max($page['mtime'], filemtime(ROOT . '/content/apparaty-filter.json'));
+        }
         // {{part:тип/имя}} — кусок, одинаковый у всех страниц этого типа (templates/parts)
         $page['main'] = preg_replace_callback('/\{\{part:([a-z0-9\/-]+)\}\}\n?/', function ($m) {
             return file_get_contents(ROOT . '/templates/parts/' . $m[1] . '.html');

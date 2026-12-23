@@ -293,7 +293,7 @@
 <h3 class="imm-comment-write__title" id="imm-comment-write-title">Написать комментарий</h3>
 <p class="imm-comment-write__lead">Мы проверим текст перед публикацией.</p>
 </div>
-<form action="{{B}}/pribor-vitafon-protivopokazaniya?route=cms/comment.add&amp;comment_token=a9a624187b50d5a9694b6ad798265b98" class="imm-comment-form" id="form-comment" novalidate="">
+<form action="{{B}}/?route=cms/comment.add" class="imm-comment-form" method="post" id="form-comment" novalidate="">
 <div class="imm-comment-write__fields">
 <div class="imm-comment-field imm-comment-field--name">
 <label for="input-author">Ваше имя</label>
@@ -312,19 +312,7 @@
 <span class="imm-comment-notice__text"></span>
 </div>
 <div class="imm-comment-write__footer">
-<div class="imm-comment-captcha">
-<label class="imm-comment-captcha__label" for="input-captcha">Подтверждение</label>
-<div class="imm-comment-captcha__box">
-<div class="imm-comment-captcha__visual">
-<img alt="Символы с картинки" class="imm-comment-captcha__image" height="48" id="comment-captcha-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="168"/>
-<button aria-label="Обновить код" class="imm-comment-captcha__refresh" data-captcha-refresh="comment-captcha-img" type="button">
-<svg aria-hidden="true" focusable="false" height="18" viewbox="0 0 24 24" width="18"><path d="M17.65 6.35A7.958 7.958 0 0012 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08a5.99 5.99 0 01-5.65 4c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z" fill="currentColor"></path></svg>
-</button>
-</div>
-<input autocapitalize="off" autocomplete="off" class="imm-comment-captcha__input" id="input-captcha" maxlength="6" name="captcha" placeholder="Введите код" spellcheck="false" type="text" value=""/>
-</div>
-<div class="imm-comment-error" id="error-captcha"></div>
-</div>
+<input aria-hidden="true" autocomplete="off" class="imm-newsletter-honeypot" name="website" tabindex="-1" type="text"/>
 <button class="imm-comment-submit" id="button-comment" type="submit">Отправить комментарий</button>
 </div>
 </form>
@@ -333,31 +321,42 @@
 <div class="imm-comments__list-head">
 <div aria-label="Сортировка" class="imm-comment-sort" role="group">
 <div class="imm-comment-sort__options">
-<button aria-pressed="false" class="imm-comment-sort__option" data-sort-href="{{B}}/nauchnaya_osnova/pribor-vitafon-protivopokazaniya?route=cms/comment.list&amp;sort=date_added&amp;order=ASC" type="button">Сначала старые</button>
-<button aria-pressed="true" class="imm-comment-sort__option is-active" data-sort-href="{{B}}/nauchnaya_osnova/pribor-vitafon-protivopokazaniya?route=cms/comment.list&amp;sort=date_added&amp;order=DESC" type="button">Сначала новые</button>
+<button aria-pressed="false" class="imm-comment-sort__option" type="button">Сначала старые</button>
+<button aria-pressed="true" class="imm-comment-sort__option is-active" type="button">Сначала новые</button>
 </div>
 </div>
 </div>
-<div id="comment"><div data-refresh="{{B}}/pribor-vitafon-protivopokazaniya?route=cms/comment.list&amp;page=1" id="comment-0">
+<div id="comment"><div id="comment-0">
 <div class="imm-comment-list">
 <article class="imm-comment" id="comment-2049">
 <header class="imm-comment__head">
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="25.11.2025">25.11.2025</time>
+<time class="imm-comment__date" datetime="2025-11-25">25.11.2025</time>
 </div>
 </header>
 <div class="imm-comment__body">Здравствуйте.Скажите пожалуйста можно ли формировать коленный сустав с введёной геаулорованной кислотой?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../pribor-vitafon-protivopokazaniya?route=cms/comment.add&amp;parent_id=2049&amp;comment_token=a9a624187b50d5a9694b6ad798265b98">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../pribor-vitafon-protivopokazaniya?route=cms/comment.reply&amp;parent_id=2049">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="2049">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-2049">
-<div id="reply-2049-0"></div>
-<button class="d-none" data-oc-target="#reply-2049-0" data-oc-toggle="refresh" id="button-refresh-2049" type="button" value="../../pribor-vitafon-protivopokazaniya?route=cms/comment.reply&amp;parent_id=2049"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2025-11-25">25.11.2025</time>
+</div>
+</header>
+<div class="imm-comment__body">Спасибо за Ваш вопрос. На сегодняшний день строгого запрета на проведение виброакустических процедур после внутрисуставных инъекций гиалуроновой кислоты нет.<br/>
+Указание о необходимости осторожности в инструкции связано не с выявленными рисками, а с тем, что специализированные клинические исследования по совместному применению Витафона и гиалуроновой кислоты не проводились. Соответственно, отсутствуют научные данные, позволяющие достоверно утверждать, усиливает или ослабляет виброакустическое воздействие эффективность введённой гиалуроновой кислоты.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-2006">
@@ -365,16 +364,12 @@
 <span aria-hidden="true" class="imm-comment__avatar">М</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Мона</span>
-<time class="imm-comment__date" datetime="08.06.2025">08.06.2025</time>
+<time class="imm-comment__date" datetime="2025-06-08">08.06.2025</time>
 </div>
 </header>
 <div class="imm-comment__body">Применила Витафон на акупунктурные точки китайских меридианов для похудения. Сразу понизился сахар и жир в крови. Советую диабетикам применить этот метод</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../pribor-vitafon-protivopokazaniya?route=cms/comment.add&amp;parent_id=2006&amp;comment_token=a9a624187b50d5a9694b6ad798265b98">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-2006">
-<div id="reply-2006-0"></div>
-<button class="d-none" data-oc-target="#reply-2006-0" data-oc-toggle="refresh" id="button-refresh-2006" type="button" value="../../pribor-vitafon-protivopokazaniya?route=cms/comment.reply&amp;parent_id=2006"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="2006">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-2005">
@@ -382,18 +377,14 @@
 <span aria-hidden="true" class="imm-comment__avatar">М</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Мона</span>
-<time class="imm-comment__date" datetime="08.06.2025">08.06.2025</time>
+<time class="imm-comment__date" datetime="2025-06-08">08.06.2025</time>
 </div>
 </header>
 <div class="imm-comment__body">Статья хорошая и все понятно, что нельзя применять Витафон при холестериновых бляшках.но вот мой опыт:<br/>
 
-Я лечила диабет 2 типа и гипертонии при моем ожирение, а сахар не понижался никак. Начала ставить на акупунктурные точки по китайской технологии для похудения(есть статьи в ОК и др). И о чудо! Сразу понизился сахар и липиды в крови по показаниям часов смарт китайских, и давление показывает норму уже месяц подряд. Причем часы фиксирует подъем сахара перед едой и после еды до 10,а потом падает через 2 часа до 4,2.решила проверить сдав анализы крови. Все подтвердилось, только не надо кушать очень жирное мясо и сало с маслом молочным после понижения липидов, чтобы не вернуться опять к нарушениям ЖКТ. </div>
+Я лечила диабет 2 типа и гипертонии при моем ожирение, а сахар не понижался никак. Начала ставить на акупунктурные точки по китайской технологии для похудения(есть статьи в ОК и др). И о чудо! Сразу понизился сахар и липиды в крови по показаниям часов смарт китайских, и давление показывает норму уже месяц подряд. Причем часы фиксирует подъем сахара перед едой и после еды до 10,а потом падает через 2 часа до 4,2.решила проверить сдав анализы крови. Все подтвердилось, только не надо кушать очень жирное мясо и сало с маслом молочным после понижения липидов, чтобы не вернуться опять к нарушениям ЖКТ.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../pribor-vitafon-protivopokazaniya?route=cms/comment.add&amp;parent_id=2005&amp;comment_token=a9a624187b50d5a9694b6ad798265b98">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-2005">
-<div id="reply-2005-0"></div>
-<button class="d-none" data-oc-target="#reply-2005-0" data-oc-toggle="refresh" id="button-refresh-2005" type="button" value="../../pribor-vitafon-protivopokazaniya?route=cms/comment.reply&amp;parent_id=2005"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="2005">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-1987">
@@ -401,19 +392,30 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="09.03.2025">09.03.2025</time>
+<time class="imm-comment__date" datetime="2025-03-09">09.03.2025</time>
 </div>
 </header>
 <div class="imm-comment__body">Здравствуйте. У меня выбухание дисков L2-L3, L3-L4, L5-S1, грыжа диска L4-L5 9 мм кзади, гемангиома Th12 5 мм. Возможно ли использовать для лечения Витафон, и если да, то на какой модели лучше остановиться?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../pribor-vitafon-protivopokazaniya?route=cms/comment.add&amp;parent_id=1987&amp;comment_token=a9a624187b50d5a9694b6ad798265b98">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../pribor-vitafon-protivopokazaniya?route=cms/comment.reply&amp;parent_id=1987">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1987">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1987">
-<div id="reply-1987-0"></div>
-<button class="d-none" data-oc-target="#reply-1987-0" data-oc-toggle="refresh" id="button-refresh-1987" type="button" value="../../pribor-vitafon-protivopokazaniya?route=cms/comment.reply&amp;parent_id=1987"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2025-03-25">25.03.2025</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте! Аппараты Витафон могут использоваться в комплексной терапии при заболеваниях позвоночника, включая протрузии и грыжи межпозвонковых дисков. Фонирование способствует улучшению микроциркуляции, снижению отека и воспаления, а также ускорению регенерации тканей.<br/>
+Для решения ваших задач рекомендуем обратить внимание на модель Витафон-5 для позвоночника.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1955">
@@ -421,19 +423,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">С</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Сергей</span>
-<time class="imm-comment__date" datetime="26.12.2024">26.12.2024</time>
+<time class="imm-comment__date" datetime="2024-12-26">26.12.2024</time>
 </div>
 </header>
-<div class="imm-comment__body">Делал операцию в. С. А. Можно ли пользоваться аппаратом </div>
+<div class="imm-comment__body">Делал операцию в. С. А. Можно ли пользоваться аппаратом</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../pribor-vitafon-protivopokazaniya?route=cms/comment.add&amp;parent_id=1955&amp;comment_token=a9a624187b50d5a9694b6ad798265b98">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../pribor-vitafon-protivopokazaniya?route=cms/comment.reply&amp;parent_id=1955">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1955">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1955">
-<div id="reply-1955-0"></div>
-<button class="d-none" data-oc-target="#reply-1955-0" data-oc-toggle="refresh" id="button-refresh-1955" type="button" value="../../pribor-vitafon-protivopokazaniya?route=cms/comment.reply&amp;parent_id=1955"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2024-12-28">28.12.2024</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте. Уточните, какую операцию делали и для чего планируете использовать аппарат?</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1938">
@@ -441,16 +453,12 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="09.11.2024">09.11.2024</time>
+<time class="imm-comment__date" datetime="2024-11-09">09.11.2024</time>
 </div>
 </header>
 <div class="imm-comment__body">Здравствуйте,  можно использовать Витафон если находишься на диализе почки не работают вообще ХПН</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../pribor-vitafon-protivopokazaniya?route=cms/comment.add&amp;parent_id=1938&amp;comment_token=a9a624187b50d5a9694b6ad798265b98">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-1938">
-<div id="reply-1938-0"></div>
-<button class="d-none" data-oc-target="#reply-1938-0" data-oc-toggle="refresh" id="button-refresh-1938" type="button" value="../../pribor-vitafon-protivopokazaniya?route=cms/comment.reply&amp;parent_id=1938"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1938">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-1915">
@@ -458,19 +466,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="27.07.2024">27.07.2024</time>
+<time class="imm-comment__date" datetime="2024-07-27">27.07.2024</time>
 </div>
 </header>
-<div class="imm-comment__body">Здравствуйте, был перелом позвоночника с ушибом см, стоит металлоконструкция можно ли пользоватся аппаратом? </div>
+<div class="imm-comment__body">Здравствуйте, был перелом позвоночника с ушибом см, стоит металлоконструкция можно ли пользоватся аппаратом?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../pribor-vitafon-protivopokazaniya?route=cms/comment.add&amp;parent_id=1915&amp;comment_token=a9a624187b50d5a9694b6ad798265b98">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../pribor-vitafon-protivopokazaniya?route=cms/comment.reply&amp;parent_id=1915">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1915">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1915">
-<div id="reply-1915-0"></div>
-<button class="d-none" data-oc-target="#reply-1915-0" data-oc-toggle="refresh" id="button-refresh-1915" type="button" value="../../pribor-vitafon-protivopokazaniya?route=cms/comment.reply&amp;parent_id=1915"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2024-08-20">20.08.2024</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте. При наличии металлоконструкций можно использовать аппарат, это не является противопоказанием.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1849">
@@ -478,21 +496,32 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="17.02.2024">17.02.2024</time>
+<time class="imm-comment__date" datetime="2024-02-17">17.02.2024</time>
 </div>
 </header>
 <div class="imm-comment__body">В анамнезе РМЖ, ремиссия более 5 лет. Есть ли противопоказания ?<br/>
 
 Хотелось бы уточнить, можно ли проводить фонированиеи при других онкозаболеваниях, если они в прошлом.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../pribor-vitafon-protivopokazaniya?route=cms/comment.add&amp;parent_id=1849&amp;comment_token=a9a624187b50d5a9694b6ad798265b98">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../pribor-vitafon-protivopokazaniya?route=cms/comment.reply&amp;parent_id=1849">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1849">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1849">
-<div id="reply-1849-0"></div>
-<button class="d-none" data-oc-target="#reply-1849-0" data-oc-toggle="refresh" id="button-refresh-1849" type="button" value="../../pribor-vitafon-protivopokazaniya?route=cms/comment.reply&amp;parent_id=1849"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2024-03-27">27.03.2024</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте.<br/>
+Вам нужно проконсультироваться с Вашим лечащим врачом. Если физиотерапия Вам противопоказана, пользоваться аппаратом не рекомендовано.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1818">
@@ -500,19 +529,30 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="12.12.2023">12.12.2023</time>
+<time class="imm-comment__date" datetime="2023-12-12">12.12.2023</time>
 </div>
 </header>
-<div class="imm-comment__body">Убрали фаланги большого пальца-рана не заживает, сахарный диабет. Ещё гемодиализ 3 раза в неделю делают. Можно ли пользоваться витафоном чтобы зажила рана на ноге? </div>
+<div class="imm-comment__body">Убрали фаланги большого пальца-рана не заживает, сахарный диабет. Ещё гемодиализ 3 раза в неделю делают. Можно ли пользоваться витафоном чтобы зажила рана на ноге?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../pribor-vitafon-protivopokazaniya?route=cms/comment.add&amp;parent_id=1818&amp;comment_token=a9a624187b50d5a9694b6ad798265b98">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../pribor-vitafon-protivopokazaniya?route=cms/comment.reply&amp;parent_id=1818">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1818">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1818">
-<div id="reply-1818-0"></div>
-<button class="d-none" data-oc-target="#reply-1818-0" data-oc-toggle="refresh" id="button-refresh-1818" type="button" value="../../pribor-vitafon-protivopokazaniya?route=cms/comment.reply&amp;parent_id=1818"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2023-12-15">15.12.2023</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте. Можно пробовать.  Фонирование рекомендуем проводить по методике  «Дополнительная схема для лечения и профилактики диабетической ангиопатии ног (диабетической стопы). « Методика представлена в инструкциях к  аппаратам  Витафон, Витафон-Т, Витафон-2  и Витафон-5.<br/>
+Непосредственно область поражения (рану) НЕ ФОНИРУЮТ. Фонируют здоровую область на расстоянии 1-2 см  по краям раны или по краям пораженной области.  По мере  заживления приближают виброфоны.  Желательно выполнять фонирование  4 раза в сутки.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1739">
@@ -520,35 +560,826 @@
 <span aria-hidden="true" class="imm-comment__avatar">М</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Марина Пирогова</span>
-<time class="imm-comment__date" datetime="06.04.2023">06.04.2023</time>
+<time class="imm-comment__date" datetime="2023-04-06">06.04.2023</time>
 </div>
 </header>
 <div class="imm-comment__body">8 лет назад была удалена злокачественная опухоль на груди, можно ли пользваться витафоном?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../pribor-vitafon-protivopokazaniya?route=cms/comment.add&amp;parent_id=1739&amp;comment_token=a9a624187b50d5a9694b6ad798265b98">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../pribor-vitafon-protivopokazaniya?route=cms/comment.reply&amp;parent_id=1739">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1739">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1739">
-<div id="reply-1739-0"></div>
-<button class="d-none" data-oc-target="#reply-1739-0" data-oc-toggle="refresh" id="button-refresh-1739" type="button" value="../../pribor-vitafon-protivopokazaniya?route=cms/comment.reply&amp;parent_id=1739"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2023-04-12">12.04.2023</time>
+</div>
+</header>
+<div class="imm-comment__body">Фонирование возможно применять только через длительное время после операции (при отсутствии прогрессирования опухолевого процесса и метастазирования) и только после консультации с врачом для лечения сопутствующих заболеваний.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-1677">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2022-12-12">12.12.2022</time>
+</div>
+</header>
+<div class="imm-comment__body">Через сколько наступает эффект от витафон при грыже и протрузии шейного отдела позвоночника?</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1677">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2022-12-21">21.12.2022</time>
+</div>
+</header>
+<div class="imm-comment__body">Все очень индивидуально.   Эффект от фонирования зависит от  многих факторов: возраста, массы тела, образа жизни, тяжести и продолжительности заболевания, характера  грыжи (размера, локализации), регулярность процедур фонирования, от полноты принятых мер по защите от действия повреждающих факторов и много чего еще.  Эффект пропорционален количеству процедур в день. Последействие от одной процедуры фонирования сохраняется 2 часа. Поэтому в первые 2 - 4 месяца фонирование проводят 3-4 раза в сутки, затем переходят на поддерживающие процедуры 2-3 раза в сутки. Первичная реабилитация — 3 месяца. Реабилитация до полного устранения проблемы длится 1- 2 года.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-1313">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">А</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Анатолий</span>
+<time class="imm-comment__date" datetime="2021-05-24">24.05.2021</time>
+</div>
+</header>
+<div class="imm-comment__body">Аппаратом пользуюсь 20 лет. Если подключу к двум виброфона ещё два, то аппарат будет работать как витафон5.....?</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1313">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2021-05-25">25.05.2021</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте! К сожалению, нет, аппарат "Витафон" (первая модель) не предусматривает подключение дополнительных виброфонов. Такая возможность реализована только в аппаратах "Витафон-5" и "Витафон-2", либо можно использовать еще один аппарат "Витафон" или "Витафон-Т", и тогда можно будет воздействовать сразу четырьмя виброфонами.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-1312">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">А</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Анатолий</span>
+<time class="imm-comment__date" datetime="2021-05-24">24.05.2021</time>
+</div>
+</header>
+<div class="imm-comment__body">Я имею витафон и пользуюсь им уже 20 лет.  Если я приобрету <br/>
+два дополнительных виброфона, и подключу их к имеющимся в аппарате, то такой витафон будет как витафон5 ?<br/>
+ дополнительные</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1312">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-1285">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Н</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Наталья</span>
+<time class="imm-comment__date" datetime="2021-04-21">21.04.2021</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте! Применяю вф при простудах, головных болях - всегда помогает. Спасибо огромное! У сына недавно случились судороги, подозрение на эпилепсию, можно ли использовать вф при таком заболевании?</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1285">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2021-04-21">21.04.2021</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте! Очень рады, что Вам помогает аппарат! К сожалению, исследования по применению аппарата при судорогах и эпилепсии не проводились и поэтому методики лечения по данным проблемам отсутствуют. Можем только рекомендовать попробовать методику общей ресурсной поддержки организма (ОРПО), при условии отсутствия противопоказаний.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-1159">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">А</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Александр</span>
+<time class="imm-comment__date" datetime="2020-11-04">04.11.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">Пользуюсь Витафоном более 25 лет.Есть и книга Вячеслава Фёдорова,которая уже развалилась по листочкам. Убеждён в реальной эффективности лечения аппаратами этого типа,но не всегда хватает времени  и терпения пользоваться им,да и включателем прибора является розетка (не знаю так ли в новых модификациях),что в большинстве случаев не удобно.Желательно иметь вкл./выкл. на приборе или рядом.Было бы неплохо в комплекте иметь манжеты для расположения виброфонов в труднодоступных местах,т.к. в преклоном воэрасте без посторонней помощи установить их невозможно.Витафолн за этот период менял всего 1 раз бесплатно по акции.Спасибо,очень доволен! Мне 75,с Вашим аппаратом надеюсь ещё поскрипеть.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1159">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2020-11-05">05.11.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте! Очень рады, что аппарат приносит Вам пользу! Новые модели более удобны в применении, а такие модели как: "Витафон-2" и "Витафон-5" позволяют сократить время процедуры в 2 раза. Также имеются манжеты для фиксации виброфонов на теле. Обращайтесь к нам, если что-нибудь потребуется!</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-1132">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2020-10-22">22.10.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">здравствуйте,можно ли пользоваться витафоном  для лечения болях в пояснице ,у меня грыжа ,но есть миома?</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1132">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2020-10-22">22.10.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте! Для получения консультации по применению аппаратов "Витафон" и индивидуальной корректировки методики фонирования позвоните, пожалуйста, по телефону горячей линии производителя или закажите обратный звонок на сайте, или напишите нам в чат.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-1122">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Е</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Евгения</span>
+<time class="imm-comment__date" datetime="2020-10-17">17.10.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">я пользовалась аппаратом витафон на шейном отделе после чего у меня подымалось давление сейчас хотелось бы попробовать на кисти рук  мне 82 года имею диабет 2 типа и гипертонию 2 и не знаю что делать</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1122">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2020-10-17">17.10.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте!  Для получения консультации по применению аппаратов "Витафон" и индивидуальной корректировки методики фонирования, закажите, пожалуйста, звонок на сайте, напишите нам в чат или позвоните по телефону горячей линии производителя.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-1051">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2020-07-25">25.07.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">Наличие камней в предстательной железе не является противопоказанием применения данного прибора?</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1051">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2020-07-27">27.07.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">В данном случае фонирование области простаты не производится – вместо этого виброфоны устанавливаются симметрично на ПЛУ - паховые лимфатические узлы (методика фонирования при калькулезном простатите), то есть это скорее поддерживающие процедуры, а не лечение.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-922">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Я</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Яна</span>
+<time class="imm-comment__date" datetime="2020-03-13">13.03.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">Доброго Вам дня. Подскажите пожалуйста можно ли использовать этот чудо аппарат при заболевании щитовидной железы: узловой токсический зомб, и после 2х перенесённых инфарктов? А также поможет ли этот аппарат убрать хронический болевой синдром пояснично-крестового отдела позвоночника?Мама не может ходить из-за боли, одна нога находится в плохом состоянии. Заранее благодарна за консультативную помощь.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="922">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2020-03-13">13.03.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте, Яна! При заболеваниях щитовидной железы виброфоны аппарата "Витафон" не устанавливаются на область щитовидной железы, так как отсутствуют исследования применения аппарата при заболеваниях щитовидной железы. При послеинфарктном состоянии аппарат может помочь быстрее восстановиться, а также помочь снять болевой синдром в позвоночнике в составе комплексного лечения, если нет других противопоказаний.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-843">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2020-01-03">03.01.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">Можно ли применить Витафон при рассеянном склерозе?</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="843">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2020-01-03">03.01.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">Рассеянный склероз не является противопоказанием. При этом методика лечения рассеянного склероза аппаратом Витафон отсутствует. В данном случае можно применять методику общей ресурсной поддержки организма (ОРПО).</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-762">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2019-10-23">23.10.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Подскажите пожалуйста, можно ли после операции при удаления пальца на диабетической стопе пользоваться витафоном</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="762">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2019-10-24">24.10.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Можно и нужно! Подробнее читайте здесь - https://www.vitafon.ru/vitafon-dlya-zdorovya/vitafon-dlya-uluchsheniya-estestvennoy-regulyatsii/diabeticheskaya-stopa-lechenie-oslozhneniy-i-profilaktika/</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-725">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">А</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">алексей</span>
+<time class="imm-comment__date" datetime="2019-09-15">15.09.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">возможно ли использование витафона,если восемь лет назад адалена одна почка из-за поражения её злокачественной опухолью ?.Рецидивов нет</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="725">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2019-09-15">15.09.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Противопоказанием является только наличие злокачественного образования.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-670">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">А</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Александр Иванович Ильин</span>
+<time class="imm-comment__date" datetime="2019-05-13">13.05.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Добрый день.<br/>
+ Мой диагноз: распространенный остеохондроз с преимущественным поражением поясничного отдела позвоночника. Спондилоартроз.Деформирующий спондилез. Грыжа м/диска L3/L4,L4/L5. Протрузия м/диска L2/L3. Стеноз позвоночного канала на уровне L3-L4. Гемангиома L1 позвонка (без признаков агрессивности,размером 1,8х2,6х1,48 см). Вертеброгенная люмбоишалгия справа. Исходя из ваших рекомендаций не устанавливать виброфоны ближе 10 см к гемангиоме, я не смогу использовать  Витафон-5  + Матрац ОРПО так, как все восемь виброфонов поясной манжеты Матраца ОРПО находятся примерно на  растоянии 10 см  от позвонка L1. Так ли это?</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="670">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2019-05-13">13.05.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте! Вы можете отключить каждый отдельный модуль в Матраце ОРПО, чтобы не воздействовать на гемангиому, либо передвинуть виброфоны.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-613">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">З</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Зинаида</span>
+<time class="imm-comment__date" datetime="2019-02-14">14.02.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Пользовалась Витафоном более двадцати лет, но, к сожалению, перестал "гудеть". После сложнейшего перелома чуть ниже колена обошлось без гипса. Помог Витафон. Травматолог сказал :"Для своего случая ты слишком быстро реабилитировалась". Теперь "гудю" колено и тазобедренный сустав. Правда, не регулярно. Полегчает и забываю. Нет слов, чтобы выразить благодарность изобретателю и производителям. Если не отремонтируют, куплю новый</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="613">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-602">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">А</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Анохина Нина Павловна</span>
+<time class="imm-comment__date" datetime="2019-01-25">25.01.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Можно ли применять этот прибор при аутоимунном заболевании щитавидной железы? И еще как узнать что имеются тромбы?Страдаю шейным отделом позвоночника. Шум  в ушах.Еще работаю .Приходится носить тяжести. Вечером нахожусь в полусогнутом состоянии пока не  разайдусь.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="602">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2019-01-25">25.01.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Аутоиммунные заболевания щитовидной железы не являются противопоказанием к применению аппарата "Витафон", но воздействие на область щитовидной железы лучше не осуществлять, либо осуществлять под контролем изменений в ней. По поводу наличия тромбов нужно обратиться к врачу и провести соответствующее обследование.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-579">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2019-01-15">15.01.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Можно ли пользоваться при пупочной грыже</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="579">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2019-01-15">15.01.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Пупочная грыжа не является противопоказанием.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-533">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Н</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Надежда</span>
+<time class="imm-comment__date" datetime="2018-11-25">25.11.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">У меня 2 грыжи на шее и протрузия. Можно ли использовать ВФ?</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="533">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-11-25">25.11.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Да, если нет других противопоказаний.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-513">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">С</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">саиткулова</span>
+<time class="imm-comment__date" datetime="2018-11-03">03.11.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">можно ли лечить коленный сустав витафоном еслиесть имплантант тазобедренного сустава</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="513">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-11-03">03.11.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Да, если нет других противопоказаний.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-501">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Ж</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">жарикова мария</span>
+<time class="imm-comment__date" datetime="2018-10-26">26.10.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">У меня на позваночнике гемангиома и она растёт , но и очень болят колени и локти ,что вы посоветуете .</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="501">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-10-26">26.10.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Непосредственно на область гемангиомы устанавливать виброфоны не рекомендуется! Можете устанавливать виброфоны на расстоянии 10 см от гемангиомы. Это не помешает вам осуществлять лечение аппаратом Витафон коленей и локтей, если у вас артрит или артроз, и нет других противопоказаний.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-466">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Т</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Тамара</span>
+<time class="imm-comment__date" datetime="2018-10-06">06.10.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Заинтерисовал аппарат Витафон, т.к. сейчас я лечусь по поводу грыжи поясничнокрестцового отдела позвоночника, но у меня в анамнезе есть кисты почек и печени и жкб, поэтому возникает вопрос, можно ли мне пользоваться данным прибором.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="466">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-10-06">06.10.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Кисты не являются противопоказанием для применения медицинского аппарата "Витафон".</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-408">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2018-06-18">18.06.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">В точках П и МП датчики держать руками или как-то крепятся???</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="408">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-06-18">18.06.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Можно руками или специальной фиксирующей комбинированной (урологической) манжетой - https://immunitet.org/tovary_zdorovia/dopolnenia_vitafon/manzheta_fiksiruyushhaya_kombinirovannaya</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-337">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">М</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">мария</span>
+<time class="imm-comment__date" datetime="2018-04-28">28.04.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">я прочла про витафон , лечение- написано очень эффективный метод! . Но можно ли после  операции на сердце , у меня было 2 операции стентирование и инфаркт- напишите ,  если можно , то я приобрету этот аппарат</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="337">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-04-28">28.04.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте! В случае с сердцем противопоказанием является только наличие кардиостимулятора.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-283">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">ольга</span>
+<time class="imm-comment__date" datetime="2018-03-19">19.03.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">у меня генетическая тромбофилия пр инимаю антиагреганты можно ли мне пользоватся прибором   замучил гоноартроз и остеохондроз</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="283">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-03-19">19.03.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Необходимо убедиться, что опасного размера тромбов в зоне воздействия (сустав, область позвоночника, паховая область и почки) нет. Это может определить лечащий врач. В этом случае продолжая прием антиагрегантов и контролируя периодически параметры крови можно применять аппарат “Витафон”.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-281">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">А</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Анатолий</span>
+<time class="imm-comment__date" datetime="2018-03-16">16.03.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">.Статья написана прекрасно, на высоком научном уровне, доказательно и абсолютно доступно для любого грамотного человека. Такое изложение медицинских проблем можно считать просто эталонным</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="281">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">В</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Витайб</span>
+<time class="imm-comment__date" datetime="2018-04-13">13.04.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Чудесная статья очень всё понятно и аргументировано.Питерским учёным и врачам честь и хвала.Я искренне рад за наших Корифеев .</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-280">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">А</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Анатолий</span>
+<time class="imm-comment__date" datetime="2018-03-16">16.03.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">!   Я начал пользоваться прибором более 20 лет назад. Кстати, после небольшого ремонта излучателя он работоспособен до сих пор. Результаты, особенно при острых состояниях (простуда, боли в спине и т.п.) были очень хорошими. Какое-то время применял ВФ и для предупреждения развития аденомы, но прекратил из-за наличия хронического лимфолейкоза, с которым живу уже 15 лет. Думаю, что использование ВФ не ухудшило бы моего состояния, но экспериментировать на себе не всегда приятно. Сейчас мне 85, в связи с проблемами мочеиспускания обратился в одну из клиник Спб, где воздействовали на аденому прибором, не упомянутым в статье (название его я не смог выяснить, но подозреваю, что принцип тот же, что у ВФ, виброакустический).  Одновременно был назначен прием витапроста и альфа-адреноблокаторов. Ноктурия снизилась с 4-5 до 1-2, а размер ПЖ с 36 см3 до 24 см3.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="280">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">А</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Алла</span>
+<time class="imm-comment__date" datetime="2024-11-28">28.11.2024</time>
+</div>
+</header>
+<div class="imm-comment__body">Можно применять аппарат при миастении Грависа?</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-239">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">М</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Мария</span>
+<time class="imm-comment__date" datetime="2018-02-19">19.02.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Спасибо за такую полную информацию  о действии прибора. Хотелось бы  опробовать его  действие  в условиях  медучреждения, а потом  по результатам купить в пользование. Тем более есть реальная проблема -  гипертония, лечение которой сразу покажет эффективность прибора.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="239">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-02-19">19.02.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Аппарат имеется в некоторых медицинских учреждениях (в стационарах) в Москве и Санкт-Петербурге, там, где в основном проводились исследования. Однако специфика применения аппарата заключается в длительном его применении не менее 2 раз в день, а это означает, что практически невозможно посещать процедурный кабинет 2-3 раза в день на протяжении недель, месяцев, а иногда и лет (в зависимости от тяжести заболевания). Поэтому аппарат преимущественно применяется в домашних условиях, что намного удобнее, чем постоянно ходить в поликлинику.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-203">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">З</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Захар</span>
+<time class="imm-comment__date" datetime="2018-02-01">01.02.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Все очень интересно и здорово.Хотелось бы знать можно ли использовать ВИТАФОН при лимфолейкозе.Врач гематолог не разрешает,но мне 82 года и любая операция противопоказана,а мочеиспускание ухудшается прямо на глазах.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="203">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-02-01">01.02.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">К сожалению, это злокачественное заболевание и является противопоказанием к применению аппаратов Витафон, так как еще не были проведены соответствующие исследования применения аппаратов при наличии злокачественных онкологических заболеваний.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-77">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">И</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Ирина</span>
+<time class="imm-comment__date" datetime="2017-10-15">15.10.2017</time>
+</div>
+</header>
+<div class="imm-comment__body">Спасибо за подробное объяснение!</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="77">Ответить</button>
 </div>
 </article>
 </div>
-<div class="imm-comment-pagination">
-<div class="imm-comment-pagination__pages"><ul class="pagination">
-<li class="page-item active"><span class="page-link">1</span></li>
-<li class="page-item"><a class="page-link" href="{{B}}/nauchnaya_osnova/pribor-vitafon-protivopokazaniya?route=cms/comment.list&amp;page=2">2</a></li>
-<li class="page-item"><a class="page-link" href="{{B}}/nauchnaya_osnova/pribor-vitafon-protivopokazaniya?route=cms/comment.list&amp;page=3">3</a></li>
-<li class="page-item"><a class="page-link" href="{{B}}/nauchnaya_osnova/pribor-vitafon-protivopokazaniya?route=cms/comment.list&amp;page=4">4</a></li>
-<li class="page-item"><a class="page-link" href="{{B}}/nauchnaya_osnova/pribor-vitafon-protivopokazaniya?route=cms/comment.list&amp;page=2">&gt;</a></li>
-<li class="page-item"><a class="page-link" href="{{B}}/nauchnaya_osnova/pribor-vitafon-protivopokazaniya?route=cms/comment.list&amp;page=4">&gt;|</a></li>
-</ul></div>
-<div class="imm-comment-pagination__results">Показано 1–10 из 38 (4 страниц)</div>
+<button class="imm-comment-more" type="button">Показать еще комментарии</button>
 </div>
-</div>
-<button class="d-none" data-oc-target="#comment-0" data-oc-toggle="refresh" id="button-refresh" type="button" value="../../pribor-vitafon-protivopokazaniya?route=cms/comment.list&amp;page=1"></button>
 </div>
 </div>
 </div>

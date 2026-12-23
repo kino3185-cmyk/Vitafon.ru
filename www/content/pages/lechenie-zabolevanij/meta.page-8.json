@@ -6,7 +6,7 @@
  "ld": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://immunitet.org/#organization\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://immunitet.org/image/data/2immunitet-org-logotype.png\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://immunitet.org/#website\",\"name\":\"Иммунитет\",\"url\":\"https://immunitet.org/\",\"inLanguage\":\"ru-ru\",\"publisher\":{\"@id\":\"https://immunitet.org/#organization\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://immunitet.org/poisk?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}</script><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://immunitet.org/lechenie-zabolevanij?page=8#webpage\",\"url\":\"https://immunitet.org/lechenie-zabolevanij?page=8\",\"name\":\"Лечение заболеваний\",\"description\":\"Статьи о симптомах, диагностике, профилактике и лечении заболеваний. Материалы врачей и исследователей на сайте Иммунитет.орг.\",\"inLanguage\":\"ru-ru\",\"isPartOf\":{\"@id\":\"https://immunitet.org/#website\"},\"about\":{\"@id\":\"https://immunitet.org/#organization\"}}</script>",
  "cards": [
   {
-   "href": "{{B}}/lechenie-zabolevanij/testovaya_statia",
+   "href": "{{B}}/lechenie-zabolevanij/vosstanovlenie-posle-pereloma",
    "section_id": "57",
    "date": "обновлено 28.09.2026",
    "datetime": "",

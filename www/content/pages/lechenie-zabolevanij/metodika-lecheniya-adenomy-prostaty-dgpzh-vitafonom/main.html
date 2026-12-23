@@ -269,7 +269,7 @@
 <h3 class="imm-comment-write__title" id="imm-comment-write-title">Написать комментарий</h3>
 <p class="imm-comment-write__lead">Мы проверим текст перед публикацией.</p>
 </div>
-<form action="{{B}}/metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.add&amp;comment_token=fe04e911530f4a6b83897f6e4700af2a" class="imm-comment-form" id="form-comment" novalidate="">
+<form action="{{B}}/?route=cms/comment.add" class="imm-comment-form" method="post" id="form-comment" novalidate="">
 <div class="imm-comment-write__fields">
 <div class="imm-comment-field imm-comment-field--name">
 <label for="input-author">Ваше имя</label>
@@ -288,19 +288,7 @@
 <span class="imm-comment-notice__text"></span>
 </div>
 <div class="imm-comment-write__footer">
-<div class="imm-comment-captcha">
-<label class="imm-comment-captcha__label" for="input-captcha">Подтверждение</label>
-<div class="imm-comment-captcha__box">
-<div class="imm-comment-captcha__visual">
-<img alt="Символы с картинки" class="imm-comment-captcha__image" height="48" id="comment-captcha-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="168"/>
-<button aria-label="Обновить код" class="imm-comment-captcha__refresh" data-captcha-refresh="comment-captcha-img" type="button">
-<svg aria-hidden="true" focusable="false" height="18" viewbox="0 0 24 24" width="18"><path d="M17.65 6.35A7.958 7.958 0 0012 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08a5.99 5.99 0 01-5.65 4c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z" fill="currentColor"></path></svg>
-</button>
-</div>
-<input autocapitalize="off" autocomplete="off" class="imm-comment-captcha__input" id="input-captcha" maxlength="6" name="captcha" placeholder="Введите код" spellcheck="false" type="text" value=""/>
-</div>
-<div class="imm-comment-error" id="error-captcha"></div>
-</div>
+<input aria-hidden="true" autocomplete="off" class="imm-newsletter-honeypot" name="website" tabindex="-1" type="text"/>
 <button class="imm-comment-submit" id="button-comment" type="submit">Отправить комментарий</button>
 </div>
 </form>
@@ -309,31 +297,41 @@
 <div class="imm-comments__list-head">
 <div aria-label="Сортировка" class="imm-comment-sort" role="group">
 <div class="imm-comment-sort__options">
-<button aria-pressed="false" class="imm-comment-sort__option" data-sort-href="{{B}}/lechenie-zabolevanij/metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.list&amp;sort=date_added&amp;order=ASC" type="button">Сначала старые</button>
-<button aria-pressed="true" class="imm-comment-sort__option is-active" data-sort-href="{{B}}/lechenie-zabolevanij/metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.list&amp;sort=date_added&amp;order=DESC" type="button">Сначала новые</button>
+<button aria-pressed="false" class="imm-comment-sort__option" type="button">Сначала старые</button>
+<button aria-pressed="true" class="imm-comment-sort__option is-active" type="button">Сначала новые</button>
 </div>
 </div>
 </div>
-<div id="comment"><div data-refresh="{{B}}/metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.list&amp;page=1" id="comment-0">
+<div id="comment"><div id="comment-0">
 <div class="imm-comment-list">
 <article class="imm-comment" id="comment-2002">
 <header class="imm-comment__head">
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="30.05.2025">30.05.2025</time>
+<time class="imm-comment__date" datetime="2025-05-30">30.05.2025</time>
 </div>
 </header>
-<div class="imm-comment__body">Почему не рекомендуют использовать витафон  при уровень ПСА  более 4) </div>
+<div class="imm-comment__body">Почему не рекомендуют использовать витафон  при уровень ПСА  более 4)</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.add&amp;parent_id=2002&amp;comment_token=fe04e911530f4a6b83897f6e4700af2a">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.reply&amp;parent_id=2002">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="2002">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-2002">
-<div id="reply-2002-0"></div>
-<button class="d-none" data-oc-target="#reply-2002-0" data-oc-toggle="refresh" id="button-refresh-2002" type="button" value="../../metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.reply&amp;parent_id=2002"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2025-06-17">17.06.2025</time>
+</div>
+</header>
+<div class="imm-comment__body">Уровень ПСА в крови является важным маркером состояния предстательной железы. При повышенном уровне ПСА существует вероятность наличия рака предстательной железы. В таких случаях использование аппарата Витафон противопоказано. Рекомендуется пройти обследование и проконсультироваться с врачом-урологом, прежде чем применять какие-либо физиотерапевтические методы, включая фонирование.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1976">
@@ -341,36 +339,43 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Газрат</span>
-<time class="imm-comment__date" datetime="19.02.2025">19.02.2025</time>
+<time class="imm-comment__date" datetime="2025-02-19">19.02.2025</time>
 </div>
 </header>
 <div class="imm-comment__body">При применении аппарата в начале учащаются походы в туалет.Нормально ли это?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.add&amp;parent_id=1976&amp;comment_token=fe04e911530f4a6b83897f6e4700af2a">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.reply&amp;parent_id=1976">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1976">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1976">
-<div id="reply-1976-0"></div>
-<button class="d-none" data-oc-target="#reply-1976-0" data-oc-toggle="refresh" id="button-refresh-1976" type="button" value="../../metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.reply&amp;parent_id=1976"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2025-02-25">25.02.2025</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте. <br/>
+При применении аппарата в начале может наблюдаться учащение походов в туалет. Это может быть нормальной реакцией организма, но важно уточнить некоторые детали. Проходили ли Вы медицинское обследование и какой диагноз Вам поставили? Какой у Вас возраст? По какой методике Вы проводите фонирование? При лечении аденомы на ранних стадиях такая реакция возможна. Также важно учитывать уровень ПСА (не должен быть более 4) и отсутствие противопоказаний. Рекомендуем проконсультироваться с врачом для более точной оценки Вашего состояния</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1971">
 <header class="imm-comment__head">
-<span aria-hidden="true" class="imm-comment__avatar"> </span>
+<span aria-hidden="true" class="imm-comment__avatar"></span>
 <div class="imm-comment__meta">
-<span class="imm-comment__author"> Олег </span>
-<time class="imm-comment__date" datetime="27.01.2025">27.01.2025</time>
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2025-01-27">27.01.2025</time>
 </div>
 </header>
 <div class="imm-comment__body">Да совершенно верно, информирован эначит вооружон</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.add&amp;parent_id=1971&amp;comment_token=fe04e911530f4a6b83897f6e4700af2a">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-1971">
-<div id="reply-1971-0"></div>
-<button class="d-none" data-oc-target="#reply-1971-0" data-oc-toggle="refresh" id="button-refresh-1971" type="button" value="../../metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.reply&amp;parent_id=1971"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1971">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-1723">
@@ -378,39 +383,84 @@
 <span aria-hidden="true" class="imm-comment__avatar">А</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Алексей</span>
-<time class="imm-comment__date" datetime="14.03.2023">14.03.2023</time>
+<time class="imm-comment__date" datetime="2023-03-14">14.03.2023</time>
 </div>
 </header>
 <div class="imm-comment__body">Добрый день, Глафира. Подскажите пожалуйста, если аденому предстательной железы лечить комплексно с применением препаратов @-адреноблокаторов и ингибиторов 5@-редуктазы, то насколько будет выражен эффект лечения и есть ли такие случаи комплексного применения в практике?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.add&amp;parent_id=1723&amp;comment_token=fe04e911530f4a6b83897f6e4700af2a">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (3)" data-oc-toggle="replies" type="button" value="../../metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.reply&amp;parent_id=1723">
-                Показать ответы (3)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1723">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (3)" data-oc-toggle="replies" type="button">Показать ответы (3)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1723">
-<div id="reply-1723-0"></div>
-<button class="d-none" data-oc-target="#reply-1723-0" data-oc-toggle="refresh" id="button-refresh-1723" type="button" value="../../metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.reply&amp;parent_id=1723"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2023-03-22">22.03.2023</time>
+</div>
+</header>
+<div class="imm-comment__body">Все это улучшает качество жизни больного, позволяет отсрочить или избежать операции. Однако нельзя не признать, что медикаментозное лечение дорогостоящее, лечение должно проводиться в течение многих месяцев с небольшими перерывами, учитывая, что пожилой пенсионер не сможет их<br/>
+приобрести в аптеке, он и не будет лечиться вовсе. Витафон же покупается однократно и при аккуратном использовании служит многие годы. Таким образом, он экономически выгоден и доступен малообеспеченной категории пожилых людей.</div>
+</article>
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2023-03-22">22.03.2023</time>
+</div>
+</header>
+<div class="imm-comment__body">Данных по эффективности совместного использования указанных вами лекарственных препаратов и фонирования не имеем. Исследования проводились по сравнительной оценки эффективности виброакустического метода лечения относительно лекарственной терапии больных гиперплазией предстательной железы. С отчетом можно ознакомиться здесь: https://immunitet.org/download/literatura/dgpzh-2004.pdf<br/>
+снованием и целью исследования было, то что в последнее время разработан целый ряд лекарственных препаратов, оказывающих положительный эффект при доброкачественной гиперплазии предстательной железы. Все они в той или иной степени несколько улучшают акт мочеиспускания, улучшается струя мочи, уменьшается число мочеиспусканий ночью и днем, уменьшается количество остаточной мочи.</div>
+</article>
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2023-03-22">22.03.2023</time>
+</div>
+</header>
+<div class="imm-comment__body">Применение аппарата Витафон очень полезно в комплексном лечении. Эти процедуры улучшают кровообращение в органах малого таза, улучшают лимфоотток, снижают отек тканей - этим повышается эффект лечения. После окончания медикаментозного лечения, целесообразно продолжить использовать Витафон согласно инструкции. Проводимое лечение направлено не только на снятие болевого синдрома, но и на исключение самой причины, по которой оно возникло. В процессе лечения можно использовать противовоспалительные средства, предписанные врачом. В сочетании с лекарственной терапией местное фонирование проводят в момент максимума концентрации лекарства в крови:<br/>
+• через 40-60 минут после приема таблеток или микстур;<br/>
+• через 5-15 минут после инъекций;<br/>
+• через 2-4 часа, после наложения мазей.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1700">
 <header class="imm-comment__head">
 <span aria-hidden="true" class="imm-comment__avatar">Е</span>
 <div class="imm-comment__meta">
-<span class="imm-comment__author">Евгений </span>
-<time class="imm-comment__date" datetime="21.01.2023">21.01.2023</time>
+<span class="imm-comment__author">Евгений</span>
+<time class="imm-comment__date" datetime="2023-01-21">21.01.2023</time>
 </div>
 </header>
-<div class="imm-comment__body">В книге В. Фёдорова Витафон - лечение и профилактика заболеваний (изд. Вита Нова, С-Петербург, 2000) рекомендуется: курс 1 Режим 2 время 15 мин. длительность 15 дней, перерыв 1 неделя, далее курс 2: режим 4, время 15 мин. длительность 15 дней, затем перерыв и дальнейший повтор 1-2 раза в год.Всё же, как правильно? </div>
+<div class="imm-comment__body">В книге В. Фёдорова Витафон - лечение и профилактика заболеваний (изд. Вита Нова, С-Петербург, 2000) рекомендуется: курс 1 Режим 2 время 15 мин. длительность 15 дней, перерыв 1 неделя, далее курс 2: режим 4, время 15 мин. длительность 15 дней, затем перерыв и дальнейший повтор 1-2 раза в год.Всё же, как правильно?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.add&amp;parent_id=1700&amp;comment_token=fe04e911530f4a6b83897f6e4700af2a">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.reply&amp;parent_id=1700">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1700">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1700">
-<div id="reply-1700-0"></div>
-<button class="d-none" data-oc-target="#reply-1700-0" data-oc-toggle="refresh" id="button-refresh-1700" type="button" value="../../metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.reply&amp;parent_id=1700"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2023-01-30">30.01.2023</time>
+</div>
+</header>
+<div class="imm-comment__body">Придерживайтесь рекомендаций данных в методиках по фонированию последних редакций. С ними можно ознакомится на странице сайта производителя https://www.vitafon-market.ru/about/o-fonirovanii/methods-of-treatment/</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1665">
@@ -418,21 +468,31 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="20.11.2022">20.11.2022</time>
+<time class="imm-comment__date" datetime="2022-11-20">20.11.2022</time>
 </div>
 </header>
 <div class="imm-comment__body">В инструкции к аппарату Витафон-Т написана область Е3, Е4,Е31, а на данном сайте М, Е3, Е4<br/>
 
 как правильно?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.add&amp;parent_id=1665&amp;comment_token=fe04e911530f4a6b83897f6e4700af2a">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.reply&amp;parent_id=1665">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1665">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1665">
-<div id="reply-1665-0"></div>
-<button class="d-none" data-oc-target="#reply-1665-0" data-oc-toggle="refresh" id="button-refresh-1665" type="button" value="../../metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.reply&amp;parent_id=1665"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2022-11-30">30.11.2022</time>
+</div>
+</header>
+<div class="imm-comment__body">Придерживайтесь рекомендаций данных в инструкции к прибору.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1149">
@@ -440,19 +500,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">Р</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Роберт</span>
-<time class="imm-comment__date" datetime="31.10.2020">31.10.2020</time>
+<time class="imm-comment__date" datetime="2020-10-31">31.10.2020</time>
 </div>
 </header>
 <div class="imm-comment__body">Как установить режимы (последовательность  шагов).</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.add&amp;parent_id=1149&amp;comment_token=fe04e911530f4a6b83897f6e4700af2a">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.reply&amp;parent_id=1149">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1149">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1149">
-<div id="reply-1149-0"></div>
-<button class="d-none" data-oc-target="#reply-1149-0" data-oc-toggle="refresh" id="button-refresh-1149" type="button" value="../../metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.reply&amp;parent_id=1149"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2020-10-31">31.10.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">Для получения консультации, пожалуйста, закажите обратный звонок, напишите нам в чат или позвоните по номеру горячей линии производителя.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-769">
@@ -460,16 +530,12 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="28.10.2019">28.10.2019</time>
+<time class="imm-comment__date" datetime="2019-10-28">28.10.2019</time>
 </div>
 </header>
 <div class="imm-comment__body">Благодарю за информацию.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.add&amp;parent_id=769&amp;comment_token=fe04e911530f4a6b83897f6e4700af2a">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-769">
-<div id="reply-769-0"></div>
-<button class="d-none" data-oc-target="#reply-769-0" data-oc-toggle="refresh" id="button-refresh-769" type="button" value="../../metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.reply&amp;parent_id=769"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="769">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-356">
@@ -477,19 +543,39 @@
 <span aria-hidden="true" class="imm-comment__avatar">В</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Виктор</span>
-<time class="imm-comment__date" datetime="11.05.2018">11.05.2018</time>
+<time class="imm-comment__date" datetime="2018-05-11">11.05.2018</time>
 </div>
 </header>
 <div class="imm-comment__body">А как в сравнение с ним Смарт-Прост?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.add&amp;parent_id=356&amp;comment_token=fe04e911530f4a6b83897f6e4700af2a">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (2)" data-oc-toggle="replies" type="button" value="../../metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.reply&amp;parent_id=356">
-                Показать ответы (2)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="356">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (2)" data-oc-toggle="replies" type="button">Показать ответы (2)</button>
 </div>
-<div class="imm-comment__thread" id="reply-356">
-<div id="reply-356-0"></div>
-<button class="d-none" data-oc-target="#reply-356-0" data-oc-toggle="refresh" id="button-refresh-356" type="button" value="../../metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.reply&amp;parent_id=356"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-05-11">11.05.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">3. Аппарат "Смарт-Прост" воздействует преимущественно на область простаты, тогда как аппарат "Витафон" воздействует на все ключевые области организма, необходимые для лечения аденомы простаты: почки и печень (вывод отработанных веществ из организма и очистка крови); пояснично-крестцовый отдел позвоночника (область иннервации спинного мозга, управляющего работой простаты и мочевого пузыря) и области простаты с мочевым пузырем. Далее делайте выводы сами.</div>
+</article>
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-05-11">11.05.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Результатами сравнения мы не обладаем. Если воспользоваться информацией, имеющейся на сайте производителя аппарата "Смарт-Прост", то можно сделать следующие выводы: 1. Приводится только одно исследование по данному аппарату, в котором его эффективность оценивается вместе с применением лекарственных препаратов, а не отдельно. То есть нет понимания, что именно дало положительный эффект - лекарство или аппарат, так как они применялись одновременно. По аппарату "Витафон" имеется довольно большое количество исследований, при этом проводится сравнение фонирования (Витафон) с лекарственной терапией. 2. Показанием к применению аппарат "Смарт-Прост" является простатит, а не аденома простаты, тогда как это совершенно разные заболевания. Аппарат "Витафон" показан для лечения аденомы простаты.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-276">
@@ -497,33 +583,103 @@
 <span aria-hidden="true" class="imm-comment__avatar">Ю</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">юрий</span>
-<time class="imm-comment__date" datetime="12.03.2018">12.03.2018</time>
+<time class="imm-comment__date" datetime="2018-03-12">12.03.2018</time>
 </div>
 </header>
 <div class="imm-comment__body">почему цена аппарата не указана?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.add&amp;parent_id=276&amp;comment_token=fe04e911530f4a6b83897f6e4700af2a">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.reply&amp;parent_id=276">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="276">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-276">
-<div id="reply-276-0"></div>
-<button class="d-none" data-oc-target="#reply-276-0" data-oc-toggle="refresh" id="button-refresh-276" type="button" value="../../metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.reply&amp;parent_id=276"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-03-12">12.03.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Стоимость аппаратов от 4500 руб. до 14800 руб. в зависимости от модели. Аппарат можно заказать на данном сайте, либо в интернет-магазине производителя www.vitafon-market.ru, либо купить в магазине медтехники или аптеке (выше есть ссылка на поиск аптек в вашем городе).</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-244">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">М</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Марина Юрьевна</span>
+<time class="imm-comment__date" datetime="2018-02-20">20.02.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">По поводу лечения аденомы простаты. не нашла точки П и ПМ</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="244">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-02-20">20.02.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Для фонирования области промежности (П) устанавливают один виброфон в промежутке между анальным отверстием и корнем полового члена под мошонкой. Одновременно второй виброфон устанавливают на область мочевого пузыря (МП) – в нижней части живота так, чтобы центр мембраны оказался выше лобка на 3-4 см.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-221">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2018-02-08">08.02.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Отличная статья, помогла существенно расширить кругозор по данной теме. С уважением, Владимир, Пензенская область.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="221">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-111">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">В</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">виктор егорович</span>
+<time class="imm-comment__date" datetime="2017-11-03">03.11.2017</time>
+</div>
+</header>
+<div class="imm-comment__body">спасибо за аппарат,пока небольшой но успех в лечении аденомы. буду продолжать им лечить обязательно.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="111">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-61">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">М</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Михаил</span>
+<time class="imm-comment__date" datetime="2017-06-27">27.06.2017</time>
+</div>
+</header>
+<div class="imm-comment__body">Спасибо за самую подробную информацию, которую я вообще встречал по этой теме!!!</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="61">Ответить</button>
 </div>
 </article>
 </div>
-<div class="imm-comment-pagination">
-<div class="imm-comment-pagination__pages"><ul class="pagination">
-<li class="page-item active"><span class="page-link">1</span></li>
-<li class="page-item"><a class="page-link" href="{{B}}/lechenie-zabolevanij/metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.list&amp;page=2">2</a></li>
-<li class="page-item"><a class="page-link" href="{{B}}/lechenie-zabolevanij/metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.list&amp;page=2">&gt;</a></li>
-<li class="page-item"><a class="page-link" href="{{B}}/lechenie-zabolevanij/metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.list&amp;page=2">&gt;|</a></li>
-</ul></div>
-<div class="imm-comment-pagination__results">Показано 1–10 из 14 (2 страниц)</div>
+<button class="imm-comment-more" type="button">Показать еще комментарии</button>
 </div>
-</div>
-<button class="d-none" data-oc-target="#comment-0" data-oc-toggle="refresh" id="button-refresh" type="button" value="../../metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom?route=cms/comment.list&amp;page=1"></button>
 </div>
 </div>
 </div>

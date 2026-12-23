@@ -306,7 +306,7 @@
 <h3 class="imm-comment-write__title" id="imm-comment-write-title">Написать комментарий</h3>
 <p class="imm-comment-write__lead">Мы проверим текст перед публикацией.</p>
 </div>
-<form action="{{B}}/metodika-lecheniya-osteohondroza-vitafonom?route=cms/comment.add&amp;comment_token=8ec59ac048eb6d0d48ae433045f88ff6" class="imm-comment-form" id="form-comment" novalidate="">
+<form action="{{B}}/?route=cms/comment.add" class="imm-comment-form" method="post" id="form-comment" novalidate="">
 <div class="imm-comment-write__fields">
 <div class="imm-comment-field imm-comment-field--name">
 <label for="input-author">Ваше имя</label>
@@ -325,19 +325,7 @@
 <span class="imm-comment-notice__text"></span>
 </div>
 <div class="imm-comment-write__footer">
-<div class="imm-comment-captcha">
-<label class="imm-comment-captcha__label" for="input-captcha">Подтверждение</label>
-<div class="imm-comment-captcha__box">
-<div class="imm-comment-captcha__visual">
-<img alt="Символы с картинки" class="imm-comment-captcha__image" height="48" id="comment-captcha-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="168"/>
-<button aria-label="Обновить код" class="imm-comment-captcha__refresh" data-captcha-refresh="comment-captcha-img" type="button">
-<svg aria-hidden="true" focusable="false" height="18" viewbox="0 0 24 24" width="18"><path d="M17.65 6.35A7.958 7.958 0 0012 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08a5.99 5.99 0 01-5.65 4c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z" fill="currentColor"></path></svg>
-</button>
-</div>
-<input autocapitalize="off" autocomplete="off" class="imm-comment-captcha__input" id="input-captcha" maxlength="6" name="captcha" placeholder="Введите код" spellcheck="false" type="text" value=""/>
-</div>
-<div class="imm-comment-error" id="error-captcha"></div>
-</div>
+<input aria-hidden="true" autocomplete="off" class="imm-newsletter-honeypot" name="website" tabindex="-1" type="text"/>
 <button class="imm-comment-submit" id="button-comment" type="submit">Отправить комментарий</button>
 </div>
 </form>
@@ -346,31 +334,43 @@
 <div class="imm-comments__list-head">
 <div aria-label="Сортировка" class="imm-comment-sort" role="group">
 <div class="imm-comment-sort__options">
-<button aria-pressed="false" class="imm-comment-sort__option" data-sort-href="{{B}}/lechenie-zabolevanij/metodika-lecheniya-osteohondroza-vitafonom?route=cms/comment.list&amp;sort=date_added&amp;order=ASC" type="button">Сначала старые</button>
-<button aria-pressed="true" class="imm-comment-sort__option is-active" data-sort-href="{{B}}/lechenie-zabolevanij/metodika-lecheniya-osteohondroza-vitafonom?route=cms/comment.list&amp;sort=date_added&amp;order=DESC" type="button">Сначала новые</button>
+<button aria-pressed="false" class="imm-comment-sort__option" type="button">Сначала старые</button>
+<button aria-pressed="true" class="imm-comment-sort__option is-active" type="button">Сначала новые</button>
 </div>
 </div>
 </div>
-<div id="comment"><div data-refresh="{{B}}/metodika-lecheniya-osteohondroza-vitafonom?route=cms/comment.list&amp;page=1" id="comment-0">
+<div id="comment"><div id="comment-0">
 <div class="imm-comment-list">
 <article class="imm-comment" id="comment-2017">
 <header class="imm-comment__head">
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="02.08.2025">02.08.2025</time>
+<time class="imm-comment__date" datetime="2025-08-02">02.08.2025</time>
 </div>
 </header>
 <div class="imm-comment__body">Здравствуйте, у меня Витафон т, не пойму как им лечить грыжу позвоночника в поясничном отделе. Схема мне не понятна. Не пойму зачем на почки нужно ставить аппарат</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-osteohondroza-vitafonom?route=cms/comment.add&amp;parent_id=2017&amp;comment_token=8ec59ac048eb6d0d48ae433045f88ff6">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../metodika-lecheniya-osteohondroza-vitafonom?route=cms/comment.reply&amp;parent_id=2017">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="2017">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-2017">
-<div id="reply-2017-0"></div>
-<button class="d-none" data-oc-target="#reply-2017-0" data-oc-toggle="refresh" id="button-refresh-2017" type="button" value="../../metodika-lecheniya-osteohondroza-vitafonom?route=cms/comment.reply&amp;parent_id=2017"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2025-08-26">26.08.2025</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте! Воздействие на область почек в схеме лечения грыжи поясничного отдела нужно для улучшения очистки крови и поддержки баланса в организме. Это помогает ускорить восстановление тканей.<br/>
+<br/>
+Если схема остаётся непонятной, лучше связаться с производителем «Витафон» — специалисты объяснят, как правильно расположить преобразователи и подобрать режим. Контакты указаны в инструкции.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1916">
@@ -378,16 +378,12 @@
 <span aria-hidden="true" class="imm-comment__avatar">Е</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Екатерина</span>
-<time class="imm-comment__date" datetime="06.08.2024">06.08.2024</time>
+<time class="imm-comment__date" datetime="2024-08-06">06.08.2024</time>
 </div>
 </header>
 <div class="imm-comment__body">2 года назад приобрела витафон Т, за время использования аппарата достаточно быстро удалось стабилизировать давление и сахар. А этой весной образовалась поясничная грыжа с очень сильными болями в ноге. Готовилась к операции,глотала таблетки и фонировала область грыжи. В результате боли ушли. От операции я отказалась. Аппарат рекомендую всем как палочку-выручалочку во многих неприятных ситуациях. Правда есть ограничения для людей с камнями в почках.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-osteohondroza-vitafonom?route=cms/comment.add&amp;parent_id=1916&amp;comment_token=8ec59ac048eb6d0d48ae433045f88ff6">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-1916">
-<div id="reply-1916-0"></div>
-<button class="d-none" data-oc-target="#reply-1916-0" data-oc-toggle="refresh" id="button-refresh-1916" type="button" value="../../metodika-lecheniya-osteohondroza-vitafonom?route=cms/comment.reply&amp;parent_id=1916"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1916">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-963">
@@ -395,19 +391,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">В</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Вера</span>
-<time class="imm-comment__date" datetime="14.04.2020">14.04.2020</time>
+<time class="imm-comment__date" datetime="2020-04-14">14.04.2020</time>
 </div>
 </header>
 <div class="imm-comment__body">Где можно заказать аппарат</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-osteohondroza-vitafonom?route=cms/comment.add&amp;parent_id=963&amp;comment_token=8ec59ac048eb6d0d48ae433045f88ff6">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../metodika-lecheniya-osteohondroza-vitafonom?route=cms/comment.reply&amp;parent_id=963">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="963">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-963">
-<div id="reply-963-0"></div>
-<button class="d-none" data-oc-target="#reply-963-0" data-oc-toggle="refresh" id="button-refresh-963" type="button" value="../../metodika-lecheniya-osteohondroza-vitafonom?route=cms/comment.reply&amp;parent_id=963"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2020-04-15">15.04.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">Аппарат можно заказать на данном сайте, либо в интернет-магазине производителя www.vitafon-market.ru, либо купить в магазине медтехники или аптеке (выше есть ссылка на поиск аптек в вашем городе), либо заказать звонок на сайте или написать нам в чат.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-615">
@@ -415,19 +421,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="16.02.2019">16.02.2019</time>
+<time class="imm-comment__date" datetime="2019-02-16">16.02.2019</time>
 </div>
 </header>
 <div class="imm-comment__body">Почему в этом разделе показываете всего два отзыва? Остальные негативные?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-osteohondroza-vitafonom?route=cms/comment.add&amp;parent_id=615&amp;comment_token=8ec59ac048eb6d0d48ae433045f88ff6">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../metodika-lecheniya-osteohondroza-vitafonom?route=cms/comment.reply&amp;parent_id=615">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="615">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-615">
-<div id="reply-615-0"></div>
-<button class="d-none" data-oc-target="#reply-615-0" data-oc-toggle="refresh" id="button-refresh-615" type="button" value="../../metodika-lecheniya-osteohondroza-vitafonom?route=cms/comment.reply&amp;parent_id=615"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2019-02-17">17.02.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Отзывы оставляют сами читатели. На данной странице пока было оставлено только два отзыва.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-489">
@@ -435,19 +451,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="22.10.2018">22.10.2018</time>
+<time class="imm-comment__date" datetime="2018-10-22">22.10.2018</time>
 </div>
 </header>
 <div class="imm-comment__body">При фонировании при остеохондрозе, пояснично-крестцового отдела позвоночника после 15 дней - далее это сколько дней?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-osteohondroza-vitafonom?route=cms/comment.add&amp;parent_id=489&amp;comment_token=8ec59ac048eb6d0d48ae433045f88ff6">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../metodika-lecheniya-osteohondroza-vitafonom?route=cms/comment.reply&amp;parent_id=489">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="489">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-489">
-<div id="reply-489-0"></div>
-<button class="d-none" data-oc-target="#reply-489-0" data-oc-toggle="refresh" id="button-refresh-489" type="button" value="../../metodika-lecheniya-osteohondroza-vitafonom?route=cms/comment.reply&amp;parent_id=489"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-10-22">22.10.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">"Далее" - это до выздоровления или существенного улучшения состояния. Каждый случай лечения индивидуален, поэтому заранее невозможно сказать, когда может наступить облегчение. Все зависит от длительности развития заболевания, сопутствующих условий и обстоятельств.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-488">
@@ -455,21 +481,16 @@
 <span aria-hidden="true" class="imm-comment__avatar">Н</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Нина</span>
-<time class="imm-comment__date" datetime="21.10.2018">21.10.2018</time>
+<time class="imm-comment__date" datetime="2018-10-21">21.10.2018</time>
 </div>
 </header>
 <div class="imm-comment__body">Спасибо! :)</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-osteohondroza-vitafonom?route=cms/comment.add&amp;parent_id=488&amp;comment_token=8ec59ac048eb6d0d48ae433045f88ff6">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-488">
-<div id="reply-488-0"></div>
-<button class="d-none" data-oc-target="#reply-488-0" data-oc-toggle="refresh" id="button-refresh-488" type="button" value="../../metodika-lecheniya-osteohondroza-vitafonom?route=cms/comment.reply&amp;parent_id=488"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="488">Ответить</button>
 </div>
 </article>
 </div>
 </div>
-<button class="d-none" data-oc-target="#comment-0" data-oc-toggle="refresh" id="button-refresh" type="button" value="../../metodika-lecheniya-osteohondroza-vitafonom?route=cms/comment.list&amp;page=1"></button>
 </div>
 </div>
 </div>

@@ -18,6 +18,7 @@
 <h2 id="footer-sections">Разделы</h2>
 <ul>
 <li><a href="<?= B ?>/stati">Все статьи</a></li>
+<li><a href="<?= B ?>/avtory">Авторы и эксперты</a></li>
 <li>
 <a href="<?= B ?>/nauchnaya_osnova">Научная основа</a>
 </li>
@@ -105,30 +106,23 @@
 <div class="imm-cookie__copy">
 <p>Мы используем cookie для работы сайта, аналитики и улучшения сервиса. Нажимая «Понятно» или продолжая пользоваться сайтом, вы соглашаетесь с их использованием. Подробнее — в <a href="<?= B ?>/plavila-ispolzovaniya-cookie">правилах использования cookie</a>.</p>
 </div>
-<button class="imm-cookie__button" type="button" value="<?= B ?>/?route=common/cookie.confirm&amp;agree=1">Понятно</button>
+<button class="imm-cookie__button" type="button">Понятно</button>
 </div>
 </div>
 <script>
-document.addEventListener('DOMContentLoaded', function () {
-  var cookieNotice = document.getElementById('imm-cookie-consent');
-  if (!cookieNotice) return;
-
-  var button = cookieNotice.querySelector('.imm-cookie__button');
-  if (!button) return;
-
-  button.addEventListener('click', function () {
-    var url = button.value;
-    cookieNotice.classList.add('is-hiding');
-
-    fetch(url, {credentials: 'same-origin'})
-      .catch(function () {
-        document.cookie = 'policy=1; max-age=31536000; path=/; SameSite=Lax';
-      })
-      .finally(function () {
-        window.setTimeout(function () { cookieNotice.remove(); }, 220);
-      });
+(function () {
+  // выбор хранится в cookie policy год: раньше его запоминал сервер OpenCart
+  var notice = document.getElementById('imm-cookie-consent');
+  if (/(?:^|; )policy=1/.test(document.cookie)) {
+    notice.remove();
+    return;
+  }
+  notice.querySelector('.imm-cookie__button').addEventListener('click', function () {
+    document.cookie = 'policy=1; max-age=31536000; path=<?= B ?>/; SameSite=Lax';
+    notice.classList.add('is-hiding');
+    window.setTimeout(function () { notice.remove(); }, 220);
   });
-});
+}());
 </script>
 <script src="<?= B ?>/catalog/view/javascript/bootstrap/js/bootstrap.bundle.min.js" type="text/javascript"></script>
 <script>

@@ -1317,7 +1317,7 @@
 <h3 class="imm-comment-write__title" id="imm-comment-write-title">Написать комментарий</h3>
 <p class="imm-comment-write__lead">Мы проверим текст перед публикацией.</p>
 </div>
-<form action="{{B}}/effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.add&amp;comment_token=99afb652478453af4a8faf964d9041c6" class="imm-comment-form" id="form-comment" novalidate="">
+<form action="{{B}}/?route=cms/comment.add" class="imm-comment-form" method="post" id="form-comment" novalidate="">
 <div class="imm-comment-write__fields">
 <div class="imm-comment-field imm-comment-field--name">
 <label for="input-author">Ваше имя</label>
@@ -1336,19 +1336,7 @@
 <span class="imm-comment-notice__text"></span>
 </div>
 <div class="imm-comment-write__footer">
-<div class="imm-comment-captcha">
-<label class="imm-comment-captcha__label" for="input-captcha">Подтверждение</label>
-<div class="imm-comment-captcha__box">
-<div class="imm-comment-captcha__visual">
-<img alt="Символы с картинки" class="imm-comment-captcha__image" height="48" id="comment-captcha-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="168"/>
-<button aria-label="Обновить код" class="imm-comment-captcha__refresh" data-captcha-refresh="comment-captcha-img" type="button">
-<svg aria-hidden="true" focusable="false" height="18" viewbox="0 0 24 24" width="18"><path d="M17.65 6.35A7.958 7.958 0 0012 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08a5.99 5.99 0 01-5.65 4c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z" fill="currentColor"></path></svg>
-</button>
-</div>
-<input autocapitalize="off" autocomplete="off" class="imm-comment-captcha__input" id="input-captcha" maxlength="6" name="captcha" placeholder="Введите код" spellcheck="false" type="text" value=""/>
-</div>
-<div class="imm-comment-error" id="error-captcha"></div>
-</div>
+<input aria-hidden="true" autocomplete="off" class="imm-newsletter-honeypot" name="website" tabindex="-1" type="text"/>
 <button class="imm-comment-submit" id="button-comment" type="submit">Отправить комментарий</button>
 </div>
 </form>
@@ -1357,28 +1345,24 @@
 <div class="imm-comments__list-head">
 <div aria-label="Сортировка" class="imm-comment-sort" role="group">
 <div class="imm-comment-sort__options">
-<button aria-pressed="false" class="imm-comment-sort__option" data-sort-href="{{B}}/lechenie-zabolevanij/effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.list&amp;sort=date_added&amp;order=ASC" type="button">Сначала старые</button>
-<button aria-pressed="true" class="imm-comment-sort__option is-active" data-sort-href="{{B}}/lechenie-zabolevanij/effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.list&amp;sort=date_added&amp;order=DESC" type="button">Сначала новые</button>
+<button aria-pressed="false" class="imm-comment-sort__option" type="button">Сначала старые</button>
+<button aria-pressed="true" class="imm-comment-sort__option is-active" type="button">Сначала новые</button>
 </div>
 </div>
 </div>
-<div id="comment"><div data-refresh="{{B}}/effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.list&amp;page=1" id="comment-0">
+<div id="comment"><div id="comment-0">
 <div class="imm-comment-list">
 <article class="imm-comment" id="comment-2016">
 <header class="imm-comment__head">
 <span aria-hidden="true" class="imm-comment__avatar">Л</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Людмила</span>
-<time class="imm-comment__date" datetime="22.07.2025">22.07.2025</time>
+<time class="imm-comment__date" datetime="2025-07-22">22.07.2025</time>
 </div>
 </header>
 <div class="imm-comment__body">Отлично!</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.add&amp;parent_id=2016&amp;comment_token=99afb652478453af4a8faf964d9041c6">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-2016">
-<div id="reply-2016-0"></div>
-<button class="d-none" data-oc-target="#reply-2016-0" data-oc-toggle="refresh" id="button-refresh-2016" type="button" value="../../effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.reply&amp;parent_id=2016"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="2016">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-1930">
@@ -1386,16 +1370,12 @@
 <span aria-hidden="true" class="imm-comment__avatar">В</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Владимир</span>
-<time class="imm-comment__date" datetime="24.09.2024">24.09.2024</time>
+<time class="imm-comment__date" datetime="2024-09-24">24.09.2024</time>
 </div>
 </header>
 <div class="imm-comment__body">Грамотное изложение проблемы. Спасибо.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.add&amp;parent_id=1930&amp;comment_token=99afb652478453af4a8faf964d9041c6">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-1930">
-<div id="reply-1930-0"></div>
-<button class="d-none" data-oc-target="#reply-1930-0" data-oc-toggle="refresh" id="button-refresh-1930" type="button" value="../../effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.reply&amp;parent_id=1930"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1930">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-1912">
@@ -1403,16 +1383,12 @@
 <span aria-hidden="true" class="imm-comment__avatar">В</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Владимир</span>
-<time class="imm-comment__date" datetime="23.06.2024">23.06.2024</time>
+<time class="imm-comment__date" datetime="2024-06-23">23.06.2024</time>
 </div>
 </header>
-<div class="imm-comment__body">У меня довольно сильное повреждение позвоночника, протрузия нижнего диска, грыжа в нижнем отделе позвоночника, остеохондроз и грыжа в междулопаточном отделе позвоночника. Мучили сильные боли, проходил лечение, но через год всё по новой. стал лечиться сам. Принмаю мелоксикам 15 дозировка с 2010 года в особо критических случаях и открыл для себя, что спать абсолютно без одежды улучшает состояние кровотока нижних конечностей и исчезают боли в позвоночнике, сейчас редко пользуюсь мелоксикамом, в основном при смене погоды, пачки 1-2 в год не более. Также дозирую физическую нагрузку на позвоночник. </div>
+<div class="imm-comment__body">У меня довольно сильное повреждение позвоночника, протрузия нижнего диска, грыжа в нижнем отделе позвоночника, остеохондроз и грыжа в междулопаточном отделе позвоночника. Мучили сильные боли, проходил лечение, но через год всё по новой. стал лечиться сам. Принмаю мелоксикам 15 дозировка с 2010 года в особо критических случаях и открыл для себя, что спать абсолютно без одежды улучшает состояние кровотока нижних конечностей и исчезают боли в позвоночнике, сейчас редко пользуюсь мелоксикамом, в основном при смене погоды, пачки 1-2 в год не более. Также дозирую физическую нагрузку на позвоночник.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.add&amp;parent_id=1912&amp;comment_token=99afb652478453af4a8faf964d9041c6">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-1912">
-<div id="reply-1912-0"></div>
-<button class="d-none" data-oc-target="#reply-1912-0" data-oc-toggle="refresh" id="button-refresh-1912" type="button" value="../../effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.reply&amp;parent_id=1912"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1912">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-1813">
@@ -1420,19 +1396,31 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="26.11.2023">26.11.2023</time>
+<time class="imm-comment__date" datetime="2023-11-26">26.11.2023</time>
 </div>
 </header>
-<div class="imm-comment__body">Добрый день! Начали неметь пальцы левой руки. Сидеть не могу из-за боли в шейном отделе. </div>
+<div class="imm-comment__body">Добрый день! Начали неметь пальцы левой руки. Сидеть не могу из-за боли в шейном отделе.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.add&amp;parent_id=1813&amp;comment_token=99afb652478453af4a8faf964d9041c6">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.reply&amp;parent_id=1813">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1813">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1813">
-<div id="reply-1813-0"></div>
-<button class="d-none" data-oc-target="#reply-1813-0" data-oc-toggle="refresh" id="button-refresh-1813" type="button" value="../../effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.reply&amp;parent_id=1813"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2023-12-15">15.12.2023</time>
+</div>
+</header>
+<div class="imm-comment__body">Сочетание указанных вами симптомов наиболее часто возникает из-за сдавливания нерва в шейном отделе позвоночника. <br/>
+Первое, что необходимо,  посетить  врача -невролога.  Именно врач поможет вам определиться с причиной онемения (остеохондроз, грыжа и протрузия межпозвоночных дисков)  и направить только на необходимые исследования.<br/>
+Если вам установили диагноз, то  методика  помощи организму ресурсом микровибрации аппаратами  серии Витафон, при отсутствии противопоказаний, на протяжении всей реабилитации,  как при остеохондрозе, так и при грыже межпозвоночного диска представлена  в инструкциях к аппаратам и на сайте. Фонирование помогает избавиться от основных симптомов остеохондроза, грыжи   (боли, мышечного спазма, снижения чувствительности, скованности, снять отек, улучшить питание спинного мозга, мышц, межпозвонковых дисков.)</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1762">
@@ -1440,20 +1428,16 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="26.05.2023">26.05.2023</time>
+<time class="imm-comment__date" datetime="2023-05-26">26.05.2023</time>
 </div>
 </header>
 <div class="imm-comment__body">Интересная статья, спасибо большое! Действительно просто, понятно написано.<br/>
 
 Очень грамотно и аккуратно подводит к покупке продукта, есть чему поучиться. Захотелось срочно приобрести прибор. <br/>
 
-Пойду сделаю Норбековскую разминку  для позвоночника, может пройдет. </div>
+Пойду сделаю Норбековскую разминку  для позвоночника, может пройдет.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.add&amp;parent_id=1762&amp;comment_token=99afb652478453af4a8faf964d9041c6">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-1762">
-<div id="reply-1762-0"></div>
-<button class="d-none" data-oc-target="#reply-1762-0" data-oc-toggle="refresh" id="button-refresh-1762" type="button" value="../../effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.reply&amp;parent_id=1762"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1762">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-1717">
@@ -1461,19 +1445,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">А</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Анатолий 71 год</span>
-<time class="imm-comment__date" datetime="04.03.2023">04.03.2023</time>
+<time class="imm-comment__date" datetime="2023-03-04">04.03.2023</time>
 </div>
 </header>
 <div class="imm-comment__body">Страдаю болями в позвоночнике с молодости. Байдарочные походы, холод, влажность, тяжесть байдарки (~50кг) на спине. Результат радикулит или что по хуже. На старости лет при приступах ощущал симптомы схожие с межпозвоночной грыжей. Отказывала правая нога. Спасался и спасаюсь лечебной гимнастикой. Очень больно после приступа, почти невозможно. После лекарств и мазей, как только немного отпустит приступаю к гимнастике. Только этим и спасаюсь. Кому интересно, пишите на abramov.am@yandex.ru. Пришлю комплекс упражнений. Отвечу на все вопросы. Разумеется бесплатно.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.add&amp;parent_id=1717&amp;comment_token=99afb652478453af4a8faf964d9041c6">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.reply&amp;parent_id=1717">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1717">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1717">
-<div id="reply-1717-0"></div>
-<button class="d-none" data-oc-target="#reply-1717-0" data-oc-toggle="refresh" id="button-refresh-1717" type="button" value="../../effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.reply&amp;parent_id=1717"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Ю</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">юрий</span>
+<time class="imm-comment__date" datetime="2024-01-05">05.01.2024</time>
+</div>
+</header>
+<div class="imm-comment__body">Очень интересный комментарий!!!</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1674">
@@ -1481,19 +1475,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">П</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Панкратова Валентина Николаевна</span>
-<time class="imm-comment__date" datetime="02.12.2022">02.12.2022</time>
+<time class="imm-comment__date" datetime="2022-12-02">02.12.2022</time>
 </div>
 </header>
-<div class="imm-comment__body">Вы могли бы написать, по конкретней методику фонирования, чтобы не оставалось вопросов. Я давно уже купила Витафон 5, а сейчасвозникла серьезная проблема, лимфостаз правой ноги, и грыжа в поянино-кресцовой области. Читаю :режим 1-5, минимальное время воздействия 2 мин плюс 1-2 мин ежедневно достаточное время 3-10 мин. Это надо понимать, что по 2 мин 1,2,3,4,5  режимы или один из 5 режимов 2 мин? и так по картинкам много вопросов. Пишите рис такой-то, а рисунка то нет..Прибор очень мне нравится, но хотелось бы быть увкренной, что работаю правильно. моя почта valnik101@mail.ru </div>
+<div class="imm-comment__body">Вы могли бы написать, по конкретней методику фонирования, чтобы не оставалось вопросов. Я давно уже купила Витафон 5, а сейчасвозникла серьезная проблема, лимфостаз правой ноги, и грыжа в поянино-кресцовой области. Читаю :режим 1-5, минимальное время воздействия 2 мин плюс 1-2 мин ежедневно достаточное время 3-10 мин. Это надо понимать, что по 2 мин 1,2,3,4,5  режимы или один из 5 режимов 2 мин? и так по картинкам много вопросов. Пишите рис такой-то, а рисунка то нет..Прибор очень мне нравится, но хотелось бы быть увкренной, что работаю правильно. моя почта valnik101@mail.ru</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.add&amp;parent_id=1674&amp;comment_token=99afb652478453af4a8faf964d9041c6">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.reply&amp;parent_id=1674">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1674">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1674">
-<div id="reply-1674-0"></div>
-<button class="d-none" data-oc-target="#reply-1674-0" data-oc-toggle="refresh" id="button-refresh-1674" type="button" value="../../effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.reply&amp;parent_id=1674"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2022-12-16">16.12.2022</time>
+</div>
+</header>
+<div class="imm-comment__body">Спасибо за вопрос. Ответ направлен на Ваш электронный адрес.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1412">
@@ -1501,7 +1505,7 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="02.11.2021">02.11.2021</time>
+<time class="imm-comment__date" datetime="2021-11-02">02.11.2021</time>
 </div>
 </header>
 <div class="imm-comment__body">Грыжа не возникает вдруг. Есть много звоночков. Растягивайте свой столб, следите за его состоянием.<br/>
@@ -1510,11 +1514,7 @@
 
 Я травму получил более полувека назад: у меня везде, где проживал была перекладинка. Бывали и моменты, когда лежать приходилось, воспаления проходят за 3-2 дня.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.add&amp;parent_id=1412&amp;comment_token=99afb652478453af4a8faf964d9041c6">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-1412">
-<div id="reply-1412-0"></div>
-<button class="d-none" data-oc-target="#reply-1412-0" data-oc-toggle="refresh" id="button-refresh-1412" type="button" value="../../effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.reply&amp;parent_id=1412"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1412">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-1379">
@@ -1522,19 +1522,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="18.08.2021">18.08.2021</time>
+<time class="imm-comment__date" datetime="2021-08-18">18.08.2021</time>
 </div>
 </header>
-<div class="imm-comment__body">А что делать когда уже совсем все плохо? Я о том, когда стопа онемела, и боли адские, что не спать, не стоять и не ходить не можешь... И при ходьбе ногу сводит таак, что и метра не можешь пройти... </div>
+<div class="imm-comment__body">А что делать когда уже совсем все плохо? Я о том, когда стопа онемела, и боли адские, что не спать, не стоять и не ходить не можешь... И при ходьбе ногу сводит таак, что и метра не можешь пройти...</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.add&amp;parent_id=1379&amp;comment_token=99afb652478453af4a8faf964d9041c6">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.reply&amp;parent_id=1379">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1379">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1379">
-<div id="reply-1379-0"></div>
-<button class="d-none" data-oc-target="#reply-1379-0" data-oc-toggle="refresh" id="button-refresh-1379" type="button" value="../../effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.reply&amp;parent_id=1379"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2021-08-21">21.08.2021</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте! Рекомендуем незамедлительно обратиться к врачу!</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1256">
@@ -1542,33 +1552,287 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="04.04.2021">04.04.2021</time>
+<time class="imm-comment__date" datetime="2021-04-04">04.04.2021</time>
 </div>
 </header>
 <div class="imm-comment__body">витафон помогает снять отек. в мышцах глубокого залегания .которые промассировать нельзя. и он действительно работает.<br/>
 
 все это давно доказано</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.add&amp;parent_id=1256&amp;comment_token=99afb652478453af4a8faf964d9041c6">Ответить</button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1256">Ответить</button>
 </div>
-<div class="imm-comment__thread" id="reply-1256">
-<div id="reply-1256-0"></div>
-<button class="d-none" data-oc-target="#reply-1256-0" data-oc-toggle="refresh" id="button-refresh-1256" type="button" value="../../effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.reply&amp;parent_id=1256"></button>
+</article>
+<article hidden="" class="imm-comment" id="comment-1243">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2021-04-01">01.04.2021</time>
+</div>
+</header>
+<div class="imm-comment__body">статья хорошая.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1243">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-1239">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">С</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Саша</span>
+<time class="imm-comment__date" datetime="2021-03-31">31.03.2021</time>
+</div>
+</header>
+<div class="imm-comment__body">столько букв не осилю, но, у кого возникает: перекладина или коленоупорная поза; тяните, вращайте головой, Будет немного больно и приятно. Всегда, когда что-то поднимаете, делайте из спины струнку и напрягайте её. Я травмировал спину лет в 15, понял, что перекладина и умеренные фнагрузки помогут. Более полувека делаю.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1239">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-1158">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2020-11-04">04.11.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">Огромное спасибо за статью. Все поняла и сделала☺️</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1158">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-1078">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2020-08-31">31.08.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">Витафон очень классная штука! У нас им лечится вся семья, от кашля до ушибов. Уже третий прибор покупаем. Всем советую. Опыт 3 поколений :))</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1078">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-918">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">С</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Сергей</span>
+<time class="imm-comment__date" datetime="2020-03-11">11.03.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">Многое-правильно(мой стаж невролога В.К.38 лет,гор.невролог Ялты,зав отд.). Мою супругу-доктора В.К.,после секвестрации грыжи дискаL3-L4ее раздвоения и компрессии L3 иL4в фораминальных отверстиях,С образованием вялого паралича флексоров бедра и голени спасли.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="918">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-822">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Е</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Евлампий</span>
+<time class="imm-comment__date" datetime="2019-12-17">17.12.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Прежде чем покупать аппарат сходите к неврологу и кинезитерапевту.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="822">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-787">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2019-11-14">14.11.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">А какую гимнастику в домашних условиях можно делать при грыже в шее?</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="787">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2019-11-14">14.11.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Либо ту, что назначит невролог, либо посмотрите на странице https://immunitet.org/chto-delat-pri-osteohondroze-v-domashnih-usloviyah#lfk</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-688">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2019-07-08">08.07.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Какая эффективная зарядка</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="688">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-511">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2018-11-01">01.11.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Купил Витафон в 2007 году. Что только не делал, все по инструкции, но толку ноль. Пытался лечить колено. После 5-ого раза забросил эту идею. Ставил сначала витафоны в точки F, а затем на колено. Все рекомендации режимов выдерживал. После 5-ого раза заболела спина, а колено просто разрывали боли. Созвонился, по горячей линии с консультантом, прослушал помощь, попробовал сделать и спрятал Витафон. Больше лечить себя не буду. Толку ноль.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="511">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-11-01">01.11.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Вы пишете, что все делали по инструкции, однако при этом указываете, что устанавливали виброфоны на точку F при лечении колена. Воздействие на область F применяется только в схемах лечения бронхита и хронического гепатита, но ни как не колена (артрит или артроз). Также Вы пишете, что после 5-го раза забросили, тогда как методика лечения артрита и артроза предполагает проведение процедур 2-3 раза в день на протяжении не менее 2-х недель и более в зависимости от тяжести (стадии) заболевания и личных особенностей (образ жизни, сопутствующие заболевания, вес и др.) до достижения ожидаемого положительного результата. В связи с чем складывается впечатление, что отсутствие у Вас результата связано с невыполнением методики лечения. Предлагаем Вам не упускать возможность помочь себе и попробовать еще раз пройти лечение согласно методики с получением консультаций у наших специалистов. При этом для получения целостной картины потребуется подробная информация о поставленном врачом диагнозе, истории болезни, результатах анализов, образе жизни. Всю эту информацию Вы можете прислать на электронную почту info@immunitet.org, либо производителю аппаратов info@vitafon.ru Для получения консультации закажите звонок на сайте и мы Вам обязательно поможем. Будет обидно, если данная эффективная методика лечения Вам не поможет только по причине несоблюдения схемы лечения или ее непонимания.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-496">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">М</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Магомедбек</span>
+<time class="imm-comment__date" datetime="2018-10-25">25.10.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Отличная статья раскрывающая причины данного заболевания, вопросы и проблемы дигностики и лечения!</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="496">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2025-02-12">12.02.2025</time>
+</div>
+</header>
+<div class="imm-comment__body">В целом - наукообразный бред. Так как из текста видно, что автор действует в "традиционной парадигме".<br/>
+Хотя ГМД можно лечить лёжа на диване - в домашних условиях. Но медицина до сих пор (с 1993 года) официально не хочет это ЗАМЕЧАТЬ и ПРИЗНАВАТЬ.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-468">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2018-10-07">07.10.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Спасибо!</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="468">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-443">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2018-08-11">11.08.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Сколько стоит Витафон?</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="443">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2018-10-24">24.10.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">цена?</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-393">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">ГАЛИНА</span>
+<time class="imm-comment__date" datetime="2018-06-05">05.06.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">СКОЛЬКО СТОИТ</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="393">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-06-05">05.06.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Стоимость аппаратов от 4500 руб. до 14800 руб. в зависимости от модели. Аппарат можно заказать на данном сайте, либо в интернет-магазине производителя www.vitafon-market.ru, либо купить в магазине медтехники или аптеке (выше есть ссылка на поиск аптек в вашем городе).</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-335">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2018-04-25">25.04.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Как раз то, что мне было надо сейчас узнать! Спасибо!!!</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="335">Ответить</button>
 </div>
 </article>
 </div>
-<div class="imm-comment-pagination">
-<div class="imm-comment-pagination__pages"><ul class="pagination">
-<li class="page-item active"><span class="page-link">1</span></li>
-<li class="page-item"><a class="page-link" href="{{B}}/lechenie-zabolevanij/effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.list&amp;page=2">2</a></li>
-<li class="page-item"><a class="page-link" href="{{B}}/lechenie-zabolevanij/effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.list&amp;page=3">3</a></li>
-<li class="page-item"><a class="page-link" href="{{B}}/lechenie-zabolevanij/effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.list&amp;page=2">&gt;</a></li>
-<li class="page-item"><a class="page-link" href="{{B}}/lechenie-zabolevanij/effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.list&amp;page=3">&gt;|</a></li>
-</ul></div>
-<div class="imm-comment-pagination__results">Показано 1–10 из 24 (3 страниц)</div>
+<button class="imm-comment-more" type="button">Показать еще комментарии</button>
 </div>
-</div>
-<button class="d-none" data-oc-target="#comment-0" data-oc-toggle="refresh" id="button-refresh" type="button" value="../../effektivnoe-lechenie-mezhpozvonochnoj-gryzhi?route=cms/comment.list&amp;page=1"></button>
 </div>
 </div>
 </div>

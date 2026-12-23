@@ -1394,7 +1394,7 @@
 <h3 class="imm-comment-write__title" id="imm-comment-write-title">Написать комментарий</h3>
 <p class="imm-comment-write__lead">Мы проверим текст перед публикацией.</p>
 </div>
-<form action="{{B}}/chto-delat-pri-prostatite-v-domashnih-usloviyah?route=cms/comment.add&amp;comment_token=4b8fac057988d0b2fcb7c390b6d70f48" class="imm-comment-form" id="form-comment" novalidate="">
+<form action="{{B}}/?route=cms/comment.add" class="imm-comment-form" method="post" id="form-comment" novalidate="">
 <div class="imm-comment-write__fields">
 <div class="imm-comment-field imm-comment-field--name">
 <label for="input-author">Ваше имя</label>
@@ -1413,19 +1413,7 @@
 <span class="imm-comment-notice__text"></span>
 </div>
 <div class="imm-comment-write__footer">
-<div class="imm-comment-captcha">
-<label class="imm-comment-captcha__label" for="input-captcha">Подтверждение</label>
-<div class="imm-comment-captcha__box">
-<div class="imm-comment-captcha__visual">
-<img alt="Символы с картинки" class="imm-comment-captcha__image" height="48" id="comment-captcha-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="168"/>
-<button aria-label="Обновить код" class="imm-comment-captcha__refresh" data-captcha-refresh="comment-captcha-img" type="button">
-<svg aria-hidden="true" focusable="false" height="18" viewbox="0 0 24 24" width="18"><path d="M17.65 6.35A7.958 7.958 0 0012 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08a5.99 5.99 0 01-5.65 4c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z" fill="currentColor"></path></svg>
-</button>
-</div>
-<input autocapitalize="off" autocomplete="off" class="imm-comment-captcha__input" id="input-captcha" maxlength="6" name="captcha" placeholder="Введите код" spellcheck="false" type="text" value=""/>
-</div>
-<div class="imm-comment-error" id="error-captcha"></div>
-</div>
+<input aria-hidden="true" autocomplete="off" class="imm-newsletter-honeypot" name="website" tabindex="-1" type="text"/>
 <button class="imm-comment-submit" id="button-comment" type="submit">Отправить комментарий</button>
 </div>
 </form>
@@ -1434,28 +1422,24 @@
 <div class="imm-comments__list-head">
 <div aria-label="Сортировка" class="imm-comment-sort" role="group">
 <div class="imm-comment-sort__options">
-<button aria-pressed="false" class="imm-comment-sort__option" data-sort-href="{{B}}/lechenie-zabolevanij/chto-delat-pri-prostatite-v-domashnih-usloviyah?route=cms/comment.list&amp;sort=date_added&amp;order=ASC" type="button">Сначала старые</button>
-<button aria-pressed="true" class="imm-comment-sort__option is-active" data-sort-href="{{B}}/lechenie-zabolevanij/chto-delat-pri-prostatite-v-domashnih-usloviyah?route=cms/comment.list&amp;sort=date_added&amp;order=DESC" type="button">Сначала новые</button>
+<button aria-pressed="false" class="imm-comment-sort__option" type="button">Сначала старые</button>
+<button aria-pressed="true" class="imm-comment-sort__option is-active" type="button">Сначала новые</button>
 </div>
 </div>
 </div>
-<div id="comment"><div data-refresh="{{B}}/chto-delat-pri-prostatite-v-domashnih-usloviyah?route=cms/comment.list&amp;page=1" id="comment-0">
+<div id="comment"><div id="comment-0">
 <div class="imm-comment-list">
 <article class="imm-comment" id="comment-2028">
 <header class="imm-comment__head">
 <span aria-hidden="true" class="imm-comment__avatar">B</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Budulay</span>
-<time class="imm-comment__date" datetime="29.09.2025">29.09.2025</time>
+<time class="imm-comment__date" datetime="2025-09-29">29.09.2025</time>
 </div>
 </header>
-<div class="imm-comment__body">  Спасибо за отзывы , ВСЕМ участникам этого сайта ! А Витафон ..... Это прекрасная штука - дохтор !!!</div>
+<div class="imm-comment__body">Спасибо за отзывы , ВСЕМ участникам этого сайта ! А Витафон ..... Это прекрасная штука - дохтор !!!</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../chto-delat-pri-prostatite-v-domashnih-usloviyah?route=cms/comment.add&amp;parent_id=2028&amp;comment_token=4b8fac057988d0b2fcb7c390b6d70f48">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-2028">
-<div id="reply-2028-0"></div>
-<button class="d-none" data-oc-target="#reply-2028-0" data-oc-toggle="refresh" id="button-refresh-2028" type="button" value="../../chto-delat-pri-prostatite-v-domashnih-usloviyah?route=cms/comment.reply&amp;parent_id=2028"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="2028">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-2014">
@@ -1463,33 +1447,25 @@
 <span aria-hidden="true" class="imm-comment__avatar">Р</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Рустам</span>
-<time class="imm-comment__date" datetime="05.07.2025">05.07.2025</time>
+<time class="imm-comment__date" datetime="2025-07-05">05.07.2025</time>
 </div>
 </header>
 <div class="imm-comment__body">Мне 76 лет,из сибири на правой руке лет 15 тому образовался жировик на правой руке в 2 -х см. от локтя. Приложил  Витафон на 2-3 мин. и так 10 дней. ЖИРОВИК РАССОСАЛСЯ!!!!! Вот это фокус!</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../chto-delat-pri-prostatite-v-domashnih-usloviyah?route=cms/comment.add&amp;parent_id=2014&amp;comment_token=4b8fac057988d0b2fcb7c390b6d70f48">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-2014">
-<div id="reply-2014-0"></div>
-<button class="d-none" data-oc-target="#reply-2014-0" data-oc-toggle="refresh" id="button-refresh-2014" type="button" value="../../chto-delat-pri-prostatite-v-domashnih-usloviyah?route=cms/comment.reply&amp;parent_id=2014"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="2014">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-1981">
 <header class="imm-comment__head">
 <span aria-hidden="true" class="imm-comment__avatar">А</span>
 <div class="imm-comment__meta">
-<span class="imm-comment__author">Артур </span>
-<time class="imm-comment__date" datetime="27.02.2025">27.02.2025</time>
+<span class="imm-comment__author">Артур</span>
+<time class="imm-comment__date" datetime="2025-02-27">27.02.2025</time>
 </div>
 </header>
-<div class="imm-comment__body">10 хорошо </div>
+<div class="imm-comment__body">10 хорошо</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../chto-delat-pri-prostatite-v-domashnih-usloviyah?route=cms/comment.add&amp;parent_id=1981&amp;comment_token=4b8fac057988d0b2fcb7c390b6d70f48">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-1981">
-<div id="reply-1981-0"></div>
-<button class="d-none" data-oc-target="#reply-1981-0" data-oc-toggle="refresh" id="button-refresh-1981" type="button" value="../../chto-delat-pri-prostatite-v-domashnih-usloviyah?route=cms/comment.reply&amp;parent_id=1981"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1981">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-1754">
@@ -1497,16 +1473,12 @@
 <span aria-hidden="true" class="imm-comment__avatar">К</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Костя</span>
-<time class="imm-comment__date" datetime="04.05.2023">04.05.2023</time>
+<time class="imm-comment__date" datetime="2023-05-04">04.05.2023</time>
 </div>
 </header>
 <div class="imm-comment__body">Очень интересно расписали. Тоже столкнулся с этой бедой - простатитом. Повезло, что врач сразу назначил подходящий антибиотик (азитромицин) и свечи аденопросин - с болью и частыми позывами помогли буквально через несколько дней. Тут важно не тянуть, а скорее лечить, чтоб не запускать.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../chto-delat-pri-prostatite-v-domashnih-usloviyah?route=cms/comment.add&amp;parent_id=1754&amp;comment_token=4b8fac057988d0b2fcb7c390b6d70f48">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-1754">
-<div id="reply-1754-0"></div>
-<button class="d-none" data-oc-target="#reply-1754-0" data-oc-toggle="refresh" id="button-refresh-1754" type="button" value="../../chto-delat-pri-prostatite-v-domashnih-usloviyah?route=cms/comment.reply&amp;parent_id=1754"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1754">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-1321">
@@ -1514,16 +1486,12 @@
 <span aria-hidden="true" class="imm-comment__avatar">Х</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Хожаев</span>
-<time class="imm-comment__date" datetime="04.06.2021">04.06.2021</time>
+<time class="imm-comment__date" datetime="2021-06-04">04.06.2021</time>
 </div>
 </header>
 <div class="imm-comment__body">Я вылечил аденому за 2 месяца. Витафон помогал</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../chto-delat-pri-prostatite-v-domashnih-usloviyah?route=cms/comment.add&amp;parent_id=1321&amp;comment_token=4b8fac057988d0b2fcb7c390b6d70f48">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-1321">
-<div id="reply-1321-0"></div>
-<button class="d-none" data-oc-target="#reply-1321-0" data-oc-toggle="refresh" id="button-refresh-1321" type="button" value="../../chto-delat-pri-prostatite-v-domashnih-usloviyah?route=cms/comment.reply&amp;parent_id=1321"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1321">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-1173">
@@ -1531,19 +1499,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">В</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Владимир, 66 лет.</span>
-<time class="imm-comment__date" datetime="19.11.2020">19.11.2020</time>
+<time class="imm-comment__date" datetime="2020-11-19">19.11.2020</time>
 </div>
 </header>
-<div class="imm-comment__body">Оценку дать не могу, так как аппаратом не пользуюсь. В своих статьях научные медики очень часто используют медицинские термины, что затрудняет восприятие не посвященному читателю. Здесь описано на простом доступном языке, что вызывает подозрение. Не верю! </div>
+<div class="imm-comment__body">Оценку дать не могу, так как аппаратом не пользуюсь. В своих статьях научные медики очень часто используют медицинские термины, что затрудняет восприятие не посвященному читателю. Здесь описано на простом доступном языке, что вызывает подозрение. Не верю!</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../chto-delat-pri-prostatite-v-domashnih-usloviyah?route=cms/comment.add&amp;parent_id=1173&amp;comment_token=4b8fac057988d0b2fcb7c390b6d70f48">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../chto-delat-pri-prostatite-v-domashnih-usloviyah?route=cms/comment.reply&amp;parent_id=1173">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1173">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1173">
-<div id="reply-1173-0"></div>
-<button class="d-none" data-oc-target="#reply-1173-0" data-oc-toggle="refresh" id="button-refresh-1173" type="button" value="../../chto-delat-pri-prostatite-v-domashnih-usloviyah?route=cms/comment.reply&amp;parent_id=1173"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2020-11-19">19.11.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте! Статьи нашего сайта специально ориентированы на широкий круг читателей, а не только на научное и медицинское сообщество. Мы прилагаем большие усилия, чтобы адаптировать сложную медицинскую информацию и сделать ее доступной для понимания каждого. Очень жаль, что наши усилия понимаются вами превратно. Если вы хотите ознакомиться с оригинальной научной и медицинской литературой по данной теме, то это можно сделать на странице "Исследования по виброакустической терапии" https://immunitet.org/issledovaniya-po-vibroakusticheskoj-terapii</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1168">
@@ -1551,16 +1529,12 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="10.11.2020">10.11.2020</time>
+<time class="imm-comment__date" datetime="2020-11-10">10.11.2020</time>
 </div>
 </header>
 <div class="imm-comment__body">У меня старый - черный, берегу его. Витафон вещь нужная. Колоссальной силы не стоит ждать, но эффект конечно есть. Это мини массажер проникающими волнами звука, наверное, до 1 см., на разных частотах разное проникновение и разные сосудики и нервы и органы потряхивает и усиливает кровоснабжение. Гайморит и простатит.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../chto-delat-pri-prostatite-v-domashnih-usloviyah?route=cms/comment.add&amp;parent_id=1168&amp;comment_token=4b8fac057988d0b2fcb7c390b6d70f48">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-1168">
-<div id="reply-1168-0"></div>
-<button class="d-none" data-oc-target="#reply-1168-0" data-oc-toggle="refresh" id="button-refresh-1168" type="button" value="../../chto-delat-pri-prostatite-v-domashnih-usloviyah?route=cms/comment.reply&amp;parent_id=1168"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1168">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-1090">
@@ -1568,19 +1542,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">А</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Анатолий</span>
-<time class="imm-comment__date" datetime="16.09.2020">16.09.2020</time>
+<time class="imm-comment__date" datetime="2020-09-16">16.09.2020</time>
 </div>
 </header>
 <div class="imm-comment__body">Очень подробно и полезно.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../chto-delat-pri-prostatite-v-domashnih-usloviyah?route=cms/comment.add&amp;parent_id=1090&amp;comment_token=4b8fac057988d0b2fcb7c390b6d70f48">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../chto-delat-pri-prostatite-v-domashnih-usloviyah?route=cms/comment.reply&amp;parent_id=1090">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1090">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1090">
-<div id="reply-1090-0"></div>
-<button class="d-none" data-oc-target="#reply-1090-0" data-oc-toggle="refresh" id="button-refresh-1090" type="button" value="../../chto-delat-pri-prostatite-v-domashnih-usloviyah?route=cms/comment.reply&amp;parent_id=1090"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2020-10-24">24.10.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">Прочитал стал урологом</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1041">
@@ -1588,16 +1572,12 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Геннадий</span>
-<time class="imm-comment__date" datetime="18.07.2020">18.07.2020</time>
+<time class="imm-comment__date" datetime="2020-07-18">18.07.2020</time>
 </div>
 </header>
-<div class="imm-comment__body">Прибором пользуюсь давно. У меня еще первая модель, с механическими переключателями режимов работы . Так вот. прибор выручал не раз. Особенно эффективно видно его работу когда долбанешься обо что-нибудь и синяк во все тело еще и твердеет. Прикладываешь на синяк витафон и через одну- две процедуры реально видишь, что там где прикладывались вибраторы, видны светлые круги, синяк  быстро рассасывается от этих мест приложения, Было так не раз.    </div>
+<div class="imm-comment__body">Прибором пользуюсь давно. У меня еще первая модель, с механическими переключателями режимов работы . Так вот. прибор выручал не раз. Особенно эффективно видно его работу когда долбанешься обо что-нибудь и синяк во все тело еще и твердеет. Прикладываешь на синяк витафон и через одну- две процедуры реально видишь, что там где прикладывались вибраторы, видны светлые круги, синяк  быстро рассасывается от этих мест приложения, Было так не раз.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../chto-delat-pri-prostatite-v-domashnih-usloviyah?route=cms/comment.add&amp;parent_id=1041&amp;comment_token=4b8fac057988d0b2fcb7c390b6d70f48">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-1041">
-<div id="reply-1041-0"></div>
-<button class="d-none" data-oc-target="#reply-1041-0" data-oc-toggle="refresh" id="button-refresh-1041" type="button" value="../../chto-delat-pri-prostatite-v-domashnih-usloviyah?route=cms/comment.reply&amp;parent_id=1041"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1041">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-957">
@@ -1605,30 +1585,160 @@
 <span aria-hidden="true" class="imm-comment__avatar">В</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Виктор</span>
-<time class="imm-comment__date" datetime="12.04.2020">12.04.2020</time>
+<time class="imm-comment__date" datetime="2020-04-12">12.04.2020</time>
 </div>
 </header>
 <div class="imm-comment__body">Уже не первый раз читаю эту статью про Витофон и желание приобрести его большое. Но средств нет так как пенсия мизерная.Здоровья Вам и выздоровления.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../chto-delat-pri-prostatite-v-domashnih-usloviyah?route=cms/comment.add&amp;parent_id=957&amp;comment_token=4b8fac057988d0b2fcb7c390b6d70f48">Ответить</button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="957">Ответить</button>
 </div>
-<div class="imm-comment__thread" id="reply-957">
-<div id="reply-957-0"></div>
-<button class="d-none" data-oc-target="#reply-957-0" data-oc-toggle="refresh" id="button-refresh-957" type="button" value="../../chto-delat-pri-prostatite-v-domashnih-usloviyah?route=cms/comment.reply&amp;parent_id=957"></button>
+</article>
+<article hidden="" class="imm-comment" id="comment-857">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">В</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">владимир</span>
+<time class="imm-comment__date" datetime="2020-01-11">11.01.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">ОЧЕНЬ ХОРОШИЙ ПРИБОР ВИТАФОН-Т</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="857">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2020-04-04">04.04.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">Реально помог?</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-791">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">В</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Василий Семёнович</span>
+<time class="imm-comment__date" datetime="2019-11-19">19.11.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Спасибо за очень подробную и полезную информацию.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="791">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-744">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">В</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Виктор</span>
+<time class="imm-comment__date" datetime="2019-09-25">25.09.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Буду пробовать.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="744">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-677">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Константин</span>
+<time class="imm-comment__date" datetime="2019-05-26">26.05.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Спасибо за ясную информацию о простатите … !  Константин, 72 года.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="677">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-654">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2019-04-21">21.04.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">ВСЕ БЫ ЗАПОМНИТЬ И  В ДЕЙСТВИЕ....</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="654">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-632">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">И</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Илья</span>
+<time class="imm-comment__date" datetime="2019-03-20">20.03.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Хороший материал, но очень долго читал)</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="632">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-547">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Н</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Никита</span>
+<time class="imm-comment__date" datetime="2018-11-30">30.11.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Отличная статья! Мое почтение!</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="547">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (2)" data-oc-toggle="replies" type="button">Показать ответы (2)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2021-05-04">04.05.2021</time>
+</div>
+</header>
+<div class="imm-comment__body">Статья  хорошая . Автору - спасибо . Он - один  из  немногих , кто <br/>
+признаёт (хоть и сквозь зубы)  тот  факт , что одна  из причин простатита</div>
+</article>
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Р</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">роман</span>
+<time class="imm-comment__date" datetime="2021-05-04">04.05.2021</time>
+</div>
+</header>
+<div class="imm-comment__body">Но мой  отзыв  не  закончен . Я согласен с автором : одна  из причин<br/>
+простатита--неправильное  поведение . Ведь суть--в том , что<br/>
+мужчине нельзя делать  большие  перерывы в  интимной  жизни.<br/>
+Мужчина  обязан (ради собственного  здоровья !) вести<br/>
+активную  интимную  жизнь до глубокой старости , до 80 , <br/>
+до 90 лет . Простите за  грубую  правду : Простата<br/>
+должна работать , работать и ещё раз РАБОТАТЬ .<br/>
+Остановка --смерть !</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 </div>
-<div class="imm-comment-pagination">
-<div class="imm-comment-pagination__pages"><ul class="pagination">
-<li class="page-item active"><span class="page-link">1</span></li>
-<li class="page-item"><a class="page-link" href="{{B}}/lechenie-zabolevanij/chto-delat-pri-prostatite-v-domashnih-usloviyah?route=cms/comment.list&amp;page=2">2</a></li>
-<li class="page-item"><a class="page-link" href="{{B}}/lechenie-zabolevanij/chto-delat-pri-prostatite-v-domashnih-usloviyah?route=cms/comment.list&amp;page=2">&gt;</a></li>
-<li class="page-item"><a class="page-link" href="{{B}}/lechenie-zabolevanij/chto-delat-pri-prostatite-v-domashnih-usloviyah?route=cms/comment.list&amp;page=2">&gt;|</a></li>
-</ul></div>
-<div class="imm-comment-pagination__results">Показано 1–10 из 17 (2 страниц)</div>
+<button class="imm-comment-more" type="button">Показать еще комментарии</button>
 </div>
-</div>
-<button class="d-none" data-oc-target="#comment-0" data-oc-toggle="refresh" id="button-refresh" type="button" value="../../chto-delat-pri-prostatite-v-domashnih-usloviyah?route=cms/comment.list&amp;page=1"></button>
 </div>
 </div>
 </div>

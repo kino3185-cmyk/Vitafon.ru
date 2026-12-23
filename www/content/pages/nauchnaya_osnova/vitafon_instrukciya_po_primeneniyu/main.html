@@ -350,7 +350,7 @@
 <h3 class="imm-comment-write__title" id="imm-comment-write-title">Написать комментарий</h3>
 <p class="imm-comment-write__lead">Мы проверим текст перед публикацией.</p>
 </div>
-<form action="{{B}}/vitafon_instrukciya_po_primeneniyu?route=cms/comment.add&amp;comment_token=de9d5dc6ae88f0641ea0b1f902311991" class="imm-comment-form" id="form-comment" novalidate="">
+<form action="{{B}}/?route=cms/comment.add" class="imm-comment-form" method="post" id="form-comment" novalidate="">
 <div class="imm-comment-write__fields">
 <div class="imm-comment-field imm-comment-field--name">
 <label for="input-author">Ваше имя</label>
@@ -369,19 +369,7 @@
 <span class="imm-comment-notice__text"></span>
 </div>
 <div class="imm-comment-write__footer">
-<div class="imm-comment-captcha">
-<label class="imm-comment-captcha__label" for="input-captcha">Подтверждение</label>
-<div class="imm-comment-captcha__box">
-<div class="imm-comment-captcha__visual">
-<img alt="Символы с картинки" class="imm-comment-captcha__image" height="48" id="comment-captcha-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="168"/>
-<button aria-label="Обновить код" class="imm-comment-captcha__refresh" data-captcha-refresh="comment-captcha-img" type="button">
-<svg aria-hidden="true" focusable="false" height="18" viewbox="0 0 24 24" width="18"><path d="M17.65 6.35A7.958 7.958 0 0012 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08a5.99 5.99 0 01-5.65 4c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z" fill="currentColor"></path></svg>
-</button>
-</div>
-<input autocapitalize="off" autocomplete="off" class="imm-comment-captcha__input" id="input-captcha" maxlength="6" name="captcha" placeholder="Введите код" spellcheck="false" type="text" value=""/>
-</div>
-<div class="imm-comment-error" id="error-captcha"></div>
-</div>
+<input aria-hidden="true" autocomplete="off" class="imm-newsletter-honeypot" name="website" tabindex="-1" type="text"/>
 <button class="imm-comment-submit" id="button-comment" type="submit">Отправить комментарий</button>
 </div>
 </form>
@@ -390,31 +378,41 @@
 <div class="imm-comments__list-head">
 <div aria-label="Сортировка" class="imm-comment-sort" role="group">
 <div class="imm-comment-sort__options">
-<button aria-pressed="false" class="imm-comment-sort__option" data-sort-href="{{B}}/nauchnaya_osnova/vitafon_instrukciya_po_primeneniyu?route=cms/comment.list&amp;sort=date_added&amp;order=ASC" type="button">Сначала старые</button>
-<button aria-pressed="true" class="imm-comment-sort__option is-active" data-sort-href="{{B}}/nauchnaya_osnova/vitafon_instrukciya_po_primeneniyu?route=cms/comment.list&amp;sort=date_added&amp;order=DESC" type="button">Сначала новые</button>
+<button aria-pressed="false" class="imm-comment-sort__option" type="button">Сначала старые</button>
+<button aria-pressed="true" class="imm-comment-sort__option is-active" type="button">Сначала новые</button>
 </div>
 </div>
 </div>
-<div id="comment"><div data-refresh="{{B}}/vitafon_instrukciya_po_primeneniyu?route=cms/comment.list&amp;page=1" id="comment-0">
+<div id="comment"><div id="comment-0">
 <div class="imm-comment-list">
 <article class="imm-comment" id="comment-2132">
 <header class="imm-comment__head">
 <span aria-hidden="true" class="imm-comment__avatar">В</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Вера</span>
-<time class="imm-comment__date" datetime="19.05.2026">19.05.2026</time>
+<time class="imm-comment__date" datetime="2026-05-19">19.05.2026</time>
 </div>
 </header>
-<div class="imm-comment__body">Аппарат хороший. Пользуемся несколько лет, Можно на сайте разместить  открывающуюся инструкцию, для удобства пользователей? </div>
+<div class="imm-comment__body">Аппарат хороший. Пользуемся несколько лет, Можно на сайте разместить  открывающуюся инструкцию, для удобства пользователей?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../vitafon_instrukciya_po_primeneniyu?route=cms/comment.add&amp;parent_id=2132&amp;comment_token=de9d5dc6ae88f0641ea0b1f902311991">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../vitafon_instrukciya_po_primeneniyu?route=cms/comment.reply&amp;parent_id=2132">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="2132">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-2132">
-<div id="reply-2132-0"></div>
-<button class="d-none" data-oc-target="#reply-2132-0" data-oc-toggle="refresh" id="button-refresh-2132" type="button" value="../../vitafon_instrukciya_po_primeneniyu?route=cms/comment.reply&amp;parent_id=2132"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2026-05-27">27.05.2026</time>
+</div>
+</header>
+<div class="imm-comment__body">Спасибо за отзыв и доверие к аппарату. На странице указана ссылка на актуальные методики и инструкции по применению, размещенные на сайте производителя. Рекомендуем пользоваться именно актуальными материалами с официального сайта, так как методики периодически обновляются и дополняются новыми рекомендациями.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1936">
@@ -422,19 +420,30 @@
 <span aria-hidden="true" class="imm-comment__avatar">Н</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Наталья</span>
-<time class="imm-comment__date" datetime="29.10.2024">29.10.2024</time>
+<time class="imm-comment__date" datetime="2024-10-29">29.10.2024</time>
 </div>
 </header>
 <div class="imm-comment__body">Прошу выслать схему для восстановления голоса</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../vitafon_instrukciya_po_primeneniyu?route=cms/comment.add&amp;parent_id=1936&amp;comment_token=de9d5dc6ae88f0641ea0b1f902311991">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../vitafon_instrukciya_po_primeneniyu?route=cms/comment.reply&amp;parent_id=1936">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1936">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1936">
-<div id="reply-1936-0"></div>
-<button class="d-none" data-oc-target="#reply-1936-0" data-oc-toggle="refresh" id="button-refresh-1936" type="button" value="../../vitafon_instrukciya_po_primeneniyu?route=cms/comment.reply&amp;parent_id=1936"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2024-11-15">15.11.2024</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте, Наталья. Для реализации метода подходит любой из аппаратов для фонирования.  Методика построена по значимости областей воздействия: область голосовых связок, область почек и область грудной клетки. Почки восстанавливают кровь  от продуктов мышечной активности. Фонирование улучшает функцию почек и увеличивает общий мышечный ресурс организма. Именно этот эффект придает организму силы, уверенность и спокойствие. Фонирование грудной клетки укрепляет дыхательные мышцы, что тоже важно для силы и качества голоса. Эффект пропорционален суммарному времени фонирования в неделю. Если не хватает времени, использую два аппарата или более дорогие модели.<br/>
+Правила установки виброфонов приведены в инструкциях к аппаратам. Эффект пропорционален количеству процедур в сутки и в неделю. Первые дни время воздействия увеличивают постепенно. Затем фонируют по потребности. Для получения схему обратитесь на info@vitafon.ru</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-666">
@@ -442,19 +451,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">Л</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Людмила</span>
-<time class="imm-comment__date" datetime="10.05.2019">10.05.2019</time>
+<time class="imm-comment__date" datetime="2019-05-10">10.05.2019</time>
 </div>
 </header>
 <div class="imm-comment__body">Витафон уже несколько лет, нравится , потеряла инструкцию , где можно купить или скачать ?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../vitafon_instrukciya_po_primeneniyu?route=cms/comment.add&amp;parent_id=666&amp;comment_token=de9d5dc6ae88f0641ea0b1f902311991">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../vitafon_instrukciya_po_primeneniyu?route=cms/comment.reply&amp;parent_id=666">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="666">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-666">
-<div id="reply-666-0"></div>
-<button class="d-none" data-oc-target="#reply-666-0" data-oc-toggle="refresh" id="button-refresh-666" type="button" value="../../vitafon_instrukciya_po_primeneniyu?route=cms/comment.reply&amp;parent_id=666"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2019-05-10">10.05.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Скачать можно на данной странице (ссылки для скачивания указаны выше)</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-344">
@@ -462,16 +481,12 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="30.04.2018">30.04.2018</time>
+<time class="imm-comment__date" datetime="2018-04-30">30.04.2018</time>
 </div>
 </header>
 <div class="imm-comment__body">Доброго времени суток. Обратился к врачу урологу с своей проблемой.назначил лечение и витафоном тоже но не могу найти назначиную схему им "По схеме хранического конгенстивным простатита". НЕ ПОДСКАЖИТЕ ГДЕ МОЖНО ЕЕ ОТЫСКАТЬ??  У меня витафон обычный.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../vitafon_instrukciya_po_primeneniyu?route=cms/comment.add&amp;parent_id=344&amp;comment_token=de9d5dc6ae88f0641ea0b1f902311991">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-344">
-<div id="reply-344-0"></div>
-<button class="d-none" data-oc-target="#reply-344-0" data-oc-toggle="refresh" id="button-refresh-344" type="button" value="../../vitafon_instrukciya_po_primeneniyu?route=cms/comment.reply&amp;parent_id=344"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="344">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-334">
@@ -479,16 +494,12 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="25.04.2018">25.04.2018</time>
+<time class="imm-comment__date" datetime="2018-04-25">25.04.2018</time>
 </div>
 </header>
 <div class="imm-comment__body">я не знаю, кому он НЕ помогает. у меня Витафон уже больше 10 лет, самая первая модель. только им и спасаемся! я всем знакомым рекомендую. правда, покупали в аптеке, на в инете.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../vitafon_instrukciya_po_primeneniyu?route=cms/comment.add&amp;parent_id=334&amp;comment_token=de9d5dc6ae88f0641ea0b1f902311991">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-334">
-<div id="reply-334-0"></div>
-<button class="d-none" data-oc-target="#reply-334-0" data-oc-toggle="refresh" id="button-refresh-334" type="button" value="../../vitafon_instrukciya_po_primeneniyu?route=cms/comment.reply&amp;parent_id=334"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="334">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-52">
@@ -496,19 +507,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">Л</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">любовь</span>
-<time class="imm-comment__date" datetime="07.02.2017">07.02.2017</time>
+<time class="imm-comment__date" datetime="2017-02-07">07.02.2017</time>
 </div>
 </header>
-<div class="imm-comment__body"> не нашла картинку, где были бы обозначены зоны по буквам.А так, самая подробная статья.Спасибо! Надеюсь с помощью аппарата снизится давление</div>
+<div class="imm-comment__body">не нашла картинку, где были бы обозначены зоны по буквам.А так, самая подробная статья.Спасибо! Надеюсь с помощью аппарата снизится давление</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../vitafon_instrukciya_po_primeneniyu?route=cms/comment.add&amp;parent_id=52&amp;comment_token=de9d5dc6ae88f0641ea0b1f902311991">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../vitafon_instrukciya_po_primeneniyu?route=cms/comment.reply&amp;parent_id=52">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="52">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-52">
-<div id="reply-52-0"></div>
-<button class="d-none" data-oc-target="#reply-52-0" data-oc-toggle="refresh" id="button-refresh-52" type="button" value="../../vitafon_instrukciya_po_primeneniyu?route=cms/comment.reply&amp;parent_id=52"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2017-02-08">08.02.2017</time>
+</div>
+</header>
+<div class="imm-comment__body">Спасибо! Картинки с обозначением зон по буквам можно найти у нас на странице "Области воздействия". А также предлагаем Вам ознакомиться с нашими статьями про гипертонию в разделе "Лечение заболеваний"</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-48">
@@ -516,16 +537,12 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="21.01.2017">21.01.2017</time>
+<time class="imm-comment__date" datetime="2017-01-21">21.01.2017</time>
 </div>
 </header>
-<div class="imm-comment__body">Спасибо за такой аппарат.Решаю многие проблемы со здоровьем. </div>
+<div class="imm-comment__body">Спасибо за такой аппарат.Решаю многие проблемы со здоровьем.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../vitafon_instrukciya_po_primeneniyu?route=cms/comment.add&amp;parent_id=48&amp;comment_token=de9d5dc6ae88f0641ea0b1f902311991">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-48">
-<div id="reply-48-0"></div>
-<button class="d-none" data-oc-target="#reply-48-0" data-oc-toggle="refresh" id="button-refresh-48" type="button" value="../../vitafon_instrukciya_po_primeneniyu?route=cms/comment.reply&amp;parent_id=48"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="48">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-43">
@@ -533,19 +550,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">О</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Ольга</span>
-<time class="imm-comment__date" datetime="15.01.2017">15.01.2017</time>
+<time class="imm-comment__date" datetime="2017-01-15">15.01.2017</time>
 </div>
 </header>
 <div class="imm-comment__body">Уже больше года лечусь, нет улучшений.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../vitafon_instrukciya_po_primeneniyu?route=cms/comment.add&amp;parent_id=43&amp;comment_token=de9d5dc6ae88f0641ea0b1f902311991">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../vitafon_instrukciya_po_primeneniyu?route=cms/comment.reply&amp;parent_id=43">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="43">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-43">
-<div id="reply-43-0"></div>
-<button class="d-none" data-oc-target="#reply-43-0" data-oc-toggle="refresh" id="button-refresh-43" type="button" value="../../vitafon_instrukciya_po_primeneniyu?route=cms/comment.reply&amp;parent_id=43"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2017-01-16">16.01.2017</time>
+</div>
+</header>
+<div class="imm-comment__body">Для анализа ситуации и поиска путей решения необходимо чтобы Вы предоставили более подробную информацию по адресу info@immunitet.org</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-42">
@@ -553,19 +580,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="15.01.2017">15.01.2017</time>
+<time class="imm-comment__date" datetime="2017-01-15">15.01.2017</time>
 </div>
 </header>
 <div class="imm-comment__body">Я стала лечиться витафоном от стрессового недержания мочи с ноября 2015. Уже больше года,, но улучшений нет, даже уудшилось. Зато стала в этот год много болеть, поставили новые диагнозы хронических заболеваний: неврит слухового нерва, ишемия сосудов головного мозга, обструктивный бронхит. Боюсь, не фонирование ли это спровоцировало. Мне 52 года и до этого лечения я не считала себя больным человеком. Что я делаю не так, ведь многим помогает,а мне только ухудшает.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../vitafon_instrukciya_po_primeneniyu?route=cms/comment.add&amp;parent_id=42&amp;comment_token=de9d5dc6ae88f0641ea0b1f902311991">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../vitafon_instrukciya_po_primeneniyu?route=cms/comment.reply&amp;parent_id=42">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="42">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-42">
-<div id="reply-42-0"></div>
-<button class="d-none" data-oc-target="#reply-42-0" data-oc-toggle="refresh" id="button-refresh-42" type="button" value="../../vitafon_instrukciya_po_primeneniyu?route=cms/comment.reply&amp;parent_id=42"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2017-01-16">16.01.2017</time>
+</div>
+</header>
+<div class="imm-comment__body">Для анализа вашей ситуации необходимо чтобы Вы предоставили информацию об истории болезни с результатами анализов, обследования врачей, назначениях и c подробным рассказом каким образом лечились, в том числе Витафоном, с момента описанного вами первого заболевания. Имеются ли у Вас проблемы с позвоночником? Информацию можно выслать по адресу info@immunitet.org</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-28">
@@ -573,30 +610,47 @@
 <span aria-hidden="true" class="imm-comment__avatar">Н</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Николай</span>
-<time class="imm-comment__date" datetime="05.05.2016">05.05.2016</time>
+<time class="imm-comment__date" datetime="2016-05-05">05.05.2016</time>
 </div>
 </header>
 <div class="imm-comment__body">Спасибо за новую методику для Витафон-2!</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../vitafon_instrukciya_po_primeneniyu?route=cms/comment.add&amp;parent_id=28&amp;comment_token=de9d5dc6ae88f0641ea0b1f902311991">Ответить</button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="28">Ответить</button>
 </div>
-<div class="imm-comment__thread" id="reply-28">
-<div id="reply-28-0"></div>
-<button class="d-none" data-oc-target="#reply-28-0" data-oc-toggle="refresh" id="button-refresh-28" type="button" value="../../vitafon_instrukciya_po_primeneniyu?route=cms/comment.reply&amp;parent_id=28"></button>
+</article>
+<article hidden="" class="imm-comment" id="comment-23">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2016-01-29">29.01.2016</time>
+</div>
+</header>
+<div class="imm-comment__body">как разобрать виброфон</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="23">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2016-01-29">29.01.2016</time>
+</div>
+</header>
+<div class="imm-comment__body">Производителем не предусмотрена возможность самостоятельной разборки виброфонов. В случае поломки виброфона - его необходимо отправить производителю для ремонта или замены.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 </div>
-<div class="imm-comment-pagination">
-<div class="imm-comment-pagination__pages"><ul class="pagination">
-<li class="page-item active"><span class="page-link">1</span></li>
-<li class="page-item"><a class="page-link" href="{{B}}/nauchnaya_osnova/vitafon_instrukciya_po_primeneniyu?route=cms/comment.list&amp;page=2">2</a></li>
-<li class="page-item"><a class="page-link" href="{{B}}/nauchnaya_osnova/vitafon_instrukciya_po_primeneniyu?route=cms/comment.list&amp;page=2">&gt;</a></li>
-<li class="page-item"><a class="page-link" href="{{B}}/nauchnaya_osnova/vitafon_instrukciya_po_primeneniyu?route=cms/comment.list&amp;page=2">&gt;|</a></li>
-</ul></div>
-<div class="imm-comment-pagination__results">Показано 1–10 из 11 (2 страниц)</div>
+<button class="imm-comment-more" type="button">Показать еще комментарии</button>
 </div>
-</div>
-<button class="d-none" data-oc-target="#comment-0" data-oc-toggle="refresh" id="button-refresh" type="button" value="../../vitafon_instrukciya_po_primeneniyu?route=cms/comment.list&amp;page=1"></button>
 </div>
 </div>
 </div>

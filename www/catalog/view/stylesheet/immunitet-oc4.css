@@ -114,7 +114,7 @@ html[data-theme="dark"] .mmr-brand__logo--dark { display: block; }
   min-height: 36px;
   padding: 0 22px;
   border: 1px solid #1a1714;
-  border-radius: 50%;
+  border-radius: 999px;
   background: transparent;
   color: #1a1714;
 }
@@ -1076,7 +1076,7 @@ footer,
   margin: 0 0 10px;
   padding: 0 20px;
   border: 1px solid currentColor;
-  border-radius: 50%;
+  border-radius: 999px;
   font: 600 14px/1.35 TildaSans, Arial, sans-serif;
   letter-spacing: .03em;
   text-transform: uppercase;
@@ -3971,7 +3971,7 @@ html[data-theme="dark"] #cms-blog .imm-article-newsletter__btn:focus-visible {
   min-height: 36px !important;
   padding: 0 22px !important;
   border: 1px solid #1a1714 !important;
-  border-radius: 50% !important;
+  border-radius: 999px !important;
   background: transparent !important;
   box-shadow: none !important;
   color: #1a1714 !important;
@@ -4024,7 +4024,7 @@ html[data-theme="dark"] .imm-cookie__button:focus-visible {
   }
   .imm-cookie__button {
     width: 100% !important;
-    border-radius: 50% !important;
+    border-radius: 999px !important;
   }
 }
 

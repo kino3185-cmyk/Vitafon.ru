@@ -1371,7 +1371,7 @@
 <h3 class="imm-comment-write__title" id="imm-comment-write-title">Написать комментарий</h3>
 <p class="imm-comment-write__lead">Мы проверим текст перед публикацией.</p>
 </div>
-<form action="{{B}}/ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.add&amp;comment_token=f8287a7e335dd88901979d77f227cf60" class="imm-comment-form" id="form-comment" novalidate="">
+<form action="{{B}}/?route=cms/comment.add" class="imm-comment-form" method="post" id="form-comment" novalidate="">
 <div class="imm-comment-write__fields">
 <div class="imm-comment-field imm-comment-field--name">
 <label for="input-author">Ваше имя</label>
@@ -1390,19 +1390,7 @@
 <span class="imm-comment-notice__text"></span>
 </div>
 <div class="imm-comment-write__footer">
-<div class="imm-comment-captcha">
-<label class="imm-comment-captcha__label" for="input-captcha">Подтверждение</label>
-<div class="imm-comment-captcha__box">
-<div class="imm-comment-captcha__visual">
-<img alt="Символы с картинки" class="imm-comment-captcha__image" height="48" id="comment-captcha-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="168"/>
-<button aria-label="Обновить код" class="imm-comment-captcha__refresh" data-captcha-refresh="comment-captcha-img" type="button">
-<svg aria-hidden="true" focusable="false" height="18" viewbox="0 0 24 24" width="18"><path d="M17.65 6.35A7.958 7.958 0 0012 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08a5.99 5.99 0 01-5.65 4c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z" fill="currentColor"></path></svg>
-</button>
-</div>
-<input autocapitalize="off" autocomplete="off" class="imm-comment-captcha__input" id="input-captcha" maxlength="6" name="captcha" placeholder="Введите код" spellcheck="false" type="text" value=""/>
-</div>
-<div class="imm-comment-error" id="error-captcha"></div>
-</div>
+<input aria-hidden="true" autocomplete="off" class="imm-newsletter-honeypot" name="website" tabindex="-1" type="text"/>
 <button class="imm-comment-submit" id="button-comment" type="submit">Отправить комментарий</button>
 </div>
 </form>
@@ -1411,28 +1399,24 @@
 <div class="imm-comments__list-head">
 <div aria-label="Сортировка" class="imm-comment-sort" role="group">
 <div class="imm-comment-sort__options">
-<button aria-pressed="false" class="imm-comment-sort__option" data-sort-href="{{B}}/lechenie-zabolevanij/ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.list&amp;sort=date_added&amp;order=ASC" type="button">Сначала старые</button>
-<button aria-pressed="true" class="imm-comment-sort__option is-active" data-sort-href="{{B}}/lechenie-zabolevanij/ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.list&amp;sort=date_added&amp;order=DESC" type="button">Сначала новые</button>
+<button aria-pressed="false" class="imm-comment-sort__option" type="button">Сначала старые</button>
+<button aria-pressed="true" class="imm-comment-sort__option is-active" type="button">Сначала новые</button>
 </div>
 </div>
 </div>
-<div id="comment"><div data-refresh="{{B}}/ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.list&amp;page=1" id="comment-0">
+<div id="comment"><div id="comment-0">
 <div class="imm-comment-list">
 <article class="imm-comment" id="comment-2122">
 <header class="imm-comment__head">
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
-<span class="imm-comment__author">Григорий </span>
-<time class="imm-comment__date" datetime="03.04.2026">03.04.2026</time>
+<span class="imm-comment__author">Григорий</span>
+<time class="imm-comment__date" datetime="2026-04-03">03.04.2026</time>
 </div>
 </header>
-<div class="imm-comment__body">Классно </div>
+<div class="imm-comment__body">Классно</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.add&amp;parent_id=2122&amp;comment_token=f8287a7e335dd88901979d77f227cf60">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-2122">
-<div id="reply-2122-0"></div>
-<button class="d-none" data-oc-target="#reply-2122-0" data-oc-toggle="refresh" id="button-refresh-2122" type="button" value="../../ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.reply&amp;parent_id=2122"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="2122">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-2094">
@@ -1440,39 +1424,63 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="14.01.2026">14.01.2026</time>
+<time class="imm-comment__date" datetime="2026-01-14">14.01.2026</time>
 </div>
 </header>
-<div class="imm-comment__body">Добрый день. У меня артроз запястно пястных суставов. Какой аппарат "витафон" мне подойдет? </div>
+<div class="imm-comment__body">Добрый день. У меня артроз запястно пястных суставов. Какой аппарат "витафон" мне подойдет?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.add&amp;parent_id=2094&amp;comment_token=f8287a7e335dd88901979d77f227cf60">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.reply&amp;parent_id=2094">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="2094">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-2094">
-<div id="reply-2094-0"></div>
-<button class="d-none" data-oc-target="#reply-2094-0" data-oc-toggle="refresh" id="button-refresh-2094" type="button" value="../../ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.reply&amp;parent_id=2094"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2026-01-20">20.01.2026</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте.<br/>
+Если вы хотите простое и удобное решение для регулярного использования конкретно на запястье → выбирайте Витафон-Т.<br/>
+Если вы планируете фонировать несколько областей одновременно или сочетать зоны → Витафон-5 может быть более универсальным вариантом.<br/>
+Вы можете получить подробную консультацию у наших операторов по кнопке "Перезвоните мне" в верхней части сайта.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-2040">
 <header class="imm-comment__head">
 <span aria-hidden="true" class="imm-comment__avatar">Н</span>
 <div class="imm-comment__meta">
-<span class="imm-comment__author">Надежда </span>
-<time class="imm-comment__date" datetime="01.11.2025">01.11.2025</time>
+<span class="imm-comment__author">Надежда</span>
+<time class="imm-comment__date" datetime="2025-11-01">01.11.2025</time>
 </div>
 </header>
 <div class="imm-comment__body">Хотела узнать что это сколько стоит</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.add&amp;parent_id=2040&amp;comment_token=f8287a7e335dd88901979d77f227cf60">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.reply&amp;parent_id=2040">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="2040">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-2040">
-<div id="reply-2040-0"></div>
-<button class="d-none" data-oc-target="#reply-2040-0" data-oc-toggle="refresh" id="button-refresh-2040" type="button" value="../../ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.reply&amp;parent_id=2040"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2025-11-18">18.11.2025</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте, Надежда!<br/>
+Ознакомится с ценами можно в разделе Товары для здоровья https://immunitet.org/tovary_zdorovia/</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1798">
@@ -1480,16 +1488,12 @@
 <span aria-hidden="true" class="imm-comment__avatar">С</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Светусик</span>
-<time class="imm-comment__date" datetime="09.10.2023">09.10.2023</time>
+<time class="imm-comment__date" datetime="2023-10-09">09.10.2023</time>
 </div>
 </header>
 <div class="imm-comment__body">Флексотрон Форты помогают, когда болит голеностоп (у меня с ним проблемы в суставах). Именно врач мне поставил диагноз крузартроз, тогда и назначил уколы. Постепенно прошли боли, остановилось воспаление, подвижность улучшилась.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.add&amp;parent_id=1798&amp;comment_token=f8287a7e335dd88901979d77f227cf60">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-1798">
-<div id="reply-1798-0"></div>
-<button class="d-none" data-oc-target="#reply-1798-0" data-oc-toggle="refresh" id="button-refresh-1798" type="button" value="../../ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.reply&amp;parent_id=1798"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1798">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-1763">
@@ -1497,21 +1501,31 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="05.06.2023">05.06.2023</time>
+<time class="imm-comment__date" datetime="2023-06-05">05.06.2023</time>
 </div>
 </header>
 <div class="imm-comment__body">Здравствуйте. Обожаю Витафон. У меня он уже более 20 лет.<br/>
 
 Но, с годами прибавляется болезней и у всех очень длительные схемы лечения. Если все схемы соблюдать, тот в день надо под Витафоном часов 12-15 лежать, а я работаю.  Как можно уменьшить время и лечить сразу все? Существует ли какая-нибудь общая схема оздоровления?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.add&amp;parent_id=1763&amp;comment_token=f8287a7e335dd88901979d77f227cf60">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.reply&amp;parent_id=1763">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1763">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1763">
-<div id="reply-1763-0"></div>
-<button class="d-none" data-oc-target="#reply-1763-0" data-oc-toggle="refresh" id="button-refresh-1763" type="button" value="../../ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.reply&amp;parent_id=1763"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2023-06-07">07.06.2023</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте. Есть современные модели аппаратов серии "Витафон" с возможностью подключения до 8 виброфонов одновременно. Также существует виброакустические матрац и корсет со встроенными виброфонами. Они используются для проведения процедуры ОРПО - Общей ресурсной поддержки. Ознакомиться с данной процедурой Вы можете в инструкциях к аппаратам, размещенных на сайте производителя.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1738">
@@ -1519,19 +1533,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">И</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Иван</span>
-<time class="imm-comment__date" datetime="29.03.2023">29.03.2023</time>
+<time class="imm-comment__date" datetime="2023-03-29">29.03.2023</time>
 </div>
 </header>
-<div class="imm-comment__body">Здравствуйте я обращаюсь за помощью в 21 году упал сломал шейку бедра .мне сделали операцию поставили протез в декабре 21 года попал в хирургию так как появился свищ  мне залечили рану и через год появлся опять свищ сделали ренген хирург сказал что скорей всего инфицирован протез и оттуда появляется свищ и вытекает понемногу жидкость .Нужно менять протез мне 79  как быть можно ли чем помочь.Спасибо. </div>
+<div class="imm-comment__body">Здравствуйте я обращаюсь за помощью в 21 году упал сломал шейку бедра .мне сделали операцию поставили протез в декабре 21 года попал в хирургию так как появился свищ  мне залечили рану и через год появлся опять свищ сделали ренген хирург сказал что скорей всего инфицирован протез и оттуда появляется свищ и вытекает понемногу жидкость .Нужно менять протез мне 79  как быть можно ли чем помочь.Спасибо.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.add&amp;parent_id=1738&amp;comment_token=f8287a7e335dd88901979d77f227cf60">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.reply&amp;parent_id=1738">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1738">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1738">
-<div id="reply-1738-0"></div>
-<button class="d-none" data-oc-target="#reply-1738-0" data-oc-toggle="refresh" id="button-refresh-1738" type="button" value="../../ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.reply&amp;parent_id=1738"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2023-04-12">12.04.2023</time>
+</div>
+</header>
+<div class="imm-comment__body">Cледует в наикратчайшие сроки обратиться к хирургу. Воспалительный процесс должен быть тщательно исследован на количество и качество отделяемого, глубину свища, инфекционный генез, наличие инородных тел, состояние протезного ложа, ориентацию и стабильность протеза. Только на основании всех этих диагностических данных специалистом разрабатывается оптимальная тактика лечения, которая предупредит распространение опасной инфекции по организму и принесет окончательное выздоровление. Единственный метод лечения, позволяющий полностью избавиться от свища — хирургический.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1737">
@@ -1539,19 +1563,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">М</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Миннур</span>
-<time class="imm-comment__date" datetime="25.03.2023">25.03.2023</time>
+<time class="imm-comment__date" datetime="2023-03-25">25.03.2023</time>
 </div>
 </header>
 <div class="imm-comment__body">Спасибо за статью. Вопрос:мне поставили диагноз гоартроз 1 степени в виде умеренногосубхондральеогосклерозасуставных поверхностей с мелкими краевымиостеовитами. И ещё у меня сахарный диабет. При нем можно ли,полезно ли будет использование Витофона?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.add&amp;parent_id=1737&amp;comment_token=f8287a7e335dd88901979d77f227cf60">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.reply&amp;parent_id=1737">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1737">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1737">
-<div id="reply-1737-0"></div>
-<button class="d-none" data-oc-target="#reply-1737-0" data-oc-toggle="refresh" id="button-refresh-1737" type="button" value="../../ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.reply&amp;parent_id=1737"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2023-04-12">12.04.2023</time>
+</div>
+</header>
+<div class="imm-comment__body">Необходимо и полезно. Ознакомьтесь с методикой фонирования для сочетанной патологии на странице https://www.vitafon-market.ru/about/o-fonirovanii/methods-of-treatment/</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1713">
@@ -1559,16 +1593,12 @@
 <span aria-hidden="true" class="imm-comment__avatar">Э</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Эдуард</span>
-<time class="imm-comment__date" datetime="08.02.2023">08.02.2023</time>
+<time class="imm-comment__date" datetime="2023-02-08">08.02.2023</time>
 </div>
 </header>
 <div class="imm-comment__body">У меня артроз 3 стадии. Хирург сказал, год - и замена сустава! Их так учили. Предложил калеченье: откачка синовиальной жидкости, затем 2ой укол (за 18000р) жидкого протеза. Гарантии нет, что не потребуется ещё такой укол. Налицо суррогатная аналитика такого "лечения" - потом - костыли и замена сустава. Видна рукожопость создателей  подобных методик и сопутствующих им учений: хрящевые ткани не восстанавливаются - суррогат преступный. А кости после переломов восстанавливаются. Травматолог назначил лечение противовоспалительным препаратом, 7 дней, - помогло, дальше принимаю АRTRA. "Витафон-5" применяю 4ый день. Каждый день состояние колена лучше прежнего, хожу по ступенькам на обе ноги уже. До того ходил на одну. Когда медики, лечащие фонированием, говорят о восстановительных силах, душа становится на место. Такой путь не может быть неправильным. Это сильная аналитика. Хочется уже сказать об уважении за работу медикам, инженерам за Витафон.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.add&amp;parent_id=1713&amp;comment_token=f8287a7e335dd88901979d77f227cf60">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-1713">
-<div id="reply-1713-0"></div>
-<button class="d-none" data-oc-target="#reply-1713-0" data-oc-toggle="refresh" id="button-refresh-1713" type="button" value="../../ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.reply&amp;parent_id=1713"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1713">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-1693">
@@ -1576,19 +1606,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">B</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">bum30@mail.ru</span>
-<time class="imm-comment__date" datetime="04.01.2023">04.01.2023</time>
+<time class="imm-comment__date" datetime="2023-01-04">04.01.2023</time>
 </div>
 </header>
 <div class="imm-comment__body">Пользуюсь витафоном несколько лет для лечения позвоночника и суставов. Помогает, лучшего средства не мог найти. Помогает. Мне 93.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.add&amp;parent_id=1693&amp;comment_token=f8287a7e335dd88901979d77f227cf60">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.reply&amp;parent_id=1693">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1693">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1693">
-<div id="reply-1693-0"></div>
-<button class="d-none" data-oc-target="#reply-1693-0" data-oc-toggle="refresh" id="button-refresh-1693" type="button" value="../../ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.reply&amp;parent_id=1693"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2023-01-11">11.01.2023</time>
+</div>
+</header>
+<div class="imm-comment__body">Очень рады, что аппарат Вам помогает!</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1630">
@@ -1596,39 +1636,1763 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="08.09.2022">08.09.2022</time>
+<time class="imm-comment__date" datetime="2022-09-08">08.09.2022</time>
 </div>
 </header>
 <div class="imm-comment__body">Отличная статья. Спасибо большое</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.add&amp;parent_id=1630&amp;comment_token=f8287a7e335dd88901979d77f227cf60">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.reply&amp;parent_id=1630">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1630">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1630">
-<div id="reply-1630-0"></div>
-<button class="d-none" data-oc-target="#reply-1630-0" data-oc-toggle="refresh" id="button-refresh-1630" type="button" value="../../ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.reply&amp;parent_id=1630"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2022-10-03">03.10.2022</time>
+</div>
+</header>
+<div class="imm-comment__body">Рады, что статья была полезна для Вас.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-1419">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Э</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Элла</span>
+<time class="imm-comment__date" datetime="2021-11-11">11.11.2021</time>
+</div>
+</header>
+<div class="imm-comment__body">Большое спасибо авторам статьи. Впервые за много лет увидела статью повернутую к человеку . Написанную об»ективно и конкретно. Появилась надежда, судя по отзывам, по поводу Витафона!  D3C4</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1419">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-1398">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">И</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Ирина</span>
+<time class="imm-comment__date" datetime="2021-09-22">22.09.2021</time>
+</div>
+</header>
+<div class="imm-comment__body">Много хороших отзывов. Хочутоже приобрести</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1398">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-1385">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2021-08-31">31.08.2021</time>
+</div>
+</header>
+<div class="imm-comment__body">Добрый день. Можно использовать Витафон при истинной полицитемии?</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1385">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2021-09-01">01.09.2021</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте! К сожалению, методика лечения истинной полицитемии аппаратами Витафон отсутствует, так как не проводились соответствующие исследования. Можете попробовать применять программу ОРПО (общая ресурсная поддержка организма), если нет противопоказаний.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-1355">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2021-07-21">21.07.2021</time>
+</div>
+</header>
+<div class="imm-comment__body">В нашей семье витафон очень много лет. Он в рабочем состоянии, единственный минус, покрытие поистерлось с прикладных к телу датчиков. Можно ли пользоваться ими? Если нет, то как исправить?</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1355">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2021-07-28">28.07.2021</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте! Использовать можно, покрытие имеет декоративный характер.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-1305">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2021-05-19">19.05.2021</time>
+</div>
+</header>
+<div class="imm-comment__body">Почему-то большинство отзывов о лечении артроза. Про артрит меньше.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1305">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2021-05-19">19.05.2021</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте! Для этого могут быть следующие возможные причины: 1. С артрита заболевание начинается и не все начинают лечить заболевание на этой стадии при помощи физиопроцедур, чаще просто принимают обезболивающие. Когда заболевание переходит из артрита в артроз и обезболивающие уже не сильно помогают, то люди начинают искать другие методы лечения, в том числе применять физиотерапию. 2. Возможно не все различают артрит и артроз, поэтому могут называть и то и другое артрозом.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-1226">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">М</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Мария</span>
+<time class="imm-comment__date" datetime="2021-03-25">25.03.2021</time>
+</div>
+</header>
+<div class="imm-comment__body">Очень интересная статья. Спустя полгода активного лечения мне помог аппарат Витафон. А так ничего не помогало. Но и за питанием слежу и стараюсь двигаться.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1226">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-1175">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2020-11-21">21.11.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">А можно ли пользоваться с установленным кардиостимулятором?</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1175">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2020-11-21">21.11.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте! Исследований по влиянию воздействия микровибрации на работу кардиостимуляторов не проводилось, поэтому нельзя применять виброакустическую терапию ближе 10 см от установленного кардиостимулятора.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-1124">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2020-10-17">17.10.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">Поможет ли аппарат при продольнопоперечном плоскостопии?</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1124">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2020-10-20">20.10.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">По поводу плоскостопия предлагаем ознакомиться с информацией на указанной странице: http://vibrosoundtouch.com/articles.html?id=2115481328&amp;gid=907319673</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-1113">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2020-10-12">12.10.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">сколько стоит витафон не могу найти</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1113">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2020-10-12">12.10.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">Здраствуйте! Стоимость аппаратов Витафон от 4 950 руб.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-1103">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Л</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Лилия</span>
+<time class="imm-comment__date" datetime="2020-10-07">07.10.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">можно ли использовать при онкологии</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1103">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2020-10-08">08.10.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">Если под онкологией Вы имеете ввиду злокачественное новообразование, то нельзя, так как исследования по применению аппаратов Витафон при злокачественных новообразованиях не проводились.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-1059">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2020-08-10">10.08.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">можно пользоваться Витафоном.если стоит титановая пластина?Не в суставе.а на лучевой кости.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1059">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2020-08-11">11.08.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">Да, можно.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-890">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Е</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Елена</span>
+<time class="imm-comment__date" datetime="2020-02-10">10.02.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">Поставили диагноз, остеоартроз коленных суставов 1 степени. Колени не болят, хрустят, левое щёлкает при подъёме по лестнице. Поможет ли мне аппарат вылечить эту болячку?</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="890">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2020-02-11">11.02.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте! На начальной стадии заболевания аппараты Витафон наиболее эффективны.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-836">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2019-12-30">30.12.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Возможно фонирование - хорошая идея))) Колонки моего музыкального центра выдают от 20 до 20 000 герц, т.е. аналогичны этой штуковине. Попробую слушать музыку на диване с поднятыми ногами. Исходя из идеи данной статьи должно помогать, спасибо авторам)))))</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="836">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2019-12-30">30.12.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">При распространении звука в воздухе происходит существенное затухание и на объект (человека) вибрация попадает, но это на порядки меньше, чем при непосредственном контакте. Воздух работает как демпфер. Поэтому виброфоны аппаратов Витафон плотно прикладываются к телу, чтобы микровибрация могла проникать на глубину 7-10 см вглубь тела и только при таком условии возможен лечебный эффект.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-814">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Т</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">татьяна     Химич</span>
+<time class="imm-comment__date" datetime="2019-12-07">07.12.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Хотела  еще у  Вас  спросить  почему  Ваш  аппарат не  рекомендуют  хирурги   если  он  помогает  так  хорошо. Предлагают  таблетки  или  уколы в  сустав   например  гармональные..</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="814">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2019-12-07">07.12.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Вы ведь общались не со всеми существующими хирургами?Поэтому вполне возможно, что некоторые хирурги не знают про метод фонирования,<br/>
+это вопрос к повышению квалификации врачей. Существуют врачи, которые не только<br/>
+рекомендуют аппараты Витафон, но и проводили исследования их применения. Список<br/>
+врачей и медицинских учреждений, проводивших исследования на странице<br/>
+"Исследования". То, что вам предлагают таблетки и уколы, то это<br/>
+составная часть лечения заболевания, такая же, как применение физиотерапии при<br/>
+помощи аппаратов Витафон. Только комплексное лечение может дать наилучший<br/>
+результат. Если какой-то врач чего-то не знает, то это еще не означает, что<br/>
+этого не существует. Поэтому мы размещаем на данной странице памятку для<br/>
+врачей, чтобы они имели возможность повысить свою квалификацию и приносить<br/>
+большую пользу для людей. У вас есть выбор, что применять для повышения<br/>
+собственного качества жизни - либо только то, что знает какой-то определенный<br/>
+врач, либо все, что может вам помочь.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-813">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Т</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">татьяна     Химич</span>
+<time class="imm-comment__date" datetime="2019-12-07">07.12.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Ваше  мнение  насчет  родоновых  ванн?</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="813">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2019-12-07">07.12.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Если по назначению врача, то применяйте.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-812">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Т</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">татьяна     Химич</span>
+<time class="imm-comment__date" datetime="2019-12-07">07.12.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">помимо  обязательной  ходьбы  взяла  путевку  в  санаторий  Липовка  свердловской области  где  лечат суставы родоновыми    ваннами  и  массажем</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="812">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-811">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Т</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">татьяна     Химич</span>
+<time class="imm-comment__date" datetime="2019-12-07">07.12.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">артроз  4  степени  коленных  суставов  ..других  жалоб  нет.  прохожу  в  день  по 7 000  шагов  по  шагомеру для  лечения  колен.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="811">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-792">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">А</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Анатолий</span>
+<time class="imm-comment__date" datetime="2019-11-21">21.11.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Надо приобрести и пользоваться ,большое спасибо за такую доскональную информацию .                                        Всё очень просто и доступно в применении ,безопасные частоты аппарата .</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="792">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-778">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">З</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Зинаида Полюхович</span>
+<time class="imm-comment__date" datetime="2019-11-09">09.11.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">ПРИ КАКИХ ЗАБОЛЕВАНИЯХ  ПРОТИВОПОКАЗАНО ПРИМЕНЯТЬ  АППАРАТ</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="778">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2019-11-09">09.11.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Со списком противопоказаний можно ознакомиться на странице "Противопоказания" - https://immunitet.org/pribor-vitafon-protivopokazaniya</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-758">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2019-10-15">15.10.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">почему совсем нет отрицательных комментариев ?</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="758">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2019-10-15">15.10.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Как положительные, так и отрицательные отзывы Вы можете найти здесь - https://immunitet.org/vitafon_otzyvy_vrachej</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-722">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">A</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Aleksandr</span>
+<time class="imm-comment__date" datetime="2019-08-30">30.08.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Спасибо за полезную и интересную статью!<br/>
+<br/>
+
+Полиартрит суставов – это аутоиммунное, по большей части хроническое прогрессирующее заболевание, которое вызывает воспаление нескольких мелких или крупных суставов одновременно, а так же поражает соединительную ткань и хрящи изнутри</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="722">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-696">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">В</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">валентина</span>
+<time class="imm-comment__date" datetime="2019-08-01">01.08.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">как вылечить колено болит очень аж горит</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="696">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2019-08-04">04.08.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Для начала необходимо выяснить причину болей и определить заболевание, его стадию. Для этого Вам необходимо пройти обследование у врачей (например у ортопеда) и сдать все необходимые анализы. После этого можно будет решить какое лечение применять. Сообщите пожалуйста нам на эл. почту info@immunitet.org о результатах обследования и мы сможем дать свои рекомендации по применению физиотерапевтической медицинской техники "Витафон".</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-691">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2019-07-18">18.07.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте! У меня такая проблема с коленом мрт показала признаки частичного повреждения волокон ПКС. Синовит. Спасибо</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="691">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2019-07-19">19.07.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте! Если синовит не связан с инфекционными процессами (нет гноя), то можно применять физиотерапию, в том числе аппарат "Витафон". Все зависит от тяжести заболевания. Если начальная стадия, то можно пользоваться методикой лечения коленного сустава. Это будет способствовать  восстановлению передней крестообразной связки ПКС.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-689">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">С</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Светлана</span>
+<time class="imm-comment__date" datetime="2019-07-11">11.07.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">А какой всё-таки лучше аппарат приобрести?Какой модели?У меня артроз голеностопа 2 степени,"шпоры".</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="689">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2019-07-11">11.07.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Все зависит от наличия у Вас свободного времени для ежедневного проведения процедур минимум 2 раза в день. Если использовать аппарат "Витафон-Т", то время одной процедуры может составить более часа, а если использовать аппарат "Витафон-5", то в два раза меньше.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-678">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2019-05-31">31.05.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Напишите пожалуйста, а чем отличается аппарат *Витафон*, от аппарата *Дэнас*. И чем всё таки лучше пользоваться?</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="678">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2019-06-02">02.06.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Указанные аппараты имеют различное физическое воздействие на организм, разные виды физиотерапии. Исследований по сравнению эффективности данных аппаратов не проводилось. Однако имеются многочисленные исследования эффективности применения аппарата "Витафон" при лечении артрита и артроза (с ними можно познакомиться на странице "Исследования по виброакустической терапии").</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-661">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Т</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">ТАТЬЯНА</span>
+<time class="imm-comment__date" datetime="2019-05-02">02.05.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Хотела бы  иметь Ваш  Аппарат.  У меня  артроз коленных  суставов,  у Мужа  артроз  тазобедренного   сустава  правой стороны.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="661">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2019-05-03">03.05.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Стоимость аппаратов от 5 790 руб. до 16 260 руб. в зависимости от модели. Аппарат можно заказать на данном сайте, либо в интернет-магазине производителя www.vitafon-market.ru, либо купить в магазине медтехники или аптеке (выше есть ссылка на поиск аптек в вашем городе).</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-655">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Р</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">расул</span>
+<time class="imm-comment__date" datetime="2019-04-21">21.04.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">у меня артроз наступать не могу сильная боль вколенном суставе, врачи сказали нужна операция, может ли помочь мне витафон-Т, мне 73 года<br/>
+
+,</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="655">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2019-04-22">22.04.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">В все зависит от стадии заболевания. В ряде случаев происходят необратимые изменения и никакими консервативными средствами уже не помочь. В любом случае Вы можете попробовать, так как хуже не будет. При этом фонирование может помочь подготовиться к операции и быстрее пройти реабилитацию после операции.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-620">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2019-02-23">23.02.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Что делать при судоргах в ногах?</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="620">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (2)" data-oc-toggle="replies" type="button">Показать ответы (2)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2019-02-23">23.02.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Возможно не хватает витаминов и минералов (кальций + витамин Д3), но лучше обратиться к терапевту, чтобы определить причину.</div>
+</article>
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2023-08-14">14.08.2023</time>
+</div>
+</header>
+<div class="imm-comment__body">чвще всего судороги бывают при недостаткп Магния</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-588">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2019-01-18">18.01.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте кто нибудь артрит нижней челюстного сустава прибывал лечить Витафоном . Спасибо</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="588">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-562">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">З</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Зина</span>
+<time class="imm-comment__date" datetime="2018-12-15">15.12.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Статья хорошая, наглядная.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="562">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-551">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Т</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">татьяна</span>
+<time class="imm-comment__date" datetime="2018-12-05">05.12.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">стоимость аппарата и как приобрести</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="551">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (2)" data-oc-toggle="replies" type="button">Показать ответы (2)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-12-05">05.12.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Стоимость аппаратов от 5 790 руб. до 16 260 руб. в зависимости от модели. Аппарат можно заказать на данном сайте, либо в интернет-магазине производителя www.vitafon-market.ru, либо купить в магазине медтехники или аптеке (выше есть ссылка на поиск аптек в вашем городе).</div>
+</article>
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">В</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Валентина</span>
+<time class="imm-comment__date" datetime="2019-05-02">02.05.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Помогите, где можно приобрести этот аппарат Виафон-5? Благодарю.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-543">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2018-11-29">29.11.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте, у меня артрит пальцев руки и артроз. Палец стал узловат а второй отек, ноготь стал белым, палец развернуло. Может ли помочь Витафон  что фонировать?<br/>
+
+Заранее благодарю за помощь.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="543">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-11-30">30.11.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте! Для начала необходимо провести качественную диагностику для определения причины заболевания. Для этого необходимо сделать рентгеновский снимок пальца в двух проекциях и посетить врача-ортопеда. Возможно потребуется сдать анализы, которые назначит врач и повторно посетить врача для определения диагноза и назначения лечения, либо же врач направит к другому специалисту. Имея полный комплект анализов и снимков рекомендуем посетить еще одного альтернативного врача для проверки и подтверждения поставленного диагноза. Аппарат Витафон помогает справится с заболеванием и может быть рекомендован в составе комплексного лечения, то есть вместе с тем лечением, которое назначит врач.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-517">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">И</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">иосиф</span>
+<time class="imm-comment__date" datetime="2018-11-11">11.11.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">очень хорошая статья побольше бы таких!</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="517">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-507">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Н</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Нина</span>
+<time class="imm-comment__date" datetime="2018-10-29">29.10.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Витафоном пользуюсь лет 10-12 Думаю что эффект от него есть Рекомендую Только у него звук очень резкийН</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="507">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-453">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">А</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Айсиня Жафярова</span>
+<time class="imm-comment__date" datetime="2018-09-08">08.09.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Поставили диагноз "начальная стадия ревматоидного артрита" -уже 0,5 года болят суставы пальцев кистей,луче-запястный,локтевой,голено-стопный суставы днём и ночью.Неделю пользуюсь витафоном 3 раза в день на область пальцев рук и на луче-запястный - стало  лучше,проходит онемение и покалывание 2-х пальцев правой руки (среднего и безымянного пальцев).</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="453">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Т</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Татьяна</span>
+<time class="imm-comment__date" datetime="2021-01-04">04.01.2021</time>
+</div>
+</header>
+<div class="imm-comment__body">У меня так же как и у вас Аисиня ,боль дикая по ночам пальцев рук хочется кричать от боли ,работаю в котельной</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-442">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">М</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">мария-70 лет</span>
+<time class="imm-comment__date" datetime="2018-08-10">10.08.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">мой родственник в 90-е годы попал в аварию и повредил позвоночник и получил кроме всех переломов--недержание мочи И спас его "ВИТАФОН " за 300 руб--он тогда столько стоил--он спал с ним в "обнимку" и прослужил ему до самой смерти--17-ть лет !</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="442">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-434">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">И</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Иванова Людмила</span>
+<time class="imm-comment__date" datetime="2018-08-05">05.08.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Где с Москве можно отремонтировать витафон</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="434">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-08-05">05.08.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Отремонтировать аппарат "Витафон" можно только в сервисном центре в Санкт-Петербурге. Для этого его необходимо отправить почтой. Позвоните, пожалуйста, по бесплатному для вас телефону производителя или закажите звонок на данном сайте.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-431">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2018-08-02">02.08.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Добрый день!Подскажите, возможно ли Витафоном "помочь" при 3 стадии артроза коленного сустава?</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="431">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-08-02">02.08.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Добрый день! Помочь - да, так как это в любом случае помощь всему организму, а не только суставу, можно будет усилить восстановительные реакции. Но тут нужно учитывать скорость происходящего разрушения. Когда скорость восстановления будет выше скорости разрушения, тогда можно будет говорить о выздоровлении. Только если на данной стадии заболевания комплексно подойти к проблеме: специальная ЛФК каждый день, процедуры фонирования 2-3 раза в день, каждый день, изменение образа жизни по исключению повреждающих нагрузок, то тогда можно уже рассчитывать на выздоровление.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-429">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">А</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Анна</span>
+<time class="imm-comment__date" datetime="2018-07-27">27.07.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Почитала ваши отзывы и очень хочется верить.У меня 2стадия остеоартроза, киста Беккера, синовит. Поможет мне такой аппарат, ведь стоит не копейки?</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="429">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-07-27">27.07.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">При вашей стадии остеоартроза высока вероятность, что аппарат даст положительный эффект. Согласно исследований средняя эффективность лечения оценивается в пределах 70-90%.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-404">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Т</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Татьяна</span>
+<time class="imm-comment__date" datetime="2018-06-12">12.06.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Статья очень понравилась, возможно приобрету витафон - т, но пока сомневаюсь.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="404">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-403">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2018-06-12">12.06.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Очень понравилась статья и отзывы. Хочется приобрести витафон - т, но у меня коксартроз тазобедренных суставов 2 степени и я сомневаюсь, что поможет. А ещё протрузии в позвоночнике.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="403">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-06-13">13.06.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Среднестатистическая доказанная эффективность на уровне 70-90%, определенная российскими и европейскими медицинскими исследованиями. 2 степень еще вполне может быть вылечена, нужен только срок, для каждого он индивидуален. Кому-то требуется один курс, а кому-то несколько. Протрузии в позвоночнике также можно лечить аппаратом "Витафон" - по этой ссылке можно прочитать более подробно - https://immunitet.org/effektivnoe-lechenie-mezhpozvonochnoj-gryzhi</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-391">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Т</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Татьяна</span>
+<time class="imm-comment__date" datetime="2018-06-05">05.06.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">А можно ли попробовать Витафоном облегчить боль на косточках больших пальцев стоп?</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="391">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (2)" data-oc-toggle="replies" type="button">Показать ответы (2)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-06-05">05.06.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Для начала нужно понять причину этих болей. Если это артрит, артроз, подагра - то высока вероятность, что аппарат может помочь.</div>
+</article>
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2019-11-30">30.11.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Поможет ли мне витафон .у меня ревматоидный артрит голеностоп обеих ног.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-349">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2018-05-04">04.05.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Можно ли применять аппарат при саркоидозе лёгких?</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="349">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-05-04">04.05.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Данное заболевание не является противопоказанием для применения медицинских аппаратов "Витафон" для лечения суставов. Для лечения самого саркоидоза аппаратами "Витафон" методика отсутствует.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-323">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Л</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Людмила</span>
+<time class="imm-comment__date" datetime="2018-04-19">19.04.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Получила аппарат Витафон Т. Все  было бы нормально кроме того, что для человека в 69 лет трудно понять точную инструкцию по применению. Перечитала всё уже несколько раз и не знаю надо ли чистить почки и печень перед основным лечением? Можно ли применять его если есть киста на почке в диаметре 10 см?</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="323">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-04-19">19.04.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте, Людмила! Для лечения большинства заболеваний при помощи аппарата Витафон воздействие на почки и печень является обязательным условием каждой процедуры! Данные органы отвечают за утилизацию отработанных веществ и поддержание необходимого состава крови. Киста не является противопоказанием для фонирования. Если возникли трудности с пониманием методики фонирования, то позвоните, пожалуйста, по бесплатному для Вас телефону горячей линии производителя и мы Вам поможем разобраться! :)</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-314">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2018-04-13">13.04.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Замечательная статья! Так много узнала нового про артроз коленей, который тоже имею. Теперь буду лечить свое тело во всех местах. Недавно проболела ОРВИ, получила осложнение   - насморк продолжался три недели, ручьем текло, да и сейчас еще не закончился. Так что есть, чем заняться теперь. Еще раз большое спасибо.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="314">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-299">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2018-04-03">03.04.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Спасибо за информацию</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="299">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-229">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Н</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Нина</span>
+<time class="imm-comment__date" datetime="2018-02-12">12.02.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Прочитала все отзывы. Все в восторге, препарат испытан, людям помогает. Но у меня вопрос. Если это почти панацея, то почему его нет в медицинских учреждениях, им не пользуются хотя бы в процедурных кабинетах. Ведь по стоимости это аппарат для учреждений не очень дорогой, а такие результаты!</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="229">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (2)" data-oc-toggle="replies" type="button">Показать ответы (2)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-02-12">12.02.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Нина, во-первых, это не панацея! Аппарат имеется в медицинских учреждениях (в стационарах) в Москве и Санкт-Петербурге, там, где в основном проводились исследования. Однако специфика применения аппарата заключается в длительном его применении не менее 2 раз в день, а это означает, что практически невозможно посещать процедурный кабинет 2-3 раза в день на протяжении недель, месяцев, а иногда и лет (в зависимости от тяжести заболевания). Поэтому аппарат преимущественно применяется в домашних условиях, что намного удобнее, чем постоянно ходить в поликлинику.</div>
+</article>
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2018-02-15">15.02.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Лечусь им - помогает. Но большой минус- требуется нереально много времени. Вот поэтому его нереально использовать в медучреждениях. Для лечения коксартроза нужно лежать на нём полдня. Когда было у меня обострение лежал меньше -2 часа в день, длительно, но помогло , хотя и приходится временами поддерживать.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-224">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Ф</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Флёра</span>
+<time class="imm-comment__date" datetime="2018-02-10">10.02.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">дозированная физическая нагрузка в разгрузочном исходном положении -выполняйте регулярно и будет вам счастье</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="224">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (2)" data-oc-toggle="replies" type="button">Показать ответы (2)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-02-12">12.02.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Флёра, совершенно верно!</div>
+</article>
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">галина</span>
+<time class="imm-comment__date" datetime="2018-03-16">16.03.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">какие должны быть нагрузки подскажите пожалйста</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-222">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">А</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">анастасия</span>
+<time class="imm-comment__date" datetime="2018-02-10">10.02.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">спасибо за статью а то врачи местные не могут лечить так я хоть сама себя буду лечить</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="222">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-196">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">А</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Антонина</span>
+<time class="imm-comment__date" datetime="2018-01-30">30.01.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Можно ли вылечить дегенеративно-дистрофические изменения пояснично-крестцового отдела позвоночника. Грыжи дисков l  2/  l  3, l  3 /l  4, l  4 /l  5,  l  5/s1.  Спондилоартроз</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="196">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-01-31">31.01.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Для начала нужно знать историю болезни, диагноз поставленный врачом, результаты исследований и анализы, образ жизни. Можете прислать информацию на почту info@immunitet.org Информация будет передана врачу и он сможет составить рекомендации. А также можете посмотреть статьи на нашем сайте: "Методика лечения остеохондроза Витафоном" и "Методика лечения межпозвоночной грыжи Витафоном".</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-194">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">гнам</span>
+<time class="imm-comment__date" datetime="2018-01-30">30.01.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">хорошо 5</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="194">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-191">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">В</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Валентина</span>
+<time class="imm-comment__date" datetime="2018-01-27">27.01.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">В нашей семье Витафон с 1998г. У мужа бала проблема ,постоянно,, срывал спину,, Уже после 4-х сеансов забыл о боли. Сейчас ему 77лет и в случае появления боли в пояснице применяет Витафон. В данный момент я тоже приобрела Витафон-Т,буду лечить коленные суставы.Этому прибору я верю,проверен на практике!</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="191">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-188">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Н</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">НАТАЛЬЯ</span>
+<time class="imm-comment__date" datetime="2018-01-25">25.01.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">какие противопоказания есть.у меня язва желудка,миома, узлы щитовидной железы.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="188">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-01-25">25.01.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Со списком противопоказаний можно ознакомиться на странице https://immunitet.org/pribor-vitafon-protivopokazaniya<br/>
+Если имеющиеся у Вас опухоли не являются злокачественными (раком), то приведенные Вами заболевания не являются противопоказанием к применению аппаратов "Витафон" для лечения артрита и артроза.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-161">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">А</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">алиса</span>
+<time class="imm-comment__date" datetime="2018-01-10">10.01.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">я купила витафон в1999 году тогда он стоил 360 руб.а сейчас для пенсионерам дорого но он для меня домашний врач спасибо производителям</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="161">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-158">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">А</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">АННА</span>
+<time class="imm-comment__date" datetime="2018-01-08">08.01.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">ВОЗМОЖНО ЛИ ПРИМЕНЕНИЕ ВИТАФОНА ПРИ НАЛИЧИИ КАРДИОСТИМУЛЯТОРА</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="158">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-01-08">08.01.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Исследований по влиянию воздействия микровибрации на работу кардиостимуляторов не проводилось, поэтому у таких больных нельзя применять виброакустическую терапию ближе 10 см от установленного кардиостимулятора.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-156">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2018-01-08">08.01.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">где купить цена</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="156">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-01-08">08.01.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Стоимость аппаратов от 4500 руб. до 14800 руб. в зависимости от модели. Аппарат можно заказать на данном сайте, либо в интернет-магазине производителя www.vitafon-market.ru, либо купить в магазине медтехники или аптеке (выше есть ссылка на поиск аптек в вашем городе).</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-153">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2018-01-04">04.01.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">То везде расхваливали "Алмаг" .От кучи болезней. У меня артроз. Купила- что мёртвому припарка.Целый год расхваливали.План выполнили. Теперь очередной ЛОХОТРОН-"ВИТАФОН"????!!!!!</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="153">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (4)" data-oc-toggle="replies" type="button">Показать ответы (4)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-01-05">05.01.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Про Алмаг ничего сказать не можем, а по аппарату Витафон за 25 лет было проведено более 100 научных исследования его эффективности при лечении различных заболеваний, в том числе в Европе. С исследованиями можно ознакомиться на странице "Исследования по виброакустической терапии". Будут вопросы пишите на почту - info@immunitet.org<br/>
+При этом нужно учитывать стадию развития заболевания, ведь чудес не бывает. На поздней стадии скорее всего уже ни какой аппарат не поможет, разве что снимать боль, отек и сдерживать разрушения. А на ранних стадиях аппарат Витафон показал высокую эффективность. Еще немаловажно изменить образ жизни, ведь любое медицинское средство - это не волшебная палочка, которая может решить любую проблему со здоровьем. Именно образ жизни часто приводит к ускорению разрушительных и недостаточности восстановительных процессов!</div>
+</article>
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Н</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">нина ивановна</span>
+<time class="imm-comment__date" datetime="2018-01-22">22.01.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">У меня алмаг тоже есть и артроз...не помогает</div>
+</article>
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2018-03-12">12.03.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Напишите пожалуйста цену витафона</div>
+</article>
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Е</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Екатерина</span>
+<time class="imm-comment__date" datetime="2018-11-24">24.11.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Враньё. Ни какой не лохотрон. Правильное использование ,даёт результат!! Очень хороший  Витафон</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-151">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar"></span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Анна</span>
+<time class="imm-comment__date" datetime="2018-01-03">03.01.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Я хочу заказать Витафон.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="151">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-01-03">03.01.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Для оформления заказ, пожалуйста, закажите обратный звонок на сайте или напишите нам в чат.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-136">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2017-12-18">18.12.2017</time>
+</div>
+</header>
+<div class="imm-comment__body">Упоминание о Малышевой - плохая реклама.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="136">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2017-12-20">20.12.2017</time>
+</div>
+</header>
+<div class="imm-comment__body">Ну почему же? :) (если отбросить вопросы вкуса)</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-132">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Я</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Яков</span>
+<time class="imm-comment__date" datetime="2017-12-10">10.12.2017</time>
+</div>
+</header>
+<div class="imm-comment__body">Провизор,много работал с теорией аминокислот...НЕ вдаваясь в дебри предполагаю что витафон будет оказывать лечебный эффект!!!,но это прибор не панацея.При артрозах ничто и никогда не заменит лечебной физкультуры,строго подобранной именно врачом. ( "лечение " витафоном месяц-два...думаю мало что даст. И последнее лекарств для лечения артрозов пока не придумали,и не придумают...хотя аптеки буквально завалены такими "лекарствами</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="132">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2017-12-10">10.12.2017</time>
+</div>
+</header>
+<div class="imm-comment__body">Конечно, не панацея, об этом ни кто и не говорит. А лечебная физкультура действительно то, что может реально помочь. Но есть очень много "но". Мало людей способно заниматься ЛФК систематично и ежедневно. Иногда это вообще невозможно. Только комплексное лечение может дать реальный результат. На ранней стадии может хватить и одного Витафона. Чем выше стадия, тем большую роль будет играть ЛФК и систематичность физкультуры + Витафон, это уже должно стать образом жизни. Главная задача - чтобы процессы восстановления превысили процессы разрушения. Параллельно нужно снижать воздействие разрушающих факторов.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-109">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">А</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Анна Витаева</span>
+<time class="imm-comment__date" datetime="2017-11-03">03.11.2017</time>
+</div>
+</header>
+<div class="imm-comment__body">Спасибо огромное за отличную статью!  Я обычно грязелечением спасаюсь со своим артрозом коленных суставов второй степени. Соответственно вопрос: можно ли использовать Витафон в сочетании с грязелечением. Ну, например, на грязевой аппликатор накладывать и использовать? (мне так в санатории делали электрофорез+грязевой аппликатор). Полезные вещества в грязи лучше будут проходить и эффективность повысится?  Спасибо!</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="109">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2017-11-03">03.11.2017</time>
+</div>
+</header>
+<div class="imm-comment__body">Спасибо за высокую оценку статьи! :) Да, сочетать можно. О повышении эффективности можно только теоретически предполагать, так как нет исследований по сочетанию грязелечения и фонирования. Однако имеются исследования по виброфорезу, например, "Бензидамин-виброфорез в лечении больных артритом височно-нижнечелюстного сустава." (Доктор медицинских наук, профессор О.И. Ефанов - Московский государственный медико-стоматологический университет им. А.И. Евдокимова). В данном исследовании наружно применялся лекарственный препарат и одновременно Витафон, в результате которого устранялся или снижался болевой синдром за 1-8 часов, воспаление и отек после 3-5 процедур, стойкий положительный эффект проявлялся - после 5-8 процедур.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-107">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Н</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">наталья  янчевская</span>
+<time class="imm-comment__date" datetime="2017-11-01">01.11.2017</time>
+</div>
+</header>
+<div class="imm-comment__body">мнение двоякое..читаю отзывы вроде верю..говорила с людьми у которых есть аппарат,они не в восторге и не рекомендуют покупать. Вот и нахожусь в подвешенном состоянии.У меня артрит 1 степени с 2014 года.Бывает очень плохо, ну а в основном терпимо.Работаю директором ДК, постоянно на ногах,правда желудок уже дает о себе знать..Вот даже и не знаю что.  мне делать покупать аппарат или нет .Посоветуйте.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="107">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (2)" data-oc-toggle="replies" type="button">Показать ответы (2)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2017-11-01">01.11.2017</time>
+</div>
+</header>
+<div class="imm-comment__body">А может попросить аппарат у знакомых, у которых он есть, и попробовать сначала? Если ощутите положительные изменения, то сможете уже тогда решить покупать или нет. У некоторых пользователей иногда возникает негативное отношение к аппарату из-за неправильного его использования, когда не соблюдают методику фонирования, применяют его не системно, рассчитывают на быстрый результат при хронических заболеваниях и т.д. Все достаточно индивидуально. Попробуйте и сообщите о своих результатах, чтобы мы могли вовремя помочь в конкретно вашей ситуации.</div>
+</article>
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Н</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Наталья</span>
+<time class="imm-comment__date" datetime="2018-01-25">25.01.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Положительный результат приходит тогда, когда  используешь аппарат, а у нас зачастую аппарат лежит, мы <br/>
+ на него смотрим и не получая результата жалуемся, что не помогает.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-103">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2017-10-20">20.10.2017</time>
+</div>
+</header>
+<div class="imm-comment__body">Хочеться верить.... После гибели брата сильно болят суставы, по утрам вставать тяжело и больно, от долгого покоя тоже самое. Косточки на пальцах ног и рук отекли, деформировались в принципе как и на коленях, такое чувство, что болят уже все кости моего скелета. К врачу не попасть, запись на несколько месяцев вперёд. Пью артру и нейродиклавит или мовасин и на работу, матери одиночки дома сидеть нельзя. Устала жить с болями, 5 лет не могу просто встать с кровати или из за стола и не скорчить гримасу от боли. При движении боль уходит, но..... Молодая, красивая а уже ничего не интересно. Есть ли надежда в вашем аппарате?</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="103">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (2)" data-oc-toggle="replies" type="button">Показать ответы (2)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2017-10-20">20.10.2017</time>
+</div>
+</header>
+<div class="imm-comment__body">Конечно есть! :) При помощи аппарата Витафон вы ведь просто будете помогать вашему организму быстрее восстанавливаться. Но к врачу все-таки нужно обязательно попасть, может быть хотя бы к платному, так как нужно попытаться узнать, что именно провоцирует разрушение в ваших суставах. Тогда будет больше шансов вылечиться!</div>
+</article>
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2018-01-30">30.01.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Сколько стоит витафон?</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-101">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">М</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Михаил</span>
+<time class="imm-comment__date" datetime="2017-10-17">17.10.2017</time>
+</div>
+</header>
+<div class="imm-comment__body">Прекрасная статья! Даже для врача! :)<br/>
+
+Вот, что еще нашел в дополнение (из Википедии):<br/>
+
+"В норме, при периодических нагрузках, например при ходьбе, хрящевая пластинка деформируется и возвращает прежнюю форму, выполняя функцию своеобразного насоса, который обеспечивает выталкивание продуктов распада и «всасывание» питательных веществ и строительного материала. Сжатие и восстановление формы при нагружении — это основное условие регенерации повреждённой хрящевой ткани. Однако чрезмерное или длительное нагружение сустава неблагоприятно влияет на функцию суставного хряща и утяжеляет течение артроза.<br/>
+
+Эффективность циркуляции и диффузии синовиальной жидкости напрямую связана с движением в суставе и нагружением сустава. Движение в суставе необходимо для обмена веществ в хряще. Само по себе длительное ограничение движений в суставе приводит к ухудшению питания хряща.<br/>
+
+При артрозе нарушается равновесие между образованием нового строительного материала для восстановления хряща и его разрушением."<br/>
+
+Думаю, что это важно для лучшего понимания происходящих процессов в суставе и его лечения.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="101">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2017-10-18">18.10.2017</time>
+</div>
+</header>
+<div class="imm-comment__body">Совершенно верно! "Движение - это жизнь" - это касается и суставов. Однако когда двигательная активность по разным причинам ограничена, то остается только внешняя помощь в виде виброакустической терапии в домашних условиях. После того как фонирование "поднимет на ноги", вернет суставам "былую прыть" можно будет снова вести активный образ жизни и тем поддерживать суставы в норме.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 </div>
-<div class="imm-comment-pagination">
-<div class="imm-comment-pagination__pages"><ul class="pagination">
-<li class="page-item active"><span class="page-link">1</span></li>
-<li class="page-item"><a class="page-link" href="{{B}}/lechenie-zabolevanij/ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.list&amp;page=2">2</a></li>
-<li class="page-item"><a class="page-link" href="{{B}}/lechenie-zabolevanij/ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.list&amp;page=3">3</a></li>
-<li class="page-item"><a class="page-link" href="{{B}}/lechenie-zabolevanij/ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.list&amp;page=4">4</a></li>
-<li class="page-item"><a class="page-link" href="{{B}}/lechenie-zabolevanij/ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.list&amp;page=5">5</a></li>
-<li class="page-item"><a class="page-link" href="{{B}}/lechenie-zabolevanij/ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.list&amp;page=6">6</a></li>
-<li class="page-item"><a class="page-link" href="{{B}}/lechenie-zabolevanij/ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.list&amp;page=7">7</a></li>
-<li class="page-item"><a class="page-link" href="{{B}}/lechenie-zabolevanij/ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.list&amp;page=8">8</a></li>
-<li class="page-item"><a class="page-link" href="{{B}}/lechenie-zabolevanij/ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.list&amp;page=2">&gt;</a></li>
-<li class="page-item"><a class="page-link" href="{{B}}/lechenie-zabolevanij/ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.list&amp;page=8">&gt;|</a></li>
-</ul></div>
-<div class="imm-comment-pagination__results">Показано 1–10 из 74 (8 страниц)</div>
+<button class="imm-comment-more" type="button">Показать еще комментарии</button>
 </div>
-</div>
-<button class="d-none" data-oc-target="#comment-0" data-oc-toggle="refresh" id="button-refresh" type="button" value="../../ehffektivnoe-lechenie-artrita-artroza?route=cms/comment.list&amp;page=1"></button>
 </div>
 </div>
 </div>

@@ -400,7 +400,7 @@
 <h3 class="imm-comment-write__title" id="imm-comment-write-title">Написать комментарий</h3>
 <p class="imm-comment-write__lead">Мы проверим текст перед публикацией.</p>
 </div>
-<form action="{{B}}/metodika-lecheniya-gipertonii-vitafonom?route=cms/comment.add&amp;comment_token=f86fd810c1b09f66f4ea9f6352d5e49b" class="imm-comment-form" id="form-comment" novalidate="">
+<form action="{{B}}/?route=cms/comment.add" class="imm-comment-form" method="post" id="form-comment" novalidate="">
 <div class="imm-comment-write__fields">
 <div class="imm-comment-field imm-comment-field--name">
 <label for="input-author">Ваше имя</label>
@@ -419,19 +419,7 @@
 <span class="imm-comment-notice__text"></span>
 </div>
 <div class="imm-comment-write__footer">
-<div class="imm-comment-captcha">
-<label class="imm-comment-captcha__label" for="input-captcha">Подтверждение</label>
-<div class="imm-comment-captcha__box">
-<div class="imm-comment-captcha__visual">
-<img alt="Символы с картинки" class="imm-comment-captcha__image" height="48" id="comment-captcha-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="168"/>
-<button aria-label="Обновить код" class="imm-comment-captcha__refresh" data-captcha-refresh="comment-captcha-img" type="button">
-<svg aria-hidden="true" focusable="false" height="18" viewbox="0 0 24 24" width="18"><path d="M17.65 6.35A7.958 7.958 0 0012 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08a5.99 5.99 0 01-5.65 4c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z" fill="currentColor"></path></svg>
-</button>
-</div>
-<input autocapitalize="off" autocomplete="off" class="imm-comment-captcha__input" id="input-captcha" maxlength="6" name="captcha" placeholder="Введите код" spellcheck="false" type="text" value=""/>
-</div>
-<div class="imm-comment-error" id="error-captcha"></div>
-</div>
+<input aria-hidden="true" autocomplete="off" class="imm-newsletter-honeypot" name="website" tabindex="-1" type="text"/>
 <button class="imm-comment-submit" id="button-comment" type="submit">Отправить комментарий</button>
 </div>
 </form>
@@ -440,30 +428,26 @@
 <div class="imm-comments__list-head">
 <div aria-label="Сортировка" class="imm-comment-sort" role="group">
 <div class="imm-comment-sort__options">
-<button aria-pressed="false" class="imm-comment-sort__option" data-sort-href="{{B}}/lechenie-zabolevanij/metodika-lecheniya-gipertonii-vitafonom?route=cms/comment.list&amp;sort=date_added&amp;order=ASC" type="button">Сначала старые</button>
-<button aria-pressed="true" class="imm-comment-sort__option is-active" data-sort-href="{{B}}/lechenie-zabolevanij/metodika-lecheniya-gipertonii-vitafonom?route=cms/comment.list&amp;sort=date_added&amp;order=DESC" type="button">Сначала новые</button>
+<button aria-pressed="false" class="imm-comment-sort__option" type="button">Сначала старые</button>
+<button aria-pressed="true" class="imm-comment-sort__option is-active" type="button">Сначала новые</button>
 </div>
 </div>
 </div>
-<div id="comment"><div data-refresh="{{B}}/metodika-lecheniya-gipertonii-vitafonom?route=cms/comment.list&amp;page=1" id="comment-0">
+<div id="comment"><div id="comment-0">
 <div class="imm-comment-list">
 <article class="imm-comment" id="comment-1646">
 <header class="imm-comment__head">
 <span aria-hidden="true" class="imm-comment__avatar">Р</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Раиса</span>
-<time class="imm-comment__date" datetime="17.10.2022">17.10.2022</time>
+<time class="imm-comment__date" datetime="2022-10-17">17.10.2022</time>
 </div>
 </header>
 <div class="imm-comment__body">У моего мужа гипотония (90/55). Можно ли ему пользоваться Витафоном? Он применяет аппарат для лечения позвоночника, суставов, ДГПЖ, то есть должен фонировать область К, которая должна лечить Гипертонию.<br/>
 
 эл.почта: raisa-sushckova@yandex.ru</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-gipertonii-vitafonom?route=cms/comment.add&amp;parent_id=1646&amp;comment_token=f86fd810c1b09f66f4ea9f6352d5e49b">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-1646">
-<div id="reply-1646-0"></div>
-<button class="d-none" data-oc-target="#reply-1646-0" data-oc-toggle="refresh" id="button-refresh-1646" type="button" value="../../metodika-lecheniya-gipertonii-vitafonom?route=cms/comment.reply&amp;parent_id=1646"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1646">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-914">
@@ -471,7 +455,7 @@
 <span aria-hidden="true" class="imm-comment__avatar">Ю</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Юрий</span>
-<time class="imm-comment__date" datetime="10.03.2020">10.03.2020</time>
+<time class="imm-comment__date" datetime="2020-03-10">10.03.2020</time>
 </div>
 </header>
 <div class="imm-comment__body">Огромное спасибо за высокоинформативнные рекомендации по лечению гипертонии! <br/>
@@ -480,17 +464,26 @@
 
 2. Можно ли использовать аппарат для лечения ДГПЖ при вкраплениях кальция в ПЖ??<br/>
 
- Благодарю,   e-почта:   yurigreetsyou@yandex.ru     09.03.2020<br/>
-</div>
+ Благодарю,   e-почта:   yurigreetsyou@yandex.ru     09.03.2020<br/></div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-gipertonii-vitafonom?route=cms/comment.add&amp;parent_id=914&amp;comment_token=f86fd810c1b09f66f4ea9f6352d5e49b">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../metodika-lecheniya-gipertonii-vitafonom?route=cms/comment.reply&amp;parent_id=914">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="914">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-914">
-<div id="reply-914-0"></div>
-<button class="d-none" data-oc-target="#reply-914-0" data-oc-toggle="refresh" id="button-refresh-914" type="button" value="../../metodika-lecheniya-gipertonii-vitafonom?route=cms/comment.reply&amp;parent_id=914"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2020-03-10">10.03.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">Спасибо за высокую оценку! Ответы на ваши вопросы будут направлены Вам на указанную почту.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-373">
@@ -498,21 +491,31 @@
 <span aria-hidden="true" class="imm-comment__avatar">Л</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">людмила</span>
-<time class="imm-comment__date" datetime="27.05.2018">27.05.2018</time>
+<time class="imm-comment__date" datetime="2018-05-27">27.05.2018</time>
 </div>
 </header>
 <div class="imm-comment__body">Витафон приобретала очень давно,но так как я живу в другой стране ине имею возможности приобрести инсрукцию пользоватся прибором при нейросенсорной тугоухости,то прошу прислать схему для использования,<br/>
 
 заранее благодарю.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-gipertonii-vitafonom?route=cms/comment.add&amp;parent_id=373&amp;comment_token=f86fd810c1b09f66f4ea9f6352d5e49b">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../metodika-lecheniya-gipertonii-vitafonom?route=cms/comment.reply&amp;parent_id=373">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="373">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-373">
-<div id="reply-373-0"></div>
-<button class="d-none" data-oc-target="#reply-373-0" data-oc-toggle="refresh" id="button-refresh-373" type="button" value="../../metodika-lecheniya-gipertonii-vitafonom?route=cms/comment.reply&amp;parent_id=373"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-05-30">30.05.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Сообщите пожалуйста свою электронную почту, чтобы мы могли Вам выслать методику фонирования. Сообщить можно на почту info@immunitet.org</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-270">
@@ -520,19 +523,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">А</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Александр Постульчак</span>
-<time class="imm-comment__date" datetime="05.03.2018">05.03.2018</time>
+<time class="imm-comment__date" datetime="2018-03-05">05.03.2018</time>
 </div>
 </header>
 <div class="imm-comment__body">Есть липома 7 мм в желудке можно ли применять старый Витафон для лечения давления  ставить  на Е50 и глаза имеется хронический гайморит и фронтит</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-gipertonii-vitafonom?route=cms/comment.add&amp;parent_id=270&amp;comment_token=f86fd810c1b09f66f4ea9f6352d5e49b">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../metodika-lecheniya-gipertonii-vitafonom?route=cms/comment.reply&amp;parent_id=270">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="270">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-270">
-<div id="reply-270-0"></div>
-<button class="d-none" data-oc-target="#reply-270-0" data-oc-toggle="refresh" id="button-refresh-270" type="button" value="../../metodika-lecheniya-gipertonii-vitafonom?route=cms/comment.reply&amp;parent_id=270"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-03-05">05.03.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Липома является доброкачественной соединительнотканной опухолью и противопоказанием для применения медицинских аппаратов "Витафон" не является. Хронический гайморит можно лечить в период ремиссии. Если "старый Витафон" еще работает, то можете его применять.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-202">
@@ -540,19 +553,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">А</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Анатолий Владимирович Ромашенко</span>
-<time class="imm-comment__date" datetime="01.02.2018">01.02.2018</time>
+<time class="imm-comment__date" datetime="2018-02-01">01.02.2018</time>
 </div>
 </header>
 <div class="imm-comment__body">Мой "Витафон" куплен давно. Пара излучателей, четыре режима. Нельзя ли опубликовать таблицы использования для старых приборов.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-gipertonii-vitafonom?route=cms/comment.add&amp;parent_id=202&amp;comment_token=f86fd810c1b09f66f4ea9f6352d5e49b">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../metodika-lecheniya-gipertonii-vitafonom?route=cms/comment.reply&amp;parent_id=202">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="202">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-202">
-<div id="reply-202-0"></div>
-<button class="d-none" data-oc-target="#reply-202-0" data-oc-toggle="refresh" id="button-refresh-202" type="button" value="../../metodika-lecheniya-gipertonii-vitafonom?route=cms/comment.reply&amp;parent_id=202"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-02-01">01.02.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Для Вас как раз походит раздел "Для аппаратов Витафон и Витафон-Т" на данной странице.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-125">
@@ -560,21 +583,16 @@
 <span aria-hidden="true" class="imm-comment__avatar">Д</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Денис</span>
-<time class="imm-comment__date" datetime="30.11.2017">30.11.2017</time>
+<time class="imm-comment__date" datetime="2017-11-30">30.11.2017</time>
 </div>
 </header>
 <div class="imm-comment__body">Спасибо за схемы, а то инструкцию к аппарату где-то дед потерял</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-gipertonii-vitafonom?route=cms/comment.add&amp;parent_id=125&amp;comment_token=f86fd810c1b09f66f4ea9f6352d5e49b">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-125">
-<div id="reply-125-0"></div>
-<button class="d-none" data-oc-target="#reply-125-0" data-oc-toggle="refresh" id="button-refresh-125" type="button" value="../../metodika-lecheniya-gipertonii-vitafonom?route=cms/comment.reply&amp;parent_id=125"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="125">Ответить</button>
 </div>
 </article>
 </div>
 </div>
-<button class="d-none" data-oc-target="#comment-0" data-oc-toggle="refresh" id="button-refresh" type="button" value="../../metodika-lecheniya-gipertonii-vitafonom?route=cms/comment.list&amp;page=1"></button>
 </div>
 </div>
 </div>

@@ -375,7 +375,7 @@
 <h3 class="imm-comment-write__title" id="imm-comment-write-title">Написать комментарий</h3>
 <p class="imm-comment-write__lead">Мы проверим текст перед публикацией.</p>
 </div>
-<form action="{{B}}/metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.add&amp;comment_token=e3d3ba882a73f4f2d126ea71026696d9" class="imm-comment-form" id="form-comment" novalidate="">
+<form action="{{B}}/?route=cms/comment.add" class="imm-comment-form" method="post" id="form-comment" novalidate="">
 <div class="imm-comment-write__fields">
 <div class="imm-comment-field imm-comment-field--name">
 <label for="input-author">Ваше имя</label>
@@ -394,19 +394,7 @@
 <span class="imm-comment-notice__text"></span>
 </div>
 <div class="imm-comment-write__footer">
-<div class="imm-comment-captcha">
-<label class="imm-comment-captcha__label" for="input-captcha">Подтверждение</label>
-<div class="imm-comment-captcha__box">
-<div class="imm-comment-captcha__visual">
-<img alt="Символы с картинки" class="imm-comment-captcha__image" height="48" id="comment-captcha-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="168"/>
-<button aria-label="Обновить код" class="imm-comment-captcha__refresh" data-captcha-refresh="comment-captcha-img" type="button">
-<svg aria-hidden="true" focusable="false" height="18" viewbox="0 0 24 24" width="18"><path d="M17.65 6.35A7.958 7.958 0 0012 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08a5.99 5.99 0 01-5.65 4c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z" fill="currentColor"></path></svg>
-</button>
-</div>
-<input autocapitalize="off" autocomplete="off" class="imm-comment-captcha__input" id="input-captcha" maxlength="6" name="captcha" placeholder="Введите код" spellcheck="false" type="text" value=""/>
-</div>
-<div class="imm-comment-error" id="error-captcha"></div>
-</div>
+<input aria-hidden="true" autocomplete="off" class="imm-newsletter-honeypot" name="website" tabindex="-1" type="text"/>
 <button class="imm-comment-submit" id="button-comment" type="submit">Отправить комментарий</button>
 </div>
 </form>
@@ -415,31 +403,48 @@
 <div class="imm-comments__list-head">
 <div aria-label="Сортировка" class="imm-comment-sort" role="group">
 <div class="imm-comment-sort__options">
-<button aria-pressed="false" class="imm-comment-sort__option" data-sort-href="{{B}}/lechenie-zabolevanij/metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.list&amp;sort=date_added&amp;order=ASC" type="button">Сначала старые</button>
-<button aria-pressed="true" class="imm-comment-sort__option is-active" data-sort-href="{{B}}/lechenie-zabolevanij/metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.list&amp;sort=date_added&amp;order=DESC" type="button">Сначала новые</button>
+<button aria-pressed="false" class="imm-comment-sort__option" type="button">Сначала старые</button>
+<button aria-pressed="true" class="imm-comment-sort__option is-active" type="button">Сначала новые</button>
 </div>
 </div>
 </div>
-<div id="comment"><div data-refresh="{{B}}/metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.list&amp;page=1" id="comment-0">
+<div id="comment"><div id="comment-0">
 <div class="imm-comment-list">
 <article class="imm-comment" id="comment-1937">
 <header class="imm-comment__head">
 <span aria-hidden="true" class="imm-comment__avatar">Н</span>
 <div class="imm-comment__meta">
-<span class="imm-comment__author">Наталья Витальевна </span>
-<time class="imm-comment__date" datetime="07.11.2024">07.11.2024</time>
+<span class="imm-comment__author">Наталья Витальевна</span>
+<time class="imm-comment__date" datetime="2024-11-07">07.11.2024</time>
 </div>
 </header>
-<div class="imm-comment__body">Подскажите пожалуцста, при экструзии нескольких позвонков и в шейном и в среднем и поясничном отделах, как использовать и какой аппарат? Если можно, дайте, пожалуйста, ссылочку на приобретение. Спасибо </div>
+<div class="imm-comment__body">Подскажите пожалуцста, при экструзии нескольких позвонков и в шейном и в среднем и поясничном отделах, как использовать и какой аппарат? Если можно, дайте, пожалуйста, ссылочку на приобретение. Спасибо</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.add&amp;parent_id=1937&amp;comment_token=e3d3ba882a73f4f2d126ea71026696d9">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.reply&amp;parent_id=1937">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1937">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1937">
-<div id="reply-1937-0"></div>
-<button class="d-none" data-oc-target="#reply-1937-0" data-oc-toggle="refresh" id="button-refresh-1937" type="button" value="../../metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.reply&amp;parent_id=1937"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2024-11-15">15.11.2024</time>
+</div>
+</header>
+<div class="imm-comment__body">При экструзии в любом отделе позвоночника фонирование выполняется по методике "Грыжа межпозвонкового диска" (ссылка на инструкцию). Начинайте с наиболее беспокоящего отдела, не обрабатывая все зоны одновременно. Фонируйте одну область в течение месяца, затем добавьте вторую.<br/>
+Основные принципы:<br/>
+Проводите не менее 2-4 процедур в сутки, лучше короче, но чаще.<br/>
+Не пропускайте область почек, поскольку они важны для очищения крови и лимфы.<br/>
+Не допускайте пропусков более 1 дня в первые полгода.<br/>
+Лечение длится 12-24 месяца. Избегайте переохлаждения, резких движений и осевых нагрузок на позвоночник.<br/>
+Фонирование можно сочетать с лекарственной терапией, корректируя дозировки. Проводите процедуры при максимальной концентрации препарата в крови (40-60 мин. после таблеток, 5-15 мин. после инъекций).<br/>
+Профилактическое применение возможно постоянно, снижая частоту процедур до 1-2 раз в день.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1906">
@@ -447,19 +452,32 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="04.06.2024">04.06.2024</time>
+<time class="imm-comment__date" datetime="2024-06-04">04.06.2024</time>
 </div>
 </header>
 <div class="imm-comment__body">Здравствуйте. У меня грыжа 9 мм L4-L5. Гемангиома L3 и невриyома на уровне L3-L4. Подскажите пожалуйста можно ли использовать витафон для лечения грыжи?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.add&amp;parent_id=1906&amp;comment_token=e3d3ba882a73f4f2d126ea71026696d9">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.reply&amp;parent_id=1906">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1906">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1906">
-<div id="reply-1906-0"></div>
-<button class="d-none" data-oc-target="#reply-1906-0" data-oc-toggle="refresh" id="button-refresh-1906" type="button" value="../../metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.reply&amp;parent_id=1906"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2024-06-17">17.06.2024</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте. В противопоказаниях к применению аппаратов серии Витафон https://www.vitafon-market.ru/about/o-fonirovanii/protivopokazaniya-k-fonirovaniyu/<br/>
+ Фонирование противопоказано в конкретной области, но не исключено воздействие в других областях. Нельзя воздействовать:<br/>
+ в области гемангиомы (сосудистой опухоли) позвонка; <br/>
+ При проведении процедур аппаратами серии  Витафон воздействие на область где диагностирована гемангиома  не проводят (L1-L5).</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1451">
@@ -467,16 +485,12 @@
 <span aria-hidden="true" class="imm-comment__avatar">Е</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Евгений Васильевич</span>
-<time class="imm-comment__date" datetime="27.12.2021">27.12.2021</time>
+<time class="imm-comment__date" datetime="2021-12-27">27.12.2021</time>
 </div>
 </header>
 <div class="imm-comment__body">Лечил витафоном грыжу шейного отдела позвоночника С7-Т1.  На 10-й день заметил, что горбик стал уменьшаться, Через месяц практически исчез !!!  Нигде не читал о таком методе лечения.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.add&amp;parent_id=1451&amp;comment_token=e3d3ba882a73f4f2d126ea71026696d9">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-1451">
-<div id="reply-1451-0"></div>
-<button class="d-none" data-oc-target="#reply-1451-0" data-oc-toggle="refresh" id="button-refresh-1451" type="button" value="../../metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.reply&amp;parent_id=1451"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1451">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-1358">
@@ -484,19 +498,42 @@
 <span aria-hidden="true" class="imm-comment__avatar">Д</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Дилия</span>
-<time class="imm-comment__date" datetime="29.07.2021">29.07.2021</time>
+<time class="imm-comment__date" datetime="2021-07-29">29.07.2021</time>
 </div>
 </header>
-<div class="imm-comment__body">Здравствуйте! Скажите, можно ли применять Витафон при медианных грыжах и коксартрозе?И какой лучше аппарат? </div>
+<div class="imm-comment__body">Здравствуйте! Скажите, можно ли применять Витафон при медианных грыжах и коксартрозе?И какой лучше аппарат?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.add&amp;parent_id=1358&amp;comment_token=e3d3ba882a73f4f2d126ea71026696d9">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.reply&amp;parent_id=1358">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1358">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1358">
-<div id="reply-1358-0"></div>
-<button class="d-none" data-oc-target="#reply-1358-0" data-oc-toggle="refresh" id="button-refresh-1358" type="button" value="../../metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.reply&amp;parent_id=1358"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2021-07-29">29.07.2021</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте! Подойдут следующие модели:"Витафон", "Витафон-Т", "Витафон-2" и<br/>
+Витафон-5". Если ваш бюджет ограничен и вы имеете время на проведение<br/>
+процедур около 1-1,5 часа 2 раза в день, то рекомендуем начать с аппарата<br/>
+"Витафон-Т", он более удобен в эксплуатации, чем самая простая модель<br/>
+аппарата "Витафон". Если ваш бюджет позволяет купит более дорогую<br/>
+модель, то можем порекомендовать портативную версию аппарата -<br/>
+"Витафон-5". Данная модель обладает максимальным удобством применения,<br/>
+так как имеет встроенный аккумулятор и позволяет проводить процедуры в любом<br/>
+положении тела без привязки к электрической розетке. Наличие в дополнительной комплектации виброакустического матраца ОРПО (программа общей ресурсной поддержки организма для профилактики<br/>
+заболеваний) и Корсета существенно расширяют его возможности. Аппараты<br/>
+"Витафон-2" и "Витафон-5" позволяют сократить время<br/>
+процедур в 2 раза (аппарат "Витафон-5" более 2 раз) за счет наличия<br/>
+большего количества виброфонов по сравнению с более дешевыми моделями. Также Вам могут понадобиться фиксирующие манжеты: Манжета позвоночная (для позвоночника и области почек) и Комплект фиксирующих манжет<br/>
+для рук, ног и пояса (многофункциональный). Если остались вопросы, Вы можете заказать звонок на сайте, написать нам в чат или позвонить по телефону горячей линии производителя.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1344">
@@ -504,16 +541,12 @@
 <span aria-hidden="true" class="imm-comment__avatar">И</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Ирина</span>
-<time class="imm-comment__date" datetime="08.07.2021">08.07.2021</time>
+<time class="imm-comment__date" datetime="2021-07-08">08.07.2021</time>
 </div>
 </header>
 <div class="imm-comment__body">После лечебного массажа убирала гематомы витафоном- просто прекрасный результат за несколько дней</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.add&amp;parent_id=1344&amp;comment_token=e3d3ba882a73f4f2d126ea71026696d9">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-1344">
-<div id="reply-1344-0"></div>
-<button class="d-none" data-oc-target="#reply-1344-0" data-oc-toggle="refresh" id="button-refresh-1344" type="button" value="../../metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.reply&amp;parent_id=1344"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1344">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-1343">
@@ -521,19 +554,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">И</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Ирина</span>
-<time class="imm-comment__date" datetime="08.07.2021">08.07.2021</time>
+<time class="imm-comment__date" datetime="2021-07-08">08.07.2021</time>
 </div>
 </header>
 <div class="imm-comment__body">Подскажите указанное время в таблице 12 мин- это время одного сеанса или за сутки?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.add&amp;parent_id=1343&amp;comment_token=e3d3ba882a73f4f2d126ea71026696d9">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.reply&amp;parent_id=1343">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1343">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1343">
-<div id="reply-1343-0"></div>
-<button class="d-none" data-oc-target="#reply-1343-0" data-oc-toggle="refresh" id="button-refresh-1343" type="button" value="../../metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.reply&amp;parent_id=1343"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2021-07-12">12.07.2021</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте! Время в таблице методики фонирования указано для одной процедуры.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1342">
@@ -541,19 +584,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">И</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Ирина</span>
-<time class="imm-comment__date" datetime="08.07.2021">08.07.2021</time>
+<time class="imm-comment__date" datetime="2021-07-08">08.07.2021</time>
 </div>
 </header>
 <div class="imm-comment__body">Подскажите пжс, в таблице указано время фонирования на один сеанс или за сутки с учетом нескольких сеансов?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.add&amp;parent_id=1342&amp;comment_token=e3d3ba882a73f4f2d126ea71026696d9">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.reply&amp;parent_id=1342">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1342">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1342">
-<div id="reply-1342-0"></div>
-<button class="d-none" data-oc-target="#reply-1342-0" data-oc-toggle="refresh" id="button-refresh-1342" type="button" value="../../metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.reply&amp;parent_id=1342"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2021-07-12">12.07.2021</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте! Время в таблице методики фонирования указано для одной процедуры.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1331">
@@ -561,19 +614,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">И</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">ирина</span>
-<time class="imm-comment__date" datetime="19.06.2021">19.06.2021</time>
+<time class="imm-comment__date" datetime="2021-06-19">19.06.2021</time>
 </div>
 </header>
 <div class="imm-comment__body">у меня пониженное давление, при фонировании еще больше снижается, как можно помочь мне- какие точки добавить или отменить?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.add&amp;parent_id=1331&amp;comment_token=e3d3ba882a73f4f2d126ea71026696d9">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.reply&amp;parent_id=1331">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1331">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1331">
-<div id="reply-1331-0"></div>
-<button class="d-none" data-oc-target="#reply-1331-0" data-oc-toggle="refresh" id="button-refresh-1331" type="button" value="../../metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.reply&amp;parent_id=1331"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2021-06-19">19.06.2021</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте! Попробуйте на время исключить фонирование области почек, либо уменьшить время фонирования и/или режим.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1069">
@@ -581,19 +644,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">И</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Иван Ромашов</span>
-<time class="imm-comment__date" datetime="24.08.2020">24.08.2020</time>
+<time class="imm-comment__date" datetime="2020-08-24">24.08.2020</time>
 </div>
 </header>
 <div class="imm-comment__body">В моей семье еще с 90-х годов есть витафон...тот самый первый... Есть вопрос... При лечении им межпозвоночной грыжи в поясничном отделе можно ли дополнительно применять Карипаин крем или что-то подобное? Будет ли смысл от мази или необходимо лечение "на сухую"?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.add&amp;parent_id=1069&amp;comment_token=e3d3ba882a73f4f2d126ea71026696d9">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.reply&amp;parent_id=1069">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1069">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1069">
-<div id="reply-1069-0"></div>
-<button class="d-none" data-oc-target="#reply-1069-0" data-oc-toggle="refresh" id="button-refresh-1069" type="button" value="../../metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.reply&amp;parent_id=1069"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2020-08-24">24.08.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">Добрый день! К сожалению, не можем проконсультировать по поводу применения данного крема. По поводу применения лекарственных препаратов рекомендуем обратиться к лечащему врачу. Применение аппаратов Витафон возможно вместе с лекарственными препаратами.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1035">
@@ -601,33 +674,137 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="02.07.2020">02.07.2020</time>
+<time class="imm-comment__date" datetime="2020-07-02">02.07.2020</time>
 </div>
 </header>
 <div class="imm-comment__body">В таблице " Методика лечения при пом. ВИТАФОН ...." указано " далее ....." Объясните , что это означает : далее по 39 мин ежедневно или прибавлять по 3 мин , как в предыдущие дни ????</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.add&amp;parent_id=1035&amp;comment_token=e3d3ba882a73f4f2d126ea71026696d9">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.reply&amp;parent_id=1035">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1035">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1035">
-<div id="reply-1035-0"></div>
-<button class="d-none" data-oc-target="#reply-1035-0" data-oc-toggle="refresh" id="button-refresh-1035" type="button" value="../../metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.reply&amp;parent_id=1035"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2020-07-02">02.07.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">Далее по 39 минут согласно схемы, больше ничего не нужно прибавлять.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-707">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">А</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Анатолий Евгеньевич Куплинов</span>
+<time class="imm-comment__date" datetime="2019-08-12">12.08.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте. Не поймём ни как. У супруги грыжа поясничного отдела позвоночника,я понимаю,что область "К" это как раз ближе к грыже. А вот как понять область "М"?  Это далеко от позвоночного отдела. И как накладывать виброфоны "выше и ниже" больного места? И "справа и слева" ? Нигде на рисунке нет. У нас прибор Витафон. Ответьте пожалуйста.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="707">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2019-08-13">13.08.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Область "К" - это почки, а область "М" - это печень. Фонирование данных областей обязательно при лечении данного заболевания. Вам необходимо определить между какими позвонками у Вас грыжа. После этого устанавливать вибрафоны слева и справа от грыжи (позвоночника), а затем сверху и снизу (на позвоночнике) согласно продолжительности воздействия, указанной в методике фонирования. Если остались вопросы, то Вы можете позвонить на бесплатную горячую линию производителя или заказать звонок на сайте и получить ответы на все интересующие вас вопросы.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-634">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2019-03-29">29.03.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">А где находиться область М</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="634">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2019-03-30">30.03.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Область М - это область печени.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-555">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2018-12-06">06.12.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Что значит в схеме область К и область М</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="555">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-12-06">06.12.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Область К - это почки, а область М - это печень.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-97">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Константин</span>
+<time class="imm-comment__date" datetime="2017-10-15">15.10.2017</time>
+</div>
+</header>
+<div class="imm-comment__body">При грыже витафон мне реально помогает снимать боль и наконец нормально жить! Спасибо!!! :)</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="97">Ответить</button>
 </div>
 </article>
 </div>
-<div class="imm-comment-pagination">
-<div class="imm-comment-pagination__pages"><ul class="pagination">
-<li class="page-item active"><span class="page-link">1</span></li>
-<li class="page-item"><a class="page-link" href="{{B}}/lechenie-zabolevanij/metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.list&amp;page=2">2</a></li>
-<li class="page-item"><a class="page-link" href="{{B}}/lechenie-zabolevanij/metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.list&amp;page=2">&gt;</a></li>
-<li class="page-item"><a class="page-link" href="{{B}}/lechenie-zabolevanij/metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.list&amp;page=2">&gt;|</a></li>
-</ul></div>
-<div class="imm-comment-pagination__results">Показано 1–10 из 14 (2 страниц)</div>
+<button class="imm-comment-more" type="button">Показать еще комментарии</button>
 </div>
-</div>
-<button class="d-none" data-oc-target="#comment-0" data-oc-toggle="refresh" id="button-refresh" type="button" value="../../metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom?route=cms/comment.list&amp;page=1"></button>
 </div>
 </div>
 </div>

@@ -9582,3 +9582,21 @@ html[data-theme="dark"] #cms-blog .imm-article-reading-layout .imm-article-meta 
 #product-info .imm-product__description :is(h2,h3,h4,h5,h6,.imm-callout-title) + :is(h2,h3,h4,h5,h6,.imm-callout-title) {
   margin-top: .55em !important;
 }
+
+/* "Показать еще комментарии" вместо листалки старого движка */
+#cms-blog .imm-comment[hidden],
+#cms-blog .imm-comment-more[hidden] { display: none; }
+#cms-blog .imm-comment-more {
+  display: block;
+  min-height: 44px;
+  margin: 22px auto 0;
+  padding: 10px 24px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  font: 600 14px/1.35 TildaSans, "Segoe UI", system-ui, sans-serif;
+  cursor: pointer;
+}
+#cms-blog .imm-comment-more:hover,
+#cms-blog .imm-comment-more:focus-visible { color: var(--imm-red, #b62532); }

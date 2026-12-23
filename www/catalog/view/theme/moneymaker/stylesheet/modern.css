@@ -2518,7 +2518,7 @@ footer,
   #content .tab-content li,
   #content #tab-description p,
   #content #tab-description li {
-    text-align: justify !important;
+    text-align: left !important;
   }
   #content .category-description h1,
   #content .category-description h2,

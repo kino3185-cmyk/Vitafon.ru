@@ -5,24 +5,11 @@
   try { i18n = JSON.parse(document.getElementById('imm-comment-i18n').textContent || '{}'); } catch (e) {}
   var replyModal = document.getElementById('imm-reply-modal');
 
-  function refreshCaptcha(imgId) {
-    var img = document.getElementById(imgId);
-    if (!img) return;
-    img.src = 'index.php?route=extension/opencart/captcha/basic.captcha&refresh=1&t=' + Date.now();
-  }
-
-  document.querySelectorAll('[data-captcha-refresh]').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      refreshCaptcha(btn.getAttribute('data-captcha-refresh'));
-    });
-  });
-
   function openReplyModal() {
     if (!replyModal) return;
     replyModal.classList.add('is-open');
     replyModal.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
-    refreshCaptcha('reply-captcha-img');
     var first = replyModal.querySelector('.imm-comment-input');
     if (first) window.setTimeout(function () { first.focus(); }, 120);
   }
@@ -44,37 +31,39 @@
     }
   });
 
-  function scrollToCommentList() {
-    var target = document.querySelector('#cms-blog .imm-comments__list-head')
-      || document.querySelector('#cms-blog #comment')
-      || document.getElementById('comment-container');
-    if (!target) return;
-    var top = target.getBoundingClientRect().top + window.scrollY - 24;
-    window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+  // Комментарии и ответы целиком лежат в странице: сортировка и "Показать еще" без запросов.
+  var commentStep = 10;
+  var shownComments = commentStep;
+
+  function commentItems() {
+    return Array.prototype.slice.call(document.querySelectorAll('#comment-0 > .imm-comment-list > .imm-comment'));
   }
 
-  function afterCommentListLoad() {
+  function showComments() {
+    var items = commentItems();
+    items.forEach(function (el, i) { el.hidden = i >= shownComments; });
+    var more = document.querySelector('#comment-0 > .imm-comment-more');
+    if (more) more.hidden = shownComments >= items.length;
     syncCommentFullbleed();
-    window.requestAnimationFrame(function () {
-      syncCommentFullbleed();
-      scrollToCommentList();
-    });
   }
 
-  $('#comment').on('click', '.pagination a', function (e) {
-    e.preventDefault();
-    $('#comment').load(this.href, afterCommentListLoad);
+  $('#comment').on('click', '.imm-comment-more', function () {
+    var next = commentItems()[shownComments];
+    shownComments += commentStep;
+    showComments();
+    if (next) { next.tabIndex = -1; next.focus({ preventScroll: true }); }
   });
 
   $(document).on('click', '.imm-comment-sort__option', function () {
     var btn = this;
-    var href = btn.getAttribute('data-sort-href');
-    if (!href || btn.classList.contains('is-active')) return;
+    if (btn.classList.contains('is-active')) return;
     document.querySelectorAll('.imm-comment-sort__option').forEach(function (el) {
       el.classList.toggle('is-active', el === btn);
       el.setAttribute('aria-pressed', el === btn ? 'true' : 'false');
     });
-    $('#comment').load(href, afterCommentListLoad);
+    commentItems().reverse().forEach(function (el) { el.parentNode.appendChild(el); });
+    shownComments = commentStep;
+    showComments();
   });
 
   function syncCommentFullbleed() {
@@ -145,7 +134,7 @@
   function clearErrors(prefix) {
     var root = prefix === 'reply-' ? '#form-reply' : '#form-comment';
     $(root).find('.is-invalid').removeClass('is-invalid');
-    $('#error-' + prefix + 'author, #error-' + prefix + 'comment, #error-' + prefix + 'captcha, #error-' + prefix + 'warning').text('');
+    $('#error-' + prefix + 'author, #error-' + prefix + 'comment, #error-' + prefix + 'warning').text('');
   }
 
   function showNotice(title, message, isError) {
@@ -163,25 +152,19 @@
     showNotice._timer = window.setTimeout(function () { notice.hidden = true; }, isError ? 5200 : 9000);
   }
 
-  function afterCaptchaRefresh(json) {
-    if (json && json.captcha_refresh) {
-      refreshCaptcha('comment-captcha-img');
-      refreshCaptcha('reply-captcha-img');
-    }
-  }
+  var commentUrl = '{{B}}/?route=cms/comment.add';
 
   $('#form-comment').on('submit', function (e) {
     e.preventDefault();
     clearErrors('');
     var btn = $('#button-comment').prop('disabled', true);
     $.ajax({
-      url: $(this).attr('action'),
+      url: commentUrl,
       type: 'post',
-      data: $(this).serialize(),
+      data: $(this).serialize() + '&page_url=' + encodeURIComponent(location.href),
       dataType: 'json',
       success: function (json) {
         btn.prop('disabled', false);
-        afterCaptchaRefresh(json);
         if (json.error) {
           showErrors('', json.error);
           if (json.error.warning) showNotice(i18n.send_fail || 'Error', json.error.warning, true);
@@ -189,7 +172,6 @@
         }
         if (json.success) {
           $('#input-comment').val('');
-          $('#input-captcha').val('');
           $('#input-author').val('');
           showNotice(
             json.success_title || i18n.success_title || '',
@@ -198,7 +180,10 @@
           );
         }
       },
-      error: function () { btn.prop('disabled', false); }
+      error: function () {
+        btn.prop('disabled', false);
+        showErrors('', { warning: 'Проверьте соединение и попробуйте еще раз.' });
+      }
     });
   });
 
@@ -207,8 +192,7 @@
     clearErrors('reply-');
     $('#input-reply-author').val('');
     $('#input-reply-comment').val('');
-    $('#input-reply-captcha').val('');
-    $('#form-reply').attr('action', $(this).val());
+    $('#form-reply').attr('data-parent', $(this).val());
     openReplyModal();
   });
 
@@ -217,13 +201,12 @@
     clearErrors('reply-');
     var btn = $('#button-reply').prop('disabled', true);
     $.ajax({
-      url: $(this).attr('action'),
+      url: commentUrl + '&parent_id=' + encodeURIComponent(this.getAttribute('data-parent') || ''),
       type: 'post',
-      data: $(this).serialize(),
+      data: $(this).serialize() + '&page_url=' + encodeURIComponent(location.href),
       dataType: 'json',
       success: function (json) {
         btn.prop('disabled', false);
-        afterCaptchaRefresh(json);
         if (json.error) {
           showErrors('reply-', json.error);
           return;
@@ -235,55 +218,22 @@
             json.success || i18n.reply_queue || '',
             false
           );
-          $('#comment').load($('#comment-0').data('refresh') || (location.href + ' #comment-0'), syncCommentFullbleed);
         }
       },
-      error: function () { btn.prop('disabled', false); }
-    });
-  });
-
-  $('#comment').on('click', '[data-oc-toggle="replies"]', function (e) {
-    e.preventDefault();
-    var btn = this;
-    var thread = btn.closest('.imm-comment').querySelector('.imm-comment__thread');
-    var loaded = thread ? thread.querySelector('.imm-replies-loaded') : null;
-    var labelShow = btn.getAttribute('data-label-show') || i18n.replies_show || '';
-    var labelHide = btn.getAttribute('data-label-hide') || i18n.replies_hide || '';
-
-    if (btn.getAttribute('aria-expanded') === 'true') {
-      if (loaded) loaded.hidden = true;
-      btn.setAttribute('aria-expanded', 'false');
-      btn.textContent = labelShow;
-      return;
-    }
-
-    if (loaded) {
-      loaded.hidden = false;
-      btn.setAttribute('aria-expanded', 'true');
-      btn.textContent = labelHide;
-      return;
-    }
-
-    $.get(btn.value, function (html) {
-      var wrap = document.createElement('div');
-      wrap.className = 'imm-replies-loaded';
-      wrap.innerHTML = html;
-      thread.insertBefore(wrap, thread.firstChild);
-      btn.setAttribute('aria-expanded', 'true');
-      btn.textContent = labelHide;
-    });
-  });
-
-  $('#comment').on('click', '[data-oc-toggle="next"]', function (e) {
-    e.preventDefault();
-    var el = this;
-    $.get($(el).val(), function (html) {
-      var moreWrap = el.closest('.imm-replies-more');
-      if (moreWrap) {
-        moreWrap.insertAdjacentHTML('beforebegin', html);
-        moreWrap.remove();
+      error: function () {
+        btn.prop('disabled', false);
+        showErrors('reply-', { warning: 'Проверьте соединение и попробуйте еще раз.' });
       }
     });
+  });
+
+  $('#comment').on('click', '[data-oc-toggle="replies"]', function () {
+    var loaded = this.closest('.imm-comment').querySelector('.imm-replies-loaded');
+    if (!loaded) return;
+    loaded.hidden = !loaded.hidden;
+    this.setAttribute('aria-expanded', loaded.hidden ? 'false' : 'true');
+    this.textContent = this.getAttribute(loaded.hidden ? 'data-label-show' : 'data-label-hide');
+    syncCommentFullbleed();
   });
 }());
 </script>

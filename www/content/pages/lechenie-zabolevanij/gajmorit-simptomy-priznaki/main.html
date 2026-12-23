@@ -864,7 +864,7 @@
 <h3 class="imm-comment-write__title" id="imm-comment-write-title">Написать комментарий</h3>
 <p class="imm-comment-write__lead">Мы проверим текст перед публикацией.</p>
 </div>
-<form action="{{B}}/gajmorit-simptomy-priznaki?route=cms/comment.add&amp;comment_token=9102322ae8364c34fba2898aa0c09406" class="imm-comment-form" id="form-comment" novalidate="">
+<form action="{{B}}/?route=cms/comment.add" class="imm-comment-form" method="post" id="form-comment" novalidate="">
 <div class="imm-comment-write__fields">
 <div class="imm-comment-field imm-comment-field--name">
 <label for="input-author">Ваше имя</label>
@@ -883,19 +883,7 @@
 <span class="imm-comment-notice__text"></span>
 </div>
 <div class="imm-comment-write__footer">
-<div class="imm-comment-captcha">
-<label class="imm-comment-captcha__label" for="input-captcha">Подтверждение</label>
-<div class="imm-comment-captcha__box">
-<div class="imm-comment-captcha__visual">
-<img alt="Символы с картинки" class="imm-comment-captcha__image" height="48" id="comment-captcha-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="168"/>
-<button aria-label="Обновить код" class="imm-comment-captcha__refresh" data-captcha-refresh="comment-captcha-img" type="button">
-<svg aria-hidden="true" focusable="false" height="18" viewbox="0 0 24 24" width="18"><path d="M17.65 6.35A7.958 7.958 0 0012 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08a5.99 5.99 0 01-5.65 4c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z" fill="currentColor"></path></svg>
-</button>
-</div>
-<input autocapitalize="off" autocomplete="off" class="imm-comment-captcha__input" id="input-captcha" maxlength="6" name="captcha" placeholder="Введите код" spellcheck="false" type="text" value=""/>
-</div>
-<div class="imm-comment-error" id="error-captcha"></div>
-</div>
+<input aria-hidden="true" autocomplete="off" class="imm-newsletter-honeypot" name="website" tabindex="-1" type="text"/>
 <button class="imm-comment-submit" id="button-comment" type="submit">Отправить комментарий</button>
 </div>
 </form>
@@ -904,28 +892,24 @@
 <div class="imm-comments__list-head">
 <div aria-label="Сортировка" class="imm-comment-sort" role="group">
 <div class="imm-comment-sort__options">
-<button aria-pressed="false" class="imm-comment-sort__option" data-sort-href="{{B}}/lechenie-zabolevanij/gajmorit-simptomy-priznaki?route=cms/comment.list&amp;sort=date_added&amp;order=ASC" type="button">Сначала старые</button>
-<button aria-pressed="true" class="imm-comment-sort__option is-active" data-sort-href="{{B}}/lechenie-zabolevanij/gajmorit-simptomy-priznaki?route=cms/comment.list&amp;sort=date_added&amp;order=DESC" type="button">Сначала новые</button>
+<button aria-pressed="false" class="imm-comment-sort__option" type="button">Сначала старые</button>
+<button aria-pressed="true" class="imm-comment-sort__option is-active" type="button">Сначала новые</button>
 </div>
 </div>
 </div>
-<div id="comment"><div data-refresh="{{B}}/gajmorit-simptomy-priznaki?route=cms/comment.list&amp;page=1" id="comment-0">
+<div id="comment"><div id="comment-0">
 <div class="imm-comment-list">
 <article class="imm-comment" id="comment-469">
 <header class="imm-comment__head">
 <span aria-hidden="true" class="imm-comment__avatar">В</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Вика</span>
-<time class="imm-comment__date" datetime="07.10.2018">07.10.2018</time>
+<time class="imm-comment__date" datetime="2018-10-07">07.10.2018</time>
 </div>
 </header>
 <div class="imm-comment__body">Спасибо, доступно написано, одна из лучших статей о гайморите.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../gajmorit-simptomy-priznaki?route=cms/comment.add&amp;parent_id=469&amp;comment_token=9102322ae8364c34fba2898aa0c09406">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-469">
-<div id="reply-469-0"></div>
-<button class="d-none" data-oc-target="#reply-469-0" data-oc-toggle="refresh" id="button-refresh-469" type="button" value="../../gajmorit-simptomy-priznaki?route=cms/comment.reply&amp;parent_id=469"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="469">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-440">
@@ -933,16 +917,12 @@
 <span aria-hidden="true" class="imm-comment__avatar">С</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Сергей</span>
-<time class="imm-comment__date" datetime="08.08.2018">08.08.2018</time>
+<time class="imm-comment__date" datetime="2018-08-08">08.08.2018</time>
 </div>
 </header>
 <div class="imm-comment__body">Спасибо, читая статью в моменте казалось, что лечащий врач сидит рядом и очень точно описывает все мои проблемы, подробно понимая о чем говорит. С надеждой на полное излечение, Ваш случайный гость.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../gajmorit-simptomy-priznaki?route=cms/comment.add&amp;parent_id=440&amp;comment_token=9102322ae8364c34fba2898aa0c09406">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-440">
-<div id="reply-440-0"></div>
-<button class="d-none" data-oc-target="#reply-440-0" data-oc-toggle="refresh" id="button-refresh-440" type="button" value="../../gajmorit-simptomy-priznaki?route=cms/comment.reply&amp;parent_id=440"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="440">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-47">
@@ -950,19 +930,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">И</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Ирина</span>
-<time class="imm-comment__date" datetime="21.01.2017">21.01.2017</time>
+<time class="imm-comment__date" datetime="2017-01-21">21.01.2017</time>
 </div>
 </header>
 <div class="imm-comment__body">Спасибо, болели зубы , думала болит зуб мудрости он лезет и отдает в другие верхние, щеки болят и глаз - а это гайморит((((</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../gajmorit-simptomy-priznaki?route=cms/comment.add&amp;parent_id=47&amp;comment_token=9102322ae8364c34fba2898aa0c09406">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../gajmorit-simptomy-priznaki?route=cms/comment.reply&amp;parent_id=47">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="47">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-47">
-<div id="reply-47-0"></div>
-<button class="d-none" data-oc-target="#reply-47-0" data-oc-toggle="refresh" id="button-refresh-47" type="button" value="../../gajmorit-simptomy-priznaki?route=cms/comment.reply&amp;parent_id=47"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2017-01-22">22.01.2017</time>
+</div>
+</header>
+<div class="imm-comment__body">Тогда рекомендуем Вам срочно обратиться к стоматологу и потом возможно к ЛОР-врачу.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-38">
@@ -970,16 +960,12 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="04.12.2016">04.12.2016</time>
+<time class="imm-comment__date" datetime="2016-12-04">04.12.2016</time>
 </div>
 </header>
 <div class="imm-comment__body">Огромное спасибо. Вся необходимая информация изложена подробно на доступном языке! Очень-очень благодарим!</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../gajmorit-simptomy-priznaki?route=cms/comment.add&amp;parent_id=38&amp;comment_token=9102322ae8364c34fba2898aa0c09406">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-38">
-<div id="reply-38-0"></div>
-<button class="d-none" data-oc-target="#reply-38-0" data-oc-toggle="refresh" id="button-refresh-38" type="button" value="../../gajmorit-simptomy-priznaki?route=cms/comment.reply&amp;parent_id=38"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="38">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-29">
@@ -987,21 +973,16 @@
 <span aria-hidden="true" class="imm-comment__avatar">И</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Ира</span>
-<time class="imm-comment__date" datetime="15.09.2016">15.09.2016</time>
+<time class="imm-comment__date" datetime="2016-09-15">15.09.2016</time>
 </div>
 </header>
 <div class="imm-comment__body">Спасибо, очень познавательно</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../gajmorit-simptomy-priznaki?route=cms/comment.add&amp;parent_id=29&amp;comment_token=9102322ae8364c34fba2898aa0c09406">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-29">
-<div id="reply-29-0"></div>
-<button class="d-none" data-oc-target="#reply-29-0" data-oc-toggle="refresh" id="button-refresh-29" type="button" value="../../gajmorit-simptomy-priznaki?route=cms/comment.reply&amp;parent_id=29"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="29">Ответить</button>
 </div>
 </article>
 </div>
 </div>
-<button class="d-none" data-oc-target="#comment-0" data-oc-toggle="refresh" id="button-refresh" type="button" value="../../gajmorit-simptomy-priznaki?route=cms/comment.list&amp;page=1"></button>
 </div>
 </div>
 </div>

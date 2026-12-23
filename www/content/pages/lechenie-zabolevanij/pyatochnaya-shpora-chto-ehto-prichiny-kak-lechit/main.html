@@ -1119,7 +1119,7 @@
 <h3 class="imm-comment-write__title" id="imm-comment-write-title">Написать комментарий</h3>
 <p class="imm-comment-write__lead">Мы проверим текст перед публикацией.</p>
 </div>
-<form action="{{B}}/pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.add&amp;comment_token=4f8eca392b137f460bee7102b168b31c" class="imm-comment-form" id="form-comment" novalidate="">
+<form action="{{B}}/?route=cms/comment.add" class="imm-comment-form" method="post" id="form-comment" novalidate="">
 <div class="imm-comment-write__fields">
 <div class="imm-comment-field imm-comment-field--name">
 <label for="input-author">Ваше имя</label>
@@ -1138,19 +1138,7 @@
 <span class="imm-comment-notice__text"></span>
 </div>
 <div class="imm-comment-write__footer">
-<div class="imm-comment-captcha">
-<label class="imm-comment-captcha__label" for="input-captcha">Подтверждение</label>
-<div class="imm-comment-captcha__box">
-<div class="imm-comment-captcha__visual">
-<img alt="Символы с картинки" class="imm-comment-captcha__image" height="48" id="comment-captcha-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="168"/>
-<button aria-label="Обновить код" class="imm-comment-captcha__refresh" data-captcha-refresh="comment-captcha-img" type="button">
-<svg aria-hidden="true" focusable="false" height="18" viewbox="0 0 24 24" width="18"><path d="M17.65 6.35A7.958 7.958 0 0012 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08a5.99 5.99 0 01-5.65 4c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z" fill="currentColor"></path></svg>
-</button>
-</div>
-<input autocapitalize="off" autocomplete="off" class="imm-comment-captcha__input" id="input-captcha" maxlength="6" name="captcha" placeholder="Введите код" spellcheck="false" type="text" value=""/>
-</div>
-<div class="imm-comment-error" id="error-captcha"></div>
-</div>
+<input aria-hidden="true" autocomplete="off" class="imm-newsletter-honeypot" name="website" tabindex="-1" type="text"/>
 <button class="imm-comment-submit" id="button-comment" type="submit">Отправить комментарий</button>
 </div>
 </form>
@@ -1159,19 +1147,19 @@
 <div class="imm-comments__list-head">
 <div aria-label="Сортировка" class="imm-comment-sort" role="group">
 <div class="imm-comment-sort__options">
-<button aria-pressed="false" class="imm-comment-sort__option" data-sort-href="{{B}}/lechenie-zabolevanij/pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.list&amp;sort=date_added&amp;order=ASC" type="button">Сначала старые</button>
-<button aria-pressed="true" class="imm-comment-sort__option is-active" data-sort-href="{{B}}/lechenie-zabolevanij/pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.list&amp;sort=date_added&amp;order=DESC" type="button">Сначала новые</button>
+<button aria-pressed="false" class="imm-comment-sort__option" type="button">Сначала старые</button>
+<button aria-pressed="true" class="imm-comment-sort__option is-active" type="button">Сначала новые</button>
 </div>
 </div>
 </div>
-<div id="comment"><div data-refresh="{{B}}/pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.list&amp;page=1" id="comment-0">
+<div id="comment"><div id="comment-0">
 <div class="imm-comment-list">
 <article class="imm-comment" id="comment-2133">
 <header class="imm-comment__head">
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="20.05.2026">20.05.2026</time>
+<time class="imm-comment__date" datetime="2026-05-20">20.05.2026</time>
 </div>
 </header>
 <div class="imm-comment__body">Интересная статья про пяточную шпору, но один момент зацепил — в таблице написано, что фонофорез не работает, со ссылкой на исследование 1996 года. Решил перейти и посмотреть.<br/>
@@ -1185,14 +1173,24 @@
 
 К тому же кортизол измеряли в крови, а не в самой больной ткани. Логика немного хромает.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.add&amp;parent_id=2133&amp;comment_token=4f8eca392b137f460bee7102b168b31c">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.reply&amp;parent_id=2133">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="2133">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-2133">
-<div id="reply-2133-0"></div>
-<button class="d-none" data-oc-target="#reply-2133-0" data-oc-toggle="refresh" id="button-refresh-2133" type="button" value="../../pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.reply&amp;parent_id=2133"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2026-05-27">27.05.2026</time>
+</div>
+</header>
+<div class="imm-comment__body">Спасибо за замечание по ссылке. Что касается самого фонофореза, многие исследования по нему при плантарном фасциите показывают, что эффект оказывается нестабильным и не всегда воспроизводимым. Кроме того, стоимость полноценного курса фонофореза нередко оказывается сопоставимой со стоимостью аппаратов для домашней физиотерапии, таких как «Витафон», которые позволяют проводить процедуры регулярно и длительно в домашних условиях.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-2125">
@@ -1200,16 +1198,12 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="07.04.2026">07.04.2026</time>
+<time class="imm-comment__date" datetime="2026-04-07">07.04.2026</time>
 </div>
 </header>
 <div class="imm-comment__body">Сколько стоит?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.add&amp;parent_id=2125&amp;comment_token=4f8eca392b137f460bee7102b168b31c">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-2125">
-<div id="reply-2125-0"></div>
-<button class="d-none" data-oc-target="#reply-2125-0" data-oc-toggle="refresh" id="button-refresh-2125" type="button" value="../../pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.reply&amp;parent_id=2125"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="2125">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-1949">
@@ -1217,16 +1211,12 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="06.12.2024">06.12.2024</time>
+<time class="imm-comment__date" datetime="2024-12-06">06.12.2024</time>
 </div>
 </header>
-<div class="imm-comment__body"> Для лечения боль в пятке достаточно комплекса  Лечебной физкультуры и правильной обуви </div>
+<div class="imm-comment__body">Для лечения боль в пятке достаточно комплекса  Лечебной физкультуры и правильной обуви</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.add&amp;parent_id=1949&amp;comment_token=4f8eca392b137f460bee7102b168b31c">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-1949">
-<div id="reply-1949-0"></div>
-<button class="d-none" data-oc-target="#reply-1949-0" data-oc-toggle="refresh" id="button-refresh-1949" type="button" value="../../pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.reply&amp;parent_id=1949"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1949">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-1931">
@@ -1234,16 +1224,12 @@
 <span aria-hidden="true" class="imm-comment__avatar">З</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">ЗУЛЬФИЯ ШАХМУРАДОВА</span>
-<time class="imm-comment__date" datetime="26.09.2024">26.09.2024</time>
+<time class="imm-comment__date" datetime="2024-09-26">26.09.2024</time>
 </div>
 </header>
 <div class="imm-comment__body">Хочу заказать Витафон - 5</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.add&amp;parent_id=1931&amp;comment_token=4f8eca392b137f460bee7102b168b31c">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-1931">
-<div id="reply-1931-0"></div>
-<button class="d-none" data-oc-target="#reply-1931-0" data-oc-toggle="refresh" id="button-refresh-1931" type="button" value="../../pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.reply&amp;parent_id=1931"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1931">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-1838">
@@ -1251,16 +1237,12 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="20.01.2024">20.01.2024</time>
+<time class="imm-comment__date" datetime="2024-01-20">20.01.2024</time>
 </div>
 </header>
 <div class="imm-comment__body">Аппарат действительно помогает и не только при пяточной шпоре. Сам пользовался. Но в очень острых случаях лучше профессиональная техника. Принцип тот же но эффект наступает много быстрее. У было обострение на обеих пятках, хромал на две ноги. По советам обратился к врачу, к счастью в больничке был стационарный аппарат (в форме пистолета) за 5 сеансов (тогда 1500 руб один) полностью избавился. Заметный эффект после первого сеанса. Витофон как профилактика впполне может помочь, принцип работы походу тот же, но стационар конечно же эффективней. Уже порядка 10+ лет даже не вспоминаю!</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.add&amp;parent_id=1838&amp;comment_token=4f8eca392b137f460bee7102b168b31c">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-1838">
-<div id="reply-1838-0"></div>
-<button class="d-none" data-oc-target="#reply-1838-0" data-oc-toggle="refresh" id="button-refresh-1838" type="button" value="../../pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.reply&amp;parent_id=1838"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1838">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-1825">
@@ -1268,19 +1250,39 @@
 <span aria-hidden="true" class="imm-comment__avatar">В</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Виктор</span>
-<time class="imm-comment__date" datetime="04.01.2024">04.01.2024</time>
+<time class="imm-comment__date" datetime="2024-01-04">04.01.2024</time>
 </div>
 </header>
 <div class="imm-comment__body">Ваш прибор поможет только от насморка</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.add&amp;parent_id=1825&amp;comment_token=4f8eca392b137f460bee7102b168b31c">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (2)" data-oc-toggle="replies" type="button" value="../../pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.reply&amp;parent_id=1825">
-                Показать ответы (2)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1825">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (2)" data-oc-toggle="replies" type="button">Показать ответы (2)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1825">
-<div id="reply-1825-0"></div>
-<button class="d-none" data-oc-target="#reply-1825-0" data-oc-toggle="refresh" id="button-refresh-1825" type="button" value="../../pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.reply&amp;parent_id=1825"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2024-01-09">09.01.2024</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте! Аппараты "Витафон" действительно эффективны не только при лечении насморка, но и в борьбе с другими заболеваниями. Наши клиенты отмечают положительные результаты при использовании аппарата и для лечения пяточной шпоры. Если у вас есть конкретные вопросы о том, как "Витафон" может помочь в вашем случае, не стесняйтесь задать их. Мы готовы предоставить подробную информацию и консультацию о применении прибора для достижения наилучших результатов в вашем здоровье.</div>
+</article>
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2024-01-20">20.01.2024</time>
+</div>
+</header>
+<div class="imm-comment__body">Всё индивидуально. Я бывший моряк и проблемы со спиной это пожалуй профессиональное. При ревматических болях, остеохандрозах  межрёберных ущемлениях, пяточной шпоре может реально помочь опробовал на себе и знаю о других. Так что насчёт насморка вот не надо</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1809">
@@ -1288,19 +1290,31 @@
 <span aria-hidden="true" class="imm-comment__avatar">Е</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Елена</span>
-<time class="imm-comment__date" datetime="17.11.2023">17.11.2023</time>
+<time class="imm-comment__date" datetime="2023-11-17">17.11.2023</time>
 </div>
 </header>
 <div class="imm-comment__body">Лечу пятрчную шпору 4 месяца. И уколы и ультразвук и магниты и заговорами и мазями и массажем и ВИТАФОНОМ ЕЖЕДНЕВНО  не помогает витафон. !!! По истечению срока стало получше, но полностью не проошло и прибор тут не причем</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.add&amp;parent_id=1809&amp;comment_token=4f8eca392b137f460bee7102b168b31c">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.reply&amp;parent_id=1809">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1809">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1809">
-<div id="reply-1809-0"></div>
-<button class="d-none" data-oc-target="#reply-1809-0" data-oc-toggle="refresh" id="button-refresh-1809" type="button" value="../../pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.reply&amp;parent_id=1809"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2023-11-22">22.11.2023</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте! Уточните, пожалуйста, как долго Вы использовали непосредственно Витафон для лечения пяточной шпоры? Была ли это монотерапия (пользовались только Витафоном) или проводили одновременно лечение разными методами (какими)? Полностью ли следовали инструкции фонирования? После чего наметились улучшения?<br/>
+<br/>
+Также необходимо иметь ввиду, что иногда психологическое сопротивление к выздоровлению (по неосознанным причинам) может быть очень сильным и тогда действительно ничего не помогает. Так или иначе в восстановлении тканей, снятии отека, воспаления участвует нервная система, которая может тормозиться такими внутренними психологическими причинами.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1748">
@@ -1308,19 +1322,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">А</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Александр</span>
-<time class="imm-comment__date" datetime="23.04.2023">23.04.2023</time>
+<time class="imm-comment__date" datetime="2023-04-23">23.04.2023</time>
 </div>
 </header>
 <div class="imm-comment__body">Какой тип прибора рекомендован для лечения пяточной шпоры?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.add&amp;parent_id=1748&amp;comment_token=4f8eca392b137f460bee7102b168b31c">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.reply&amp;parent_id=1748">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1748">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1748">
-<div id="reply-1748-0"></div>
-<button class="d-none" data-oc-target="#reply-1748-0" data-oc-toggle="refresh" id="button-refresh-1748" type="button" value="../../pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.reply&amp;parent_id=1748"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2023-11-03">03.11.2023</time>
+</div>
+</header>
+<div class="imm-comment__body">самый дешевый вполне подойдет я вылечил запущенную шпору за 6 месяцев уже прошло 2 года как я забыл про нее</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1747">
@@ -1328,19 +1352,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">А</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Александр</span>
-<time class="imm-comment__date" datetime="23.04.2023">23.04.2023</time>
+<time class="imm-comment__date" datetime="2023-04-23">23.04.2023</time>
 </div>
 </header>
 <div class="imm-comment__body">какая именно модель данного аппарата, подходить для лечения пяточной шпоры?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.add&amp;parent_id=1747&amp;comment_token=4f8eca392b137f460bee7102b168b31c">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.reply&amp;parent_id=1747">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1747">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1747">
-<div id="reply-1747-0"></div>
-<button class="d-none" data-oc-target="#reply-1747-0" data-oc-toggle="refresh" id="button-refresh-1747" type="button" value="../../pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.reply&amp;parent_id=1747"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2023-04-24">24.04.2023</time>
+</div>
+</header>
+<div class="imm-comment__body">Для лечения пяточной шпоры подойдет любая модель  аппарата серии "Витафон". Метод воздействия - одинаковый . Аппараты различаются удобством использования, а именно количеством виброакустических преобразователей и наличием (отсутствием) дисплея. Рекомендуем обратить внимание на аппараты "Витафон-Т",  "Витафон-5", "Витафон-2". Более подробно ознакомиться с разницей в моделях аппаратов можно на странице https://immunitet.org/faq/voprosi-vitafon</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1592">
@@ -1348,31 +1382,482 @@
 <span aria-hidden="true" class="imm-comment__avatar">Н</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Наталья</span>
-<time class="imm-comment__date" datetime="18.04.2022">18.04.2022</time>
+<time class="imm-comment__date" datetime="2022-04-18">18.04.2022</time>
 </div>
 </header>
 <div class="imm-comment__body">при кардиостимуляторе можно использовать витафон?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.add&amp;parent_id=1592&amp;comment_token=4f8eca392b137f460bee7102b168b31c">Ответить</button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1592">Ответить</button>
 </div>
-<div class="imm-comment__thread" id="reply-1592">
-<div id="reply-1592-0"></div>
-<button class="d-none" data-oc-target="#reply-1592-0" data-oc-toggle="refresh" id="button-refresh-1592" type="button" value="../../pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.reply&amp;parent_id=1592"></button>
+</article>
+<article hidden="" class="imm-comment" id="comment-1283">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2021-04-21">21.04.2021</time>
+</div>
+</header>
+<div class="imm-comment__body">если этот аппарат так хорош почему его не применяют в поликлиниках</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1283">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2021-04-21">21.04.2021</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте! Аппараты "Витафон" предусмотрены в основном для применения либо в домашних условиях, либо в условиях стационара. Маловероятно чтобы больной смог ходить в поликлинику на процедуры 2-3 раза в день, каждый день и еще с болью в пятке. Так же и поликлиники ряд ли будут готовы принимать пациентов в таком режиме.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-1253">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">В</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">виктор</span>
+<time class="imm-comment__date" datetime="2021-04-03">03.04.2021</time>
+</div>
+</header>
+<div class="imm-comment__body">просьба конкретно на какую область ставить коробочки витафона</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1253">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2021-04-05">05.04.2021</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте! Методики фонирования пяточной шпоры можете посмотреть здесь - https://immunitet.org/lechenie-pyatochnoj-shpory-vitafonom</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-881">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">А</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Анатолий Белобородов</span>
+<time class="imm-comment__date" datetime="2020-01-30">30.01.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">как я избавился от пяточной шпоры.60 лет назад приобрел шпору РАБОТАЛ ПУТЕЙЦЕМ НА ж. дороге.весь день на ногах. Витафона тогда не было.А работать надо попробовал народную методику.Лечь на грубуют ткань и тереть пятками чтобы пяткам стало горячо после третьего  сеанса боли сократились  а после  птого прекратились и вот уже 60 лет я о них не вспоминаю. Ни каких. противопоказаний дёшево и надёжно. доброго здоровья и удачи</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="881">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (2)" data-oc-toggle="replies" type="button">Показать ответы (2)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Е</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Елена Канайкина</span>
+<time class="imm-comment__date" datetime="2020-03-31">31.03.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">Спасибо, обязательно попробую Ваш способ!</div>
+</article>
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">И</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Игорь</span>
+<time class="imm-comment__date" datetime="2021-01-05">05.01.2021</time>
+</div>
+</header>
+<div class="imm-comment__body">Не совсем понятно - обо что тереть пятками? об грубую ткань?</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-687">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2019-07-04">04.07.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Рекомендую: на профилактическую стельку нанести слой пчелиного прополиса в области "шпоры." Ходить неделю, желательно не снимая на ночь. Я одевал носок. Воспаление пройдёт. Испытал на себе.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="687">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-658">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">М</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">МИХАИЛ КОЗЛОВ</span>
+<time class="imm-comment__date" datetime="2019-04-29">29.04.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">это великолепный аппарат, много слышал от друзей о нем</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="658">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-646">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">И</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Ирина</span>
+<time class="imm-comment__date" datetime="2019-04-15">15.04.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Не плохо где можно приобрести?</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="646">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2019-04-15">15.04.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Аппарат можно заказать на данном сайте, либо в интернет-магазине производителя www.vitafon-market.ru, либо купить в магазине медтехники или аптеке (выше есть ссылка на поиск аптек в вашем городе).</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-637">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">З</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Замира</span>
+<time class="imm-comment__date" datetime="2019-04-02">02.04.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Можно ли приобрести в Ташкенте?</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="637">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2019-04-03">03.04.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">В Ташкент доставка возможна только почтой или курьерской службой. Напишите пожалуйста свою заявку на почту info@immunitet.org</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-559">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">В</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Владимир Иванович</span>
+<time class="imm-comment__date" datetime="2018-12-13">13.12.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">где можно приобрести витафон</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="559">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-12-14">14.12.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Аппарат можно заказать на данном сайте, либо в интернет-магазине производителя www.vitafon-market.ru, либо купить в магазине медтехники или аптеке (выше есть ссылка на поиск аптек в вашем городе).</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-459">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">А</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Алексей</span>
+<time class="imm-comment__date" datetime="2018-09-29">29.09.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте! в 2013 году пяточная шпора появилась на левой ноге, в 2014 г. поставил один укол и всё прошло , только в 2018 г. , это заболевание появилось на правой ноге, и уже полгода как я мучаюсь, обратился к хирургу у которого лечился и опять ставлю этот же препарат (название забыл , ампула ,цена 12 рублей ) , болезнь не отступает, сегодня 29.09.2018 года поставил укол внутримышечно, не знаю завтра будет результат , как быть не знаю уже.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="459">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-387">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">М</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Марина</span>
+<time class="imm-comment__date" datetime="2018-06-04">04.06.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте! Можно ли применять аппарат Витафон для лечения пяточной шпоры, если есть предрасположенность к тромбозу?</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="387">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-06-04">04.06.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте! С вашем случае необходимо избегать фонировать область тромбофлебита, в остальных областях применять можно (см. противопоказания к фонированию).</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-381">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Т</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Татьяна Валентиновна</span>
+<time class="imm-comment__date" datetime="2018-06-01">01.06.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Вот уж более 6 месяцев лечу пяточную шпору,перепробовала все народные методы,прочитав о Витафоне приобрела его.Лечу 2 раза в день а когда позволяет время и больше,на правой ноге как бы прошла боль,а на левой просто жуть,месяц лечу не проходит.Может я не правильно что то делаю,подскажите пожалуйста?</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="381">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-06-01">01.06.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Напишите пожалуйста на info@immunitet.org подробно как лечите, какой диагноз, какие имеются сопутствующие заболевания, в том числе хронические, какой ведете образ жизни?</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-303">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">А</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Алексей 1955</span>
+<time class="imm-comment__date" datetime="2018-04-07">07.04.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">неделю мучился в 2017 году , не мог наступать на левую ногу !  Там же кость  - что может болеть ? Зашёл на сайт "Всегда Здоров" . прочитал. про пятку .  5 сеансов Витафона  и боль ушла ! у меня улучшение почуял с первой процедуры.  Затем проявил настойчивость и и пятка не болит. У нас в семье Витафон в почёте свыше 20 лет !!</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="303">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">гость</span>
+<time class="imm-comment__date" datetime="2019-01-10">10.01.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Не могли бы вы пояснить принцип работы этого аппарата !?</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-286">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2018-03-23">23.03.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Большое спасибо. Очень нужная информация.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="286">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-148">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">А</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Анна Ивановна</span>
+<time class="imm-comment__date" datetime="2018-01-01">01.01.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Хочу заказать наложенным платежом  аппарат  витафон.</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="148">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-01-02">02.01.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Для оформления заказа Вам небходимо заказать обратный звонок или написать нам в чат.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-141">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">ольга</span>
+<time class="imm-comment__date" datetime="2017-12-22">22.12.2017</time>
+</div>
+</header>
+<div class="imm-comment__body">какой срок действия витафона .Моему более 10 лет</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="141">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2017-12-22">22.12.2017</time>
+</div>
+</header>
+<div class="imm-comment__body">Если работает, то нет ограничения по сроку службы</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-128">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2017-12-06">06.12.2017</time>
+</div>
+</header>
+<div class="imm-comment__body">очень хорошая информация!)</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="128">Ответить</button>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-68">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">А</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Анатолий</span>
+<time class="imm-comment__date" datetime="2017-09-10">10.09.2017</time>
+</div>
+</header>
+<div class="imm-comment__body">где  можно заказать и сколько он стоит!!</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="68">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2017-09-10">10.09.2017</time>
+</div>
+</header>
+<div class="imm-comment__body">Аппараты Витафон можно приобрести в аптеках, на сайте завода-изготовителя или на данном сайте</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-63">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">Н</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Наталья</span>
+<time class="imm-comment__date" datetime="2017-08-09">09.08.2017</time>
+</div>
+</header>
+<div class="imm-comment__body">Спасибо большое за полезную информацию!</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="63">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">И</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Ипатова Галина</span>
+<time class="imm-comment__date" datetime="2018-11-18">18.11.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Есть желание приобрести витафон</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 </div>
-<div class="imm-comment-pagination">
-<div class="imm-comment-pagination__pages"><ul class="pagination">
-<li class="page-item active"><span class="page-link">1</span></li>
-<li class="page-item"><a class="page-link" href="{{B}}/lechenie-zabolevanij/pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.list&amp;page=2">2</a></li>
-<li class="page-item"><a class="page-link" href="{{B}}/lechenie-zabolevanij/pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.list&amp;page=3">3</a></li>
-<li class="page-item"><a class="page-link" href="{{B}}/lechenie-zabolevanij/pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.list&amp;page=2">&gt;</a></li>
-<li class="page-item"><a class="page-link" href="{{B}}/lechenie-zabolevanij/pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.list&amp;page=3">&gt;|</a></li>
-</ul></div>
-<div class="imm-comment-pagination__results">Показано 1–10 из 28 (3 страниц)</div>
+<button class="imm-comment-more" type="button">Показать еще комментарии</button>
 </div>
-</div>
-<button class="d-none" data-oc-target="#comment-0" data-oc-toggle="refresh" id="button-refresh" type="button" value="../../pyatochnaya-shpora-chto-ehto-prichiny-kak-lechit?route=cms/comment.list&amp;page=1"></button>
 </div>
 </div>
 </div>

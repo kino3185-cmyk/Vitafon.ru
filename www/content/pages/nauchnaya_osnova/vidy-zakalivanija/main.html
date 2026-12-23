@@ -330,7 +330,7 @@
 <h3 class="imm-comment-write__title" id="imm-comment-write-title">Написать комментарий</h3>
 <p class="imm-comment-write__lead">Мы проверим текст перед публикацией.</p>
 </div>
-<form action="{{B}}/vidy-zakalivanija?route=cms/comment.add&amp;comment_token=9a231dffb174349b28f14cf5b4249a08" class="imm-comment-form" id="form-comment" novalidate="">
+<form action="{{B}}/?route=cms/comment.add" class="imm-comment-form" method="post" id="form-comment" novalidate="">
 <div class="imm-comment-write__fields">
 <div class="imm-comment-field imm-comment-field--name">
 <label for="input-author">Ваше имя</label>
@@ -349,19 +349,7 @@
 <span class="imm-comment-notice__text"></span>
 </div>
 <div class="imm-comment-write__footer">
-<div class="imm-comment-captcha">
-<label class="imm-comment-captcha__label" for="input-captcha">Подтверждение</label>
-<div class="imm-comment-captcha__box">
-<div class="imm-comment-captcha__visual">
-<img alt="Символы с картинки" class="imm-comment-captcha__image" height="48" id="comment-captcha-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="168"/>
-<button aria-label="Обновить код" class="imm-comment-captcha__refresh" data-captcha-refresh="comment-captcha-img" type="button">
-<svg aria-hidden="true" focusable="false" height="18" viewbox="0 0 24 24" width="18"><path d="M17.65 6.35A7.958 7.958 0 0012 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08a5.99 5.99 0 01-5.65 4c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z" fill="currentColor"></path></svg>
-</button>
-</div>
-<input autocapitalize="off" autocomplete="off" class="imm-comment-captcha__input" id="input-captcha" maxlength="6" name="captcha" placeholder="Введите код" spellcheck="false" type="text" value=""/>
-</div>
-<div class="imm-comment-error" id="error-captcha"></div>
-</div>
+<input aria-hidden="true" autocomplete="off" class="imm-newsletter-honeypot" name="website" tabindex="-1" type="text"/>
 <button class="imm-comment-submit" id="button-comment" type="submit">Отправить комментарий</button>
 </div>
 </form>
@@ -370,28 +358,24 @@
 <div class="imm-comments__list-head">
 <div aria-label="Сортировка" class="imm-comment-sort" role="group">
 <div class="imm-comment-sort__options">
-<button aria-pressed="false" class="imm-comment-sort__option" data-sort-href="{{B}}/nauchnaya_osnova/vidy-zakalivanija?route=cms/comment.list&amp;sort=date_added&amp;order=ASC" type="button">Сначала старые</button>
-<button aria-pressed="true" class="imm-comment-sort__option is-active" data-sort-href="{{B}}/nauchnaya_osnova/vidy-zakalivanija?route=cms/comment.list&amp;sort=date_added&amp;order=DESC" type="button">Сначала новые</button>
+<button aria-pressed="false" class="imm-comment-sort__option" type="button">Сначала старые</button>
+<button aria-pressed="true" class="imm-comment-sort__option is-active" type="button">Сначала новые</button>
 </div>
 </div>
 </div>
-<div id="comment"><div data-refresh="{{B}}/vidy-zakalivanija?route=cms/comment.list&amp;page=1" id="comment-0">
+<div id="comment"><div id="comment-0">
 <div class="imm-comment-list">
 <article class="imm-comment" id="comment-1802">
 <header class="imm-comment__head">
 <span aria-hidden="true" class="imm-comment__avatar">Е</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Ева</span>
-<time class="imm-comment__date" datetime="24.10.2023">24.10.2023</time>
+<time class="imm-comment__date" datetime="2023-10-24">24.10.2023</time>
 </div>
 </header>
 <div class="imm-comment__body">очень помогло спасибо большое</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../vidy-zakalivanija?route=cms/comment.add&amp;parent_id=1802&amp;comment_token=9a231dffb174349b28f14cf5b4249a08">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-1802">
-<div id="reply-1802-0"></div>
-<button class="d-none" data-oc-target="#reply-1802-0" data-oc-toggle="refresh" id="button-refresh-1802" type="button" value="../../vidy-zakalivanija?route=cms/comment.reply&amp;parent_id=1802"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1802">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-1697">
@@ -399,16 +383,12 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="18.01.2023">18.01.2023</time>
+<time class="imm-comment__date" datetime="2023-01-18">18.01.2023</time>
 </div>
 </header>
 <div class="imm-comment__body">мне нравится</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../vidy-zakalivanija?route=cms/comment.add&amp;parent_id=1697&amp;comment_token=9a231dffb174349b28f14cf5b4249a08">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-1697">
-<div id="reply-1697-0"></div>
-<button class="d-none" data-oc-target="#reply-1697-0" data-oc-toggle="refresh" id="button-refresh-1697" type="button" value="../../vidy-zakalivanija?route=cms/comment.reply&amp;parent_id=1697"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1697">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-90">
@@ -416,23 +396,18 @@
 <span aria-hidden="true" class="imm-comment__avatar">С</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Сергей</span>
-<time class="imm-comment__date" datetime="15.10.2017">15.10.2017</time>
+<time class="imm-comment__date" datetime="2017-10-15">15.10.2017</time>
 </div>
 </header>
 <div class="imm-comment__body">Попробуем, попробуем...<br/>
 
 Да, Никитины - это пример для подражания!</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../vidy-zakalivanija?route=cms/comment.add&amp;parent_id=90&amp;comment_token=9a231dffb174349b28f14cf5b4249a08">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-90">
-<div id="reply-90-0"></div>
-<button class="d-none" data-oc-target="#reply-90-0" data-oc-toggle="refresh" id="button-refresh-90" type="button" value="../../vidy-zakalivanija?route=cms/comment.reply&amp;parent_id=90"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="90">Ответить</button>
 </div>
 </article>
 </div>
 </div>
-<button class="d-none" data-oc-target="#comment-0" data-oc-toggle="refresh" id="button-refresh" type="button" value="../../vidy-zakalivanija?route=cms/comment.list&amp;page=1"></button>
 </div>
 </div>
 </div>

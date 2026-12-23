@@ -254,7 +254,7 @@
 <h3 class="imm-comment-write__title" id="imm-comment-write-title">Написать комментарий</h3>
 <p class="imm-comment-write__lead">Мы проверим текст перед публикацией.</p>
 </div>
-<form action="{{B}}/lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.add&amp;comment_token=e7642bc1952e0fda0c0d4786ee2baa5d" class="imm-comment-form" id="form-comment" novalidate="">
+<form action="{{B}}/?route=cms/comment.add" class="imm-comment-form" method="post" id="form-comment" novalidate="">
 <div class="imm-comment-write__fields">
 <div class="imm-comment-field imm-comment-field--name">
 <label for="input-author">Ваше имя</label>
@@ -273,19 +273,7 @@
 <span class="imm-comment-notice__text"></span>
 </div>
 <div class="imm-comment-write__footer">
-<div class="imm-comment-captcha">
-<label class="imm-comment-captcha__label" for="input-captcha">Подтверждение</label>
-<div class="imm-comment-captcha__box">
-<div class="imm-comment-captcha__visual">
-<img alt="Символы с картинки" class="imm-comment-captcha__image" height="48" id="comment-captcha-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="168"/>
-<button aria-label="Обновить код" class="imm-comment-captcha__refresh" data-captcha-refresh="comment-captcha-img" type="button">
-<svg aria-hidden="true" focusable="false" height="18" viewbox="0 0 24 24" width="18"><path d="M17.65 6.35A7.958 7.958 0 0012 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08a5.99 5.99 0 01-5.65 4c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z" fill="currentColor"></path></svg>
-</button>
-</div>
-<input autocapitalize="off" autocomplete="off" class="imm-comment-captcha__input" id="input-captcha" maxlength="6" name="captcha" placeholder="Введите код" spellcheck="false" type="text" value=""/>
-</div>
-<div class="imm-comment-error" id="error-captcha"></div>
-</div>
+<input aria-hidden="true" autocomplete="off" class="imm-newsletter-honeypot" name="website" tabindex="-1" type="text"/>
 <button class="imm-comment-submit" id="button-comment" type="submit">Отправить комментарий</button>
 </div>
 </form>
@@ -294,31 +282,41 @@
 <div class="imm-comments__list-head">
 <div aria-label="Сортировка" class="imm-comment-sort" role="group">
 <div class="imm-comment-sort__options">
-<button aria-pressed="false" class="imm-comment-sort__option" data-sort-href="{{B}}/lechenie-zabolevanij/lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.list&amp;sort=date_added&amp;order=ASC" type="button">Сначала старые</button>
-<button aria-pressed="true" class="imm-comment-sort__option is-active" data-sort-href="{{B}}/lechenie-zabolevanij/lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.list&amp;sort=date_added&amp;order=DESC" type="button">Сначала новые</button>
+<button aria-pressed="false" class="imm-comment-sort__option" type="button">Сначала старые</button>
+<button aria-pressed="true" class="imm-comment-sort__option is-active" type="button">Сначала новые</button>
 </div>
 </div>
 </div>
-<div id="comment"><div data-refresh="{{B}}/lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.list&amp;page=1" id="comment-0">
+<div id="comment"><div id="comment-0">
 <div class="imm-comment-list">
 <article class="imm-comment" id="comment-1608">
 <header class="imm-comment__head">
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="11.07.2022">11.07.2022</time>
+<time class="imm-comment__date" datetime="2022-07-11">11.07.2022</time>
 </div>
 </header>
 <div class="imm-comment__body">Здравствуйте! Как хорошо, что случайно попала на вашу страничку. Тоже мучают пятки. Обычный Витафон у нас в семье уже давно. Лечили насморк. Очень обрадовалась, что можно лечить и пяточную шпору. Буду пробовать. Не совсем понятно как устанавливать перпендикулярно сбоку. Сбоку с внутренней стороны или с наружи?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.add&amp;parent_id=1608&amp;comment_token=e7642bc1952e0fda0c0d4786ee2baa5d">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.reply&amp;parent_id=1608">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1608">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1608">
-<div id="reply-1608-0"></div>
-<button class="d-none" data-oc-target="#reply-1608-0" data-oc-toggle="refresh" id="button-refresh-1608" type="button" value="../../lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.reply&amp;parent_id=1608"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2022-07-13">13.07.2022</time>
+</div>
+</header>
+<div class="imm-comment__body">Пример установки виброфонов приведен в обновленных методиках фонирования к аппаратам https://www.vitafon-market.ru/about/o-fonirovanii/methods-of-treatment/</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1405">
@@ -326,19 +324,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="09.10.2021">09.10.2021</time>
+<time class="imm-comment__date" datetime="2021-10-09">09.10.2021</time>
 </div>
 </header>
 <div class="imm-comment__body">Подскажите, пожалуйста, а старой моделью Витафона, выпущенной в 1998 году, можно лечить пяточную шпору? У него 4 режима, про шпоры в инструкции нет информации.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.add&amp;parent_id=1405&amp;comment_token=e7642bc1952e0fda0c0d4786ee2baa5d">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.reply&amp;parent_id=1405">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1405">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1405">
-<div id="reply-1405-0"></div>
-<button class="d-none" data-oc-target="#reply-1405-0" data-oc-toggle="refresh" id="button-refresh-1405" type="button" value="../../lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.reply&amp;parent_id=1405"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2022-07-13">13.07.2022</time>
+</div>
+</header>
+<div class="imm-comment__body">Пример установки виброфонов приведен в обновленных методиках фонирования к аппаратам https://www.vitafon-market.ru/about/o-fonirovanii/methods-of-treatment/</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1115">
@@ -346,19 +354,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="12.10.2020">12.10.2020</time>
+<time class="imm-comment__date" datetime="2020-10-12">12.10.2020</time>
 </div>
 </header>
 <div class="imm-comment__body">Может ли фонирование области почек потревожить камни в желчном пузыре?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.add&amp;parent_id=1115&amp;comment_token=e7642bc1952e0fda0c0d4786ee2baa5d">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.reply&amp;parent_id=1115">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1115">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1115">
-<div id="reply-1115-0"></div>
-<button class="d-none" data-oc-target="#reply-1115-0" data-oc-toggle="refresh" id="button-refresh-1115" type="button" value="../../lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.reply&amp;parent_id=1115"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2020-10-13">13.10.2020</time>
+</div>
+</header>
+<div class="imm-comment__body">Следует соблюдать осторожность и при наличии больших камней в почках и желчном пузыре. Подробнее о фонировании при наличии камней в почках и желчном пузыре можно прочитать на странице "Противопоказания"</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-789">
@@ -366,19 +384,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">А</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Анатолий</span>
-<time class="imm-comment__date" datetime="16.11.2019">16.11.2019</time>
+<time class="imm-comment__date" datetime="2019-11-16">16.11.2019</time>
 </div>
 </header>
 <div class="imm-comment__body">Сколько  областей возможно лечить одновременно (последовательно)?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.add&amp;parent_id=789&amp;comment_token=e7642bc1952e0fda0c0d4786ee2baa5d">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.reply&amp;parent_id=789">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="789">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-789">
-<div id="reply-789-0"></div>
-<button class="d-none" data-oc-target="#reply-789-0" data-oc-toggle="refresh" id="button-refresh-789" type="button" value="../../lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.reply&amp;parent_id=789"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2019-11-16">16.11.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Не очень понятен ваш вопрос. Пожалуйста, закажите звонок на сайте, напишите нам в чат или позвоните по номеру бесплатной горячей линии производителя.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-780">
@@ -386,19 +414,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">Т</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Татьяна З</span>
-<time class="imm-comment__date" datetime="10.11.2019">10.11.2019</time>
+<time class="imm-comment__date" datetime="2019-11-10">10.11.2019</time>
 </div>
 </header>
 <div class="imm-comment__body">Здравствуйте! А аппаратом ВИТАФОН-ИК можно пяточную шпору лечить?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.add&amp;parent_id=780&amp;comment_token=e7642bc1952e0fda0c0d4786ee2baa5d">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.reply&amp;parent_id=780">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="780">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-780">
-<div id="reply-780-0"></div>
-<button class="d-none" data-oc-target="#reply-780-0" data-oc-toggle="refresh" id="button-refresh-780" type="button" value="../../lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.reply&amp;parent_id=780"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2019-11-10">10.11.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Здравствуйте! Аппарат Витафон-ИК не применяется для лечения пяточной шпоры. Рекомендуем рассмотреть другие модели "Витафон", "Витафон-Т", "Витафон-2" или "Витафон-5".</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-768">
@@ -406,19 +444,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">Л</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Людмила</span>
-<time class="imm-comment__date" datetime="28.10.2019">28.10.2019</time>
+<time class="imm-comment__date" datetime="2019-10-28">28.10.2019</time>
 </div>
 </header>
 <div class="imm-comment__body">Для лечения пяточной шпоры аппаратом ВИТАФОН нужно использовать два режима: 2-ой и 4-ый друг за другом?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.add&amp;parent_id=768&amp;comment_token=e7642bc1952e0fda0c0d4786ee2baa5d">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.reply&amp;parent_id=768">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="768">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-768">
-<div id="reply-768-0"></div>
-<button class="d-none" data-oc-target="#reply-768-0" data-oc-toggle="refresh" id="button-refresh-768" type="button" value="../../lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.reply&amp;parent_id=768"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2019-10-28">28.10.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Да, для аппаратов "Витафон" и Витафон-Т" сначала область пятки на 2-ом режиме, а потом область пятки на 4-ом режиме. Например, стандартная процедура выглядит так: сначала на 2-ом режиме 20 мин. область К (почки), потом 10 мин. область пятки, 10 мин. область мышц голени, а после этого еще на 4-ом режиме 10 минут область пятки.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-752">
@@ -426,19 +474,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">Т</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Татьяна</span>
-<time class="imm-comment__date" datetime="11.10.2019">11.10.2019</time>
+<time class="imm-comment__date" datetime="2019-10-11">11.10.2019</time>
 </div>
 </header>
 <div class="imm-comment__body">Здравствуйте! А аппаратом ВИТАФОН-ИК можно пяточную шпору лечить?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.add&amp;parent_id=752&amp;comment_token=e7642bc1952e0fda0c0d4786ee2baa5d">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.reply&amp;parent_id=752">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="752">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-752">
-<div id="reply-752-0"></div>
-<button class="d-none" data-oc-target="#reply-752-0" data-oc-toggle="refresh" id="button-refresh-752" type="button" value="../../lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.reply&amp;parent_id=752"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">О</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Олег</span>
+<time class="imm-comment__date" datetime="2019-10-12">12.10.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Аппарат Витафон-ИК не применяется для лечения пяточной шпоры. Рекомендуем рассмотреть другие модели "Витафон", "Витафон-Т", "Витафон-2" или "Витафон-5".</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-715">
@@ -446,19 +504,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">Е</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">елена</span>
-<time class="imm-comment__date" datetime="21.08.2019">21.08.2019</time>
+<time class="imm-comment__date" datetime="2019-08-21">21.08.2019</time>
 </div>
 </header>
 <div class="imm-comment__body">если есть киста почки.можно ли ставить аппарат на область к</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.add&amp;parent_id=715&amp;comment_token=e7642bc1952e0fda0c0d4786ee2baa5d">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.reply&amp;parent_id=715">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="715">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-715">
-<div id="reply-715-0"></div>
-<button class="d-none" data-oc-target="#reply-715-0" data-oc-toggle="refresh" id="button-refresh-715" type="button" value="../../lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.reply&amp;parent_id=715"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2019-08-21">21.08.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Киста не является противопоказанием.</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-606">
@@ -466,19 +534,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">О</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Ольга</span>
-<time class="imm-comment__date" datetime="08.02.2019">08.02.2019</time>
+<time class="imm-comment__date" datetime="2019-02-08">08.02.2019</time>
 </div>
 </header>
 <div class="imm-comment__body">Что такое область К  при лечении пятачной шпоры?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.add&amp;parent_id=606&amp;comment_token=e7642bc1952e0fda0c0d4786ee2baa5d">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.reply&amp;parent_id=606">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="606">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-606">
-<div id="reply-606-0"></div>
-<button class="d-none" data-oc-target="#reply-606-0" data-oc-toggle="refresh" id="button-refresh-606" type="button" value="../../lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.reply&amp;parent_id=606"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2019-02-08">08.02.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">Область К - это область почек</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-288">
@@ -486,33 +564,75 @@
 <span aria-hidden="true" class="imm-comment__avatar">А</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Андрей</span>
-<time class="imm-comment__date" datetime="29.03.2018">29.03.2018</time>
+<time class="imm-comment__date" datetime="2018-03-29">29.03.2018</time>
 </div>
 </header>
 <div class="imm-comment__body">Добрый день! У нас самый первый, простой (старенький) ВИТАФОН. Раньше пользовались часто, в основном при насморке. Помогало. Теперь снова достали из ящика, появилась проблема - пяточная шпора. Где найти простое и доступное описание методики лечения с данной версией прибора ( в инструкции нет)</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.add&amp;parent_id=288&amp;comment_token=e7642bc1952e0fda0c0d4786ee2baa5d">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.reply&amp;parent_id=288">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="288">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-288">
-<div id="reply-288-0"></div>
-<button class="d-none" data-oc-target="#reply-288-0" data-oc-toggle="refresh" id="button-refresh-288" type="button" value="../../lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.reply&amp;parent_id=288"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Глафира</span>
+<time class="imm-comment__date" datetime="2018-03-29">29.03.2018</time>
+</div>
+</header>
+<div class="imm-comment__body">Добрый день, Андрей! Как раз на этой странице (см. выше) приведена методика лечения пяточной шпоры для аппаратов Витафон (самый первый) и Витафон-Т.<br/>
+Также на странице "Инструкции и методики" Вы можете скачать методику фонирования для своего аппарата.</div>
+</article>
+</div>
+</div>
+</div>
+</article>
+<article hidden="" class="imm-comment" id="comment-86">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar">В</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Вероника</span>
+<time class="imm-comment__date" datetime="2017-10-15">15.10.2017</time>
+</div>
+</header>
+<div class="imm-comment__body">Все получилось! Ура! Шпора прошла!!! Спасибо! :)</div>
+<div class="imm-comment__actions">
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="86">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (2)" data-oc-toggle="replies" type="button">Показать ответы (2)</button>
+</div>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Л</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Людмила</span>
+<time class="imm-comment__date" datetime="2017-12-08">08.12.2017</time>
+</div>
+</header>
+<div class="imm-comment__body">Сколько стоит аппарат Витафон-Т?</div>
+</article>
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">Г</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Гость</span>
+<time class="imm-comment__date" datetime="2019-04-05">05.04.2019</time>
+</div>
+</header>
+<div class="imm-comment__body">А подскажите, сколько времени лечили шпору витафоном?</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 </div>
-<div class="imm-comment-pagination">
-<div class="imm-comment-pagination__pages"><ul class="pagination">
-<li class="page-item active"><span class="page-link">1</span></li>
-<li class="page-item"><a class="page-link" href="{{B}}/lechenie-zabolevanij/lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.list&amp;page=2">2</a></li>
-<li class="page-item"><a class="page-link" href="{{B}}/lechenie-zabolevanij/lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.list&amp;page=2">&gt;</a></li>
-<li class="page-item"><a class="page-link" href="{{B}}/lechenie-zabolevanij/lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.list&amp;page=2">&gt;|</a></li>
-</ul></div>
-<div class="imm-comment-pagination__results">Показано 1–10 из 11 (2 страниц)</div>
+<button class="imm-comment-more" type="button">Показать еще комментарии</button>
 </div>
-</div>
-<button class="d-none" data-oc-target="#comment-0" data-oc-toggle="refresh" id="button-refresh" type="button" value="../../lechenie-pyatochnoj-shpory-vitafonom?route=cms/comment.list&amp;page=1"></button>
 </div>
 </div>
 </div>

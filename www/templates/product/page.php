@@ -142,7 +142,7 @@ $tabs[] = array('tab-review', $review_tab[1]);
 <?php endif; ?>
 <?php foreach ($extra as $i => $d): ?>
 <div class="imm-product__panel" hidden="" id="tab-extra-<?= $i ?>" role="tabpanel">
-<div class="imm-product__description"><?= $d['html'] ?></div>
+<div class="imm-product__description"><?= preg_replace('/text-align:\s*justify;?/i', '', $d['html']) ?></div>
 </div>
 <?php endforeach; ?>
 <div class="imm-product__panel" hidden="" id="tab-review" role="tabpanel">
@@ -154,7 +154,7 @@ $tabs[] = array('tab-review', $review_tab[1]);
 <h2 class="imm-product-review-write__title" id="imm-product-review-write-title">Оставить отзыв</h2>
 <p class="imm-product-review-write__lead">Отзыв появится на странице после проверки модератором.</p>
 </div>
-<form action="<?= B ?>/index.php" class="imm-product-review-form" id="form-review" method="post" novalidate="">
+<form action="<?= B ?>/?route=product/review.write" class="imm-product-review-form" id="form-review" method="post" novalidate="">
 <div class="imm-product-review-write__fields">
 <div class="imm-product-review-field">
 <label for="input-author">Ваше имя</label>
@@ -193,21 +193,7 @@ $tabs[] = array('tab-review', $review_tab[1]);
 </div>
 <div class="imm-product-review-error" id="error-rating"></div>
 </div>
-<div class="imm-product-review-field imm-product-review-field--full">
-<div class="imm-comment-captcha">
-<label class="imm-comment-captcha__label" for="input-captcha"></label>
-<div class="imm-comment-captcha__box">
-<div class="imm-comment-captcha__visual">
-<img alt="Символы с картинки" class="imm-comment-captcha__image" height="48" id="review-captcha-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="168"/>
-<button aria-label="Обновить код" class="imm-comment-captcha__refresh" data-captcha-refresh="review-captcha-img" type="button">
-<svg aria-hidden="true" focusable="false" height="18" viewbox="0 0 24 24" width="18"><path d="M17.65 6.35A7.958 7.958 0 0012 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08a5.99 5.99 0 01-5.65 4c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z" fill="currentColor"></path></svg>
-</button>
-</div>
-<input autocapitalize="off" autocomplete="off" class="imm-comment-captcha__input" id="input-captcha" maxlength="6" name="captcha" placeholder="" spellcheck="false" type="text" value=""/>
-</div>
-<div class="imm-comment-error" id="error-captcha"></div>
-</div>
-</div>
+<input aria-hidden="true" autocomplete="off" class="imm-newsletter-honeypot" name="website" tabindex="-1" type="text"/>
 </div>
 <div class="imm-product-review-notice" hidden="" id="review-notice" role="status">
 <strong class="imm-product-review-notice__title"></strong>
@@ -230,18 +216,6 @@ $tabs[] = array('tab-review', $review_tab[1]);
   var noticeErrorTitle = (root && root.getAttribute('data-notice-error-title')) || 'Could not send';
   var noticeSuccessTitle = (root && root.getAttribute('data-notice-success-title')) || 'Thank you!';
   var noticeNetwork = (root && root.getAttribute('data-notice-network')) || 'Check your connection and try again.';
-
-  function refreshCaptcha(imgId) {
-    var img = document.getElementById(imgId);
-    if (!img) return;
-    img.src = 'index.php?route=extension/opencart/captcha/basic.captcha&refresh=1&t=' + Date.now();
-  }
-
-  document.querySelectorAll('#imm-product-reviews [data-captcha-refresh]').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      refreshCaptcha(btn.getAttribute('data-captcha-refresh'));
-    });
-  });
 
   var ratingGroup = document.getElementById('review-rating-group');
   if (ratingGroup) {
@@ -278,11 +252,13 @@ $tabs[] = array('tab-review', $review_tab[1]);
     notice.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   }
 
-  var reviewList = document.getElementById('review');
-  if (reviewList && window.jQuery) {
-    jQuery(reviewList).on('click', '.pagination a', function (e) {
-      e.preventDefault();
-      jQuery(reviewList).load(this.href);
+  var more = document.querySelector('#review .imm-product-review-more');
+  if (more) {
+    more.addEventListener('click', function () {
+      var list = document.querySelectorAll('#review .imm-product-review[hidden]');
+      list.forEach(function (el) { el.hidden = false; });
+      more.remove();
+      if (list[0]) { list[0].tabIndex = -1; list[0].focus(); }
     });
   }
 
@@ -305,7 +281,7 @@ $tabs[] = array('tab-review', $review_tab[1]);
     fetch(form.action, {
       method: 'POST',
       headers: { 'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8' },
-      body: new URLSearchParams(new FormData(form)).toString(),
+      body: new URLSearchParams(new FormData(form)).toString() + '&page_url=' + encodeURIComponent(location.href),
       credentials: 'same-origin'
     }).then(function (response) {
       return response.json().catch(function () {
@@ -313,7 +289,6 @@ $tabs[] = array('tab-review', $review_tab[1]);
       });
     }).then(function (json) {
       btn.disabled = false;
-      refreshCaptcha('review-captcha-img');
 
       if (json.error) {
         if (json.error.warning) {

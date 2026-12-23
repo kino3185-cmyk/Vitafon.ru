@@ -15,6 +15,7 @@ const SHOP_ROUTES = array(
     'checkout/cart.remove', 'checkout/cart.list', 'checkout/cart.selection',
     'checkout/checkout', 'checkout/imm_contact.save', 'checkout/confirm.confirm',
     'checkout/pay', 'checkout/success', 'checkout/fail', 'checkout/ozon_callback', 'common/lead',
+    'common/newsletter.subscribe', 'cms/comment.add', 'product/review.write',
 );
 
 /** Обрабатывает запрос магазина. Возвращает false, если route не наш. */
@@ -32,6 +33,13 @@ function shop_dispatch($route)
             break;
         case 'common/lead':
             $post ? shop_lead() : shop_json(array('error' => 'method'), 405);
+            break;
+        case 'common/newsletter.subscribe':
+            $post ? shop_subscribe() : shop_json(array('error' => 'method'), 405);
+            break;
+        case 'cms/comment.add':
+        case 'product/review.write':
+            $post ? shop_feedback($route) : shop_json(array('error' => 'method'), 405);
             break;
         case 'checkout/ozon_callback':
             shop_ozon_callback();
@@ -738,6 +746,70 @@ function shop_lead_form($type)
         return;
     }
     shop_json(array('success' => true));
+}
+
+/** Подписка на новые статьи из шапки: адрес и согласие сохраняются вместе с заявками. */
+function shop_subscribe()
+{
+    $email = shop_lead_text('email', 96);
+    $error = '';
+    if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
+        $error = 'Введите корректную электронную почту, например name@mail.ru.';
+    } elseif (empty($_POST['privacy_consent']) || empty($_POST['newsletter_consent'])) {
+        $error = 'Для подписки нужны оба согласия.';
+    } elseif (!empty($_POST['website'])) {
+        $error = 'Не удалось отправить. Обновите страницу и попробуйте еще раз.';
+    } elseif (!shop_lead_rate_ok()) {
+        $error = 'Слишком много запросов. Попробуйте еще раз через 10 минут.';
+    } elseif (!shop_lead_save('subscribe', 'Подписка на новые статьи: ' . $email, array('Email: ' . $email, 'Согласие на обработку данных и рассылку: да'), $email)) {
+        $error = 'Не удалось отправить. Попробуйте еще раз чуть позже.';
+    }
+    shop_json($error === '' ? array('success' => true, 'message' => 'Готово, вы подписаны на новые статьи.') : array('success' => false, 'error' => $error));
+}
+
+/**
+ * Комментарий к статье и отзыв о товаре. На сайт сами не попадают: сохраняются в storage/leads,
+ * после проверки текст добавляют на страницу (админки у сайта нет).
+ */
+function shop_feedback($route)
+{
+    $review = $route === 'product/review.write';
+    $author = shop_lead_text('author', 40);
+    $field = $review ? 'text' : 'comment';
+    $text = isset($_POST[$field]) && is_string($_POST[$field]) ? trim(mb_substr($_POST[$field], 0, 1000, 'UTF-8')) : '';
+    $rating = isset($_POST['rating']) ? (int) $_POST['rating'] : 0;
+    $errors = array();
+    if (mb_strlen($author, 'UTF-8') < 2) {
+        $errors['author'] = 'Введите имя или псевдоним.';
+    }
+    if (mb_strlen($text, 'UTF-8') < ($review ? 25 : 2)) {
+        $errors[$field] = $review ? 'Напишите не меньше 25 символов.' : 'Напишите текст комментария.';
+    }
+    if ($review && ($rating < 1 || $rating > 5)) {
+        $errors['rating'] = 'Поставьте оценку.';
+    }
+    if (!$errors && !empty($_POST['website'])) {
+        $errors['warning'] = 'Не удалось отправить. Обновите страницу и попробуйте еще раз.';
+    }
+    if (!$errors && !shop_lead_rate_ok()) {
+        $errors['warning'] = 'Вы уже отправили несколько сообщений. Попробуйте еще раз через 10 минут.';
+    }
+    if (!$errors) {
+        $lines = array('Имя: ' . $author);
+        if ($review) {
+            $lines[] = 'Оценка: ' . $rating . ' из 5';
+        } elseif (!empty($_GET['parent_id'])) {
+            $lines[] = 'Ответ на комментарий №' . (int) $_GET['parent_id'];
+        }
+        $lines[] = 'Текст: ' . $text;
+        $subject = $review ? 'Отзыв о товаре на проверку' : 'Комментарий к статье на проверку';
+        if (!shop_lead_save($review ? 'review' : 'comment', $subject, $lines)) {
+            $errors['warning'] = 'Не удалось отправить. Попробуйте еще раз чуть позже.';
+        }
+    }
+    shop_json($errors ? array('error' => $errors) : array('success' => $review
+        ? 'Отзыв получен и появится на странице после проверки модератором.'
+        : 'Комментарий получен и появится на странице после проверки модератором.'));
 }
 
 /** Однострочное поле формы: без переносов и лишних пробелов. */

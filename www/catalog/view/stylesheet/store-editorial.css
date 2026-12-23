@@ -461,7 +461,7 @@ html[data-theme="dark"] .imm-product-order-dialog__price { color:#f2f0eb; }
   display:block;
   margin-bottom:7px;
   color:#31322f;
-  font-size:13px;
+  font-size:14px;
   font-weight:700;
 }
 .imm-product__input,
@@ -1089,6 +1089,7 @@ html[data-theme="dark"] .imm-product__spec-row { border-color:#383e46; }
 html[data-theme="dark"] .imm-product__title,
 html[data-theme="dark"] .imm-product__price,
 html[data-theme="dark"] .imm-product__options-title,
+html[data-theme="dark"] .imm-product__option label,
 html[data-theme="dark"] .imm-product__spec-group h3,
 html[data-theme="dark"] .imm-product-review-write__title,
 html[data-theme="dark"] .imm-product-review__author,
@@ -1963,7 +1964,7 @@ html[data-theme="dark"] .imm-product__stars i { color:#ffb23f!important; }
 .imm-store .product-thumb .rating--empty,
 .imm-product__stars--empty {
   color:#8b8178;
-  font-size:13px;
+  font-size:14px;
   font-weight:800;
   letter-spacing:.02em;
 }
@@ -2513,7 +2514,7 @@ html[data-theme="dark"] #product-category .imm-store__search button:hover,
 html[data-theme="dark"] #product-category .imm-store__search button:focus-visible,
 html[data-theme="dark"] #product-category .imm-store__sort select,
 html[data-theme="dark"] #product-category .imm-store__sort select:focus {
-  background: transparent !important;
+  background-color: transparent !important;
   border: 0 !important;
   box-shadow: none !important;
   color: #f2f1ed;
@@ -2883,7 +2884,7 @@ html[data-theme="dark"] #product-category .imm-store-filter--price-only {
 html[data-theme="dark"] #product-category .imm-store__sort select,
 html[data-theme="dark"] #product-category .imm-store-filter__numbers input {
   border-color: #5a616a;
-  background: transparent;
+  background-color: transparent;
   color: #f2f1ed;
 }
 html[data-theme="dark"] #product-category .product-thumb .image { background: transparent !important; }
@@ -3678,7 +3679,8 @@ html[data-theme="dark"] #product-category .imm-store-filter__ranges input::-moz-
 #product-info.imm-product--editorial .imm-product__tabs {
   display: flex;
   flex-wrap: nowrap;
-  justify-content: center;
+  /* safe: на телефоне ряд шире экрана, при обычном center первые вкладки не достать */
+  justify-content: safe center;
   align-items: stretch;
   gap: clamp(64px, 9vw, 120px);
   margin: 0 0 clamp(36px, 5vw, 64px);
@@ -4256,7 +4258,7 @@ html[data-theme="dark"] #product-info.imm-product--editorial .imm-product-review
   }
   #product-info.imm-product--editorial .imm-product__tabs {
     gap: 52px;
-    justify-content: center;
+    justify-content: safe center;
   }
   #product-info.imm-product--editorial .imm-product-review-write {
     padding: 22px 18px;
@@ -4590,6 +4592,18 @@ html[data-theme="dark"] .imm-product-related .product-thumb .image::after {
 #product-info .imm-product__description #im th > :last-child,
 #product-info .imm-product__description #im td > :last-child {
   margin-bottom: 0;
+}
+
+/* "Достоинства / Недостатки": на телефоне две колонки рвут слова, ставим друг под друга */
+@media (max-width: 767px) {
+  #product-info .imm-product__description table.imm-pros-cons tr:first-child { display: none; }
+  #product-info .imm-product__description table.imm-pros-cons :is(tbody, tr:not(:first-child), td) { display: block; }
+  #product-info .imm-product__description table.imm-pros-cons td::before {
+    content: attr(data-title);
+    display: block;
+    margin-bottom: 12px;
+    font-weight: 600;
+  }
 }
 
 /* Legacy editor callouts / gray boxes → quiet framed editorial blocks. */

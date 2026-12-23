@@ -1220,7 +1220,7 @@
 <h3 class="imm-comment-write__title" id="imm-comment-write-title">Написать комментарий</h3>
 <p class="imm-comment-write__lead">Мы проверим текст перед публикацией.</p>
 </div>
-<form action="{{B}}/immunitet2?route=cms/comment.add&amp;comment_token=6577b94ee683c030f0b1a38fadbe046c" class="imm-comment-form" id="form-comment" novalidate="">
+<form action="{{B}}/?route=cms/comment.add" class="imm-comment-form" method="post" id="form-comment" novalidate="">
 <div class="imm-comment-write__fields">
 <div class="imm-comment-field imm-comment-field--name">
 <label for="input-author">Ваше имя</label>
@@ -1239,19 +1239,7 @@
 <span class="imm-comment-notice__text"></span>
 </div>
 <div class="imm-comment-write__footer">
-<div class="imm-comment-captcha">
-<label class="imm-comment-captcha__label" for="input-captcha">Подтверждение</label>
-<div class="imm-comment-captcha__box">
-<div class="imm-comment-captcha__visual">
-<img alt="Символы с картинки" class="imm-comment-captcha__image" height="48" id="comment-captcha-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="168"/>
-<button aria-label="Обновить код" class="imm-comment-captcha__refresh" data-captcha-refresh="comment-captcha-img" type="button">
-<svg aria-hidden="true" focusable="false" height="18" viewbox="0 0 24 24" width="18"><path d="M17.65 6.35A7.958 7.958 0 0012 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08a5.99 5.99 0 01-5.65 4c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z" fill="currentColor"></path></svg>
-</button>
-</div>
-<input autocapitalize="off" autocomplete="off" class="imm-comment-captcha__input" id="input-captcha" maxlength="6" name="captcha" placeholder="Введите код" spellcheck="false" type="text" value=""/>
-</div>
-<div class="imm-comment-error" id="error-captcha"></div>
-</div>
+<input aria-hidden="true" autocomplete="off" class="imm-newsletter-honeypot" name="website" tabindex="-1" type="text"/>
 <button class="imm-comment-submit" id="button-comment" type="submit">Отправить комментарий</button>
 </div>
 </form>
@@ -1260,28 +1248,24 @@
 <div class="imm-comments__list-head">
 <div aria-label="Сортировка" class="imm-comment-sort" role="group">
 <div class="imm-comment-sort__options">
-<button aria-pressed="false" class="imm-comment-sort__option" data-sort-href="{{B}}/nauchnaya_osnova/immunitet2?route=cms/comment.list&amp;sort=date_added&amp;order=ASC" type="button">Сначала старые</button>
-<button aria-pressed="true" class="imm-comment-sort__option is-active" data-sort-href="{{B}}/nauchnaya_osnova/immunitet2?route=cms/comment.list&amp;sort=date_added&amp;order=DESC" type="button">Сначала новые</button>
+<button aria-pressed="false" class="imm-comment-sort__option" type="button">Сначала старые</button>
+<button aria-pressed="true" class="imm-comment-sort__option is-active" type="button">Сначала новые</button>
 </div>
 </div>
 </div>
-<div id="comment"><div data-refresh="{{B}}/immunitet2?route=cms/comment.list&amp;page=1" id="comment-0">
+<div id="comment"><div id="comment-0">
 <div class="imm-comment-list">
 <article class="imm-comment" id="comment-2141">
 <header class="imm-comment__head">
 <span aria-hidden="true" class="imm-comment__avatar">М</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Мария</span>
-<time class="imm-comment__date" datetime="09.06.2026">09.06.2026</time>
+<time class="imm-comment__date" datetime="2026-06-09">09.06.2026</time>
 </div>
 </header>
 <div class="imm-comment__body">После ковида долго не могла восстановиться, сил не было. Стала проводить ежедневно процедуры с аппаратом Витафон-5 по методики ОРПО, постепенно силы вернулись, нормализовался сон. Однозначно, аппарат влияет на мой организм позитивно.</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../immunitet2?route=cms/comment.add&amp;parent_id=2141&amp;comment_token=6577b94ee683c030f0b1a38fadbe046c">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-2141">
-<div id="reply-2141-0"></div>
-<button class="d-none" data-oc-target="#reply-2141-0" data-oc-toggle="refresh" id="button-refresh-2141" type="button" value="../../immunitet2?route=cms/comment.reply&amp;parent_id=2141"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="2141">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-2042">
@@ -1289,16 +1273,12 @@
 <span aria-hidden="true" class="imm-comment__avatar">Т</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Тамрико</span>
-<time class="imm-comment__date" datetime="10.11.2025">10.11.2025</time>
+<time class="imm-comment__date" datetime="2025-11-10">10.11.2025</time>
 </div>
 </header>
 <div class="imm-comment__body">Замечательная информация! Спасибо</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../immunitet2?route=cms/comment.add&amp;parent_id=2042&amp;comment_token=6577b94ee683c030f0b1a38fadbe046c">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-2042">
-<div id="reply-2042-0"></div>
-<button class="d-none" data-oc-target="#reply-2042-0" data-oc-toggle="refresh" id="button-refresh-2042" type="button" value="../../immunitet2?route=cms/comment.reply&amp;parent_id=2042"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="2042">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-1989">
@@ -1306,16 +1286,12 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Геннадий</span>
-<time class="imm-comment__date" datetime="14.03.2025">14.03.2025</time>
+<time class="imm-comment__date" datetime="2025-03-14">14.03.2025</time>
 </div>
 </header>
 <div class="imm-comment__body">Хочу</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../immunitet2?route=cms/comment.add&amp;parent_id=1989&amp;comment_token=6577b94ee683c030f0b1a38fadbe046c">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-1989">
-<div id="reply-1989-0"></div>
-<button class="d-none" data-oc-target="#reply-1989-0" data-oc-toggle="refresh" id="button-refresh-1989" type="button" value="../../immunitet2?route=cms/comment.reply&amp;parent_id=1989"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1989">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-1882">
@@ -1323,16 +1299,12 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="17.03.2024">17.03.2024</time>
+<time class="imm-comment__date" datetime="2024-03-17">17.03.2024</time>
 </div>
 </header>
 <div class="imm-comment__body">Очень познавательно,спасибо !</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../immunitet2?route=cms/comment.add&amp;parent_id=1882&amp;comment_token=6577b94ee683c030f0b1a38fadbe046c">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-1882">
-<div id="reply-1882-0"></div>
-<button class="d-none" data-oc-target="#reply-1882-0" data-oc-toggle="refresh" id="button-refresh-1882" type="button" value="../../immunitet2?route=cms/comment.reply&amp;parent_id=1882"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1882">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-1785">
@@ -1340,19 +1312,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">В</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Василий.</span>
-<time class="imm-comment__date" datetime="18.07.2023">18.07.2023</time>
+<time class="imm-comment__date" datetime="2023-07-18">18.07.2023</time>
 </div>
 </header>
 <div class="imm-comment__body">Сколько же витафон стоит?</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../immunitet2?route=cms/comment.add&amp;parent_id=1785&amp;comment_token=6577b94ee683c030f0b1a38fadbe046c">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../immunitet2?route=cms/comment.reply&amp;parent_id=1785">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1785">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1785">
-<div id="reply-1785-0"></div>
-<button class="d-none" data-oc-target="#reply-1785-0" data-oc-toggle="refresh" id="button-refresh-1785" type="button" value="../../immunitet2?route=cms/comment.reply&amp;parent_id=1785"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2023-07-19">19.07.2023</time>
+</div>
+</header>
+<div class="imm-comment__body">С информацией по стоимости аппаратов серии "Витафон" можно ознакомиться в разделе "Товары для здоровья" (https://immunitet.org/tovary_zdorovia)</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1617">
@@ -1360,19 +1342,29 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="20.07.2022">20.07.2022</time>
+<time class="imm-comment__date" datetime="2022-07-20">20.07.2022</time>
 </div>
 </header>
 <div class="imm-comment__body">ни  в одной статье про витафон нет противопоказаний</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../immunitet2?route=cms/comment.add&amp;parent_id=1617&amp;comment_token=6577b94ee683c030f0b1a38fadbe046c">Ответить</button>
-<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button" value="../../immunitet2?route=cms/comment.reply&amp;parent_id=1617">
-                Показать ответы (1)
-              </button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1617">Ответить</button>
+<button aria-expanded="false" class="imm-comment-show-replies" data-label-hide="Скрыть ответы" data-label-show="Показать ответы (1)" data-oc-toggle="replies" type="button">Показать ответы (1)</button>
 </div>
-<div class="imm-comment__thread" id="reply-1617">
-<div id="reply-1617-0"></div>
-<button class="d-none" data-oc-target="#reply-1617-0" data-oc-toggle="refresh" id="button-refresh-1617" type="button" value="../../immunitet2?route=cms/comment.reply&amp;parent_id=1617"></button>
+<div class="imm-comment__thread">
+<div class="imm-replies-loaded" hidden="">
+<div class="imm-replies">
+<article class="imm-comment imm-comment--reply">
+<header class="imm-comment__head">
+<span aria-hidden="true" class="imm-comment__avatar imm-comment__avatar--reply">К</span>
+<div class="imm-comment__meta">
+<span class="imm-comment__author">Куратор</span>
+<time class="imm-comment__date" datetime="2022-10-03">03.10.2022</time>
+</div>
+</header>
+<div class="imm-comment__body">С информацией о противопоказаниях можно ознакомиться в разделе Научная основа - Противопоказания (https://immunitet.org/pribor-vitafon-protivopokazaniya)</div>
+</article>
+</div>
+</div>
 </div>
 </article>
 <article class="imm-comment" id="comment-1427">
@@ -1380,33 +1372,25 @@
 <span aria-hidden="true" class="imm-comment__avatar">Г</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Гость</span>
-<time class="imm-comment__date" datetime="26.11.2021">26.11.2021</time>
+<time class="imm-comment__date" datetime="2021-11-26">26.11.2021</time>
 </div>
 </header>
-<div class="imm-comment__body">Очень интересная и полезная статья,спасибо! Всегда стараюсь следить за своим здоровьем и иммунитетом, придерживаюсь здорового питания, занимаюсь спортом, пью курсами витамины и пробиотики. Сейчас принимаю пробиотик Нутрилайт </div>
+<div class="imm-comment__body">Очень интересная и полезная статья,спасибо! Всегда стараюсь следить за своим здоровьем и иммунитетом, придерживаюсь здорового питания, занимаюсь спортом, пью курсами витамины и пробиотики. Сейчас принимаю пробиотик Нутрилайт</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../immunitet2?route=cms/comment.add&amp;parent_id=1427&amp;comment_token=6577b94ee683c030f0b1a38fadbe046c">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-1427">
-<div id="reply-1427-0"></div>
-<button class="d-none" data-oc-target="#reply-1427-0" data-oc-toggle="refresh" id="button-refresh-1427" type="button" value="../../immunitet2?route=cms/comment.reply&amp;parent_id=1427"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1427">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-1319">
 <header class="imm-comment__head">
 <span aria-hidden="true" class="imm-comment__avatar">Д</span>
 <div class="imm-comment__meta">
-<span class="imm-comment__author">Джумамурад Атаев </span>
-<time class="imm-comment__date" datetime="30.05.2021">30.05.2021</time>
+<span class="imm-comment__author">Джумамурад Атаев</span>
+<time class="imm-comment__date" datetime="2021-05-30">30.05.2021</time>
 </div>
 </header>
 <div class="imm-comment__body">Очень полезная и доступная информация. Спасибо!</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../immunitet2?route=cms/comment.add&amp;parent_id=1319&amp;comment_token=6577b94ee683c030f0b1a38fadbe046c">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-1319">
-<div id="reply-1319-0"></div>
-<button class="d-none" data-oc-target="#reply-1319-0" data-oc-toggle="refresh" id="button-refresh-1319" type="button" value="../../immunitet2?route=cms/comment.reply&amp;parent_id=1319"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="1319">Ответить</button>
 </div>
 </article>
 <article class="imm-comment" id="comment-13">
@@ -1414,21 +1398,16 @@
 <span aria-hidden="true" class="imm-comment__avatar">В</span>
 <div class="imm-comment__meta">
 <span class="imm-comment__author">Виктор Кондрашов</span>
-<time class="imm-comment__date" datetime="14.06.2015">14.06.2015</time>
+<time class="imm-comment__date" datetime="2015-06-14">14.06.2015</time>
 </div>
 </header>
-<div class="imm-comment__body">было интересно </div>
+<div class="imm-comment__body">было интересно</div>
 <div class="imm-comment__actions">
-<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="../../immunitet2?route=cms/comment.add&amp;parent_id=13&amp;comment_token=6577b94ee683c030f0b1a38fadbe046c">Ответить</button>
-</div>
-<div class="imm-comment__thread" id="reply-13">
-<div id="reply-13-0"></div>
-<button class="d-none" data-oc-target="#reply-13-0" data-oc-toggle="refresh" id="button-refresh-13" type="button" value="../../immunitet2?route=cms/comment.reply&amp;parent_id=13"></button>
+<button class="imm-comment-reply-btn" data-oc-toggle="comment" type="button" value="13">Ответить</button>
 </div>
 </article>
 </div>
 </div>
-<button class="d-none" data-oc-target="#comment-0" data-oc-toggle="refresh" id="button-refresh" type="button" value="../../immunitet2?route=cms/comment.list&amp;page=1"></button>
 </div>
 </div>
 </div>
