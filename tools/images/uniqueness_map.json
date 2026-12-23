@@ -148,5 +148,820 @@
   "image/cache/catalog/articles/immunitet-angina-768x512-cover.webp",
   null,
   null
+ ],
+ "image/data/Posts/rinit/medikamenty-ot-nasmorka.webp": [
+  "image/data/Posts/rinit/medikamenty-ot-nasmorka-n.webp",
+  null,
+  "Спрей и капли для носа, термометр, салфетки и чай на столе"
+ ],
+ "image/data/Posts/rinit/kak-ehffektivno-lechit-i-vylechit-nasmork-u-detej.webp": [
+  "image/data/Posts/rinit/kak-ehffektivno-lechit-i-vylechit-nasmork-u-detej-n.webp",
+  null,
+  "Мама подает теплое питье ребенку с насморком"
+ ],
+ "image/data/Posts/rinit/allergicheskij-rinit-400x266.webp": [
+  "image/data/Posts/rinit/allergicheskij-rinit-400x266-n.webp",
+  null,
+  "Женщина чихает в платок в весеннем парке с цветущими березами"
+ ],
+ "image/data/Posts/rinit/lechenie-nasmorka-u-detej-narodnymi-sredstvami.webp": [
+  "image/data/Posts/rinit/lechenie-nasmorka-u-detej-narodnymi-sredstvami-n.webp",
+  null,
+  "Мальчик сморкается в платок, на столе чай, мед, лимон и шиповник"
+ ],
+ "image/data/Posts/rinit/dvigatelnaya-aktivnost.webp": [
+  "image/data/Posts/rinit/dvigatelnaya-aktivnost-n.webp",
+  null,
+  "Дети бегают с мячом в парке"
+ ],
+ "image/data/Posts/rinit/kak-nauchit-rebenka-pravilno-smorkatsya.webp": [
+  "image/data/Posts/rinit/kak-nauchit-rebenka-pravilno-smorkatsya-n.webp",
+  null,
+  "Папа учит дочку сморкаться, по очереди закрывая ноздри"
+ ],
+ "image/data/Posts/rinit/lekarstva-pri-rinite.webp": [
+  "image/data/Posts/rinit/lekarstva-pri-rinite-n.webp",
+  null,
+  "Красно-белые капсулы и таблетки на светлом столе"
+ ],
+ "image/data/Posts/rinit/gorchichniki.webp": [
+  "image/data/Posts/rinit/gorchichniki-n.webp",
+  null,
+  "Горчичники и миска с теплой водой"
+ ],
+ "image/data/Posts/Gajmorit/nebulajzer.webp": [
+  "image/data/Posts/Gajmorit/nebulajzer-n.webp",
+  null,
+  "Небулайзер с трубкой и маской для ингаляций"
+ ],
+ "image/data/Posts/rinit/sinyaya-lampa.webp": [
+  "image/data/Posts/rinit/sinyaya-lampa-n.webp",
+  null,
+  "Синяя лампа (рефлектор Минина) для прогревания"
+ ],
+ "image/data/Posts/Gajmorit/promyvanie-nosa.webp": [
+  "image/data/Posts/Gajmorit/promyvanie-nosa-n.webp",
+  null,
+  "Женщина промывает нос над раковиной, наклонившись вперед"
+ ],
+ "image/data/Posts/Gajmorit/med.webp": [
+  "image/data/Posts/Gajmorit/med-n.webp",
+  null,
+  "Мед, соты и прополис"
+ ],
+ "image/data/Posts/Gajmorit/degotj.webp": [
+  "image/data/Posts/Gajmorit/degotj-n.webp",
+  null,
+  "Березовый деготь в темном флаконе, береста и листья березы"
+ ],
+ "image/data/Posts/Gajmorit/efirnie-masla.webp": [
+  "image/data/Posts/Gajmorit/efirnie-masla-n.webp",
+  null,
+  "Флаконы эфирных масел, лаванда, эвкалипт и аромалампа"
+ ],
+ "image/data/Posts/laktaciya/pozy.webp": [
+  "image/data/Posts/laktaciya/pozy-n.webp",
+  null,
+  "Позы для кормления грудью: сидя, на боку, из-под руки, перекрестная колыбель"
+ ],
+ "image/data/Posts/laktaciya/grudnoe-vskarmlivanie.webp": [
+  "image/data/Posts/laktaciya/grudnoe-vskarmlivanie-n.webp",
+  null,
+  "Спокойная мама со спящим младенцем в кресле"
+ ],
+ "image/data/Posts/laktaciya/podderzhka-blizkih.webp": [
+  "image/data/Posts/laktaciya/podderzhka-blizkih-n.webp",
+  null,
+  "Папа обнимает и поддерживает уставшую маму с младенцем на руках"
+ ],
+ "image/data/Posts/laktaciya/mladenec.webp": [
+  "image/data/Posts/laktaciya/mladenec-n.webp",
+  null,
+  "Рука мамы держит ладошку младенца"
+ ],
+ "image/data/Posts/laktaciya/nastroj.webp": [
+  "image/data/Posts/laktaciya/nastroj-n.webp",
+  null,
+  "Мама лежит рядом с улыбающимся малышом"
+ ],
+ "image/data/Posts/laktaciya/dovolnyj-grudnichok-300x232.webp": [
+  "image/data/Posts/laktaciya/dovolnyj-grudnichok-300x232-n.webp",
+  null,
+  "Довольный малыш в бодике лежит на белом пледе"
+ ],
+ "image/data/Posts/Angina/gortannaya-angina.webp": [
+  "image/data/Posts/Angina/gortannaya-angina-n.webp",
+  null,
+  "Рисунок: глотка и гортань в разрезе, воспаление гортани при гортанной ангине"
+ ],
+ "image/data/Posts/Angina/lakunarnaya-angina.webp": [
+  "image/data/Posts/Angina/lakunarnaya-angina-n.webp",
+  null,
+  "Рисунок: горло при лакунарной ангине, желтовато-белый налет в лакунах миндалин"
+ ],
+ "image/data/Posts/Angina/flegmonoznaya-angina.webp": [
+  "image/data/Posts/Angina/flegmonoznaya-angina-n.webp",
+  null,
+  "Рисунок: горло при флегмонозной ангине, выбухание с одной стороны и смещенный язычок"
+ ],
+ "image/data/Posts/Angina/korevaya-angina.webp": [
+  "image/data/Posts/Angina/korevaya-angina-n.webp",
+  null,
+  "Рисунок: горло при коревой ангине, красные пятна на небе и воспаленные миндалины"
+ ],
+ "image/data/Posts/Angina/gribkovaya-angina.webp": [
+  "image/data/Posts/Angina/gribkovaya-angina-n.webp",
+  null,
+  "Рисунок: горло при грибковой ангине, белый творожистый налет на миндалинах"
+ ],
+ "image/data/Posts/Angina/folikulyarnaya-angina.webp": [
+  "image/data/Posts/Angina/folikulyarnaya-angina-n.webp",
+  null,
+  "Рисунок: горло при фолликулярной ангине, мелкие желтоватые точки на миндалинах"
+ ],
+ "image/data/Posts/Angina/kataralnaya-angina.webp": [
+  "image/data/Posts/Angina/kataralnaya-angina-n.webp",
+  null,
+  "Рисунок: горло при катаральной ангине, миндалины красные и увеличены, налета нет"
+ ],
+ "image/data/Posts/Angina/gnojnaya-angina.webp": [
+  "image/data/Posts/Angina/gnojnaya-angina-n.webp",
+  null,
+  "Рисунок: горло при гнойной ангине, участки гнойного налета на миндалинах"
+ ],
+ "image/data/Posts/Angina/yazvennaya-angina.webp": [
+  "image/data/Posts/Angina/yazvennaya-angina-n.webp",
+  null,
+  "Рисунок: горло при язвенно-пленчатой ангине, язва с налетом на одной миндалине"
+ ],
+ "image/data/Posts/laktostaz/prichiny-laktostaza.webp": [
+  "image/data/Posts/laktostaz/prichiny-laktostaza-n.webp",
+  null,
+  "Схема причин лактостаза: нормальный и забитый молочный канал, доля молочной железы"
+ ],
+ "image/data/Posts/laktostaz/scezhivanie.webp": [
+  "image/data/Posts/laktostaz/scezhivanie-n.webp",
+  null,
+  "Молокоотсос с бутылочкой и пакеты с молоком для хранения"
+ ],
+ "image/data/Posts/laktostaz/massazh-grudi.webp": [
+  "image/data/Posts/laktostaz/massazh-grudi-n.webp",
+  null,
+  "Схема массажа груди при лактостазе: положение рук и направление движений"
+ ],
+ "image/data/Posts/laktostaz/simptomy-laktostaza.webp": [
+  "image/data/Posts/laktostaz/simptomy-laktostaza-n.webp",
+  null,
+  "Рисунок: молочные протоки и участок застоя молока при лактостазе"
+ ],
+ "image/data/Posts/rinit/kapli-dlya-grudnichka.webp": [
+  "image/data/Posts/rinit/kapli-dlya-grudnichka-n.webp",
+  null,
+  "Закапывание капель в нос младенцу"
+ ],
+ "image/data/Posts/rinit/parit-nogi-400x395.webp": [
+  "image/data/Posts/rinit/parit-nogi-400x395-n.webp",
+  null,
+  "Ноги в тазу с теплой водой, рядом чайник и полотенце"
+ ],
+ "image/data/Posts/rinit/zvezdochka.webp": [
+  "image/data/Posts/rinit/zvezdochka-n.webp",
+  null,
+  "Ароматический бальзам в жестяной баночке и листья мяты"
+ ],
+ "image/data/Posts/rinit/tuya-299x400.webp": [
+  "image/data/Posts/rinit/tuya-299x400-n.webp",
+  null,
+  "Флакон масла туи и веточки туи с шишками"
+ ],
+ "image/data/Posts/rinit/aloe-400x268.webp": [
+  "image/data/Posts/rinit/aloe-400x268-n.webp",
+  null,
+  "Срезанные листья алоэ и сок алоэ в стеклянной миске"
+ ],
+ "image/data/Posts/rinit/luk-400x250.webp": [
+  "image/data/Posts/rinit/luk-400x250-n.webp",
+  null,
+  "Репчатый лук, нарезанный лук и луковый сок"
+ ],
+ "image/data/Posts/Gajmorit/s-kakogo-vozrasta-gajmorit.webp": [
+  "image/data/Posts/Gajmorit/s-kakogo-vozrasta-gajmorit-n.webp",
+  null,
+  "Рисунок: как увеличивается гайморова пазуха у ребенка в 1 год, 5 и 12 лет"
+ ],
+ "image/data/Posts/Gajmorit/sinusit-u-detej.webp": [
+  "image/data/Posts/Gajmorit/sinusit-u-detej-n.webp",
+  null,
+  "Мальчик держится за щеку у носа, рядом коробка салфеток"
+ ],
+ "image/data/Posts/Gajmorit/prokol-u-detej.webp": [
+  "image/data/Posts/Gajmorit/prokol-u-detej-n.webp",
+  null,
+  "Мальчик с мамой на консультации у ЛОР-врача"
+ ],
+ "image/data/Posts/Gajmorit/pazuhi-nosa-453x286.webp": [
+  "image/data/Posts/Gajmorit/pazuhi-nosa-453x286-n.webp",
+  null,
+  "Рисунок: расположение лобных, решетчатых и гайморовых пазух и носовых раковин"
+ ],
+ "image/data/lechenie/gajmorit-rentgen.webp": [
+  "image/data/lechenie/gajmorit-rentgen-n.webp",
+  null,
+  "Рисунок черепа: здоровая гайморова пазуха и пазуха с жидкостью при гайморите"
+ ],
+ "image/data/Posts/rinit/tochechnyj-massazh.webp": [
+  "image/data/Posts/rinit/tochechnyj-massazh-n.webp",
+  null,
+  "Рисунок лица с точками для точечного массажа при насморке"
+ ],
+ "image/data/Posts/Gajmorit/sinusit-detej-400x300.webp": [
+  "image/data/Posts/Gajmorit/sinusit-detej-400x300-n.webp",
+  null,
+  "Рисунок: формирование околоносовых пазух у детей в 1 год, 5 и 12 лет"
+ ],
+ "image/data/Posts/Gajmorit/sinusit-shema.webp": [
+  "image/data/Posts/Gajmorit/sinusit-shema-n.webp",
+  null,
+  "Схема околоносовых пазух: 1 лобная, 2 решетчатый лабиринт, 3 клиновидная, 4 гайморова"
+ ],
+ "image/data/Posts/Gajmorit/odontogennyj-sinusit.webp": [
+  "image/data/Posts/Gajmorit/odontogennyj-sinusit-n.webp",
+  null,
+  "Рисунок: воспаление у корня верхнего зуба переходит на гайморову пазуху"
+ ],
+ "image/data/Posts/Gajmorit/lor2.webp": [
+  "image/data/Posts/Gajmorit/lor2-n.webp",
+  null,
+  "ЛОР-врач осматривает нос пациента"
+ ],
+ "image/data/Posts/Gajmorit/sinusit-narod.webp": [
+  "image/data/Posts/Gajmorit/sinusit-narod-n.webp",
+  null,
+  "Чай с ромашкой, календула, мед и морская соль на столе"
+ ],
+ "image/data/Posts/Gajmorit/sinusit-deti2.webp": [
+  "image/data/Posts/Gajmorit/sinusit-deti2-n.webp",
+  null,
+  "Девочка на диване прикладывает платок к носу, рядом плюшевый мишка"
+ ],
+ "image/data/Posts/Gajmorit/polipy2.webp": [
+  "image/data/Posts/Gajmorit/polipy2-n.webp",
+  null,
+  "Рисунок: удаление полипа в носу с помощью петли"
+ ],
+ "image/data/Posts/rinit/banya.webp": [
+  "image/data/Posts/rinit/banya-n.webp",
+  null,
+  "Банный веник, ушат с ковшом, войлочная шапка и полотенце в парной"
+ ],
+ "image/data/Posts/Gajmorit/nasos.webp": [
+  "image/data/Posts/Gajmorit/nasos-n.webp",
+  null,
+  "Упражнение «Насос» дыхательной гимнастики: исходное положение и наклон вперед с круглой спиной"
+ ],
+ "image/data/Posts/Gajmorit/tochechnij-massazh.webp": [
+  "image/data/Posts/Gajmorit/tochechnij-massazh-n.webp",
+  null,
+  "Точки для массажа при гайморите на лице, голове, кисти и ноге"
+ ],
+ "image/data/Posts/Gajmorit/ladoshki.webp": [
+  "image/data/Posts/Gajmorit/ladoshki-n.webp",
+  null,
+  "Упражнение «Ладошки» дыхательной гимнастики: открытые ладони и сжатые кулаки"
+ ],
+ "image/data/Posts/Gajmorit/pogonchiki.webp": [
+  "image/data/Posts/Gajmorit/pogonchiki-n.webp",
+  null,
+  "Упражнение «Погончики» дыхательной гимнастики: кулаки у пояса и резкое движение кистей вниз"
+ ],
+ "image/data/Posts/rinit/kak-vylechit-navsegda.webp": [
+  "image/data/Posts/rinit/kak-vylechit-navsegda-n.webp",
+  null,
+  "Пожилой мужчина рассматривает пучок сухих трав, на столе манжета тонометра"
+ ],
+ "image/data/Posts/Mastit/gnojnyj-mastit.webp": [
+  "image/data/Posts/Mastit/gnojnyj-mastit-n.webp",
+  null,
+  "Схема молочной железы в разрезе с участком воспаления при инфильтративном мастите"
+ ],
+ "image/data/Posts/Angina/angina-simptomy.webp": [
+  "image/data/Posts/Angina/angina-simptomy-n.webp",
+  null,
+  "Рисунок: горло при ангине и здоровое горло, миндалины, дужки и язычок"
+ ],
+ "image/data/Posts/Angina/kak-lechit-anginu.webp": [
+  "image/data/Posts/Angina/kak-lechit-anginu-n.webp",
+  null,
+  "Женщина с шарфом держится за больное горло"
+ ],
+ "image/data/Posts/rinit/ingalyacii-400x329.webp": [
+  "image/data/Posts/rinit/ingalyacii-400x329-n.webp",
+  null,
+  "Кастрюля с горячей водой, картофель, ромашка и полотенце для паровой ингаляции"
+ ],
+ "image/data/Posts/Angina/pitevoj-rezhim.webp": [
+  "image/data/Posts/Angina/pitevoj-rezhim-n.webp",
+  null,
+  "Мужчина пьет теплый чай с лимоном, на столе кувшин и стакан воды"
+ ],
+ "image/data/Posts/Angina/limfouzly.webp": [
+  "image/data/Posts/Angina/limfouzly-n.webp",
+  null,
+  "Рисунок: увеличенные подчелюстные лимфоузлы при ангине"
+ ],
+ "image/data/Posts/rinit/furacilin.webp": [
+  "image/data/Posts/rinit/furacilin-n.webp",
+  null,
+  "Таблетки фурацилина и стакан с готовым раствором"
+ ],
+ "image/data/Posts/laktaciya/vzveshivanie2.webp": [
+  "image/data/Posts/laktaciya/vzveshivanie2-n.webp",
+  null,
+  "Взвешивание младенца на детских весах"
+ ],
+ "image/data/Posts/Angina/autoimmunnaya-reakciya.webp": [
+  "image/data/Posts/Angina/autoimmunnaya-reakciya-n.webp",
+  null,
+  "Схема аутоиммунной реакции: антитела к стрептококку связываются с тканями сустава и сердца"
+ ],
+ "image/data/Posts/Angina/angina-simptony.webp": [
+  "image/data/Posts/Angina/angina-simptony-n.webp",
+  null,
+  "Рисунок: состояние глотки в норме и при ангине"
+ ],
+ "image/data/Posts/rinit/shema-500-397.webp": [
+  "image/data/Posts/rinit/shema-500-397-n.webp",
+  null,
+  "Схема расположения околоносовых пазух и носовых раковин"
+ ],
+ "image/data/Posts/rinit/vazomotornyj-rinit-400x349.webp": [
+  "image/data/Posts/rinit/vazomotornyj-rinit-400x349-n.webp",
+  null,
+  "Схема: нижние носовые раковины в норме и при вазомоторном рините"
+ ],
+ "image/data/Posts/rinit/zalozhen-nos.webp": [
+  "image/data/Posts/rinit/zalozhen-nos-n.webp",
+  null,
+  "Женщина держится за переносицу из-за заложенности носа"
+ ],
+ "image/data/Posts/rinit/pristup.webp": [
+  "image/data/Posts/rinit/pristup-n.webp",
+  null,
+  "Рисунок: полость носа вне приступа (A) и во время приступа вазомоторного ринита (B)"
+ ],
+ "image/data/Posts/rinit/rinit-vospalenie-400x320.webp": [
+  "image/data/Posts/rinit/rinit-vospalenie-400x320-n.webp",
+  null,
+  "Рисунок: воспаление и отек слизистой носа при остром рините"
+ ],
+ "image/data/Posts/rinit/psihosomatika-309x400.webp": [
+  "image/data/Posts/rinit/psihosomatika-309x400-n.webp",
+  null,
+  "Женщина на беседе с психологом"
+ ],
+ "image/data/Posts/rinit/virusnij-rinit-400x266.webp": [
+  "image/data/Posts/rinit/virusnij-rinit-400x266-n.webp",
+  null,
+  "Рисунок: вирусы с вдыхаемым воздухом попадают на слизистую оболочку носа"
+ ],
+ "image/data/Posts/rinit/polipy-v-nosu-400x240.webp": [
+  "image/data/Posts/rinit/polipy-v-nosu-400x240-n.webp",
+  null,
+  "Рисунок: полипы в полости носа"
+ ],
+ "image/data/Posts/rinit/allergeny.webp": [
+  "image/data/Posts/rinit/allergeny-n.webp",
+  null,
+  "Рыжая кошка на пледе, пылинки в луче света: домашние источники аллергенов"
+ ],
+ "image/data/Posts/Angina/lakuna.webp": [
+  "image/data/Posts/Angina/lakuna-n.webp",
+  null,
+  "Строение небной миндалины в разрезе: эпителий, лакуна (крипта) и лимфоидные узелки"
+ ],
+ "image/data/Posts/Angina/gerpesnaya-angina.webp": [
+  "image/data/Posts/Angina/gerpesnaya-angina-n.webp",
+  null,
+  "Рисунок: горло при герпесной ангине, мелкие пузырьки на дужках и мягком небе"
+ ],
+ "image/data/Posts/Angina/angina-u-rebenka.webp": [
+  "image/data/Posts/Angina/angina-u-rebenka-n.webp",
+  null,
+  "Бабушка дает стакан воды девочке в постели"
+ ],
+ "image/data/Posts/Angina/follikuly-lakuny.webp": [
+  "image/data/Posts/Angina/follikuly-lakuny-n.webp",
+  null,
+  "Схема: фолликулы и лакуны в ткани миндалины"
+ ],
+ "image/data/Posts/prolezhni/zona-riska-sidya.webp": [
+  "image/data/Posts/prolezhni/zona-riska-sidya-n.webp",
+  null,
+  "Места возможного образования пролежней у сидячего больного: лопатка, копчик, ягодицы, задняя поверхность колена, пятки"
+ ],
+ "image/data/Posts/osteohondroz/osteohondroz-eto.webp": [
+  "image/data/Posts/osteohondroz/osteohondroz-eto-n.webp",
+  null,
+  "Здоровый диск и диск при остеохондрозе, сжатый нервный корешок"
+ ],
+ "image/data/Posts/artrit/gibel-kletki-300x225.webp": [
+  "image/data/Posts/artrit/gibel-kletki-300x225-n.webp",
+  null,
+  "Гибель клетки: оболочка распадается на пузырьки, рядом здоровые клетки"
+ ],
+ "image/data/Posts/vopros.webp": [
+  "image/data/Posts/vopros-n.webp",
+  null,
+  "Мужчина с сомнением смотрит на таблетки в ладони"
+ ],
+ "image/data/Posts/grudnoe.webp": [
+  "image/data/Posts/grudnoe-n.webp",
+  null,
+  "Мама в кресле у окна с малышом на руках"
+ ],
+ "image/data/Posts/regulyarno.webp": [
+  "image/data/Posts/regulyarno-n.webp",
+  null,
+  "Календарь с отметками за каждый день: регулярность"
+ ],
+ "image/data/Posts/gipertoniya/vitaminy.webp": [
+  "image/data/Posts/gipertoniya/vitaminy-n.webp",
+  null,
+  "Овощи, фрукты и ягоды, богатые витаминами"
+ ],
+ "image/data/Posts/bezbelkovaya-dieta.webp": [
+  "image/data/Posts/bezbelkovaya-dieta-n.webp",
+  null,
+  "Белковые продукты, которые исключают при безбелковой диете: мясо, рыба, яйца, сыр, бобовые, орехи"
+ ],
+ "image/data/Posts/gipertoniya/dash-dieta.webp": [
+  "image/data/Posts/gipertoniya/dash-dieta-n.webp",
+  null,
+  "Сердце, выложенное из овощей и фруктов, и фонендоскоп"
+ ],
+ "image/data/Posts/gipertoniya/tabletki-ot-gipertonii.webp": [
+  "image/data/Posts/gipertoniya/tabletki-ot-gipertonii-n.webp",
+  null,
+  "Таблетки и капсулы без надписей, рядом манжета тонометра"
+ ],
+ "image/data/Posts/artrit/endoprotez.webp": [
+  "image/data/Posts/artrit/endoprotez-n.webp",
+  null,
+  "Эндопротез коленного сустава: металлические части на бедренной и большеберцовой костях и вкладыш между ними"
+ ],
+ "image/data/Posts/osteohondroz/radikulit-web.webp": [
+  "image/data/Posts/osteohondroz/radikulit-web-n.webp",
+  null,
+  "Грыжа межпозвонкового диска сдавливает корешок спинномозгового нерва"
+ ],
+ "image/data/Posts/evrosouz-web.webp": [
+  "image/data/Posts/evrosouz-web-n.webp",
+  null,
+  "Флаг Европейского союза"
+ ],
+ "image/data/Posts/osteohondroz/stroenie-pozvonochnika.webp": [
+  "image/data/Posts/osteohondroz/stroenie-pozvonochnika-n.webp",
+  null,
+  "Врач показывает межпозвонковый диск на модели позвоночника"
+ ],
+ "image/data/Posts/gryzha/gryzha-shmorlia.webp": [
+  "image/data/Posts/gryzha/gryzha-shmorlia-n.webp",
+  null,
+  "Грыжа Шморля: ткань диска продавливается в тела соседних позвонков"
+ ],
+ "image/data/Posts/gryzha/pulpoznoe-yadro.webp": [
+  "image/data/Posts/gryzha/pulpoznoe-yadro-n.webp",
+  null,
+  "Пульпозное ядро диска под нагрузкой сплющивается, а без нагрузки восстанавливает форму"
+ ],
+ "image/data/Posts/gryzha/myshci-spiny-web-300x323.webp": [
+  "image/data/Posts/gryzha/myshci-spiny-web-300x323-n.webp",
+  null,
+  "Мышцы спины человека"
+ ],
+ "image/data/Posts/prostatit/urology.webp": [
+  "image/data/Posts/prostatit/urology-n.webp",
+  null,
+  "Мужчина на приеме у врача-уролога"
+ ],
+ "image/data/Posts/prostatit/hronicheskij-prostatit-web.webp": [
+  "image/data/Posts/prostatit/hronicheskij-prostatit-web-n.webp",
+  null,
+  "Мужчина сидит на краю кровати, задумчивый и уставший"
+ ],
+ "image/data/Posts/fonirovanie-svet-350x350-web.webp": [
+  "image/data/Posts/fonirovanie-svet-350x350-web-n.webp",
+  null,
+  "Волны микровибрации, условное изображение"
+ ],
+ "image/data/Posts/prostatit/bakterii-web.webp": [
+  "image/data/Posts/prostatit/bakterii-web-n.webp",
+  null,
+  "Кишечные палочки, иллюстрация"
+ ],
+ "image/data/Posts/prostatit/ostryj-prostatit-296x350-web.webp": [
+  "image/data/Posts/prostatit/ostryj-prostatit-296x350-web-n.webp",
+  null,
+  "Мужчина держится за низ живота от боли"
+ ],
+ "image/data/Posts/prostatit/sperma-web.webp": [
+  "image/data/Posts/prostatit/sperma-web-n.webp",
+  null,
+  "Предстательная железа под мочевым пузырем, застойные явления"
+ ],
+ "image/data/Posts/diabet/receptor-insulina.webp": [
+  "image/data/Posts/diabet/receptor-insulina-n.webp",
+  null,
+  "Здоровый обмен глюкозы, диабет 1 типа и диабет 2 типа: поджелудочная железа, инсулин и клетка"
+ ],
+ "image/data/Posts/diabet/insulin-glukoza-kletki.webp": [
+  "image/data/Posts/diabet/insulin-glukoza-kletki-n.webp",
+  null,
+  "Инсулин как ключ открывает клетку для глюкозы"
+ ],
+ "image/data/Posts/diabet/podzheludochnaya-zheleza-pri-diabete.webp": [
+  "image/data/Posts/diabet/podzheludochnaya-zheleza-pri-diabete-n.webp",
+  null,
+  "Поджелудочная железа и островок с клетками, которые вырабатывают инсулин"
+ ],
+ "image/data/Posts/diabet/saharnyj-diabet-glukoza.webp": [
+  "image/data/Posts/diabet/saharnyj-diabet-glukoza-n.webp",
+  null,
+  "Кубики сахара на столе"
+ ],
+ "image/data/Posts/diabet/diagnostika-diabeta.webp": [
+  "image/data/Posts/diabet/diagnostika-diabeta-n.webp",
+  null,
+  "Измерение сахара крови глюкометром"
+ ],
+ "image/data/Posts/diabet/podzheludochnaya-zheleza.webp": [
+  "image/data/Posts/diabet/podzheludochnaya-zheleza-n.webp",
+  null,
+  "Поджелудочная железа и двенадцатиперстная кишка"
+ ],
+ "image/data/Posts/gipertoniya/razryv-sosuda.webp": [
+  "image/data/Posts/gipertoniya/razryv-sosuda-n.webp",
+  null,
+  "Жесткая стенка сосуда с трещиной, через которую выходят клетки крови"
+ ],
+ "image/data/Posts/bol-v-spine/ustrojstvo-pozvonochnika-web.webp": [
+  "image/data/Posts/bol-v-spine/ustrojstvo-pozvonochnika-web-n.webp",
+  null,
+  "Устройство позвонков и межпозвонкового диска"
+ ],
+ "image/data/Posts/bol-v-spine/triggernaya-tochka-web.webp": [
+  "image/data/Posts/bol-v-spine/triggernaya-tochka-web-n.webp",
+  null,
+  "Триггерная точка в мышце: напряженный тяж, активный очаг и участки уплотнения волокон"
+ ],
+ "image/data/Posts/shpora/neudobnaya-obuv.webp": [
+  "image/data/Posts/shpora/neudobnaya-obuv-n.webp",
+  null,
+  "Женщина сняла туфли на высоком каблуке и растирает уставшую стопу"
+ ],
+ "image/data/Posts/shpora/pyatochnaya-chpora-rentgen.webp": [
+  "image/data/Posts/shpora/pyatochnaya-chpora-rentgen-n.webp",
+  null,
+  "Пяточная шпора: костный вырост на нижней поверхности пяточной кости"
+ ],
+ "image/data/Posts/struktura-mishci.webp": [
+  "image/data/Posts/struktura-mishci-n.webp",
+  null,
+  "Строение скелетной мышцы: сухожилие, мышца, пучки волокон, волокно, миофибрилла"
+ ],
+ "image/data/Posts/artrit/artrit-artroz-v-chem-raznitsa.webp": [
+  "image/data/Posts/artrit/artrit-artroz-v-chem-raznitsa-n.webp",
+  null,
+  "Здоровый сустав, артроз и артрит: отличия"
+ ],
+ "image/data/Posts/akustika.webp": [
+  "image/data/Posts/akustika-n.webp",
+  null,
+  "Звуковая волна голоса: частоты микровибрации лежат в речевом диапазоне"
+ ],
+ "image/data/Posts/sepsis.webp": [
+  "image/data/Posts/sepsis-n.webp",
+  null,
+  "Бактерии в кровотоке при сепсисе"
+ ],
+ "image/data/Posts/Shvy/operats-shov-uhod3.webp": [
+  "image/data/Posts/Shvy/operats-shov-uhod3-n.webp",
+  null,
+  "Обработка послеоперационного шва, рисунок"
+ ],
+ "image/data/Posts/Shvy/operats-shov-uhod2.webp": [
+  "image/data/Posts/Shvy/operats-shov-uhod2-n.webp",
+  null,
+  "Наложение повязки на послеоперационный шов, рисунок"
+ ],
+ "image/data/Posts/Shvy/maz-na-shram.webp": [
+  "image/data/Posts/Shvy/maz-na-shram-n.webp",
+  null,
+  "Нанесение мази на зажившее место шва, рисунок"
+ ],
+ "image/data/Posts/gipertoniya/davlenie.webp": [
+  "image/data/Posts/gipertoniya/davlenie-n.webp",
+  null,
+  "Мужчина с головной болью измеряет давление"
+ ],
+ "image/data/Posts/gipertoniya/opasno.webp": [
+  "image/data/Posts/gipertoniya/opasno-n.webp",
+  null,
+  "Самодельные настойки за предупреждающей лентой"
+ ],
+ "image/data/Posts/Rany/aptechka.webp": [
+  "image/data/Posts/Rany/aptechka-n.webp",
+  null,
+  "Аптечка: бинты, стерильные салфетки, пластырь, ножницы, антисептик"
+ ],
+ "image/data/Posts/Rany/vrachebnaya-pomosch-pri-glubokoy-rane.webp": [
+  "image/data/Posts/Rany/vrachebnaya-pomosch-pri-glubokoy-rane-n.webp",
+  null,
+  "Медработник накладывает повязку на предплечье"
+ ],
+ "image/data/Posts/Rany/nalozhenie-sterilnoy-salfetki-na-ranu.webp": [
+  "image/data/Posts/Rany/nalozhenie-sterilnoy-salfetki-na-ranu-n.webp",
+  null,
+  "Наложение стерильной салфетки на голень"
+ ],
+ "image/data/Posts/Rany/nalozhenie-sterilnoy-salfetki-na-ranu-i-bintovanie.webp": [
+  "image/data/Posts/Rany/nalozhenie-sterilnoy-salfetki-na-ranu-i-bintovanie-n.webp",
+  null,
+  "Бинтование голени поверх стерильной салфетки"
+ ],
+ "image/data/Posts/Rany/shram-rubbets-na-pleche.webp": [
+  "image/data/Posts/Rany/shram-rubbets-na-pleche-n.webp",
+  null,
+  "Рубец на плече после заживления раны, рисунок"
+ ],
+ "image/data/Posts/Rany/neobrabotannaya-rana.webp": [
+  "image/data/Posts/Rany/neobrabotannaya-rana-n.webp",
+  null,
+  "Необработанная ссадина на колене, рисунок"
+ ],
+ "image/data/Posts/Rany/obrabotka-rany-yodom.webp": [
+  "image/data/Posts/Rany/obrabotka-rany-yodom-n.webp",
+  null,
+  "Обработка кожи вокруг ссадины йодом, рисунок"
+ ],
+ "image/data/Posts/Rany/maz4.webp": [
+  "image/data/Posts/Rany/maz4-n.webp",
+  null,
+  "Тюбик с мазью без надписей и марлевая салфетка"
+ ],
+ "image/data/Posts/Rany/lymphangitis.webp": [
+  "image/data/Posts/Rany/lymphangitis-n.webp",
+  null,
+  "Лимфангит: воспаленный лимфатический сосуд на руке, схема"
+ ],
+ "image/data/Posts/bosikom.webp": [
+  "image/data/Posts/bosikom-n.webp",
+  null,
+  "Босые ноги идут по росистой траве"
+ ],
+ "image/data/Posts/gipertoniya/kak-pyba-v-vode.webp": [
+  "image/data/Posts/gipertoniya/kak-pyba-v-vode-n.webp",
+  null,
+  "Мужчина легко скользит в воде, плавание кролем"
+ ],
+ "image/data/Posts/gipertoniya/protivopokazaniya-lfk.webp": [
+  "image/data/Posts/gipertoniya/protivopokazaniya-lfk-n.webp",
+  null,
+  "Врач жестом останавливает: есть противопоказания"
+ ],
+ "image/data/Posts/gipertoniya/polnoe-pogruzhenie.webp": [
+  "image/data/Posts/gipertoniya/polnoe-pogruzhenie-n.webp",
+  null,
+  "Женщина плавает в бассейне"
+ ],
+ "image/data/Posts/gipertoniya/k-2-u-5.webp": [
+  "image/data/Posts/gipertoniya/k-2-u-5-n.webp",
+  null,
+  "Упражнение на стуле: руки в стороны, затем руки на колени и наклон вперед"
+ ],
+ "image/data/Posts/nervnaya-sistema.webp": [
+  "image/data/Posts/nervnaya-sistema-n.webp",
+  null,
+  "Спинной мозг и отходящие от него нервы"
+ ],
+ "image/data/Posts/gipertoniya/chesnok.webp": [
+  "image/data/Posts/gipertoniya/chesnok-n.webp",
+  null,
+  "Головки и дольки чеснока на деревянной доске"
+ ],
+ "image/data/Posts/gipertoniya/zozh.webp": [
+  "image/data/Posts/gipertoniya/zozh-n.webp",
+  null,
+  "Женщина на коврике для йоги, рядом фрукты и вода"
+ ],
+ "image/data/Posts/gipertoniya/lotos.webp": [
+  "image/data/Posts/gipertoniya/lotos-n.webp",
+  null,
+  "Дыхательная гимнастика в положении сидя, пранаяма"
+ ],
+ "image/data/Posts/gipertoniya/shavasana.webp": [
+  "image/data/Posts/gipertoniya/shavasana-n.webp",
+  null,
+  "Шавасана: женщина лежит на спине, расслабив все тело"
+ ],
+ "image/data/Posts/gipertoniya/vrednaya-eda.webp": [
+  "image/data/Posts/gipertoniya/vrednaya-eda-n.webp",
+  null,
+  "Фастфуд: бургер, картофель фри, пицца, хот-дог и газировка"
+ ],
+ "image/data/Posts/gipertoniya/uksus.webp": [
+  "image/data/Posts/gipertoniya/uksus-n.webp",
+  null,
+  "Яблочный уксус в бутылке и яблоки"
+ ],
+ "image/data/Posts/gipertoniya/boligolov.webp": [
+  "image/data/Posts/gipertoniya/boligolov-n.webp",
+  null,
+  "Болиголов пятнистый: ядовитое растение с белыми зонтиками и красными пятнами на стебле"
+ ],
+ "image/data/Posts/gipertoniya/chaj.webp": [
+  "image/data/Posts/gipertoniya/chaj-n.webp",
+  null,
+  "Травяной чай в стеклянном чайнике"
+ ],
+ "image/data/Posts/gipertoniya/travy.webp": [
+  "image/data/Posts/gipertoniya/travy-n.webp",
+  null,
+  "Сушеные лекарственные травы в мисках и пучках"
+ ],
+ "image/data/Posts/gipertoniya/kalina.webp": [
+  "image/data/Posts/gipertoniya/kalina-n.webp",
+  null,
+  "Гроздья красной калины в миске"
+ ],
+ "image/data/Posts/gipertoniya/semechki.webp": [
+  "image/data/Posts/gipertoniya/semechki-n.webp",
+  null,
+  "Семечки подсолнуха в миске и цветок подсолнечника"
+ ],
+ "image/data/Posts/gipertoniya/vrednye-privychki.webp": [
+  "image/data/Posts/gipertoniya/vrednye-privychki-n.webp",
+  null,
+  "Факторы риска гипертонии: сигареты, алкоголь, соль, фастфуд и малая подвижность"
+ ],
+ "image/data/Posts/gipertoniya/jod.webp": [
+  "image/data/Posts/gipertoniya/jod-n.webp",
+  null,
+  "Нанесение йода на кожу предплечья, рисунок"
+ ],
+ "image/data/Posts/gipertoniya/vidy-davleniya.webp": [
+  "image/data/Posts/gipertoniya/vidy-davleniya-n.webp",
+  null,
+  "Сердце в момент сокращения (систолическое давление) и расслабления (диастолическое давление)"
+ ],
+ "image/data/Posts/gipertoniya/klassifikaciya.webp": [
+  "image/data/Posts/gipertoniya/klassifikaciya-n.webp",
+  null,
+  "Медицинские карты, разложенные по группам, и тонометр"
+ ],
+ "image/data/Posts/gipertoniya/gipertrofiya-serdca.webp": [
+  "image/data/Posts/gipertoniya/gipertrofiya-serdca-n.webp",
+  null,
+  "Нормальное сердце и сердце с утолщенной стенкой левого желудочка"
+ ],
+ "image/data/Posts/gipertoniya/izmerenie-davleniya.webp": [
+  "image/data/Posts/gipertoniya/izmerenie-davleniya-n.webp",
+  null,
+  "Мужчина дома спокойно измеряет давление"
+ ],
+ "image/data/Posts/gipertoniya/nadpochechniki.webp": [
+  "image/data/Posts/gipertoniya/nadpochechniki-n.webp",
+  null,
+  "Надпочечники: расположение над почками и строение в разрезе"
+ ],
+ "image/data/Posts/gipertoniya/voprosy.webp": [
+  "image/data/Posts/gipertoniya/voprosy-n.webp",
+  null,
+  "Врач объясняет пациентке, что написано в диагнозе"
+ ],
+ "image/data/Posts/gipertoniya/alkogol.webp": [
+  "image/data/Posts/gipertoniya/alkogol-n.webp",
+  null,
+  "Стакан со спиртным, за ним мужчина, опустивший голову"
+ ],
+ "image/data/Posts/gipertoniya/klimaks.webp": [
+  "image/data/Posts/gipertoniya/klimaks-n.webp",
+  null,
+  "Женщина средних лет с головной болью у окна"
+ ],
+ "image/data/Posts/gipertoniya/pochechnaya.webp": [
+  "image/data/Posts/gipertoniya/pochechnaya-n.webp",
+  null,
+  "Почка снаружи и в разрезе, участки поражения"
+ ],
+ "image/data/Posts/gipertoniya/kak-sobludat-dash-dietu.webp": [
+  "image/data/Posts/gipertoniya/kak-sobludat-dash-dietu-n.webp",
+  null,
+  "Тарелка по принципу DASH: половина овощей, крупа и нежирное мясо"
+ ],
+ "image/data/Posts/gipertoniya/stol-nomer-10.webp": [
+  "image/data/Posts/gipertoniya/stol-nomer-10-n.webp",
+  null,
+  "Диетический обед: овощной суп, паровая рыба с картофелем, компот"
  ]
 }

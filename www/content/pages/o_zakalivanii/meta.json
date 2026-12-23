@@ -11,7 +11,7 @@
    "date": "обновлено 09.09.2026",
    "datetime": "",
    "tag": "О закаливании",
-   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-man-n-boy-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-man-n-boy-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Виды и способы закаливания\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-man-n-boy-720x540-cover.webp\" width=\"720\"/>\n</source></picture>\n",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-man-n-boy-480x360-cover-n.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-man-n-boy-720x540-cover-n.webp 720w\" type=\"image/webp\"> <img alt=\"Виды и способы закаливания\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-man-n-boy-720x540-cover-n.webp\" width=\"720\"/>\n</source></picture>\n",
    "title": "Виды и способы закаливания",
    "excerpt": "Закаливание - это попытка не дать угаснуть адаптационным способностям организма. Лучшие виды и способы закаливания",
    "_tpl": "article/card"

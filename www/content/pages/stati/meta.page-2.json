@@ -33,7 +33,7 @@
    "date": "обновлено 09.09.2026",
    "datetime": "",
    "tag": "Об очищении организма",
-   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-pinky-480x360-cover.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-pinky-720x540-cover.webp 720w\" type=\"image/webp\"> <img alt=\"Очищение организма на клеточном уровне\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-pinky-720x540-cover.webp\" width=\"720\"/>\n</source></picture>\n",
+   "media": "\n<picture>\n<source sizes=\"(max-width: 767px) 92vw, (max-width: 1199px) 46vw, 31vw\" srcset=\"{{B}}/image/cache/catalog/articles/immunitet-pinky-480x360-cover-n.webp 480w, {{B}}/image/cache/catalog/articles/immunitet-pinky-720x540-cover-n.webp 720w\" type=\"image/webp\"> <img alt=\"Очищение организма на клеточном уровне\" decoding=\"async\" height=\"540\" loading=\"lazy\" src=\"{{B}}/image/cache/catalog/articles/immunitet-pinky-720x540-cover-n.webp\" width=\"720\"/>\n</source></picture>\n",
    "title": "Очищение организма на клеточном уровне",
    "excerpt": "Как очистить организм на клеточном уровне? Речь пойдет об эффективных и безопасных способах, подтвержденных медицинскими исследованиями",
    "_tpl": "article/card"

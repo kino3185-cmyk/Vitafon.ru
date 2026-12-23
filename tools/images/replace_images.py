@@ -30,7 +30,7 @@ def main():
             for tag in re.findall(r"<img[^>]*\{\{B\}\}/" + re.escape(old) + r"[^>]*>", s):
                 if new is None:
                     s = s.replace(tag, "", 1)
-                elif Path(new).name.split("-1440x")[0].split("-768x")[0].rsplit(".", 1)[0] in s:
+                elif Path(new).stem != Path(old).stem + "-n" and Path(new).name.split("-1440x")[0].split("-768x")[0].rsplit(".", 1)[0] in s:
                     print("ПОВТОР ", f.parent.name[:40], new)
                     continue
                 else:
