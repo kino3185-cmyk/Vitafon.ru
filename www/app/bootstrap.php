@@ -8,11 +8,16 @@ define('ROOT', dirname(__DIR__));
 define('B', rtrim(str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME'])), '/'));
 define('SITE_URL', 'https://immunitet.org');
 
-/** Запрос пришёл на рабочий домен (с www или без), а не на стенд или другую копию. */
+/** Запрос пришёл на рабочий домен, а не на стенд или другую копию. Второй домен клиента иммунитет.орг тоже считается рабочим: с него 301 на основной. */
 function is_live_host()
 {
-    $host = strtolower(preg_replace('/:\d+$/', '', isset($_SERVER['HTTP_HOST']) ? $_SERVER['HTTP_HOST'] : ''));
-    return $host === 'immunitet.org' || $host === 'www.immunitet.org';
+    return in_array(preg_replace('/^www\./', '', request_host()), array('immunitet.org', 'xn--e1afapag0bbe.xn--c1avg'), true);
+}
+
+/** Домен запроса строчными буквами, без порта. */
+function request_host()
+{
+    return strtolower(preg_replace('/:\d+$/', '', isset($_SERVER['HTTP_HOST']) ? $_SERVER['HTTP_HOST'] : ''));
 }
 
 /** Посетитель открыл сайт по https. За nginx об этом говорит заголовок X-Forwarded-Proto. */
@@ -28,7 +33,7 @@ function is_https()
 /** Адрес уже https://immunitet.org. На стенде всегда да: там домен не меняем (ТЗ, п. 48). */
 function is_main_address()
 {
-    return !is_live_host() || (is_https() && stripos($_SERVER['HTTP_HOST'], 'www.') !== 0);
+    return !is_live_host() || (is_https() && request_host() === 'immunitet.org');
 }
 
 /** Экранирование для вывода в HTML. */

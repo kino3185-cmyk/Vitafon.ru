@@ -80,7 +80,7 @@
 }
 .imm-store__sort { display:flex; align-items:center; gap:10px; color:#77736d; font-size:12px; font-weight:700; text-transform:uppercase; }
 .imm-store__sort select {
-  max-width:290px;
+  width:100%; max-width:none;
   min-height:42px;
   padding:8px 34px 8px 14px;
   border:1px solid #d9dde2;

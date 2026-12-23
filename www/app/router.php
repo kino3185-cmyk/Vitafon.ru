@@ -106,6 +106,12 @@ function redirect_target($path, $route, $query)
     };
     $clean = '/' . trim(preg_replace('#/+#', '/', $path), '/');
 
+    // настоящая папка на сервере (/catalog/, /image/): слеш к ней дописывает Apache, снимать его нельзя,
+    // иначе адрес ходит по кругу. Страницы там нет, будет обычная 404
+    if ($route === '' && $clean !== '/' && $path === $clean . '/' && is_dir(ROOT . $clean)) {
+        return null;
+    }
+
     if ($route !== '') {
         switch ($route) {
             case 'common/home': // дубли главной (ТЗ, п. 49)

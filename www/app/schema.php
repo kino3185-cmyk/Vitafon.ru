@@ -235,6 +235,8 @@ function schema_product($p, $path, $reviews_html)
     };
     $price = preg_replace('/\D/', '', $p['price']);
     $desc = trim(preg_replace('/\s+/u', ' ', html_entity_decode(strip_tags($p['intro']), ENT_QUOTES, 'UTF-8')));
+    // у аппаратов текст начинается подсказкой про выбор, к описанию товара она не относится
+    $desc = preg_replace('/^О том, как выбрать аппарат[^?]*\?["»”]?\.?\s*/u', '', $desc);
     if (mb_strlen($desc) > 300) {
         $desc = rtrim(mb_substr($desc, 0, mb_strrpos(mb_substr($desc, 0, 300), ' '))) . '…';
     }

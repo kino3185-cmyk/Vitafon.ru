@@ -11,11 +11,11 @@ RewriteRule ^\.well-known/ - [L]
 # служебные папки и скрытые файлы снаружи не открываются
 RewriteRule ^(app|templates|content|config|storage)(/|$) - [F,L]
 RewriteRule (^|/)\. - [F,L]
-# Рабочий домен (ТЗ, п. 48): файлы с http и www ведут одним 301 на https://immunitet.org.
+# Рабочий домен (ТЗ, п. 48): файлы с http, www и домена иммунитет.орг ведут одним 301 на https://immunitet.org.
 # Страницы туда же ведет app/router.php: он заодно меняет старый адрес на новый, и вместо
 # цепочки получается один 301. На стенде правило не срабатывает, там другой домен.
 RewriteCond %{REQUEST_FILENAME} -f
-RewriteCond %{HTTP_HOST} ^www\.immunitet\.org(:\d+)?$ [NC]
+RewriteCond %{HTTP_HOST} ^(www\.immunitet\.org|(www\.)?xn--e1afapag0bbe\.xn--c1avg)(:\d+)?$ [NC]
 RewriteRule !^index\.php$ https://immunitet.org%{REQUEST_URI} [R=301,L]
 RewriteCond %{REQUEST_FILENAME} -f
 RewriteCond %{HTTP_HOST} ^immunitet\.org(:\d+)?$ [NC]

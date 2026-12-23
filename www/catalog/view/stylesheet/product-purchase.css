@@ -182,3 +182,7 @@ html[data-theme="dark"] #product-info .imm-product__order-actions .imm-product__
 }
 .imm-product-review-more:hover,
 .imm-product-review-more:focus-visible { color: var(--imm-red, #b62532); }
+/* планшет: описание товара стоит по левому краю, кнопки заказа по той же линии */
+@media (min-width: 480px) and (max-width: 990px) {
+  #product-info :is(.imm-product-purchase,.imm-product__order-actions) { margin-left: 0 !important; }
+}

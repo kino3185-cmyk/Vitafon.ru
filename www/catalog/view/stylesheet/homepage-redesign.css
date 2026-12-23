@@ -1014,8 +1014,10 @@ html[data-theme="dark"] #imm-homepage .imm-outline-product__more:hover { color: 
   box-shadow: none !important;
   background: transparent;
 }
+/* цена товара стоит по центру на любой ширине, название вместе с ней */
 #imm-homepage .imm-outline-section--products .imm-outline-card__title {
   font-style: normal;
+  text-align: center;
 }
 /* No red media underline on product cards — looks like a stray border. */
 #imm-homepage .imm-outline-section--products .imm-outline-card__media::after {

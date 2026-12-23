@@ -1038,7 +1038,7 @@ footer,
   border-left: 1px solid #cfcac1;
 }
 .imm-footer__column .imm-footer__subsections a { font-size: 16px; }
-.imm-footer__column li { margin: 0; padding: 0; }
+#footer .imm-footer__column li { margin: 0; padding: 0; }
 .imm-footer__column a,
 .imm-footer__settings,
 .imm-footer__callback {
