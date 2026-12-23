@@ -10,7 +10,7 @@ if (!$articles) {
 ?>
 <section aria-labelledby="stati-title" class="imm-product-articles">
 <h2 class="imm-product-articles__title" id="stati-title">Статьи по теме</h2>
-<ul class="imm-product-articles__list">
+<ul class="imm-product-articles__list<?= count($articles) === 3 ? ' imm-product-articles__list--three' : '' ?>">
 <?php foreach ($articles as $a): ?>
 <li class="imm-product-articles__item">
 <a class="imm-product-articles__card" href="<?= e(with_base($a['href'])) ?>">
