@@ -80,42 +80,6 @@
     "src": "{{B}}/image/tovary/vitafon-5-full/vitafon-5-full-foto-10-120.webp",
     "width": 120,
     "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/vitafon-5-full/vitafon-5-full-foto-11.webp",
-    "src": "{{B}}/image/tovary/vitafon-5-full/vitafon-5-full-foto-11-120.webp",
-    "width": 120,
-    "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/vitafon-5-full/vitafon-5-full-foto-12.webp",
-    "src": "{{B}}/image/tovary/vitafon-5-full/vitafon-5-full-foto-12-120.webp",
-    "width": 120,
-    "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/vitafon-5-full/vitafon-5-full-foto-13.webp",
-    "src": "{{B}}/image/tovary/vitafon-5-full/vitafon-5-full-foto-13-120.webp",
-    "width": 120,
-    "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/vitafon-5-full/vitafon-5-full-foto-14.webp",
-    "src": "{{B}}/image/tovary/vitafon-5-full/vitafon-5-full-foto-14-120.webp",
-    "width": 120,
-    "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/vitafon-5-full/vitafon-5-full-foto-15.webp",
-    "src": "{{B}}/image/tovary/vitafon-5-full/vitafon-5-full-foto-15-120.webp",
-    "width": 120,
-    "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/vitafon-5-full/vitafon-5-full-foto-16.webp",
-    "src": "{{B}}/image/tovary/vitafon-5-full/vitafon-5-full-foto-16-120.webp",
-    "width": 120,
-    "height": 120
    }
   ]
  },
@@ -202,5 +166,54 @@
  "reviews_pages": {
   "0": " <div class=\"imm-product-review-list\">\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">М</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Марина</span>\n<time class=\"imm-product-review__date\" datetime=\"31.08.2021\">31.08.2021</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Спасибо за высланную схему фонирования пяточной шпоры, хорошо и надолго снимет боль, вообще уже не могу жить без Витафона, помогает и при  грыже с протрузиями пояснично-крестцового отдела.</div>\n</article>\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">О</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Олег </span>\n<time class=\"imm-product-review__date\" datetime=\"18.05.2021\">18.05.2021</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Добрый день!<br/>\n\nСпасибо за прекрасный аппарат Витафон)))!!!<br/>\n\nЯ победил шейный остеохондроз)))!!!!!!!!!! </div>\n</article>\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">T</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Timo</span>\n<time class=\"imm-product-review__date\" datetime=\"22.12.2020\">22.12.2020</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\"> I have you apparat, it is working fine</div>\n</article>\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">В</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Виктор</span>\n<time class=\"imm-product-review__date\" datetime=\"29.11.2020\">29.11.2020</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Пользуясь случаем, хочу поблагодарить вас за ваш ВИТАФОН, недавно вылечил ужасные боли спины, ходил согнувшись доставая пол руками. У меня ВИТАФОН 5.</div>\n</article>\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">В</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Владимир</span>\n<time class=\"imm-product-review__date\" datetime=\"23.09.2020\">23.09.2020</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Я много лет пользуюсь Витафоном 5, до этого были (и есть) все предыдущие модели.  Использую аппарат для профилактических целей практически ежедневно, организм привык к таким микромассажам различных участков тела, реакция всегда положительная.  Мне 67 лет, уже много лет не болею гриппом, простудными заболеваниями и другими возрастными заболеваниями.   Хочу сразу предупредить, что витафон это не панацея от всех болезней, а всего лишь инструмент, которыми нужно правильно пользоваться.</div>\n</article>\n</div>\n<div class=\"imm-product-review-pagination\">\n<div class=\"imm-product-review-pagination__pages\"><ul class=\"pagination\">\n<li class=\"page-item active\"><span class=\"page-link\">1</span></li>\n<li class=\"page-item\"><a class=\"page-link\" href=\"{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-5-full?route=product/review.list&amp;page=2\">2</a></li>\n<li class=\"page-item\"><a class=\"page-link\" href=\"{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-5-full?route=product/review.list&amp;page=3\">3</a></li>\n<li class=\"page-item\"><a class=\"page-link\" href=\"{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-5-full?route=product/review.list&amp;page=2\">&gt;</a></li>\n<li class=\"page-item\"><a class=\"page-link\" href=\"{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-5-full?route=product/review.list&amp;page=3\">&gt;|</a></li>\n</ul></div>\n<div class=\"imm-product-review-pagination__results\">Показано 1–5 из 13 (3 страниц)</div> </div>\n",
   "1": " <div class=\"imm-product-review-list\">\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">М</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Марина</span>\n<time class=\"imm-product-review__date\" datetime=\"31.08.2021\">31.08.2021</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Спасибо за высланную схему фонирования пяточной шпоры, хорошо и надолго снимет боль, вообще уже не могу жить без Витафона, помогает и при  грыже с протрузиями пояснично-крестцового отдела.</div>\n</article>\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">О</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Олег </span>\n<time class=\"imm-product-review__date\" datetime=\"18.05.2021\">18.05.2021</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Добрый день!<br/>\n\nСпасибо за прекрасный аппарат Витафон)))!!!<br/>\n\nЯ победил шейный остеохондроз)))!!!!!!!!!! </div>\n</article>\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">T</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Timo</span>\n<time class=\"imm-product-review__date\" datetime=\"22.12.2020\">22.12.2020</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\"> I have you apparat, it is working fine</div>\n</article>\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">В</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Виктор</span>\n<time class=\"imm-product-review__date\" datetime=\"29.11.2020\">29.11.2020</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Пользуясь случаем, хочу поблагодарить вас за ваш ВИТАФОН, недавно вылечил ужасные боли спины, ходил согнувшись доставая пол руками. У меня ВИТАФОН 5.</div>\n</article>\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">В</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Владимир</span>\n<time class=\"imm-product-review__date\" datetime=\"23.09.2020\">23.09.2020</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Я много лет пользуюсь Витафоном 5, до этого были (и есть) все предыдущие модели.  Использую аппарат для профилактических целей практически ежедневно, организм привык к таким микромассажам различных участков тела, реакция всегда положительная.  Мне 67 лет, уже много лет не болею гриппом, простудными заболеваниями и другими возрастными заболеваниями.   Хочу сразу предупредить, что витафон это не панацея от всех болезней, а всего лишь инструмент, которыми нужно правильно пользоваться.</div>\n</article>\n</div>\n<div class=\"imm-product-review-pagination\">\n<div class=\"imm-product-review-pagination__pages\"><ul class=\"pagination\">\n<li class=\"page-item active\"><span class=\"page-link\">1</span></li>\n<li class=\"page-item\"><a class=\"page-link\" href=\"{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-5-full?route=product/review.list&amp;page=2\">2</a></li>\n<li class=\"page-item\"><a class=\"page-link\" href=\"{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-5-full?route=product/review.list&amp;page=3\">3</a></li>\n<li class=\"page-item\"><a class=\"page-link\" href=\"{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-5-full?route=product/review.list&amp;page=2\">&gt;</a></li>\n<li class=\"page-item\"><a class=\"page-link\" href=\"{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-5-full?route=product/review.list&amp;page=3\">&gt;|</a></li>\n</ul></div>\n<div class=\"imm-product-review-pagination__results\">Показано 1–5 из 13 (3 страниц)</div> </div>\n"
- }
+ },
+ "documents": [
+  "oblasti-vozdejstviya",
+  "ru-vitafon-5",
+  "deklaraciya-es-vitafon-5",
+  "sdelano-v-rossii-vitafon-5",
+  "svobodnaya-prodazha",
+  "iso-13485-siq",
+  "iso-13485-iqnet",
+  "iso-9001-siq",
+  "iso-9001-iqnet"
+ ],
+ "articles": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/chto-delat-pri-osteohondroze-v-domashnih-usloviyah",
+   "title": "Эффективное лечение остеохондроза, спондилеза, радикулита и ишиаса",
+   "image": {
+    "src": "{{B}}/image/cache/data/Posts/osteohondroz/article-effectivnoe-lechenie-osteohondroza-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/chto-delat-pri-prostatite-v-domashnih-usloviyah",
+   "title": "Эффективное лечение простатита в домашних условиях",
+   "image": {
+    "src": "{{B}}/image/cache/data/Posts/prostatit/prostatitis-kak-lechit-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-prostatita-vitafonom",
+   "title": "Методика лечения простатита Витафоном",
+   "image": {
+    "src": "{{B}}/image/cache/data/Posts/prostatit/article-lechenie-prostatita-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/voprosi-vitafon",
+   "title": "Как выбрать аппарат?",
+   "image": {
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-vitafon5-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  }
+ ]
 }

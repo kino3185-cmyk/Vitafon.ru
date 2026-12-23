@@ -111,6 +111,7 @@ $tabs[] = array('tab-review', $review_tab[1]);
 </details>
 <?php endforeach; ?>
 </div>
+<?php if ($p['documents']): ?><a class="imm-product-docs-link" href="#dokumenty">Документы и сертификаты<svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 20 20" width="20"><path d="M10 4v12m-5-5 5 5 5-5"></path></svg></a><?php endif; ?>
 </div>
 </section>
 <section class="imm-product__panels">
@@ -347,7 +348,9 @@ $tabs[] = array('tab-review', $review_tab[1]);
 </div>
 </div>
 </section>
+<?php render('product/documents', array('keys' => $p['documents'])); ?>
 <?= $p['market_reviews'] ?>
+<?php render('product/articles', array('articles' => $p['articles'])); ?>
 </div>
 </div>
 <div aria-hidden="true" class="imm-feedback-modal" id="product-order-modal">

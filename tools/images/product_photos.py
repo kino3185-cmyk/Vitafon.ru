@@ -156,6 +156,8 @@ def main():
             cards[r] = [base + '-250.webp', base + '-500.webp']  # в карточках бывает и 250, и 900
 
         for n, t in enumerate(g['thumbs'], 1):
+            if again:  # документы ушли из галереи (п. 26), номера идут с пропусками: берём номер из имени
+                n = int(re.search(r'-foto-(\d+)\.webp$', t['href'])[1])
             src = prev[(int(pid), 'thumb', n)] if again else best_source(t)
             im = load(src)
             fw, fh = save(im, None, f'{base}-foto-{n}.webp')

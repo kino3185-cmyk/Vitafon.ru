@@ -26,24 +26,6 @@
     "src": "{{B}}/image/tovary/nakladka-dina-m01-spinka/nakladka-dina-m01-spinka-foto-1-120.webp",
     "width": 120,
     "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/nakladka-dina-m01-spinka/nakladka-dina-m01-spinka-foto-2.webp",
-    "src": "{{B}}/image/tovary/nakladka-dina-m01-spinka/nakladka-dina-m01-spinka-foto-2-120.webp",
-    "width": 120,
-    "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/nakladka-dina-m01-spinka/nakladka-dina-m01-spinka-foto-3.webp",
-    "src": "{{B}}/image/tovary/nakladka-dina-m01-spinka/nakladka-dina-m01-spinka-foto-3-120.webp",
-    "width": 120,
-    "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/nakladka-dina-m01-spinka/nakladka-dina-m01-spinka-foto-4.webp",
-    "src": "{{B}}/image/tovary/nakladka-dina-m01-spinka/nakladka-dina-m01-spinka-foto-4-120.webp",
-    "width": 120,
-    "height": 120
    }
   ]
  },
@@ -115,5 +97,46 @@
  "reviews_pages": {
   "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",
   "5": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n"
- }
+ },
+ "documents": [
+  "zaklyuchenie-dina-m"
+ ],
+ "articles": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/chto-delat-pri-boli-v-spine-v-domashnih-usloviyah",
+   "title": "Эффективное лечение боли в спине",
+   "image": {
+    "src": "{{B}}/image/cache/data/Posts/bol-v-spine/bol-v-spine-lechenie-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/effektivnoe-lechenie-mezhpozvonochnoj-gryzhi",
+   "title": "Эффективное лечение межпозвонковой грыжи",
+   "image": {
+    "src": "{{B}}/image/cache/data/Posts/gryzha/griga-diska-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/chto-delat-pri-osteohondroze-v-domashnih-usloviyah",
+   "title": "Эффективное лечение остеохондроза, спондилеза, радикулита и ишиаса",
+   "image": {
+    "src": "{{B}}/image/cache/data/Posts/osteohondroz/article-effectivnoe-lechenie-osteohondroza-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/lechenie-osteohondroza-v-domashnih-usloviyah",
+   "title": "Лечение остеохондроза в домашних условиях",
+   "image": {
+    "src": "{{B}}/image/cache/data/Posts/osteohondroz/article-osteohondroz-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  }
+ ]
 }

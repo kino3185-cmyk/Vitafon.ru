@@ -145,5 +145,46 @@
  "reviews_pages": {
   "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",
   "3": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n"
- }
+ },
+ "documents": [
+  "rukovodstvo-pozvonochnaya"
+ ],
+ "articles": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom",
+   "title": "Методика лечения межпозвонковой грыжи Витафоном",
+   "image": {
+    "src": "{{B}}/image/cache/data/Posts/gryzha/article-method-of-treatment-grizha-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lechenija-boli-v-spine-vitafonom",
+   "title": "Методика лечения боли в спине Витафоном",
+   "image": {
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-back-pain-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-osteohondroza-vitafonom",
+   "title": "Методика лечения остеохондроза, радикулита и ишиаса Витафоном",
+   "image": {
+    "src": "{{B}}/image/cache/data/Posts/osteohondroz/article-methodic-osteo-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-gipertonii-vitafonom",
+   "title": "Методика лечения гипертонии Витафоном",
+   "image": {
+    "src": "{{B}}/image/cache/data/Posts/gipertoniya/gipertonia-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  }
+ ]
 }

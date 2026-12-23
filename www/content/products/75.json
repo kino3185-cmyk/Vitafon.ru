@@ -38,12 +38,6 @@
     "src": "{{B}}/image/tovary/nabor-fiksiruyushhih-manzhet-dlya-ruk-i-nog/nabor-fiksiruyushhih-manzhet-dlya-ruk-i-nog-foto-3-120.webp",
     "width": 120,
     "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/nabor-fiksiruyushhih-manzhet-dlya-ruk-i-nog/nabor-fiksiruyushhih-manzhet-dlya-ruk-i-nog-foto-4.webp",
-    "src": "{{B}}/image/tovary/nabor-fiksiruyushhih-manzhet-dlya-ruk-i-nog/nabor-fiksiruyushhih-manzhet-dlya-ruk-i-nog-foto-4-120.webp",
-    "width": 120,
-    "height": 120
    }
   ]
  },
@@ -115,5 +109,38 @@
  "reviews_pages": {
   "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",
   "3": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n"
- }
+ },
+ "documents": [
+  "rukovodstvo-ruki-nogi",
+  "zaklyuchenie-manzhety"
+ ],
+ "articles": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-artrita-artroza-vitafonom",
+   "title": "Методика лечения артрита и артроза Витафоном",
+   "image": {
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-knee-joint-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/ehffektivnoe-lechenie-artrita-artroza",
+   "title": "Эффективное лечение суставов, синовита, артрита и артроза",
+   "image": {
+    "src": "{{B}}/image/cache/data/Posts/artrit/article-arthritis-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/artrit-artroz-chto-delat-v-domashnih-uslovijah",
+   "title": "Лечение боли в суставе, артрита и артроза в домашних условиях",
+   "image": {
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-joint-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  }
+ ]
 }

@@ -97,5 +97,44 @@
  "reviews_pages": {
   "2": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",
   "0": " <div class=\"imm-product-review-list\">\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">Ю</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Юрий</span>\n<time class=\"imm-product-review__date\" datetime=\"10.10.2022\">10.10.2022</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Всё отлично работает. Спасибо большое.</div>\n</article>\n</div>\n"
- }
+ },
+ "documents": [],
+ "articles": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/lechenie-i-profilaktika-prolezhnej",
+   "title": "Профилактика пролежней у лежачих больных",
+   "image": {
+    "src": "{{B}}/image/cache/data/Posts/prolezhni/article-prolegni-kak-lechit-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/effektivnoe-sredstvo-ot-prolezhnej",
+   "title": "Эффективное средство от пролежней в домашних условиях",
+   "image": {
+    "src": "{{B}}/image/cache/data/Posts/prolezhni/prolegni-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/kak-chem-lechit-prolezhni-u-lezhachih-bolnyh",
+   "title": "Как и чем лечить пролежни у лежачих больных в домашних условиях?",
+   "image": {
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-prolezhni-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/voprosi-vitafon",
+   "title": "Как выбрать аппарат?",
+   "image": {
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-vitafon5-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  }
+ ]
 }

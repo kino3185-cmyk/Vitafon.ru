@@ -44,12 +44,6 @@
     "src": "{{B}}/image/tovary/manzheta-fiksiruyushhaya-poyasnaya/manzheta-fiksiruyushhaya-poyasnaya-foto-4-120.webp",
     "width": 120,
     "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/manzheta-fiksiruyushhaya-poyasnaya/manzheta-fiksiruyushhaya-poyasnaya-foto-5.webp",
-    "src": "{{B}}/image/tovary/manzheta-fiksiruyushhaya-poyasnaya/manzheta-fiksiruyushhaya-poyasnaya-foto-5-120.webp",
-    "width": 120,
-    "height": 120
    }
   ]
  },
@@ -121,5 +115,47 @@
  "reviews_pages": {
   "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",
   "3": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n"
- }
+ },
+ "documents": [
+  "rukovodstvo-poyasnaya",
+  "zaklyuchenie-manzhety"
+ ],
+ "articles": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lechenija-boli-v-spine-vitafonom",
+   "title": "Методика лечения боли в спине Витафоном",
+   "image": {
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-back-pain-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-prolezhnej-vitafonom",
+   "title": "Методика лечения пролежней Витафоном",
+   "image": {
+    "src": "{{B}}/image/cache/data/Posts/prolezhni/article-lechenie-polegney-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-gajmorita-vitafon",
+   "title": "Методика лечения гайморита при помощи аппарата Витафон",
+   "image": {
+    "src": "{{B}}/image/cache/data/Posts/Gajmorit/article-lechenie-gaimorita-vitafon-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-rinita-nasmorka-vitafonom",
+   "title": "Методика лечения ринита (насморка) Витафоном",
+   "image": {
+    "src": "{{B}}/image/cache/data/Posts/rinit/article-sinusitis-lechenie-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  }
+ ]
 }

@@ -1,0 +1,258 @@
+{
+ "ru-vitafon-5": {
+  "title": "Регистрационное удостоверение на аппарат Витафон-5",
+  "note": "№ ФСР 2009/06506 от 30.12.2009, Росздравнадзор",
+  "pdf": "{{B}}/download/dokumenty/ru-vitafon-5.pdf",
+  "preview": "{{B}}/image/dokumenty/ru-vitafon-5.webp",
+  "width": 142,
+  "height": 204
+ },
+ "ru-vitafon-2": {
+  "title": "Регистрационное удостоверение на аппарат Витафон-2",
+  "note": "№ ФСР 2011/11092 от 21.06.2011, Росздравнадзор",
+  "pdf": "{{B}}/download/dokumenty/ru-vitafon-2.pdf",
+  "preview": "{{B}}/image/dokumenty/ru-vitafon-2.webp",
+  "width": 142,
+  "height": 204
+ },
+ "ru-vitafon-t": {
+  "title": "Регистрационное удостоверение на аппарат Витафон-Т",
+  "note": "№ РЗН 2013/453 от 10.07.2013, Росздравнадзор",
+  "pdf": "{{B}}/download/dokumenty/ru-vitafon-t.pdf",
+  "preview": "{{B}}/image/dokumenty/ru-vitafon-t.webp",
+  "width": 142,
+  "height": 204
+ },
+ "ru-vitafon-ik": {
+  "title": "Регистрационное удостоверение на аппарат Витафон-ИК",
+  "note": "№ ФСР 2008/02611 от 30.04.2008, Росздравнадзор",
+  "pdf": "{{B}}/download/dokumenty/ru-vitafon-ik.pdf",
+  "preview": "{{B}}/image/dokumenty/ru-vitafon-ik.webp",
+  "width": 143,
+  "height": 204
+ },
+ "ru-vitafon": {
+  "title": "Регистрационное удостоверение на аппарат Витафон",
+  "note": "№ ФСР 2010/07778 от 21.05.2010, Росздравнадзор",
+  "pdf": "{{B}}/download/dokumenty/ru-vitafon.pdf",
+  "preview": "{{B}}/image/dokumenty/ru-vitafon.webp",
+  "width": 142,
+  "height": 204
+ },
+ "deklaraciya-vitafon-5": {
+  "title": "Декларация о соответствии на аппарат Витафон-5",
+  "note": "№ РОСС RU Д-RU.ИМ02.В.00169/20 от 11.02.2020",
+  "pdf": "{{B}}/download/dokumenty/deklaraciya-vitafon-5.pdf",
+  "preview": "{{B}}/image/dokumenty/deklaraciya-vitafon-5.webp",
+  "width": 131,
+  "height": 204
+ },
+ "deklaraciya-vitafon-2": {
+  "title": "Декларация о соответствии на аппарат Витафон-2",
+  "note": "№ РОСС RU Д-RU.ИМ02.В.00171/20 от 12.02.2020",
+  "pdf": "{{B}}/download/dokumenty/deklaraciya-vitafon-2.pdf",
+  "preview": "{{B}}/image/dokumenty/deklaraciya-vitafon-2.webp",
+  "width": 134,
+  "height": 204
+ },
+ "deklaraciya-es-vitafon-5": {
+  "title": "Декларация соответствия ЕС на аппарат Витафон-5",
+  "note": "EC Declaration of Conformity от 20.01.2025, на английском языке",
+  "pdf": "{{B}}/download/dokumenty/deklaraciya-es-vitafon-5.pdf",
+  "preview": "{{B}}/image/dokumenty/deklaraciya-es-vitafon-5.webp",
+  "width": 141,
+  "height": 204
+ },
+ "deklaraciya-es-vitafon-2": {
+  "title": "Декларация соответствия ЕС на аппарат Витафон-2",
+  "note": "EC Declaration of Conformity от 20.01.2025, на английском языке",
+  "pdf": "{{B}}/download/dokumenty/deklaraciya-es-vitafon-2.pdf",
+  "preview": "{{B}}/image/dokumenty/deklaraciya-es-vitafon-2.webp",
+  "width": 139,
+  "height": 204
+ },
+ "deklaraciya-es-vitafon-t": {
+  "title": "Декларация соответствия ЕС на аппарат Витафон-Т",
+  "note": "EC Declaration of Conformity от 20.01.2025, на английском языке",
+  "pdf": "{{B}}/download/dokumenty/deklaraciya-es-vitafon-t.pdf",
+  "preview": "{{B}}/image/dokumenty/deklaraciya-es-vitafon-t.webp",
+  "width": 141,
+  "height": 204
+ },
+ "sdelano-v-rossii-vitafon-5": {
+  "title": "Сертификат «Сделано в России» на аппарат Витафон-5",
+  "note": "№ СС.001815 от 23.07.2025, Российский экспортный центр",
+  "pdf": "{{B}}/download/dokumenty/sdelano-v-rossii-vitafon-5.pdf",
+  "preview": "{{B}}/image/dokumenty/sdelano-v-rossii-vitafon-5.webp",
+  "width": 143,
+  "height": 204
+ },
+ "sdelano-v-rossii-vitafon-t": {
+  "title": "Сертификат «Сделано в России» на аппарат Витафон-Т",
+  "note": "№ СС.001816 от 23.07.2025, Российский экспортный центр",
+  "pdf": "{{B}}/download/dokumenty/sdelano-v-rossii-vitafon-t.pdf",
+  "preview": "{{B}}/image/dokumenty/sdelano-v-rossii-vitafon-t.webp",
+  "width": 144,
+  "height": 204
+ },
+ "svobodnaya-prodazha": {
+  "title": "Сертификат свободной продажи на аппараты Витафон-Т и Витафон-5",
+  "note": "№ REC 02/7930/2024 от 07.06.2024, Российский экспортный центр, на английском языке",
+  "pdf": "{{B}}/download/dokumenty/svobodnaya-prodazha.pdf",
+  "preview": "{{B}}/image/dokumenty/svobodnaya-prodazha.webp",
+  "width": 144,
+  "height": 204
+ },
+ "iso-13485-iqnet": {
+  "title": "Сертификат IQNET: система качества медицинских изделий, ISO 13485:2016",
+  "note": "№ SI-M-020 от 28.02.2023, на английском языке",
+  "pdf": "{{B}}/download/dokumenty/iso-13485-iqnet.pdf",
+  "preview": "{{B}}/image/dokumenty/iso-13485-iqnet.webp",
+  "width": 128,
+  "height": 204
+ },
+ "iso-13485-siq": {
+  "title": "Сертификат SIQ: система качества медицинских изделий, ISO 13485:2016",
+  "note": "№ M-020 от 28.02.2023, на английском языке",
+  "pdf": "{{B}}/download/dokumenty/iso-13485-siq.pdf",
+  "preview": "{{B}}/image/dokumenty/iso-13485-siq.webp",
+  "width": 143,
+  "height": 204
+ },
+ "iso-9001-iqnet": {
+  "title": "Сертификат IQNET: система менеджмента качества, ISO 9001:2015",
+  "note": "№ SI-Q-1188 от 28.02.2023, на английском языке",
+  "pdf": "{{B}}/download/dokumenty/iso-9001-iqnet.pdf",
+  "preview": "{{B}}/image/dokumenty/iso-9001-iqnet.webp",
+  "width": 128,
+  "height": 204
+ },
+ "iso-9001-siq": {
+  "title": "Сертификат SIQ: система менеджмента качества, ISO 9001:2015",
+  "note": "№ Q-1188 от 28.02.2023, на английском языке",
+  "pdf": "{{B}}/download/dokumenty/iso-9001-siq.pdf",
+  "preview": "{{B}}/image/dokumenty/iso-9001-siq.webp",
+  "width": 143,
+  "height": 204
+ },
+ "zaklyuchenie-manzhety": {
+  "title": "Экспертное заключение на манжеты фиксирующие",
+  "note": "№ 78.01.06.815.П.403 от 27.02.2013, Центр гигиены и эпидемиологии в Санкт-Петербурге",
+  "pdf": "{{B}}/download/dokumenty/zaklyuchenie-manzhety.pdf",
+  "preview": "{{B}}/image/dokumenty/zaklyuchenie-manzhety.webp",
+  "width": 141,
+  "height": 204
+ },
+ "zaklyuchenie-dina-m": {
+  "title": "Экспертное заключение на сиденья-накладки Дина-М01, Дина-М02, Дина-М04",
+  "note": "№ 78.01.06.568.П.3161 от 18.12.2014, Центр гигиены и эпидемиологии в Санкт-Петербурге",
+  "pdf": "{{B}}/download/dokumenty/zaklyuchenie-dina-m.pdf",
+  "preview": "{{B}}/image/dokumenty/zaklyuchenie-dina-m.webp",
+  "width": 142,
+  "height": 204
+ },
+ "zaklyuchenie-dina-am": {
+  "title": "Экспертное заключение на чехлы для автомобильных кресел Дина АМ",
+  "note": "Декабрь 2014, Центр гигиены и эпидемиологии в Санкт-Петербурге",
+  "pdf": "{{B}}/download/dokumenty/zaklyuchenie-dina-am.pdf",
+  "preview": "{{B}}/image/dokumenty/zaklyuchenie-dina-am.webp",
+  "width": 140,
+  "height": 204
+ },
+ "rukovodstvo-korset": {
+  "title": "Руководство по эксплуатации: виброакустический корсет",
+  "note": "",
+  "pdf": "{{B}}/download/instrukcii/korset.pdf",
+  "preview": "{{B}}/image/dokumenty/rukovodstvo-korset.webp",
+  "width": 144,
+  "height": 203
+ },
+ "rukovodstvo-dina-m01": {
+  "title": "Руководство по эксплуатации: сиденье-накладка Дина-М01",
+  "note": "",
+  "pdf": "{{B}}/download/instrukcii/Passport-Dina-M01.pdf",
+  "preview": "{{B}}/image/dokumenty/rukovodstvo-dina-m01.webp",
+  "width": 144,
+  "height": 204
+ },
+ "rukovodstvo-dina-m01-trenazher": {
+  "title": "Руководство по эксплуатации: сиденье-тренажер Дина-М01",
+  "note": "",
+  "pdf": "{{B}}/download/instrukcii/instrukciya-sidenie-dina-m01.pdf",
+  "preview": "{{B}}/image/dokumenty/rukovodstvo-dina-m01-trenazher.webp",
+  "width": 144,
+  "height": 204
+ },
+ "rukovodstvo-mnogofunkcionalnyj": {
+  "title": "Руководство по эксплуатации: многофункциональный комплект манжет",
+  "note": "",
+  "pdf": "{{B}}/download/instrukcii/Komplekt-manzhet-mnogofunkcionalnyj-2020.pdf",
+  "preview": "{{B}}/image/dokumenty/rukovodstvo-mnogofunkcionalnyj.webp",
+  "width": 144,
+  "height": 204
+ },
+ "rukovodstvo-ruki-nogi": {
+  "title": "Руководство по эксплуатации: комплект манжет для рук и ног",
+  "note": "",
+  "pdf": "{{B}}/download/instrukcii/manzheta_dla_ruk_i_nog_instrukciya.pdf",
+  "preview": "{{B}}/image/dokumenty/rukovodstvo-ruki-nogi.webp",
+  "width": 144,
+  "height": 204
+ },
+ "rukovodstvo-poyasnaya": {
+  "title": "Руководство по эксплуатации: манжета поясная",
+  "note": "",
+  "pdf": "{{B}}/download/instrukcii/manzheta_poiasnaia_instrukciya.pdf",
+  "preview": "{{B}}/image/dokumenty/rukovodstvo-poyasnaya.webp",
+  "width": 144,
+  "height": 204
+ },
+ "rukovodstvo-urologicheskaya": {
+  "title": "Руководство по эксплуатации: манжета комбинированная (урологическая)",
+  "note": "",
+  "pdf": "{{B}}/download/instrukcii/Manzheta-urologucheskaya-2020.pdf",
+  "preview": "{{B}}/image/dokumenty/rukovodstvo-urologicheskaya.webp",
+  "width": 144,
+  "height": 203
+ },
+ "rukovodstvo-plechevaya": {
+  "title": "Руководство по эксплуатации: манжета плечевая",
+  "note": "",
+  "pdf": "{{B}}/download/instrukcii/manzheta-plechevaya.pdf",
+  "preview": "{{B}}/image/dokumenty/rukovodstvo-plechevaya.webp",
+  "width": 144,
+  "height": 196
+ },
+ "rukovodstvo-koleno": {
+  "title": "Руководство по эксплуатации: манжета для коленного сустава",
+  "note": "",
+  "pdf": "{{B}}/download/instrukcii/manzheta-dlya-kolennogo-sustava.pdf",
+  "preview": "{{B}}/image/dokumenty/rukovodstvo-koleno.webp",
+  "width": 144,
+  "height": 169
+ },
+ "rukovodstvo-pozvonochnaya": {
+  "title": "Руководство по эксплуатации: манжета позвоночная",
+  "note": "",
+  "pdf": "{{B}}/download/instrukcii/manzheta-pozvonochnaya.pdf",
+  "preview": "{{B}}/image/dokumenty/rukovodstvo-pozvonochnaya.webp",
+  "width": 144,
+  "height": 187
+ },
+ "metodika-koleno": {
+  "title": "Методика фонирования коленного сустава с комплектом Витафон-5",
+  "note": "",
+  "pdf": "{{B}}/download/instrukcii/metodica-vitafon-5-dlya-kolennogo-sustava.pdf",
+  "preview": "{{B}}/image/dokumenty/metodika-koleno.webp",
+  "width": 144,
+  "height": 203
+ },
+ "oblasti-vozdejstviya": {
+  "title": "Области воздействия и места установки виброфонов",
+  "note": "",
+  "pdf": "{{B}}/download/instrukcii/oblasti_vozdeistviya.pdf",
+  "preview": "{{B}}/image/dokumenty/oblasti-vozdejstviya.webp",
+  "width": 144,
+  "height": 204
+ }
+}

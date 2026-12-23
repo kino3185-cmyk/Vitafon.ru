@@ -102,5 +102,44 @@
  "reviews_pages": {
   "4": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",
   "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n"
- }
+ },
+ "documents": [],
+ "articles": [
+  {
+   "href": "{{B}}/nauchnaya_osnova/oblasti-vozdejstvija",
+   "title": "Области воздействия и места установки виброфонов",
+   "image": {
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-woman-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/vitafon_instrukciya_po_primeneniyu",
+   "title": "Инструкции по применению аппаратов Витафон",
+   "image": {
+    "src": "{{B}}/image/cache/data/Posts/article-instrukcii-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/apparati_vitafon",
+   "title": "Лечение и профилактика заболеваний при помощи аппаратов Витафон",
+   "image": {
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-vitafon5-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/voprosi-vitafon",
+   "title": "Как выбрать аппарат?",
+   "image": {
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-vitafon5-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  }
+ ]
 }

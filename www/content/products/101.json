@@ -56,54 +56,6 @@
     "src": "{{B}}/image/tovary/vitafon-5-bazovyj-matrac-orpo/vitafon-5-bazovyj-matrac-orpo-foto-6-120.webp",
     "width": 120,
     "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/vitafon-5-bazovyj-matrac-orpo/vitafon-5-bazovyj-matrac-orpo-foto-7.webp",
-    "src": "{{B}}/image/tovary/vitafon-5-bazovyj-matrac-orpo/vitafon-5-bazovyj-matrac-orpo-foto-7-120.webp",
-    "width": 120,
-    "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/vitafon-5-bazovyj-matrac-orpo/vitafon-5-bazovyj-matrac-orpo-foto-8.webp",
-    "src": "{{B}}/image/tovary/vitafon-5-bazovyj-matrac-orpo/vitafon-5-bazovyj-matrac-orpo-foto-8-120.webp",
-    "width": 120,
-    "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/vitafon-5-bazovyj-matrac-orpo/vitafon-5-bazovyj-matrac-orpo-foto-9.webp",
-    "src": "{{B}}/image/tovary/vitafon-5-bazovyj-matrac-orpo/vitafon-5-bazovyj-matrac-orpo-foto-9-120.webp",
-    "width": 120,
-    "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/vitafon-5-bazovyj-matrac-orpo/vitafon-5-bazovyj-matrac-orpo-foto-10.webp",
-    "src": "{{B}}/image/tovary/vitafon-5-bazovyj-matrac-orpo/vitafon-5-bazovyj-matrac-orpo-foto-10-120.webp",
-    "width": 120,
-    "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/vitafon-5-bazovyj-matrac-orpo/vitafon-5-bazovyj-matrac-orpo-foto-11.webp",
-    "src": "{{B}}/image/tovary/vitafon-5-bazovyj-matrac-orpo/vitafon-5-bazovyj-matrac-orpo-foto-11-120.webp",
-    "width": 120,
-    "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/vitafon-5-bazovyj-matrac-orpo/vitafon-5-bazovyj-matrac-orpo-foto-12.webp",
-    "src": "{{B}}/image/tovary/vitafon-5-bazovyj-matrac-orpo/vitafon-5-bazovyj-matrac-orpo-foto-12-120.webp",
-    "width": 120,
-    "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/vitafon-5-bazovyj-matrac-orpo/vitafon-5-bazovyj-matrac-orpo-foto-13.webp",
-    "src": "{{B}}/image/tovary/vitafon-5-bazovyj-matrac-orpo/vitafon-5-bazovyj-matrac-orpo-foto-13-120.webp",
-    "width": 120,
-    "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/vitafon-5-bazovyj-matrac-orpo/vitafon-5-bazovyj-matrac-orpo-foto-14.webp",
-    "src": "{{B}}/image/tovary/vitafon-5-bazovyj-matrac-orpo/vitafon-5-bazovyj-matrac-orpo-foto-14-120.webp",
-    "width": 120,
-    "height": 120
    }
   ]
  },
@@ -190,5 +142,54 @@
  "reviews_pages": {
   "2": " <div class=\"imm-product-review-list\">\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">И</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Игорь</span>\n<time class=\"imm-product-review__date\" datetime=\"17.05.2018\">17.05.2018</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Очень удобно по сравнению с первым витафоном, который у меня был! Жаль только нельзя одновременно включить и матрас и еще фонировать колени, но видимо это будет сразу многовато и нужно чередовать.</div>\n</article>\n</div>\n<div class=\"imm-product-review-pagination\">\n<div class=\"imm-product-review-pagination__pages\"><ul class=\"pagination\">\n<li class=\"page-item\"><a class=\"page-link\" href=\"{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-5-bazovyj-matrac-orpo?route=product/review.list\">|&lt;</a></li>\n<li class=\"page-item\"><a class=\"page-link\" href=\"{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-5-bazovyj-matrac-orpo?route=product/review.list\">&lt;</a></li>\n<li class=\"page-item\"><a class=\"page-link\" href=\"{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-5-bazovyj-matrac-orpo?route=product/review.list&amp;page=1\">1</a></li>\n<li class=\"page-item active\"><span class=\"page-link\">2</span></li>\n</ul></div>\n<div class=\"imm-product-review-pagination__results\">Показано 6–6 из 6 (2 страниц)</div> </div>\n",
   "0": " <div class=\"imm-product-review-list\">\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">К</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Камиль</span>\n<time class=\"imm-product-review__date\" datetime=\"05.02.2021\">05.02.2021</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Купил Витафон 5 с ОРПО. Применял по инструкции от аденомы и снижению эрекции. Через 1.5- 2 месяца более менее наладилось. Спасибо!</div>\n</article>\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">Н</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Николай</span>\n<time class=\"imm-product-review__date\" datetime=\"06.04.2020\">06.04.2020</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Спасибо за прекрасный прибор.Надеюсь,что постоянное применение поможет избавиться от ряда проблем со здоровьем.</div>\n</article>\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">Н</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Наталия</span>\n<time class=\"imm-product-review__date\" datetime=\"05.11.2018\">05.11.2018</time>\n</div>\n<div aria-label=\"Оценка 4 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-regular fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">\"Витафон\" мне убирал боль в пояснице, которая меня преследовала во время дачного сезона. Но сколько требуется при этом терпения, ни разу не смогла довести лечение до конца, а казалось бы - лежи себе спокойненько и приятненько.</div>\n</article>\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">С</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">семья Степановых</span>\n<time class=\"imm-product-review__date\" datetime=\"13.10.2018\">13.10.2018</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Аппарат помог при болях в суставах и позвоночнике! Пользуемся по очереди всей семьей, вот только до собаки еще не добрались :)</div>\n</article>\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">В</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Виктор</span>\n<time class=\"imm-product-review__date\" datetime=\"29.08.2018\">29.08.2018</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Отличный комплекс, можно сказать, что домашний доктор для всей семьи! Мне помогает при аденоме, жена вылечила пяточную шпору, деду остеохондроз облегчаем, детям простуды лечим. Теперь и лекарства особо не нужны.</div>\n</article>\n</div>\n<div class=\"imm-product-review-pagination\">\n<div class=\"imm-product-review-pagination__pages\"><ul class=\"pagination\">\n<li class=\"page-item active\"><span class=\"page-link\">1</span></li>\n<li class=\"page-item\"><a class=\"page-link\" href=\"{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-5-bazovyj-matrac-orpo?route=product/review.list&amp;page=2\">2</a></li>\n<li class=\"page-item\"><a class=\"page-link\" href=\"{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-5-bazovyj-matrac-orpo?route=product/review.list&amp;page=2\">&gt;</a></li>\n<li class=\"page-item\"><a class=\"page-link\" href=\"{{B}}/tovary_zdorovia/apparaty_vitafon/vitafon-5-bazovyj-matrac-orpo?route=product/review.list&amp;page=2\">&gt;|</a></li>\n</ul></div>\n<div class=\"imm-product-review-pagination__results\">Показано 1–5 из 6 (2 страниц)</div> </div>\n"
- }
+ },
+ "documents": [
+  "oblasti-vozdejstviya",
+  "ru-vitafon-5",
+  "deklaraciya-es-vitafon-5",
+  "sdelano-v-rossii-vitafon-5",
+  "svobodnaya-prodazha",
+  "iso-13485-siq",
+  "iso-13485-iqnet",
+  "iso-9001-siq",
+  "iso-9001-iqnet"
+ ],
+ "articles": [
+  {
+   "href": "{{B}}/nauchnaya_osnova/kak-ochistit-organizm",
+   "title": "Очищение организма на клеточном уровне",
+   "image": {
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-pinky-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/voprosi-vitafon",
+   "title": "Как выбрать аппарат?",
+   "image": {
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-vitafon5-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/vitafon_instrukciya_po_primeneniyu",
+   "title": "Инструкции по применению аппаратов Витафон",
+   "image": {
+    "src": "{{B}}/image/cache/data/Posts/article-instrukcii-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lechenija-boli-v-spine-vitafonom",
+   "title": "Методика лечения боли в спине Витафоном",
+   "image": {
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-back-pain-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  }
+ ]
 }

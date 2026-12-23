@@ -74,54 +74,6 @@
     "src": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-9-120.webp",
     "width": 120,
     "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-10.webp",
-    "src": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-10-120.webp",
-    "width": 120,
-    "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-11.webp",
-    "src": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-11-120.webp",
-    "width": 120,
-    "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-12.webp",
-    "src": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-12-120.webp",
-    "width": 120,
-    "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-13.webp",
-    "src": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-13-120.webp",
-    "width": 120,
-    "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-14.webp",
-    "src": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-14-120.webp",
-    "width": 120,
-    "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-15.webp",
-    "src": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-15-120.webp",
-    "width": 120,
-    "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-16.webp",
-    "src": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-16-120.webp",
-    "width": 120,
-    "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-17.webp",
-    "src": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-foto-17-120.webp",
-    "width": 120,
-    "height": 120
    }
   ]
  },
@@ -208,5 +160,55 @@
  "reviews_pages": {
   "2": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",
   "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n"
- }
+ },
+ "documents": [
+  "rukovodstvo-korset",
+  "oblasti-vozdejstviya",
+  "ru-vitafon-5",
+  "deklaraciya-es-vitafon-5",
+  "sdelano-v-rossii-vitafon-5",
+  "svobodnaya-prodazha",
+  "iso-13485-siq",
+  "iso-13485-iqnet",
+  "iso-9001-siq",
+  "iso-9001-iqnet"
+ ],
+ "articles": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/chto-delat-pri-boli-v-spine-v-domashnih-usloviyah",
+   "title": "Эффективное лечение боли в спине",
+   "image": {
+    "src": "{{B}}/image/cache/data/Posts/bol-v-spine/bol-v-spine-lechenie-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lechenija-boli-v-spine-vitafonom",
+   "title": "Методика лечения боли в спине Витафоном",
+   "image": {
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-back-pain-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/effektivnoe-lechenie-mezhpozvonochnoj-gryzhi",
+   "title": "Эффективное лечение межпозвонковой грыжи",
+   "image": {
+    "src": "{{B}}/image/cache/data/Posts/gryzha/griga-diska-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/nauchnaya_osnova/voprosi-vitafon",
+   "title": "Как выбрать аппарат?",
+   "image": {
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-vitafon5-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  }
+ ]
 }

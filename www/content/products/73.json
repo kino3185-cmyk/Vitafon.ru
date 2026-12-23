@@ -26,36 +26,6 @@
     "src": "{{B}}/image/tovary/manzheta-poyasnichno-grudnaya-s-vibrofonami-v1/manzheta-poyasnichno-grudnaya-s-vibrofonami-v1-foto-1-120.webp",
     "width": 120,
     "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/manzheta-poyasnichno-grudnaya-s-vibrofonami-v1/manzheta-poyasnichno-grudnaya-s-vibrofonami-v1-foto-2.webp",
-    "src": "{{B}}/image/tovary/manzheta-poyasnichno-grudnaya-s-vibrofonami-v1/manzheta-poyasnichno-grudnaya-s-vibrofonami-v1-foto-2-120.webp",
-    "width": 120,
-    "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/manzheta-poyasnichno-grudnaya-s-vibrofonami-v1/manzheta-poyasnichno-grudnaya-s-vibrofonami-v1-foto-3.webp",
-    "src": "{{B}}/image/tovary/manzheta-poyasnichno-grudnaya-s-vibrofonami-v1/manzheta-poyasnichno-grudnaya-s-vibrofonami-v1-foto-3-120.webp",
-    "width": 120,
-    "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/manzheta-poyasnichno-grudnaya-s-vibrofonami-v1/manzheta-poyasnichno-grudnaya-s-vibrofonami-v1-foto-4.webp",
-    "src": "{{B}}/image/tovary/manzheta-poyasnichno-grudnaya-s-vibrofonami-v1/manzheta-poyasnichno-grudnaya-s-vibrofonami-v1-foto-4-120.webp",
-    "width": 120,
-    "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/manzheta-poyasnichno-grudnaya-s-vibrofonami-v1/manzheta-poyasnichno-grudnaya-s-vibrofonami-v1-foto-5.webp",
-    "src": "{{B}}/image/tovary/manzheta-poyasnichno-grudnaya-s-vibrofonami-v1/manzheta-poyasnichno-grudnaya-s-vibrofonami-v1-foto-5-120.webp",
-    "width": 120,
-    "height": 120
-   },
-   {
-    "href": "{{B}}/image/tovary/manzheta-poyasnichno-grudnaya-s-vibrofonami-v1/manzheta-poyasnichno-grudnaya-s-vibrofonami-v1-foto-6.webp",
-    "src": "{{B}}/image/tovary/manzheta-poyasnichno-grudnaya-s-vibrofonami-v1/manzheta-poyasnichno-grudnaya-s-vibrofonami-v1-foto-6-120.webp",
-    "width": 120,
-    "height": 120
    }
   ]
  },
@@ -127,5 +97,48 @@
  "reviews_pages": {
   "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",
   "2": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n"
- }
+ },
+ "documents": [
+  "ru-vitafon-5",
+  "deklaraciya-vitafon-5",
+  "zaklyuchenie-manzhety"
+ ],
+ "articles": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-mezhpozvonochnoj-gryzhi-vitafonom",
+   "title": "Методика лечения межпозвонковой грыжи Витафоном",
+   "image": {
+    "src": "{{B}}/image/cache/data/Posts/gryzha/article-method-of-treatment-grizha-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/effektivnoe-lechenie-mezhpozvonochnoj-gryzhi",
+   "title": "Эффективное лечение межпозвонковой грыжи",
+   "image": {
+    "src": "{{B}}/image/cache/data/Posts/gryzha/griga-diska-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lechenija-boli-v-spine-vitafonom",
+   "title": "Методика лечения боли в спине Витафоном",
+   "image": {
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-back-pain-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/chto-delat-pri-boli-v-spine-v-domashnih-usloviyah",
+   "title": "Эффективное лечение боли в спине",
+   "image": {
+    "src": "{{B}}/image/cache/data/Posts/bol-v-spine/bol-v-spine-lechenie-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  }
+ ]
 }

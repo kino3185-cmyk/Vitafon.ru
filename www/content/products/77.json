@@ -121,5 +121,46 @@
  "reviews_pages": {
   "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",
   "3": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n"
- }
+ },
+ "documents": [
+  "rukovodstvo-urologicheskaya"
+ ],
+ "articles": [
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-adenomy-prostaty-dgpzh-vitafonom",
+   "title": "Методика лечения аденомы простаты Витафоном",
+   "image": {
+    "src": "{{B}}/image/cache/data/Posts/adenoma/article-lechenie-ademoni-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/metodika-lecheniya-prostatita-vitafonom",
+   "title": "Методика лечения простатита Витафоном",
+   "image": {
+    "src": "{{B}}/image/cache/data/Posts/prostatit/article-lechenie-prostatita-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/chto-delat-pri-prostatite-v-domashnih-usloviyah",
+   "title": "Эффективное лечение простатита в домашних условиях",
+   "image": {
+    "src": "{{B}}/image/cache/data/Posts/prostatit/prostatitis-kak-lechit-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/ehffektivnoe-lechenie-adenomy-prostaty",
+   "title": "Эффективное лечение аденомы простаты (ДГПЖ) в домашних условиях",
+   "image": {
+    "src": "{{B}}/image/cache/data/Posts/adenoma/article-adenoma-prostati-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  }
+ ]
 }

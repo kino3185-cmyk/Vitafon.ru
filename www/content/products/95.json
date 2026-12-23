@@ -90,5 +90,44 @@
  "reviews_pages": {
   "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",
   "5": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n"
- }
+ },
+ "documents": [],
+ "articles": [
+  {
+   "href": "{{B}}/nauchnaya_osnova/issledovaniya-po-vibroakusticheskoj-terapii",
+   "title": "Исследования и литература по виброакустической терапии (фонированию)",
+   "image": {
+    "src": "{{B}}/image/cache/data/Posts/issledovania-po-vibroacousctic-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/gipertonicheskaya-bolezn-gipertoniya-chto-ehto-takoe-prichiny",
+   "title": "Причины и последствия гипертонии (гипертонической болезни)",
+   "image": {
+    "src": "{{B}}/image/cache/data/Posts/gipertoniya/prichini-posledstvia-gipertonii-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/gipertoniya-lechenie-narodnymi-sredstvami-v-domashnih-usloviyah",
+   "title": "Лечение гипертонии народными средствами в домашних условиях",
+   "image": {
+    "src": "{{B}}/image/cache/catalog/articles/immunitet-davlenie-naroda-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  },
+  {
+   "href": "{{B}}/lechenie-zabolevanij/lechenie-i-profilaktika-prolezhnej",
+   "title": "Профилактика пролежней у лежачих больных",
+   "image": {
+    "src": "{{B}}/image/cache/data/Posts/prolezhni/article-prolegni-kak-lechit-480x360-cover.webp",
+    "width": 480,
+    "height": 360
+   }
+  }
+ ]
 }
