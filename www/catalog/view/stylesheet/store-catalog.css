@@ -612,7 +612,7 @@ html[data-theme="dark"] #product-category.imm-store {
     grid-template-columns: 112px minmax(0, 1fr);
     align-items: start;
   }
-  #product-category .imm-store-article__media { aspect-ratio: 1; }
+  #product-category .imm-store-article__media { aspect-ratio: 4 / 3; }
 }
 @media (prefers-reduced-motion: reduce) {
   #product-category .imm-store-quiz__link svg { transition: none; }

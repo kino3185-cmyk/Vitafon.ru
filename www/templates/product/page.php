@@ -125,7 +125,7 @@ $name_size = $name_len > 62 ? ' imm-product__title--xs' : ($name_len > 44 ? ' im
 </div>
 <div class="imm-product__tab-panels">
 <div class="imm-product__panel is-active" id="tab-description" role="tabpanel">
-<div class="imm-product__description"><?= $p['description'] ?></div>
+<div class="imm-product__description"><?= preg_replace('/text-align:\s*justify;?/i', '', $p['description']) ?></div>
 </div>
 <?php if ($spec): ?>
 <div class="imm-product__panel" hidden="" id="tab-specification" role="tabpanel">

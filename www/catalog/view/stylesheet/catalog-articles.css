@@ -167,6 +167,7 @@ main.content-container:has(#imm-catalog) {
 }
 .imm-catalog__search button:hover { color: var(--imm-cat-accent); }
 .imm-catalog__sort span { display: none; }
+.imm-catalog__sort { --imm-sort-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8' fill='none'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%238f887d' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); }
 .imm-catalog__sort select {
   padding: 0 42px 0 14px;
   letter-spacing: 0;
@@ -175,7 +176,7 @@ main.content-container:has(#imm-catalog) {
   appearance: none;
   -webkit-appearance: none;
   -moz-appearance: none;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8' fill='none'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%238f887d' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-image: var(--imm-sort-arrow);
   background-repeat: no-repeat;
   background-position: right 14px center;
   background-size: 12px 8px;
@@ -570,9 +571,13 @@ html[data-theme="dark"] .imm-catalog__search input:focus,
 html[data-theme="dark"] .imm-catalog__search button,
 html[data-theme="dark"] .imm-catalog__sort select,
 html[data-theme="dark"] .imm-catalog__sort select:focus {
-  background: transparent !important;
+  background-color: transparent !important;
   color: #f2f1ed;
   box-shadow: none;
+}
+/* сброс фона в темной теме убирает и стрелку, возвращаем ее */
+html[data-theme="dark"] .imm-catalog__sort select {
+  background: transparent var(--imm-sort-arrow) no-repeat right 14px center / 12px 8px !important;
 }
 html[data-theme="dark"] .imm-catalog__card:hover .imm-catalog__card-title,
 html[data-theme="dark"] .imm-catalog__card:focus-visible .imm-catalog__card-title {

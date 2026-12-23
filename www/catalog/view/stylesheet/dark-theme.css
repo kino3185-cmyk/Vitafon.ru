@@ -1309,3 +1309,8 @@ html[data-theme="dark"] #information-information .imm-license-page * {
   -webkit-text-stroke: 0 !important;
   text-shadow: none !important;
 }
+
+/* жирная часть ссылки в описании товара того же цвета, что и сама ссылка */
+html[data-theme="dark"] #product-info .imm-product__description a :is(strong, b, span, em) {
+  color: inherit !important;
+}

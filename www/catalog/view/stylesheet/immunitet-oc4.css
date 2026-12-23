@@ -1038,7 +1038,7 @@ footer,
   border-left: 1px solid #cfcac1;
 }
 .imm-footer__column .imm-footer__subsections a { font-size: 16px; }
-.imm-footer__column li { margin: 0; }
+.imm-footer__column li { margin: 0; padding: 0; }
 .imm-footer__column a,
 .imm-footer__settings,
 .imm-footer__callback {
@@ -1070,14 +1070,14 @@ footer,
   font-size: 14px;
   line-height: 1.55;
 }
-.imm-footer__column address a { font-family: Arial, sans-serif; font-size: 14px; }
+.imm-footer__column address a { font-family: TildaSans, Arial, sans-serif; font-size: 16px; }
 /* п. 71: "Задать вопрос" и "Заказать обратный звонок" кнопками, как "Перезвоните мне" в шапке */
 .imm-footer__callback {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   min-height: 44px;
-  margin: 0 0 10px;
+  margin: 0 8px 10px 0;
   padding: 0 20px;
   border: 1px solid currentColor;
   border-radius: 999px;
@@ -1088,7 +1088,7 @@ footer,
   text-align: center;
   cursor: pointer;
 }
-.imm-footer__callback + .imm-footer__callback { margin-bottom: 0; }
+.imm-footer__callback + .imm-footer__callback { margin-right: 0; margin-bottom: 0; }
 /* 768-1023px: колонка контактов узкая, кнопка помещается в одну строку */
 @media (min-width: 768px) and (max-width: 1023px) {
   .imm-footer__callback { padding: 0 14px; letter-spacing: .02em; }
@@ -4871,6 +4871,12 @@ html[data-theme="dark"] .mmr-head-right > .mmr-callback:focus-visible {
   height: 100%;
   max-width: none;
   margin: 0;
+  object-fit: cover;
+}
+/* общие поля картинок статьи и описания товара заданы через !important,
+   на превью видео они давали черную полосу сверху */
+:is(#cms-blog, #product-info) .imm-video .imm-video__play img {
+  margin: 0 !important;
   object-fit: cover;
 }
 .imm-video__icon {
