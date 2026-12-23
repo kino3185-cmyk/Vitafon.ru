@@ -1,0 +1,1459 @@
+{
+ "source": "Описания товаров content/products/N.json: раздел \"Основные показания к применению\", фразы о предпочтительности, таблица \"Характеристики\". Собрано tools/data/build_apparaty_filter.py",
+ "products": {
+  "vitafon": {
+   "id": 68,
+   "name": "Витафон"
+  },
+  "vitafon-t": {
+   "id": 66,
+   "name": "Витафон-Т"
+  },
+  "vitafon-ik": {
+   "id": 67,
+   "name": "Витафон-ИК"
+  },
+  "vitafon-5": {
+   "id": 49,
+   "name": "Витафон-5 (стандартная комплектация)"
+  },
+  "vitafon-5-gryzha": {
+   "id": 108,
+   "name": "Комплект Витафон-5 для межпозвонковой грыжи"
+  },
+  "vitafon-5-koleno": {
+   "id": 113,
+   "name": "Комплект Витафон-5 для коленного сустава"
+  },
+  "vitafon-5-full": {
+   "id": 102,
+   "name": "Витафон-5 (расширенная комплектация)"
+  },
+  "vitafon-2-vibro": {
+   "id": 107,
+   "name": "Витафон-2 (виброакустический комплект)"
+  },
+  "vitafon-2": {
+   "id": 65,
+   "name": "Витафон-2 (стандартная комплектация)"
+  },
+  "vitafon-2-full": {
+   "id": 103,
+   "name": "Витафон-2 (расширенная комплектация)"
+  },
+  "vitafon-5-standart-polumatrac-orpo": {
+   "id": 106,
+   "name": "Витафон-5 (стандартная комплектация) + виброакустический корсет"
+  },
+  "vitafon-5-full-polumatrac-orpo": {
+   "id": 112,
+   "name": "Витафон-5 (расширенная комплектация) + виброакустический корсет"
+  },
+  "vitafon-5-bazovyj-matrac-orpo": {
+   "id": 101,
+   "name": "Витафон-5 (стандартная комплектация) + Матрац ОРПО"
+  },
+  "vitafon-5-rasshir-matrac-orpo": {
+   "id": 104,
+   "name": "Витафон-5 (расширенная комплектация) + Матрац ОРПО"
+  }
+ },
+ "features": {
+  "vitafon": [
+   "vibro"
+  ],
+  "vitafon-t": [
+   "vibro",
+   "timer"
+  ],
+  "vitafon-ik": [
+   "vibro",
+   "infrared"
+  ],
+  "vitafon-5": [
+   "vibro",
+   "timer",
+   "battery"
+  ],
+  "vitafon-5-gryzha": [
+   "vibro",
+   "timer",
+   "battery"
+  ],
+  "vitafon-5-koleno": [
+   "vibro",
+   "timer",
+   "battery"
+  ],
+  "vitafon-5-full": [
+   "vibro",
+   "timer",
+   "battery"
+  ],
+  "vitafon-2-vibro": [
+   "vibro",
+   "timer"
+  ],
+  "vitafon-2": [
+   "vibro",
+   "infrared",
+   "timer"
+  ],
+  "vitafon-2-full": [
+   "vibro",
+   "infrared",
+   "timer"
+  ],
+  "vitafon-5-standart-polumatrac-orpo": [
+   "vibro",
+   "timer",
+   "battery"
+  ],
+  "vitafon-5-full-polumatrac-orpo": [
+   "vibro",
+   "timer",
+   "battery"
+  ],
+  "vitafon-5-bazovyj-matrac-orpo": [
+   "vibro",
+   "timer",
+   "battery"
+  ],
+  "vitafon-5-rasshir-matrac-orpo": [
+   "vibro",
+   "timer",
+   "battery"
+  ]
+ },
+ "groups": [
+  {
+   "title": "Позвоночник и суставы",
+   "items": [
+    {
+     "id": "osteohondroz",
+     "label": "Остеохондроз, радикулит",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-ik",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ],
+     "best": [
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ],
+     "note": "При распространенном остеохондрозе предпочтительнее Витафон-2 в расширенной комплектации.",
+     "remarks": [
+      {
+       "devices": [
+        "vitafon-2-vibro",
+        "vitafon-2"
+       ],
+       "text": "лечение распространенного остеохондроза осуществляется с использованием виброакустического матраца, поставляется в расширенной комплектации аппарата либо дополнительно"
+      }
+     ]
+    },
+    {
+     "id": "mezhpozvonochnaya-gryzha",
+     "label": "Межпозвоночная грыжа",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ],
+     "best": [
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "skolioz",
+     "label": "Сколиоз",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full"
+     ]
+    },
+    {
+     "id": "bol-v-spine",
+     "label": "Боль в спине",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ],
+     "best": [
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "artroz-artrit",
+     "label": "Артроз, артрит",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-ik",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ],
+     "best": [
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "menisk",
+     "label": "Повреждения мениска",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "revmatoidnyj-poliartrit",
+     "label": "Ревматоидный полиартрит",
+     "devices": [
+      "vitafon-ik"
+     ]
+    },
+    {
+     "id": "pyatochnaya-shpora",
+     "label": "Пяточная шпора",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ],
+     "best": [
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "podagra",
+     "label": "Подагра",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Мужское здоровье",
+   "items": [
+    {
+     "id": "adenoma-prostaty",
+     "label": "Аденома простаты (ДГПЖ)",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ],
+     "best": [
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "prostatit",
+     "label": "Простатит",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-ik",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ],
+     "best": [
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "potenciya",
+     "label": "Импотенция, улучшение потенции",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "prezhdevremennaya-eyakulyaciya",
+     "label": "Преждевременная эякуляция",
+     "devices": [
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "besplodie-u-muzhchin",
+     "label": "Бесплодие у мужчин",
+     "devices": [
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Женское здоровье",
+   "items": [
+    {
+     "id": "boleznennye-menstruacii",
+     "label": "Болезненные менструации",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "narushenie-cikla",
+     "label": "Нарушение менструального цикла",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "seroznyj-mastit",
+     "label": "Серозный мастит",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "laktostaz",
+     "label": "Лактостаз",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "laktaciya",
+     "label": "Улучшение лактации",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "besplodie-u-zhenshchin",
+     "label": "Бесплодие у женщин",
+     "devices": [
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Урология",
+   "items": [
+    {
+     "id": "pochechnaya-nedostatochnost",
+     "label": "Почечная недостаточность",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "pielonefrit",
+     "label": "Пиелонефрит",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-ik",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "cistit",
+     "label": "Цистит",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-ik",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "nederzhanie-mochi",
+     "label": "Недержание мочи у взрослых",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full"
+     ]
+    },
+    {
+     "id": "enurez",
+     "label": "Энурез и энкопрез",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Желудок и кишечник",
+   "items": [
+    {
+     "id": "gastrit",
+     "label": "Хронический гастрит",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "duodenit",
+     "label": "Дуоденит",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "zapor",
+     "label": "Запор",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "gemorroj",
+     "label": "Геморрой",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "disbakterioz",
+     "label": "Дисбактериоз",
+     "devices": [
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "koliki",
+     "label": "Колики",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Сердце и сосуды",
+   "items": [
+    {
+     "id": "gipertoniya",
+     "label": "Гипертония",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "stenokardiya",
+     "label": "Стенокардия, ишемическая болезнь сердца",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "posledstviya-insulta",
+     "label": "Последствия инсульта",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "aritmiya",
+     "label": "Аритмия",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "varikoz",
+     "label": "Варикоз",
+     "devices": [
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "troficheskie-yazvy",
+     "label": "Трофические язвы",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-ik",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "vegetososudistaya-distoniya",
+     "label": "Вегетососудистая дистония",
+     "devices": [
+      "vitafon-ik",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full"
+     ],
+     "remarks": [
+      {
+       "devices": [
+        "vitafon-ik"
+       ],
+       "text": "лечение с использованием инфракрасного излучателя (термофона)"
+      }
+     ]
+    },
+    {
+     "id": "diabeticheskaya-angiopatiya",
+     "label": "Диабетическая ангиопатия",
+     "devices": [
+      "vitafon-ik",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full"
+     ],
+     "remarks": [
+      {
+       "devices": [
+        "vitafon-ik"
+       ],
+       "text": "лечение с использованием инфракрасного излучателя (термофона)"
+      },
+      {
+       "devices": [
+        "vitafon-2-vibro"
+       ],
+       "text": "с использованием инфракрасного излучателя, приобретается дополнительно"
+      }
+     ]
+    },
+    {
+     "id": "limfostaz",
+     "label": "Лимфостаз ног",
+     "devices": [
+      "vitafon-ik",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full"
+     ],
+     "remarks": [
+      {
+       "devices": [
+        "vitafon-ik"
+       ],
+       "text": "лечение с использованием инфракрасного излучателя (термофона)"
+      },
+      {
+       "devices": [
+        "vitafon-2-vibro"
+       ],
+       "text": "с использованием инфракрасного излучателя, приобретается дополнительно"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Простуда, ОРВИ",
+   "items": [
+    {
+     "id": "gajmorit",
+     "label": "Гайморит",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-ik",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "rinit",
+     "label": "Ринит (насморк)",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-ik",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "tonzillit",
+     "label": "Тонзиллит (ангина)",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-ik",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "bronhit",
+     "label": "Бронхит",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-ik",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "traheit",
+     "label": "Трахеит",
+     "devices": [
+      "vitafon-ik",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full"
+     ],
+     "remarks": [
+      {
+       "devices": [
+        "vitafon-ik"
+       ],
+       "text": "лечение с использованием инфракрасного излучателя (термофона)"
+      },
+      {
+       "devices": [
+        "vitafon-2-vibro"
+       ],
+       "text": "с использованием инфракрасного излучателя, приобретается дополнительно"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Травмы",
+   "items": [
+    {
+     "id": "perelomy",
+     "label": "Переломы конечностей и ребер",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-ik",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "kompressionnyj-perelom",
+     "label": "Компрессионный перелом позвоночника",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "rana",
+     "label": "Рана, послеоперационный шов",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "ozhog",
+     "label": "Ожог",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ],
+     "note": "При ожогах большой площади предпочтительнее Витафон-2 в расширенной комплектации.",
+     "remarks": [
+      {
+       "devices": [
+        "vitafon-2-vibro",
+        "vitafon-2"
+       ],
+       "text": "лечение ожога большой площади осуществляется с использованием виброакустического матраца, поставляется в расширенной комплектации аппарата либо дополнительно"
+      }
+     ]
+    },
+    {
+     "id": "ushib",
+     "label": "Ушиб, гематома",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "vyvih",
+     "label": "Вывих, растяжение",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "otmorozhenie",
+     "label": "Отморожение конечностей",
+     "devices": [
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Глаза, зубы, уши",
+   "items": [
+    {
+     "id": "glaukoma-katarakta",
+     "label": "Глаукома и катаракта",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "blizorukost",
+     "label": "Близорукость и дальнозоркость",
+     "devices": [
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "zubnaya-bol",
+     "label": "Зубная боль",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "gingivit-parodontit",
+     "label": "Гингивит, пародонтит",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "karies",
+     "label": "Кариес",
+     "devices": [
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "stomatit",
+     "label": "Стоматит",
+     "devices": [
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "tugouhost",
+     "label": "Нейросенсорная тугоухость",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "otit",
+     "label": "Отит",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-ik",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Другие заболевания",
+   "items": [
+    {
+     "id": "saharnyj-diabet",
+     "label": "Сахарный диабет",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "gepatit",
+     "label": "Хронический гепатит",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-ik",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ],
+     "remarks": [
+      {
+       "devices": [
+        "vitafon-2-vibro",
+        "vitafon-2"
+       ],
+       "text": "лечение возможно в том числе с использованием одиночного виброфона с повышенной амплитудой микровибрации, поставляется в расширенной комплектации аппарата либо дополнительно"
+      }
+     ]
+    },
+    {
+     "id": "allergiya",
+     "label": "Аллергия",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ]
+    },
+    {
+     "id": "prolezhni",
+     "label": "Пролежни со стороны спины",
+     "devices": [
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ],
+     "best": [
+      "vitafon-2-full"
+     ],
+     "remarks": [
+      {
+       "devices": [
+        "vitafon-2-vibro",
+        "vitafon-2"
+       ],
+       "text": "лечение с использованием виброакустического матраца, поставляется в расширенной комплектации аппарата либо дополнительно"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

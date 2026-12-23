@@ -14,5 +14,17 @@
 <link href="<?= B ?>/image/catalog/immunitet-favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="<?= B ?>/image/catalog/immunitet-favicon-180.png" rel="icon" sizes="180x180" type="image/png"/>
 <link href="<?= B ?>/image/catalog/immunitet-favicon.svg" rel="icon" type="image/svg+xml"/>
-<link href="<?= B ?>/catalog/view/stylesheet/store-editorial.css" media="screen" rel="stylesheet" type="text/css"/><link href="<?= B ?>/catalog/view/stylesheet/catalog-articles.css" media="screen" rel="stylesheet" type="text/css"/><link href="<?= B ?>/catalog/view/stylesheet/imm-commerce.css" media="screen" rel="stylesheet" type="text/css"/> <link href="<?= B ?>/catalog/view/stylesheet/dark-theme.css" rel="stylesheet"/>
-<script src="<?= B ?>/catalog/view/javascript/store-filters.js" type="text/javascript"></script><script defer src="<?= B ?>/catalog/view/javascript/store-local.js"></script><script src="<?= B ?>/catalog/view/javascript/imm-commerce.js" type="text/javascript"></script><script src="<?= B ?>/catalog/view/javascript/quiz-preview.js" type="text/javascript"></script>
+<link href="<?= B ?>/catalog/view/stylesheet/store-editorial.css" media="screen" rel="stylesheet" type="text/css"/><link href="<?= B ?>/catalog/view/stylesheet/catalog-articles.css" media="screen" rel="stylesheet" type="text/css"/><link href="<?= B ?>/catalog/view/stylesheet/imm-commerce.css" media="screen" rel="stylesheet" type="text/css"/> <link href="<?= B ?>/catalog/view/stylesheet/dark-theme.css" rel="stylesheet"/><link href="<?= B ?>/catalog/view/stylesheet/store-catalog.css" media="screen" rel="stylesheet"/>
+<script defer src="<?= B ?>/catalog/view/javascript/store-local.js"></script><script defer src="<?= B ?>/catalog/view/javascript/store-filters.js"></script><script src="<?= B ?>/catalog/view/javascript/imm-commerce.js" type="text/javascript"></script>
+<?php
+// фильтр по заболеванию в каталоге аппаратов (ТЗ, п. 78): связь из описаний товаров,
+// файл собирает tools/data/build_apparaty_filter.py
+if (basename((string) parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH)) === 'apparaty-vitafon') {
+    $filter = json_decode((string) file_get_contents(ROOT . '/content/apparaty-filter.json'), true);
+    if ($filter) {
+        echo '<script id="imm-store-filter-data" type="application/json">'
+            . json_encode(array('groups' => $filter['groups'], 'features' => $filter['features']), JSON_UNESCAPED_UNICODE | JSON_HEX_TAG)
+            . "</script>\n";
+    }
+}
+?>

@@ -876,137 +876,6 @@ html[data-theme="dark"] .imm-product-review-original__body {
   display: none !important;
 }
 
-/* Category quiz CTA — same star/oval frame as article sidebar. */
-/* Compact quiz star — same size/shape as article sidebar. */
-#product-category .imm-store__hero > .imm-quiz-star.imm-store__quiz {
-  position: relative;
-  display: grid;
-  place-items: center;
-  width: min(100%, 280px);
-  aspect-ratio: 200 / 140;
-  height: auto;
-  min-height: 0;
-  margin: 22px 0 0;
-  color: #c9c4bb;
-  isolation: isolate;
-  transition: color .18s ease;
-}
-#product-category .imm-store__hero > .imm-quiz-star.imm-store__quiz > .imm-quiz-star__frame,
-#product-category .imm-store__hero > .imm-quiz-star.imm-store__quiz > .imm-quiz-preview--sidebar {
-  transition: transform .45s ease;
-  transform-origin: center center;
-}
-#product-category .imm-store__hero > .imm-quiz-star.imm-store__quiz > .imm-quiz-star__frame {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-  z-index: 0;
-  overflow: visible;
-  color: inherit;
-}
-#product-category .imm-store__hero > .imm-quiz-star.imm-store__quiz > .imm-quiz-star__frame path {
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.25;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  vector-effect: non-scaling-stroke;
-}
-#product-category .imm-store__hero .imm-quiz-star .imm-quiz-preview--sidebar {
-  position: relative;
-  z-index: 1;
-  width: 72% !important;
-  height: auto !important;
-  min-height: 0 !important;
-  margin: 0 !important;
-  padding: 8px 10px !important;
-  box-sizing: border-box;
-  display: flex !important;
-  flex-direction: column !important;
-  align-items: center !important;
-  justify-content: center !important;
-  gap: 10px !important;
-  overflow: visible;
-  border: 0 !important;
-  border-top: 0 !important;
-  border-radius: 0 !important;
-  outline: 0 !important;
-  background: transparent !important;
-  box-shadow: none !important;
-  clip-path: none !important;
-  text-align: center !important;
-  text-decoration: none !important;
-  color: #1a1714 !important;
-}
-#product-category .imm-store__hero .imm-quiz-star .imm-quiz-preview--sidebar .imm-quiz-preview__eyebrow {
-  display: none !important;
-}
-#product-category .imm-store__hero .imm-quiz-star .imm-quiz-preview--sidebar .imm-quiz-preview__title,
-#product-category .imm-store__hero .imm-quiz-star .imm-quiz-preview--sidebar .imm-quiz-preview__title:visited {
-  display: block !important;
-  max-width: 16ch;
-  margin: 0 auto !important;
-  color: #1a1714 !important;
-  font: 500 clamp(18px, 1.7vw, 22px)/1.12 var(--imm-font-heading) !important;
-  letter-spacing: var(--imm-heading-tracking) !important;
-  text-align: center !important;
-  text-decoration: none !important;
-  text-wrap: balance;
-  transition: color .18s ease;
-}
-#product-category .imm-store__hero .imm-quiz-star .imm-quiz-preview--sidebar .imm-quiz-preview__action {
-  position: relative;
-  display: inline-flex !important;
-  align-items: center;
-  justify-content: center !important;
-  align-self: center !important;
-  width: auto !important;
-  margin: 0 auto !important;
-  padding: 8px 0 !important;
-  color: #1a1714 !important;
-  font: 600 14px/1.3 TildaSans, "Tilda Sans", "Segoe UI", system-ui, sans-serif !important;
-  letter-spacing: .03em !important;
-  text-transform: uppercase !important;
-}
-#product-category .imm-store__hero .imm-quiz-star .imm-quiz-preview--sidebar .imm-quiz-preview__action::after {
-  content: "" !important;
-  display: none !important;
-}
-#product-category .imm-store__hero > .imm-quiz-star.imm-store__quiz:hover,
-#product-category .imm-store__hero > .imm-quiz-star.imm-store__quiz:focus-within {
-  color: #1a1714;
-}
-#product-category .imm-store__hero > .imm-quiz-star.imm-store__quiz:hover > .imm-quiz-star__frame,
-#product-category .imm-store__hero > .imm-quiz-star.imm-store__quiz:focus-within > .imm-quiz-star__frame,
-#product-category .imm-store__hero > .imm-quiz-star.imm-store__quiz:hover > .imm-quiz-preview--sidebar,
-#product-category .imm-store__hero > .imm-quiz-star.imm-store__quiz:focus-within > .imm-quiz-preview--sidebar {
-  transform: rotate(-1.5deg) scale(1.015);
-}
-#product-category .imm-store__hero > .imm-quiz-star.imm-store__quiz:hover .imm-quiz-preview--sidebar .imm-quiz-preview__title,
-#product-category .imm-store__hero > .imm-quiz-star.imm-store__quiz:focus-within .imm-quiz-preview--sidebar .imm-quiz-preview__title,
-#product-category .imm-store__hero > .imm-quiz-star.imm-store__quiz:hover .imm-quiz-preview--sidebar .imm-quiz-preview__title:visited,
-#product-category .imm-store__hero > .imm-quiz-star.imm-store__quiz:focus-within .imm-quiz-preview--sidebar .imm-quiz-preview__title:visited {
-  color: #b62532 !important;
-}
-html[data-theme="dark"] #product-category .imm-store__hero > .imm-quiz-star.imm-store__quiz {
-  color: #5a616a;
-}
-html[data-theme="dark"] #product-category .imm-store__hero > .imm-quiz-star.imm-store__quiz:hover,
-html[data-theme="dark"] #product-category .imm-store__hero > .imm-quiz-star.imm-store__quiz:focus-within {
-  color: #f2f1ed;
-}
-html[data-theme="dark"] #product-category .imm-store__hero .imm-quiz-star .imm-quiz-preview--sidebar,
-html[data-theme="dark"] #product-category .imm-store__hero .imm-quiz-star .imm-quiz-preview--sidebar .imm-quiz-preview__title,
-html[data-theme="dark"] #product-category .imm-store__hero .imm-quiz-star .imm-quiz-preview--sidebar .imm-quiz-preview__title:visited,
-html[data-theme="dark"] #product-category .imm-store__hero .imm-quiz-star .imm-quiz-preview--sidebar .imm-quiz-preview__action {
-  color: #f2f1ed !important;
-}
-html[data-theme="dark"] #product-category .imm-store__hero > .imm-quiz-star.imm-store__quiz:hover .imm-quiz-preview--sidebar .imm-quiz-preview__title,
-html[data-theme="dark"] #product-category .imm-store__hero > .imm-quiz-star.imm-store__quiz:focus-within .imm-quiz-preview--sidebar .imm-quiz-preview__title {
-  color: #ff8b90 !important;
-}
 .imm-product-review-write__title {
   margin:0 0 8px;
   font-family: var(--imm-font-heading);
@@ -2446,9 +2315,6 @@ html[data-theme="dark"] .imm-product__reviews-link:hover {
   border: 0;
   text-align: center;
 }
-#product-category .imm-store__hero:has(> .imm-store__quiz) {
-  grid-template-columns: minmax(0, 1fr) 280px;
-}
 #product-category .imm-store__eyebrow { display: none; }
 #product-category .imm-store__hero h1 {
   grid-column: 1 / -1;
@@ -2475,7 +2341,7 @@ html[data-theme="dark"] .imm-product__reviews-link:hover {
   line-height: 1.55;
   text-align: left;
 }
-#product-category .imm-store__hero:not(:has(> .imm-store__quiz)) .imm-store__description {
+#product-category .imm-store__hero .imm-store__description {
   grid-column: 1 / -1;
 }
 #product-category .imm-store__description :is(p, h2, h3, h4, ul) {
@@ -2485,26 +2351,6 @@ html[data-theme="dark"] .imm-product__reviews-link:hover {
   text-align: inherit;
 }
 #product-category .imm-store__description :is(p, h2, h3, h4, ul):last-child { margin-bottom: 0; }
-#product-category .imm-store__hero > .imm-quiz-star.imm-store__quiz {
-  grid-column: 2;
-  margin: 22px 0 0;
-  justify-self: end;
-}
-@media (max-width: 899px) {
-  #product-category .imm-store__hero,
-  #product-category .imm-store__hero:has(> .imm-store__quiz) {
-    grid-template-columns: minmax(0, 1fr);
-  }
-  #product-category .imm-store__description,
-  #product-category .imm-store__hero > .imm-quiz-star.imm-store__quiz {
-    grid-column: 1;
-  }
-  #product-category .imm-store__hero > .imm-quiz-star.imm-store__quiz {
-    margin-left: auto;
-    margin-right: auto;
-    justify-self: center;
-  }
-}
 
 /* Section index — always open catalog navigation */
 #product-category .imm-section-index.container {

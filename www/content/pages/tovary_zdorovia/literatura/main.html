@@ -28,14 +28,16 @@
 </nav>
 </div>
 </section>
-<form action="{{B}}/tovary_zdorovia/literatura" class="imm-store-filter imm-store-filter--price-only" data-store-filter="" method="get">
-<input name="sort" type="hidden" value="p.sort_order"/>
-<input name="order" type="hidden" value="ASC"/>
-<input name="limit" type="hidden" value="48"/>
-<input name="search" type="hidden" value=""/>
-<div class="imm-store-filter__body">
+<div class="imm-store__shop">
+<aside aria-label="Фильтр товаров" class="imm-store__aside">
+<form action="{{B}}/tovary_zdorovia/literatura" class="imm-store-filter" data-store-filter="" method="get">
+<button aria-controls="imm-store-filter-body" aria-expanded="false" class="imm-store-filter__toggle" data-store-filter-toggle="" type="button">
+<svg aria-hidden="true" fill="none" focusable="false" height="16" stroke="currentColor" stroke-linecap="round" stroke-width="1.6" viewBox="0 0 18 16" width="18"><path d="M1 4h8.6M14.4 4H17M1 12h2.6M8.4 12H17"/><circle cx="12" cy="4" r="2.4"/><circle cx="6" cy="12" r="2.4"/></svg>
+<span>Фильтр</span><span class="imm-store-filter__count" data-store-filter-count="" hidden=""></span>
+</button>
+<div class="imm-store-filter__body" id="imm-store-filter-body">
 <div class="imm-store-filter__group imm-store-filter__group--price">
-<span class="imm-store-filter__label">Цена</span>
+<span class="imm-store-filter__label">Цена, ₽</span>
 <div class="imm-store-filter__numbers">
 <label><span class="visually-hidden">Цена от</span><input autocomplete="off" data-price-input="min" inputmode="numeric" max="300" min="100" name="price_min" pattern="[0-9]*" step="1" type="number" value="100"/></label>
 <span aria-hidden="true">—</span>
@@ -47,10 +49,14 @@
 <input aria-label="Максимальная цена" data-price-range="max" max="300" min="100" step="1" type="range" value="300"/>
 </div>
 </div>
-<div class="imm-store-filter__actions"><a class="imm-store-filter__reset" href="{{B}}/tovary_zdorovia/literatura">Сбросить</a></div>
-</div>
+<div class="imm-store-filter__actions">
+<a class="imm-store-filter__reset" data-store-filter-reset="" href="{{B}}/tovary_zdorovia/literatura">Сбросить фильтр</a>
 <span aria-live="polite" class="imm-store-filter__status" data-store-filter-status=""></span>
+</div>
+</div>
 </form>
+</aside>
+<div class="imm-store__shop-main">
 <div class="imm-store__controls">
 <div class="imm-store__search">
 <input autocomplete="off" id="input-store-search" name="search" placeholder="Поиск по товарам" type="text" value=""/>
@@ -83,6 +89,9 @@
 <noscript><div class="imm-store__pagination"></div></noscript>
 </div>
 </section>
+</div>
+</div>
+{{part:store/maker}}
 </div>
 </div>
 </main>

@@ -7,16 +7,8 @@
 <h1>Медицинские аппараты Витафон</h1>
 <div class="imm-store__description"><p style="text-align: justify;">
 <span style="font-size:18px; font-family:trebuchet ms,helvetica,sans-serif;"><strong>Аппараты Витафон</strong> - это медицинские аппараты, позволяющие восстановить дефицит биологической микровибрации мышечных тканей организма. Аппараты используются для повышения иммунитета, активизации восстановительных процессов в организме, усиления капиллярного крово- и лимфотока, а также восстановления обмена веществ.</span></p></div>
-<div class="imm-quiz-star imm-store__quiz">
-<svg aria-hidden="true" class="imm-quiz-star__frame" focusable="false" viewbox="0 0 200 140">
-<path d="M96.63 12.78Q100.00 8.56 103.55 12.23L112.57 21.57Q116.12 25.25 120.70 24.01L132.38 20.86Q136.97 19.62 137.57 23.20L139.11 32.32Q139.71 35.90 146.44 34.70L163.57 31.66Q170.30 30.47 168.54 34.53L164.05 44.85Q162.28 48.91 165.94 50.92L175.25 56.04Q178.91 58.05 175.20 60.85L165.74 67.96Q162.03 70.75 167.29 73.67L180.67 81.09Q185.93 84.00 180.31 85.19L165.99 88.20Q160.37 89.38 161.84 92.84L165.60 101.64Q167.08 105.10 161.31 104.92L146.62 104.48Q140.85 104.30 140.46 109.25L139.47 121.85Q139.08 126.80 133.58 124.36L119.58 118.16Q114.08 115.73 110.88 117.92L102.75 123.49Q99.55 125.68 96.74 122.65L89.59 114.95Q86.77 111.92 81.46 114.85L67.94 122.30Q62.63 125.22 61.60 121.02L58.98 110.31Q57.94 106.10 52.64 105.83L39.14 105.13Q33.84 104.86 35.25 101.32L38.85 92.33Q40.27 88.79 33.85 87.70L17.52 84.92Q11.11 83.82 15.36 80.95L26.19 73.64Q30.45 70.76 28.56 68.10L23.75 61.32Q21.85 58.66 26.95 57.16L39.93 53.34Q45.03 51.84 42.30 47.49L35.33 36.44Q32.60 32.10 38.42 32.54L53.23 33.67Q59.05 34.12 59.80 30.50L61.70 21.29Q62.44 17.67 67.33 19.89L79.78 25.53Q84.67 27.75 88.04 23.53Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25" vector-effect="non-scaling-stroke"></path>
-</svg>
-<a aria-label="Открыть викторину: Подберите подходящий «Витафон»" class="imm-quiz-preview imm-quiz-preview--sidebar" data-imm-quiz="kakoy-vitafon-podoydet-vam" href="{{B}}/kakoy-vitafon-podoydet-vam">
-<strong class="imm-quiz-preview__title">Подберите подходящий «Витафон»</strong>
-<span class="imm-quiz-preview__action">Пройти тест</span>
-</a>
-</div>
 </header>
+{{part:store/quiz}}
 <section aria-label="Категории товаров" class="imm-section-index container imm-section-index--open">
 <h2 class="imm-section-index__title">Навигация по каталогу</h2>
 <div class="imm-section-index__body">
@@ -39,14 +31,26 @@
 </nav>
 </div>
 </section>
+<div class="imm-store__shop">
+<aside aria-label="Фильтр товаров" class="imm-store__aside">
 <form action="{{B}}/tovary_zdorovia/apparaty_vitafon" class="imm-store-filter" data-store-filter="" method="get">
-<input name="sort" type="hidden" value="p.sort_order"/>
-<input name="order" type="hidden" value="ASC"/>
-<input name="limit" type="hidden" value="48"/>
-<input name="search" type="hidden" value=""/>
-<div class="imm-store-filter__body">
+<button aria-controls="imm-store-filter-body" aria-expanded="false" class="imm-store-filter__toggle" data-store-filter-toggle="" type="button">
+<svg aria-hidden="true" fill="none" focusable="false" height="16" stroke="currentColor" stroke-linecap="round" stroke-width="1.6" viewBox="0 0 18 16" width="18"><path d="M1 4h8.6M14.4 4H17M1 12h2.6M8.4 12H17"/><circle cx="12" cy="4" r="2.4"/><circle cx="6" cy="12" r="2.4"/></svg>
+<span>Фильтр</span><span class="imm-store-filter__count" data-store-filter-count="" hidden=""></span>
+</button>
+<div class="imm-store-filter__body" id="imm-store-filter-body">
+<div class="imm-store-filter__group">
+<span class="imm-store-filter__label" id="imm-store-condition-label">Заболевание</span>
+<select aria-labelledby="imm-store-condition-label" class="imm-store-field imm-store-select" data-store-condition="" name="zabolevanie">
+<option value="">Любое</option>
+</select>
+<div class="imm-store-picker" data-store-picker="">
+<input aria-autocomplete="list" aria-controls="imm-store-condition-list" aria-expanded="false" aria-labelledby="imm-store-condition-label" autocomplete="off" class="imm-store-field imm-store-picker__input" placeholder="Любое" role="combobox" spellcheck="false" type="text"/>
+<div aria-labelledby="imm-store-condition-label" class="imm-store-picker__list" hidden="" id="imm-store-condition-list" role="listbox"></div>
+</div>
+</div>
 <div class="imm-store-filter__group imm-store-filter__group--price">
-<span class="imm-store-filter__label">Цена</span>
+<span class="imm-store-filter__label">Цена, ₽</span>
 <div class="imm-store-filter__numbers">
 <label><span class="visually-hidden">Цена от</span><input autocomplete="off" data-price-input="min" inputmode="numeric" max="31540" min="7200" name="price_min" pattern="[0-9]*" step="1" type="number" value="7200"/></label>
 <span aria-hidden="true">—</span>
@@ -58,31 +62,37 @@
 <input aria-label="Максимальная цена" data-price-range="max" max="31540" min="7200" step="1" type="range" value="31540"/>
 </div>
 </div>
-<div class="imm-store-filter__group">
-<span class="imm-store-filter__label">Воздействие</span>
+<fieldset class="imm-store-filter__group">
+<legend class="imm-store-filter__label">Воздействие</legend>
 <div class="imm-store-filter__options">
 <label class="imm-store-filter__check"><input name="effect_vibro" type="checkbox" value="1"/><span>Виброакустическое</span></label>
 <label class="imm-store-filter__check"><input name="effect_infrared" type="checkbox" value="1"/><span>Инфракрасное</span></label>
 </div>
-</div>
-<div class="imm-store-filter__group">
-<span class="imm-store-filter__label">Таймер</span>
-<div class="imm-store-filter__options">
+</fieldset>
+<fieldset class="imm-store-filter__group">
+<legend class="imm-store-filter__label">Таймер</legend>
+<div class="imm-store-filter__options imm-store-filter__options--row">
+<label class="imm-store-filter__check"><input checked="" name="timer" type="radio" value=""/><span>Не важно</span></label>
 <label class="imm-store-filter__check"><input name="timer" type="radio" value="yes"/><span>Есть</span></label>
 <label class="imm-store-filter__check"><input name="timer" type="radio" value="no"/><span>Нет</span></label>
 </div>
-</div>
-<div class="imm-store-filter__group">
-<span class="imm-store-filter__label">Аккумулятор</span>
-<div class="imm-store-filter__options">
+</fieldset>
+<fieldset class="imm-store-filter__group">
+<legend class="imm-store-filter__label">Аккумулятор</legend>
+<div class="imm-store-filter__options imm-store-filter__options--row">
+<label class="imm-store-filter__check"><input checked="" name="battery" type="radio" value=""/><span>Не важно</span></label>
 <label class="imm-store-filter__check"><input name="battery" type="radio" value="yes"/><span>Есть</span></label>
 <label class="imm-store-filter__check"><input name="battery" type="radio" value="no"/><span>Нет</span></label>
 </div>
-</div>
-<div class="imm-store-filter__actions"><a class="imm-store-filter__reset" href="{{B}}/tovary_zdorovia/apparaty_vitafon">Сбросить</a></div>
-</div>
+</fieldset>
+<div class="imm-store-filter__actions">
+<a class="imm-store-filter__reset" data-store-filter-reset="" href="{{B}}/tovary_zdorovia/apparaty_vitafon">Сбросить фильтр</a>
 <span aria-live="polite" class="imm-store-filter__status" data-store-filter-status=""></span>
+</div>
+</div>
 </form>
+</aside>
+<div class="imm-store__shop-main">
 <div class="imm-store__controls">
 <div class="imm-store__search">
 <input autocomplete="off" id="input-store-search" name="search" placeholder="Поиск по товарам" type="text" value=""/>
@@ -98,6 +108,7 @@
 </select>
 </label>
 </div>
+<div aria-live="polite" class="imm-store-note" data-store-condition-note="" hidden=""></div>
 <section aria-label="Товары раздела" class="imm-store__products">
 <div class="imm-store__grid" id="imm-store-product-list">
 <div class="imm-store__grid-item" data-featured="0">{{card:0}}
@@ -137,6 +148,10 @@
 <noscript><div class="imm-store__pagination"></div></noscript>
 </div>
 </section>
+</div>
+</div>
+{{part:store/articles}}
+{{part:store/maker}}
 </div>
 </div>
 </main>

@@ -1,0 +1,619 @@
+/*
+ * Каталог товаров: ссылка на тест (ТЗ, п. 10), закрепленный фильтр слева (п. 79),
+ * фильтр по заболеванию (п. 78), статьи об аппаратах (п. 77), о производителе (п. 81).
+ * Подключается после store-editorial.css и dark-theme.css, темная тема здесь же.
+ */
+#product-category.imm-store {
+  --imm-store-bg: #fff;
+  --imm-store-surface: #faf8f4;
+  --imm-store-control: #c9c4bb;
+  --imm-store-hint: #6f685f;
+  --imm-store-on-ink: #fff;
+  --imm-store-radius: 12px;
+  --imm-store-gap: 32px;
+  --imm-store-aside: 248px;
+  --imm-store-header: 88px;
+  --imm-store-text: TildaSans, Arial, sans-serif;
+}
+html[data-theme="dark"] #product-category.imm-store {
+  --imm-store-bg: #1b1e22;
+  --imm-store-surface: #24292f;
+  --imm-store-control: #5a616a;
+  --imm-store-hint: #a5abb2;
+  --imm-store-accent: #ff8b90;
+  --imm-store-on-ink: #14181c;
+}
+
+/* ---- п. 10: тест подбора аппарата ---- */
+#product-category .imm-store-quiz {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px var(--imm-store-gap);
+  margin: 0 0 var(--imm-store-gap);
+  padding: 24px 28px;
+  border: 1px solid var(--imm-store-line);
+  border-radius: var(--imm-store-radius);
+  background: var(--imm-store-surface);
+  transition: border-color .18s ease;
+}
+#product-category .imm-store-quiz:hover { border-color: var(--imm-store-control); }
+#product-category .imm-store-quiz__title {
+  margin: 0;
+  color: var(--imm-store-ink);
+  font-family: var(--imm-font-heading);
+  font-size: clamp(22px, 2.2vw, 28px);
+  font-weight: 500;
+  letter-spacing: var(--imm-heading-tracking);
+  line-height: 1.2;
+}
+#product-category .imm-store-quiz__lead {
+  margin: 8px 0 0;
+  color: var(--imm-store-muted);
+  font-family: var(--imm-store-text);
+  font-size: 16px;
+  line-height: 1.5;
+}
+#product-category .imm-store-quiz__link:is(:link, :visited) {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 0 28px;
+  border: 1px solid var(--imm-store-ink);
+  border-radius: 999px;
+  color: var(--imm-store-ink);
+  font-family: var(--imm-store-text);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  line-height: 1;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: border-color .18s ease, color .18s ease;
+}
+/* нажимается вся плашка */
+#product-category .imm-store-quiz__link::after {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--imm-store-radius);
+  content: "";
+}
+#product-category .imm-store-quiz__link:focus-visible { outline: none; }
+#product-category .imm-store-quiz__link:focus-visible::after {
+  outline: 2px solid var(--imm-store-ink);
+  outline-offset: 3px;
+}
+#product-category .imm-store-quiz__link svg {
+  display: block;
+  transition: transform .18s ease;
+}
+#product-category .imm-store-quiz:hover .imm-store-quiz__link {
+  border-color: var(--imm-store-accent);
+  color: var(--imm-store-accent);
+}
+#product-category .imm-store-quiz:hover .imm-store-quiz__link svg { transform: translateX(4px); }
+
+/* ---- п. 79: фильтр ---- */
+#product-category .imm-store__shop { margin-top: 8px; }
+#product-category .imm-store__shop .imm-store-filter { margin: 0; }
+#product-category .imm-store__shop .imm-store-filter__toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 48px;
+  padding: 0 16px;
+  border: 1px solid var(--imm-store-control);
+  border-radius: var(--imm-store-radius);
+  background: transparent;
+  color: var(--imm-store-ink);
+  font-family: var(--imm-store-text);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1;
+}
+#product-category .imm-store-filter__count:not([hidden]) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--imm-store-ink);
+  color: var(--imm-store-on-ink);
+  font-size: 14px;
+}
+#product-category .imm-store__shop .imm-store-filter__body {
+  display: none;
+  flex-flow: column nowrap;
+  align-items: stretch;
+  justify-content: flex-start;
+  gap: 24px;
+  padding: 20px 0 4px;
+}
+#product-category .imm-store__shop .imm-store-filter.is-open .imm-store-filter__body { display: flex; }
+#product-category .imm-store__shop .imm-store-filter__group {
+  flex: 0 0 auto;
+  gap: 12px;
+  min-width: 0;
+  max-width: none;
+}
+#product-category .imm-store__shop .imm-store-filter__label {
+  float: none;
+  width: auto;
+  margin: 0;
+  color: var(--imm-store-ink);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+#product-category .imm-store__shop fieldset > .imm-store-filter__label { margin-bottom: 12px; }
+#product-category .imm-store__shop .imm-store-filter__numbers { align-items: center; }
+#product-category .imm-store__shop .imm-store-filter__numbers input {
+  height: 40px;
+  padding: 0 12px;
+  border: 1px solid var(--imm-store-control);
+  border-radius: 8px;
+  font-size: 16px;
+}
+#product-category .imm-store__shop .imm-store-filter__numbers input:focus {
+  border: 1px solid var(--imm-store-ink);
+  color: var(--imm-store-ink);
+}
+#product-category .imm-store__shop .imm-store-filter__ranges { margin: 0 2px; }
+#product-category .imm-store__shop .imm-store-filter__ranges input:focus-visible::-webkit-slider-thumb {
+  outline: 2px solid var(--imm-store-ink);
+  outline-offset: 3px;
+}
+#product-category .imm-store__shop .imm-store-filter__ranges input::-webkit-slider-thumb {
+  width: 16px;
+  height: 16px;
+  margin-top: -7.5px;
+}
+#product-category .imm-store__shop .imm-store-filter__ranges input::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+}
+#product-category .imm-store__shop .imm-store-filter__options {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+#product-category .imm-store__shop .imm-store-filter__options--row {
+  flex-flow: row wrap;
+  gap: 4px 16px;
+}
+#product-category .imm-store__shop .imm-store-filter__check {
+  align-items: center;
+  gap: 8px;
+  min-height: 28px;
+  padding: 0;
+  color: var(--imm-store-muted);
+  font-size: 15px;
+}
+#product-category .imm-store__shop .imm-store-filter__check:has(input:checked) {
+  color: var(--imm-store-ink);
+  font-weight: 500;
+}
+#product-category .imm-store__shop .imm-store-filter__check:has(input:focus-visible) { outline: none; }
+#product-category .imm-store__shop .imm-store-filter__check input {
+  position: static;
+  display: grid;
+  flex: 0 0 18px;
+  place-content: center;
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  border: 1px solid var(--imm-store-control);
+  border-radius: 5px;
+  background: transparent;
+  opacity: 1;
+  pointer-events: auto;
+  appearance: none;
+  cursor: pointer;
+}
+#product-category .imm-store__shop .imm-store-filter__check input[type="radio"] { border-radius: 50%; }
+#product-category .imm-store__shop .imm-store-filter__check input::before {
+  width: 10px;
+  height: 10px;
+  background: var(--imm-store-on-ink);
+  clip-path: polygon(12% 48%, 0 62%, 38% 96%, 100% 18%, 87% 6%, 37% 70%);
+  content: "";
+  opacity: 0;
+}
+#product-category .imm-store__shop .imm-store-filter__check input[type="radio"]::before {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--imm-store-ink);
+  clip-path: none;
+}
+#product-category .imm-store__shop .imm-store-filter__check input:checked { border-color: var(--imm-store-ink); }
+#product-category .imm-store__shop .imm-store-filter__check input[type="checkbox"]:checked { background: var(--imm-store-ink); }
+#product-category .imm-store__shop .imm-store-filter__check input:checked::before { opacity: 1; }
+#product-category .imm-store__shop .imm-store-filter__check input:focus-visible {
+  outline: 2px solid var(--imm-store-ink);
+  outline-offset: 2px;
+}
+#product-category .imm-store__shop .imm-store-filter__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  align-self: stretch;
+  justify-content: space-between;
+  gap: 8px 16px;
+  padding: 0;
+}
+#product-category .imm-store__shop .imm-store-filter__status {
+  position: static;
+  width: auto;
+  height: auto;
+  margin: 0;
+  overflow: visible;
+  clip-path: none;
+  color: var(--imm-store-hint);
+  font-family: var(--imm-store-text);
+  font-size: 14px;
+  line-height: 1.4;
+}
+#product-category .imm-store__shop .imm-store-filter__reset {
+  padding: 4px 0;
+  color: var(--imm-store-hint);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  visibility: hidden;
+}
+#product-category .imm-store__shop .imm-store-filter.is-active .imm-store-filter__reset { visibility: visible; }
+#product-category .imm-store__shop .imm-store-filter__reset:hover { color: var(--imm-store-accent); }
+
+/* поле выбора заболевания: на телефоне select, на ПК поле с поиском */
+#product-category .imm-store-field {
+  /* тема красит рамку полей этой переменной с повышенным приоритетом */
+  --im-border: var(--imm-store-control);
+  box-sizing: border-box;
+  width: 100%;
+  height: 44px;
+  padding: 0 38px 0 12px;
+  border: 1px solid var(--im-border);
+  border-radius: 8px;
+  outline: 0;
+  background: transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8' fill='none'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%238f887d' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 14px center / 12px 8px;
+  color: var(--imm-store-ink);
+  font-family: var(--imm-store-text);
+  font-size: 16px;
+  text-overflow: ellipsis;
+  appearance: none;
+}
+#product-category .imm-store-field::placeholder {
+  color: var(--imm-store-ink);
+  opacity: 1;
+}
+#product-category .imm-store-field:focus { --im-border: var(--imm-store-ink); }
+#product-category .imm-store-select :is(option, optgroup) {
+  background: var(--imm-store-bg);
+  color: var(--imm-store-ink);
+}
+#product-category .imm-store-picker { display: none; }
+#product-category .imm-store-picker__input { cursor: pointer; }
+#product-category .imm-store-picker__input:focus { cursor: text; }
+#product-category .imm-store-picker__list {
+  max-height: 264px;
+  margin-top: 6px;
+  padding: 6px;
+  overflow-y: auto;
+  border: 1px solid var(--imm-store-control);
+  border-radius: 8px;
+  background: var(--imm-store-bg);
+  scrollbar-color: var(--imm-store-control) transparent;
+  scrollbar-width: thin;
+}
+#product-category .imm-store-picker__group {
+  padding: 12px 8px 4px;
+  color: var(--imm-store-hint);
+  font-family: var(--imm-store-text);
+  font-size: 14px;
+  line-height: 1.3;
+}
+#product-category .imm-store-picker__option {
+  padding: 6px 8px;
+  border-radius: 6px;
+  color: var(--imm-store-ink);
+  font-family: var(--imm-store-text);
+  font-size: 15px;
+  line-height: 1.35;
+  cursor: pointer;
+}
+#product-category .imm-store-picker__option[aria-selected="true"] { font-weight: 700; }
+#product-category .imm-store-picker__option:is(:hover, .is-current) {
+  background: var(--imm-store-surface);
+  color: var(--imm-store-accent);
+}
+#product-category .imm-store-picker__nothing {
+  margin: 0;
+  padding: 8px;
+  color: var(--imm-store-muted);
+  font-family: var(--imm-store-text);
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+/* ---- п. 78: пояснение к выбранному заболеванию ---- */
+#product-category .imm-store-note:not([hidden]) {
+  display: grid;
+  gap: 6px;
+  margin: 18px 0 0;
+  padding: 18px 20px;
+  border-radius: var(--imm-store-radius);
+  background: var(--imm-store-surface);
+}
+#product-category .imm-store-note p {
+  margin: 0;
+  color: var(--imm-store-muted);
+  font-family: var(--imm-store-text);
+  font-size: 15px;
+  line-height: 1.5;
+}
+#product-category .imm-store-note .imm-store-note__title {
+  color: var(--imm-store-ink);
+  font-size: 17px;
+  font-weight: 600;
+}
+/* место под метку над фото: ряд становится выше, товар не перекрывается */
+#product-category .imm-store__shop .imm-store__grid:has(.imm-store-card__best) { --imm-store-card-h: 388px; }
+#product-category .imm-store__shop .imm-store__grid-item:has(.imm-store-card__best) > .product-thumb { padding-top: 44px; }
+#product-category .imm-store-card__best {
+  position: absolute;
+  z-index: 2;
+  top: 4px;
+  left: 50%;
+  padding: 4px 10px;
+  border: 1px solid var(--imm-store-accent);
+  border-radius: 999px;
+  background: var(--imm-store-bg);
+  color: var(--imm-store-accent);
+  font-family: var(--imm-store-text);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+  transform: translateX(-50%);
+}
+#product-category .imm-store__grid-item[hidden] { display: none; }
+#product-category .imm-store__empty-local:not([hidden]) {
+  display: grid;
+  justify-items: start;
+  gap: 16px;
+  padding: 32px 0;
+}
+#product-category .imm-store__empty-local p {
+  margin: 0;
+  color: var(--imm-store-ink);
+  font-family: var(--imm-store-text);
+  font-size: 18px;
+  line-height: 1.5;
+}
+#product-category .imm-store__empty-reset {
+  min-height: 48px;
+  padding: 0 28px;
+  border: 1px solid var(--imm-store-ink);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--imm-store-ink);
+  font-family: var(--imm-store-text);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+#product-category .imm-store__empty-reset:hover {
+  border-color: var(--imm-store-accent);
+  color: var(--imm-store-accent);
+}
+
+/* ---- п. 77 и 81: статьи и производитель ---- */
+#product-category :is(.imm-store-articles, .imm-store-maker) {
+  margin-top: clamp(48px, 6vw, 80px);
+  padding-top: clamp(28px, 3vw, 40px);
+  border-top: 1px solid var(--imm-store-line);
+}
+#product-category .imm-store__block-title {
+  margin: 0 0 24px;
+  color: var(--imm-store-ink);
+  font-family: var(--imm-font-heading);
+  font-size: clamp(26px, 3vw, 36px);
+  font-weight: 500;
+  letter-spacing: var(--imm-heading-tracking);
+  line-height: 1.1;
+}
+#product-category .imm-store-articles__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 36px 24px;
+}
+#product-category .imm-store-article {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: inherit;
+  text-decoration: none;
+}
+#product-category .imm-store-article__media {
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  border-radius: 8px;
+  background: var(--imm-store-surface);
+}
+#product-category .imm-store-article__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+#product-category .imm-store-article__body {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 8px;
+}
+#product-category .imm-store-article__title {
+  color: var(--imm-store-ink);
+  font-family: var(--imm-font-heading);
+  font-size: clamp(18px, 1.7vw, 22px);
+  font-weight: 600;
+  letter-spacing: var(--imm-heading-tracking);
+  line-height: 1.2;
+  transition: color .18s ease;
+}
+#product-category .imm-store-article .imm-outline-card__text {
+  color: var(--imm-store-muted);
+  font-family: var(--imm-store-text);
+  font-size: 15px;
+  line-height: 1.5;
+}
+#product-category .imm-store-article:hover .imm-store-article__title { color: var(--imm-store-accent); }
+#product-category .imm-store-article:focus-visible {
+  outline: 2px solid var(--imm-store-ink);
+  outline-offset: 6px;
+}
+#product-category .imm-store-maker__body {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: var(--imm-store-gap) clamp(32px, 6vw, 88px);
+}
+#product-category .imm-store-maker__text p {
+  margin: 0 0 14px;
+  color: var(--imm-store-muted);
+  font-family: var(--imm-store-text);
+  font-size: 17px;
+  line-height: 1.6;
+}
+#product-category .imm-store-maker__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 28px;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+#product-category .imm-store-maker__links a:is(:link, :visited) {
+  display: inline-block;
+  padding: 8px 0;
+  color: var(--imm-store-ink);
+  font-family: var(--imm-store-text);
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--imm-store-control);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+}
+#product-category .imm-store-maker__links a:hover {
+  color: var(--imm-store-accent);
+  text-decoration-color: currentColor;
+}
+#product-category .imm-store-maker__facts {
+  display: grid;
+  align-content: start;
+  margin: 0;
+}
+#product-category .imm-store-maker__facts > div {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--imm-store-line);
+}
+#product-category .imm-store-maker__facts > div:first-child { padding-top: 0; }
+#product-category .imm-store-maker__facts > div:last-child { border-bottom: 0; }
+#product-category .imm-store-maker__facts dt {
+  color: var(--imm-store-hint);
+  font-family: var(--imm-store-text);
+  font-size: 14px;
+  font-weight: 500;
+}
+#product-category .imm-store-maker__facts dd {
+  margin: 4px 0 0;
+  color: var(--imm-store-ink);
+  font-family: var(--imm-store-text);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* ---- ПК: фильтр слева и закреплен ---- */
+@media (min-width: 992px) {
+  #product-category .imm-store__shop {
+    --imm-store-sticky: calc(var(--imm-store-header) + 20px);
+    display: grid;
+    grid-template-columns: var(--imm-store-aside) minmax(0, 1fr);
+    column-gap: calc(var(--imm-store-gap) + 8px);
+  }
+  #product-category .imm-store__shop .imm-store-filter {
+    position: sticky;
+    top: var(--imm-store-sticky);
+    box-sizing: border-box;
+    max-height: calc(100vh - var(--imm-store-sticky) - 20px);
+    max-height: calc(100dvh - var(--imm-store-sticky) - 20px);
+    /* запас, чтобы рамка фокуса не обрезалась краем прокрутки */
+    margin: 14px 0 0 -4px;
+    padding: 4px 12px 4px 4px;
+    overflow: hidden auto;
+    scrollbar-color: var(--imm-store-control) transparent;
+    scrollbar-width: thin;
+  }
+  #product-category .imm-store__shop .imm-store-filter__toggle,
+  #product-category .imm-store-select { display: none; }
+  #product-category .imm-store-picker { display: block; }
+  #product-category .imm-store__shop .imm-store-filter__body {
+    display: flex;
+    padding: 0;
+  }
+  #product-category .imm-store__shop .imm-store__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1200px) {
+  #product-category .imm-store__shop .imm-store__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* ---- планшет и телефон: фильтр под кнопкой, без закрепления ---- */
+@media (max-width: 991px) {
+  #product-category .imm-store-articles__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #product-category .imm-store__shop .imm-store-filter__check { min-height: 44px; }
+  #product-category .imm-store__shop .imm-store-filter__options { gap: 0 24px; }
+  #product-category .imm-store__shop .imm-store-filter__numbers input,
+  #product-category .imm-store-field { height: 48px; }
+  #product-category .imm-store__shop .imm-store-filter__reset { padding: 12px 0; }
+}
+@media (min-width: 640px) and (max-width: 991px) {
+  #product-category .imm-store__shop .imm-store-filter.is-open .imm-store-filter__body {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--imm-store-gap);
+  }
+  #product-category .imm-store__shop .imm-store-filter__actions { grid-column: 1 / -1; }
+}
+@media (max-width: 767px) {
+  #product-category .imm-store-quiz {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 20px;
+  }
+  #product-category .imm-store-maker__body { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 575px) {
+  #product-category .imm-store-articles__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+  #product-category .imm-store-article {
+    display: grid;
+    grid-template-columns: 112px minmax(0, 1fr);
+    align-items: start;
+  }
+  #product-category .imm-store-article__media { aspect-ratio: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #product-category .imm-store-quiz__link svg { transition: none; }
+}
