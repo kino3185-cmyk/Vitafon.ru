@@ -544,7 +544,8 @@ function teaser_text($text, $max = 230, $fit = false)
 {
     $t = html_entity_decode(strip_tags((string) $text), ENT_QUOTES, 'UTF-8');
     $t = preg_replace('/&[a-z]{0,6}(?=\.\.|…|$)/u', '', $t);
-    $t = preg_replace('/\[\d{1,3}\]|(?<=[\p{L}\)»"])\d{1,2}(?=[\s,.;:!?]|$)/u', '', $t);
+    // цифру после одиночной заглавной буквы оставляем: В1 и В2 это модель виброфона, а не сноска
+    $t = preg_replace('/\[\d{1,3}\]|(?<=[\p{L}\)»"])(?<!\b\p{Lu})\d{1,2}(?=[\s,.;:!?]|$)/u', '', $t);
     $t = trim(preg_replace('/\s+/u', ' ', $t));
     if ($t === '') {
         return null;

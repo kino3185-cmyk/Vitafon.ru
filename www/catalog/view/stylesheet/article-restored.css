@@ -881,6 +881,15 @@ html[data-theme="dark"] #cms-blog .imm-article-body iframe[src*="youtube.com"] {
   min-width:100%;
   border-collapse:collapse;
 }
+/* таблица с шапкой: колонки шапки и строк общие, подпись во всю ширину */
+#cms-blog .imm-article-body .table-responsive > table:has(> thead) { display:table; }
+#cms-blog .imm-article-body .table-responsive > table:has(> thead) > thead { display:table-header-group; }
+#cms-blog .imm-article-body .table-responsive > table:has(> thead) > tbody { display:table-row-group; }
+@media (min-width:1024px) {
+  #cms-blog .imm-article-body table:has(> thead) { display:table; }
+  #cms-blog .imm-article-body table:has(> thead) > thead { display:table-header-group; }
+  #cms-blog .imm-article-body table:has(> thead) > tbody { display:table-row-group; }
+}
 #cms-blog .imm-article-body th,
 #cms-blog .imm-article-body td {
   min-width:7.5rem;

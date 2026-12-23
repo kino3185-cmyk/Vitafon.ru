@@ -3006,3 +3006,17 @@ html[data-theme="dark"] #imm-homepage .imm-product-card {
   #imm-homepage .imm-outline-card--lead .imm-outline-card__title { font-size: 23px; }
   #imm-homepage .imm-outline-card--lead .imm-outline-card__text { margin-top: 6px; line-height: 1.4; }
 }
+
+/* "Выбор редакции" на телефоне: анонс целиком, без обрыва (ТЗ, п. 9) */
+@media (max-width: 767px) {
+  body #imm-homepage .imm-ny-editor-choice .imm-ny-editor-choice__body p,
+  body #imm-homepage .imm-ny-editor-choice.imm-ny-editor-choice--secondary > .imm-ny-editor-choice__body p { -webkit-line-clamp: 6; max-height: none; }
+}
+
+/* большие телефоны: товары в две колонки, длинные названия не режутся по краю (ТЗ, п. 9) */
+@media (min-width: 421px) and (max-width: 766px) {
+  body #imm-homepage .imm-outline-section--products .imm-outline-card:not(.imm-outline-card--lead) .imm-outline-card__title { font-size: 19px; line-height: 1.2; overflow-wrap: break-word; }
+}
+@media (min-width: 421px) and (max-width: 540px) {
+  body #imm-homepage .imm-outline-section--products .imm-outline-card:not(.imm-outline-card--lead) .imm-outline-card__title { font-size: 16px; }
+}
