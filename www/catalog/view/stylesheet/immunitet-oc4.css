@@ -1108,11 +1108,11 @@ footer,
 .imm-footer__requisites { color: #555550; font-size: 14px; }
 .imm-footer__copyright { white-space: nowrap; }
 .imm-footer__requisites { grid-column: 1; max-width: 920px; line-height: 1.55; }
-/* Подпись студии (crazy-signature.css): справа над копирайтом, на телефоне последней строкой */
-#footer .imm-footer__sign,
-#footer .imm-footer__sign:hover { color: #31322f; }
-#footer .imm-footer__sign { grid-column: 2; grid-row: 1; justify-self: end; }
-.imm-footer__sign .cs-sign__made { font-size: 12px; letter-spacing: .08em; color: #686661; }
+/* Подпись разработчика: справа над копирайтом, на телефоне последней строкой */
+#footer .imm-footer__sign { grid-column: 2; grid-row: 1; justify-self: end; color: #31322f; line-height: 1.25; text-decoration: none; }
+.imm-footer__sign-made { display: block; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #686661; }
+.imm-footer__sign-logo { display: block; width: 84px; height: auto; margin-top: 2px; color: #000; }
+html[data-theme="dark"] .imm-footer__sign-logo { color: #fff; }
 body.mmr-modal-open { overflow: hidden; }
 /* у html своя прокрутка: без этого страница едет под открытым окном */
 html:has(> body:is(.mmr-modal-open, .imm-newsletter-open)) { overflow: hidden; scrollbar-gutter: stable; }

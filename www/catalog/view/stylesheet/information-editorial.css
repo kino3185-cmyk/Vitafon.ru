@@ -656,8 +656,7 @@ html[data-theme="dark"] .imm-info-page__content th { background: transparent; co
 
 /* Empty spacer paragraphs from legacy CMS. */
 .imm-info-page__content p:empty,
-.imm-info-page__content p:has(> br:only-child),
-.imm-info-page__content p:has(> em:only-child) {
+.imm-info-page__content p:has(> br:only-child) {
   display: none;
 }
 
