@@ -2,7 +2,7 @@
  "ru-vitafon-5": {
   "title": "Регистрационное удостоверение на аппарат Витафон-5",
   "note": "№ ФСР 2009/06506 от 30.12.2009, Росздравнадзор",
-  "pdf": "{{B}}/download/dokumenty/ru-vitafon-5.pdf",
+  "pdf": "{{B}}/download/documents/registracionnoe-udostoverenie-apparat-vitafon-5.pdf",
   "preview": "{{B}}/image/dokumenty/ru-vitafon-5.webp",
   "width": 142,
   "height": 204
@@ -10,7 +10,7 @@
  "ru-vitafon-2": {
   "title": "Регистрационное удостоверение на аппарат Витафон-2",
   "note": "№ ФСР 2011/11092 от 21.06.2011, Росздравнадзор",
-  "pdf": "{{B}}/download/dokumenty/ru-vitafon-2.pdf",
+  "pdf": "{{B}}/download/documents/registracionnoe-udostoverenie-apparat-vitafon-2.pdf",
   "preview": "{{B}}/image/dokumenty/ru-vitafon-2.webp",
   "width": 142,
   "height": 204
@@ -18,7 +18,7 @@
  "ru-vitafon-t": {
   "title": "Регистрационное удостоверение на аппарат Витафон-Т",
   "note": "№ РЗН 2013/453 от 10.07.2013, Росздравнадзор",
-  "pdf": "{{B}}/download/dokumenty/ru-vitafon-t.pdf",
+  "pdf": "{{B}}/download/documents/registracionnoe-udostoverenie-apparat-vitafon-t.pdf",
   "preview": "{{B}}/image/dokumenty/ru-vitafon-t.webp",
   "width": 142,
   "height": 204
@@ -26,7 +26,7 @@
  "ru-vitafon-ik": {
   "title": "Регистрационное удостоверение на аппарат Витафон-ИК",
   "note": "№ ФСР 2008/02611 от 30.04.2008, Росздравнадзор",
-  "pdf": "{{B}}/download/dokumenty/ru-vitafon-ik.pdf",
+  "pdf": "{{B}}/download/documents/registracionnoe-udostoverenie-apparat-vitafon-ik.pdf",
   "preview": "{{B}}/image/dokumenty/ru-vitafon-ik.webp",
   "width": 143,
   "height": 204
@@ -34,7 +34,7 @@
  "ru-vitafon": {
   "title": "Регистрационное удостоверение на аппарат Витафон",
   "note": "№ ФСР 2010/07778 от 21.05.2010, Росздравнадзор",
-  "pdf": "{{B}}/download/dokumenty/ru-vitafon.pdf",
+  "pdf": "{{B}}/download/documents/registracionnoe-udostoverenie-apparat-vitafon.pdf",
   "preview": "{{B}}/image/dokumenty/ru-vitafon.webp",
   "width": 142,
   "height": 204
@@ -138,7 +138,7 @@
  "zaklyuchenie-manzhety": {
   "title": "Экспертное заключение на манжеты фиксирующие",
   "note": "№ 78.01.06.815.П.403 от 27.02.2013, Центр гигиены и эпидемиологии в Санкт-Петербурге",
-  "pdf": "{{B}}/download/dokumenty/zaklyuchenie-manzhety.pdf",
+  "pdf": "{{B}}/download/documents/ehkspertnoe_zaklyuchenie_manzhety_fiksiruyushhie.pdf",
   "preview": "{{B}}/image/dokumenty/zaklyuchenie-manzhety.webp",
   "width": 141,
   "height": 204
@@ -146,7 +146,7 @@
  "zaklyuchenie-dina-m": {
   "title": "Экспертное заключение на сиденья-накладки Дина-М01, Дина-М02, Дина-М04",
   "note": "№ 78.01.06.568.П.3161 от 18.12.2014, Центр гигиены и эпидемиологии в Санкт-Петербурге",
-  "pdf": "{{B}}/download/dokumenty/zaklyuchenie-dina-m.pdf",
+  "pdf": "{{B}}/download/documents/ehkspertnoe_zaklyuchenie_dina.pdf",
   "preview": "{{B}}/image/dokumenty/zaklyuchenie-dina-m.webp",
   "width": 142,
   "height": 204
@@ -154,7 +154,7 @@
  "zaklyuchenie-dina-am": {
   "title": "Экспертное заключение на чехлы для автомобильных кресел Дина АМ",
   "note": "Декабрь 2014, Центр гигиены и эпидемиологии в Санкт-Петербурге",
-  "pdf": "{{B}}/download/dokumenty/zaklyuchenie-dina-am.pdf",
+  "pdf": "{{B}}/download/documents/ehkspertnoe_zaklyuchenie_dina_sistema_komfort.pdf",
   "preview": "{{B}}/image/dokumenty/zaklyuchenie-dina-am.webp",
   "width": 140,
   "height": 204

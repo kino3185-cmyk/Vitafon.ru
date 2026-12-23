@@ -889,11 +889,18 @@ function author_page_html($slug)
         . '<h1 class="imm-author__name">' . e(author_title($a)) . '</h1>'
         . '<p class="imm-author__role">' . e($a['role']) . '</p>';
     $facts = array();
-    if (!empty($a['org'])) {
-        $facts[] = array('Место работы', $a['org']);
-    }
-    if (!empty($a['city'])) {
-        $facts[] = array('Город', $a['city']);
+    $labels = array(
+        'specialty' => 'Специальность',
+        'org' => 'Место работы',
+        'city' => 'Город',
+        'education' => 'Образование',
+        'experience' => 'Опыт работы',
+        'tenure' => 'Стаж',
+    );
+    foreach ($labels as $key => $label) {
+        if (!empty($a[$key])) {
+            $facts[] = array($label, $a[$key]);
+        }
     }
     if ($facts) {
         $html .= '<dl class="imm-author__facts">';

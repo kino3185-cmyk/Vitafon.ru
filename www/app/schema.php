@@ -86,8 +86,20 @@ function schema_person($slug, $full = false)
     if (!empty($a['photo']['src'])) {
         $person['image'] = SITE_URL . $a['photo']['src'];
     }
-    if (!empty($a['bio'])) {
-        $person['description'] = $a['bio'];
+    if (!empty($a['specialty'])) {
+        $person['hasOccupation'] = array('@type' => 'Occupation', 'name' => $a['specialty']);
+    }
+    foreach (isset($a['alumni']) ? $a['alumni'] : array() as $school) {
+        $person['alumniOf'][] = array('@type' => 'EducationalOrganization', 'name' => $school);
+    }
+    $about = array();
+    foreach (array('bio' => '', 'experience' => '', 'tenure' => 'Стаж: ') as $key => $prefix) {
+        if (!empty($a[$key])) {
+            $about[] = $prefix . rtrim($a[$key], '.') . '.';
+        }
+    }
+    if ($about) {
+        $person['description'] = implode(' ', $about);
     }
     foreach (isset($a['links']) ? $a['links'] : array() as $l) {
         if (preg_match('#^https?://#', $l['href'])) {

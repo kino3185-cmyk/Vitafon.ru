@@ -45,7 +45,7 @@
    "Отзывы (1)"
   ]
  ],
- "description": "<p style=\"text-align: justify;\"><strong>Вы также можете <a href=\"https://immunitet.org/download/literatura/Fedorov-Vitafon.pdf\" target=\"_blank\" title='Посмотреть и скачать книгу \"Ресурсы организма\"'>посмотреть и скачать</a> эту книгу в электронном формате бесплатно.</strong></p>\n",
+ "description": "<p style=\"text-align: justify;\"><strong>Вы также можете <a href=\"{{B}}/download/literatura/Fedorov-Vitafon.pdf\" target=\"_blank\" title='Посмотреть и скачать книгу \"Ресурсы организма\"'>посмотреть и скачать</a> эту книгу в электронном формате бесплатно.</strong></p>\n",
  "related": [
   {
    "href": "{{B}}/tovary_zdorovia/literatura/kniga-resursi-organizma",
