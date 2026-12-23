@@ -1,0 +1,24 @@
+<html>
+<body>
+  <script>
+    (function () {
+      var CHILD_WEBSITES = [
+        'https://www.vitafon-market.ru',
+      ];
+  
+      window.addEventListener('message', function (e) {
+        if (CHILD_WEBSITES.includes(e.origin)) {
+          var mgoCookies = document.cookie
+            .split(';')
+            .filter(function (cookie) {
+              return cookie.includes(e.data)
+            })
+            .join(';')
+  
+          e.source.postMessage(mgoCookies, e.origin);
+        }
+      }, false);
+    })();
+  </script>
+</body>
+</html>
