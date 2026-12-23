@@ -617,3 +617,18 @@ html[data-theme="dark"] #product-category.imm-store {
 @media (prefers-reduced-motion: reduce) {
   #product-category .imm-store-quiz__link svg { transition: none; }
 }
+
+/* ---- корень каталога: подзаголовок по центру под заголовком (ТЗ, п. 20) ---- */
+#product-category .imm-store__hero:has(+ .imm-store-subcats) .imm-store__description { margin-inline: auto; }
+#product-category .imm-store__hero:has(+ .imm-store-subcats) .imm-store__description > p { max-width: 760px; margin-inline: auto; text-align: center !important; }
+
+/* ---- телефон: все карточки одной высоты, кнопка внизу (ТЗ, п. 19) ---- */
+@media (max-width: 767px) {
+  #product-category .imm-store__grid { grid-auto-rows: 1fr; }
+  #product-category .imm-store__grid-item > .product-thumb { height: 100%; }
+}
+
+/* ---- название товара в карточке целиком, без многоточия (ТЗ, п. 9, 19) ---- */
+#product-category .imm-store__grid .imm-store__grid-item .product-thumb .imm-hl-4,
+#product-category .imm-store__grid .imm-store__grid-item .product-thumb .imm-hl-4 a { font-size: 18px; line-height: 1.2; }
+#product-category .imm-store__grid .imm-store__grid-item .product-thumb .imm-hl-4 a { -webkit-line-clamp: 5; max-height: none; }

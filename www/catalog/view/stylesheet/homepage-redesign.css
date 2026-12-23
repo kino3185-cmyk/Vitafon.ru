@@ -2980,3 +2980,29 @@ html[data-theme="dark"] #imm-homepage .imm-product-card {
   text-shadow: 0 1px 3px rgba(0, 0, 0, .55);
 }
 #imm-homepage .imm-ny-editor-choice .imm-ny-editor-choice__meta-label { color: rgba(247, 244, 239, .86); }
+
+/* Заголовки карточек целиком, до трёх строк, без многоточия (ТЗ, п. 9) */
+@media (min-width: 1101px) {
+  #imm-homepage .imm-outline-section:not(.imm-outline-section--products) .imm-outline-card:not(.imm-outline-card--lead) .imm-outline-card__title {
+    -webkit-line-clamp: 3;
+    max-height: calc(1.2em * 3);
+    font-size: clamp(16px, 1.28vw, 22px);
+  }
+  #imm-homepage .imm-outline-section--products .imm-outline-card .imm-outline-card__title {
+    -webkit-line-clamp: 3;
+    max-height: calc(1.2em * 3);
+    font-size: clamp(16px, 1.2vw, 20px);
+    line-height: 1.2;
+  }
+}
+@media (max-width: 640px) {
+  #imm-homepage .imm-outline-section:not(.imm-outline-section--products) .imm-outline-card:not(.imm-outline-card--lead) .imm-outline-card__title {
+    -webkit-line-clamp: unset;
+    font-size: 19px;
+    line-height: 1.18;
+  }
+}
+@media (min-width: 1101px) and (max-width: 1360px) {
+  #imm-homepage .imm-outline-card--lead .imm-outline-card__title { font-size: 23px; }
+  #imm-homepage .imm-outline-card--lead .imm-outline-card__text { margin-top: 6px; line-height: 1.4; }
+}

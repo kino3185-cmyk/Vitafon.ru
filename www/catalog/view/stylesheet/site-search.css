@@ -413,7 +413,7 @@ html[data-theme="dark"] .imm-result-card .imm-hl-3 a:hover {
 @media (max-width: 700px) {
   .mmr-search-panel { padding: 0 16px; }
   .mmr-search-panel__inner { padding: 16px 0 20px; }
-  .imm-global-search input { height: 56px; font-size: 27px; }
+  .imm-global-search input { height: 56px; font-size: 24px; }
   .imm-global-search__submit {
     padding-left: 16px;
     font-size: 14px;
