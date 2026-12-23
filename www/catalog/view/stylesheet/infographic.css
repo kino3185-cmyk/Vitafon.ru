@@ -1,0 +1,388 @@
+/*
+ * Единая инфографика статей (ТЗ п. 73): шаги и стадии, сроки, цифры исследования,
+ * сравнение, замкнутый круг, короткие факты.
+ * Разметку вставляет tools/images/infographics.py. Общий знак серии: волна
+ * микровибрации, которая переходит в линейку над заголовком.
+ * Цвет держится на линиях и SVG: общий сброс темной темы (dark-theme.css) обнуляет
+ * внутри статьи фон и цвет текста, а обводку и заливку SVG не трогает.
+ */
+#cms-blog {
+  --imm-ig-ink: #1d1f22;
+  --imm-ig-text: #3d3a36;
+  --imm-ig-muted: #686661;
+  --imm-ig-line: #dfe3e7;
+  --imm-ig-accent: #c92335;
+  --imm-ig-soft: #f3dfe1;
+  --imm-ig-maybe: #e59aa2;
+  --imm-ig-stroke: 1.5px;
+  --imm-ig-mark: 48px;
+  --imm-ig-dot: 14px;
+  --imm-ig-gap: 24px;
+  --imm-ig-name-size: 17px;
+  --imm-ig-text-size: 16px;
+  --imm-ig-small: 14px;
+  --imm-ig-title-size: clamp(22px, 2.2vw, 28px);
+  --imm-ig-value-size: clamp(28px, 3vw, 38px);
+  --imm-ig-font: "TildaSans", "Segoe UI", system-ui, sans-serif;
+}
+html[data-theme="dark"] #cms-blog {
+  --imm-ig-ink: #f4f2ed;
+  --imm-ig-text: #d8d3cb;
+  --imm-ig-muted: #b8b2aa;
+  --imm-ig-line: #454b53;
+  --imm-ig-accent: #ff8b90;
+  --imm-ig-soft: #3a2a30;
+  --imm-ig-maybe: #8f545b;
+}
+
+#cms-blog .imm-article-body .imm-ig {
+  clear: both;
+  margin: 40px 0;
+  color: var(--imm-ig-text);
+  font-family: var(--imm-ig-font);
+  font-size: var(--imm-ig-text-size);
+  line-height: 1.45;
+  container-type: inline-size;
+}
+#cms-blog .imm-article-body .imm-ig :is(p, ol, ul, li, dl, dt, dd) {
+  margin: 0;
+  padding: 0;
+  font-size: inherit;
+  line-height: inherit;
+  text-indent: 0;
+  list-style: none;
+}
+#cms-blog .imm-article-body .imm-ig :is(ol, ul, li)::before,
+#cms-blog .imm-article-body .imm-ig li::marker {
+  content: none;
+}
+#cms-blog .imm-ig svg {
+  display: block;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* волна и линейка над заголовком */
+#cms-blog .imm-ig__rule {
+  display: flex;
+  align-items: center;
+  margin-bottom: 14px;
+}
+#cms-blog .imm-ig__rule::after {
+  flex: 1;
+  border-top: var(--imm-ig-stroke) solid var(--imm-ig-line);
+  content: "";
+}
+#cms-blog .imm-ig__wave {
+  flex: none;
+  width: 72px;
+  height: 20px;
+  stroke: var(--imm-ig-accent);
+  stroke-width: var(--imm-ig-stroke);
+}
+#cms-blog .imm-article-body .imm-ig .imm-ig__title {
+  margin-bottom: 24px;
+  color: var(--imm-ig-ink);
+  font-family: var(--imm-font-heading);
+  font-size: var(--imm-ig-title-size);
+  font-weight: 500;
+  letter-spacing: var(--imm-heading-tracking);
+  line-height: 1.2;
+  text-wrap: balance;
+}
+#cms-blog .imm-article-body .imm-ig .imm-ig__name {
+  color: var(--imm-ig-ink);
+  font-size: var(--imm-ig-name-size);
+  font-weight: 700;
+  line-height: 1.35;
+}
+#cms-blog .imm-article-body .imm-ig .imm-ig__name + .imm-ig__text {
+  margin-top: 4px;
+}
+#cms-blog .imm-article-body .imm-ig .imm-ig__value {
+  color: var(--imm-ig-ink);
+  font-family: var(--imm-font-heading);
+  font-size: var(--imm-ig-value-size);
+  font-weight: 500;
+  font-variant-numeric: lining-nums;
+  letter-spacing: var(--imm-heading-tracking);
+  line-height: 1.1;
+}
+#cms-blog .imm-ig__bar > .imm-ig__value { white-space: nowrap; }
+#cms-blog .imm-article-body .imm-ig .imm-ig__note {
+  margin-top: 20px;
+  color: var(--imm-ig-muted);
+  font-size: var(--imm-ig-small);
+}
+
+/* шаги, стадии, сроки: на телефоне столбиком, на широком в ряд */
+#cms-blog .imm-ig__steps {
+  display: grid;
+}
+#cms-blog .imm-ig__step {
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--imm-ig-mark) minmax(0, 1fr);
+  column-gap: 16px;
+}
+#cms-blog .imm-article-body .imm-ig .imm-ig__step:not(:last-child) {
+  padding-bottom: 24px;
+}
+#cms-blog .imm-ig__step:not(:last-child)::after {
+  position: absolute;
+  top: calc(var(--imm-ig-mark) + 6px);
+  bottom: 6px;
+  left: calc(var(--imm-ig-mark) / 2);
+  border-left: var(--imm-ig-stroke) solid var(--imm-ig-line);
+  content: "";
+}
+#cms-blog .imm-ig__mark {
+  position: relative;
+  display: grid;
+  width: var(--imm-ig-mark);
+  height: var(--imm-ig-mark);
+  place-items: center;
+}
+#cms-blog .imm-ig__ring {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  stroke-width: 3;
+  transform: rotate(-90deg);
+}
+#cms-blog .imm-ig__ring .imm-ig__track { stroke: var(--imm-ig-soft); }
+#cms-blog .imm-ig__ring .imm-ig__fill { stroke: var(--imm-ig-accent); stroke-linecap: butt; }
+#cms-blog .imm-ig__num {
+  color: var(--imm-ig-ink);
+  font-family: var(--imm-font-heading);
+  font-size: 20px;
+  font-weight: 500;
+  font-variant-numeric: lining-nums;
+  line-height: 1;
+}
+#cms-blog .imm-ig__step > .imm-ig__cell {
+  min-width: 0;
+  padding-top: calc((var(--imm-ig-mark) - var(--imm-ig-name-size) * 1.35) / 2);
+}
+#cms-blog .imm-ig__steps--time {
+  --imm-ig-mark: var(--imm-ig-dot);
+}
+#cms-blog .imm-ig__dot {
+  width: var(--imm-ig-dot);
+  height: var(--imm-ig-dot);
+  margin-top: calc((var(--imm-ig-value-size) * 1.1 - var(--imm-ig-dot)) / 2);
+  border: 3px solid var(--imm-ig-accent);
+  border-radius: 50%;
+}
+#cms-blog .imm-ig__steps--time > .imm-ig__step > .imm-ig__cell { padding-top: 0; }
+#cms-blog .imm-ig__steps--time > .imm-ig__step:not(:last-child)::after {
+  top: calc(var(--imm-ig-value-size) * .55 + var(--imm-ig-dot) / 2 + 6px);
+  bottom: calc(6px - var(--imm-ig-value-size) * .55 + var(--imm-ig-dot) / 2);
+}
+#cms-blog .imm-article-body .imm-ig .imm-ig__steps--time .imm-ig__text { margin-top: 4px; }
+
+/* цифры исследования, шкала, дни недели */
+#cms-blog .imm-ig__bars {
+  display: grid;
+  gap: 20px;
+}
+#cms-blog .imm-ig__bar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+}
+#cms-blog .imm-ig__bar > .imm-ig__cell {
+  display: grid;
+  min-width: 0;
+  gap: 8px;
+}
+#cms-blog .imm-ig__line {
+  width: 100%;
+  height: 8px;
+}
+#cms-blog .imm-ig__days {
+  width: 168px;
+  height: 24px;
+}
+#cms-blog :is(.imm-ig__line, .imm-ig__days) .imm-ig__track { fill: var(--imm-ig-soft); }
+#cms-blog :is(.imm-ig__line, .imm-ig__days) .imm-ig__fill { fill: var(--imm-ig-accent); }
+#cms-blog .imm-ig__days .imm-ig__maybe { fill: var(--imm-ig-maybe); }
+
+/* сравнение */
+#cms-blog .imm-ig__cols {
+  display: grid;
+  gap: 32px;
+}
+#cms-blog .imm-ig__col {
+  padding-top: 14px;
+  border-top: 3px solid var(--imm-ig-line);
+}
+#cms-blog .imm-ig__cols--pair > .imm-ig__col:last-child { border-top-color: var(--imm-ig-accent); }
+#cms-blog .imm-article-body .imm-ig .imm-ig__col > .imm-ig__name {
+  margin-bottom: 4px;
+  font-family: var(--imm-font-heading);
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: var(--imm-heading-tracking);
+}
+#cms-blog .imm-article-body .imm-ig .imm-ig__pair { padding: 12px 0; }
+#cms-blog .imm-ig__pair:not(:last-child) { border-bottom: 1px solid var(--imm-ig-line); }
+#cms-blog .imm-article-body .imm-ig .imm-ig__pair dt {
+  color: var(--imm-ig-muted);
+  font-size: var(--imm-ig-small);
+  font-weight: 400;
+}
+#cms-blog .imm-article-body .imm-ig .imm-ig__pair dd {
+  margin-top: 2px;
+  color: var(--imm-ig-ink);
+}
+
+/* замкнутый круг: карточки, стрелки вниз и обратная стрелка сбоку */
+#cms-blog .imm-ig__cycle {
+  position: relative;
+  padding-right: 32px;
+}
+#cms-blog .imm-ig__nodes {
+  display: grid;
+  gap: 36px;
+}
+#cms-blog .imm-article-body .imm-ig .imm-ig__node {
+  position: relative;
+  display: grid;
+  min-height: 72px;
+  align-items: center;
+  padding: 16px 18px;
+  border: var(--imm-ig-stroke) solid var(--imm-ig-line);
+  border-radius: 12px;
+}
+#cms-blog .imm-article-body .imm-ig .imm-ig__node .imm-ig__name { font-weight: 600; }
+#cms-blog .imm-ig__arrow {
+  width: 24px;
+  height: 24px;
+  stroke: var(--imm-ig-accent);
+  stroke-width: var(--imm-ig-stroke);
+}
+#cms-blog .imm-ig__node > .imm-ig__arrow {
+  position: absolute;
+  bottom: calc(100% + 7px);
+  left: calc(50% - 12px);
+  transform: rotate(90deg);
+}
+#cms-blog .imm-ig__back {
+  position: absolute;
+  top: 36px;
+  right: 0;
+  bottom: 36px;
+  width: 22px;
+  border: var(--imm-ig-stroke) solid var(--imm-ig-accent);
+  border-left: 0;
+  border-radius: 0 14px 14px 0;
+}
+#cms-blog .imm-ig__back > .imm-ig__arrow {
+  position: absolute;
+  top: -12.75px;
+  left: -6px;
+  transform: rotate(180deg);
+}
+
+/* короткие факты */
+#cms-blog .imm-ig__facts {
+  display: grid;
+}
+#cms-blog .imm-article-body .imm-ig .imm-ig__fact {
+  padding: 14px 0;
+  border-top: 1px solid var(--imm-ig-line);
+}
+#cms-blog .imm-article-body .imm-ig .imm-ig__fact .imm-ig__value {
+  margin-top: 4px;
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+@container (min-width: 620px) {
+  #cms-blog .imm-ig__steps:not(.imm-ig__steps--rows) {
+    grid-template-columns: repeat(var(--imm-ig-n), minmax(0, 1fr));
+    column-gap: var(--imm-ig-gap);
+  }
+  #cms-blog .imm-ig__steps:not(.imm-ig__steps--rows) > .imm-ig__step {
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+    row-gap: 14px;
+  }
+  #cms-blog .imm-article-body .imm-ig .imm-ig__steps:not(.imm-ig__steps--rows) > .imm-ig__step { padding-bottom: 0; }
+  #cms-blog .imm-ig__steps:not(.imm-ig__steps--rows) > .imm-ig__step > .imm-ig__cell { padding-top: 0; }
+  #cms-blog .imm-ig__steps:not(.imm-ig__steps--rows) > .imm-ig__step:not(:last-child)::after {
+    top: calc(var(--imm-ig-mark) / 2);
+    right: calc(8px - var(--imm-ig-gap));
+    bottom: auto;
+    left: calc(var(--imm-ig-mark) + 8px);
+    border-top: var(--imm-ig-stroke) solid var(--imm-ig-line);
+    border-left: 0;
+  }
+  #cms-blog .imm-ig__dot { margin-top: 0; }
+
+  #cms-blog .imm-ig__bar {
+    grid-template-columns: 148px minmax(0, 1fr);
+    align-items: center;
+    column-gap: var(--imm-ig-gap);
+  }
+  #cms-blog .imm-ig__bars--days .imm-ig__bar { grid-template-columns: 72px minmax(0, 1fr); }
+  #cms-blog .imm-ig__bars--days .imm-ig__cell {
+    grid-template-columns: 168px minmax(0, 1fr);
+    align-items: center;
+    column-gap: var(--imm-ig-gap);
+  }
+
+  #cms-blog .imm-ig__cols {
+    grid-template-columns: repeat(var(--imm-ig-n), minmax(0, 1fr));
+    grid-template-rows: repeat(var(--imm-ig-rows), auto);
+    gap: 0 32px;
+  }
+  /* строки соседних колонок стоят на одной высоте */
+  #cms-blog .imm-ig__col,
+  #cms-blog .imm-ig__pairs {
+    display: grid;
+    grid-row: span var(--imm-ig-rows);
+    grid-template-rows: subgrid;
+  }
+  #cms-blog .imm-ig__pairs { grid-row: 2 / -1; }
+
+  #cms-blog .imm-ig__cycle { padding: 0 0 36px; }
+  #cms-blog .imm-ig__nodes {
+    grid-template-columns: repeat(var(--imm-ig-n), minmax(0, 1fr));
+    gap: 40px;
+  }
+  #cms-blog .imm-ig__node > .imm-ig__arrow {
+    top: calc(50% - 12px);
+    right: calc(100% + 9px);
+    bottom: auto;
+    left: auto;
+    transform: none;
+  }
+  #cms-blog .imm-ig__back {
+    top: auto;
+    right: calc(50% / var(--imm-ig-n) - 10px);
+    bottom: 0;
+    left: calc(50% / var(--imm-ig-n) - 10px);
+    width: auto;
+    height: 28px;
+    border: var(--imm-ig-stroke) solid var(--imm-ig-accent);
+    border-top: 0;
+    border-radius: 0 0 14px 14px;
+  }
+  #cms-blog .imm-ig__back > .imm-ig__arrow {
+    top: -6px;
+    left: -12.75px;
+    transform: rotate(-90deg);
+  }
+
+  #cms-blog .imm-ig__facts {
+    grid-template-columns: repeat(var(--imm-ig-n), minmax(0, 1fr));
+    column-gap: var(--imm-ig-gap);
+  }
+}
+@media (max-width: 575px) {
+  #cms-blog .imm-article-body .imm-ig { margin: 32px 0; }
+}
