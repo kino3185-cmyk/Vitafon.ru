@@ -1114,6 +1114,8 @@ footer,
 #footer .imm-footer__sign { grid-column: 2; grid-row: 1; justify-self: end; }
 .imm-footer__sign .cs-sign__made { font-size: 12px; letter-spacing: .08em; color: #686661; }
 body.mmr-modal-open { overflow: hidden; }
+/* у html своя прокрутка: без этого страница едет под открытым окном */
+html:has(> body:is(.mmr-modal-open, .imm-newsletter-open)) { overflow: hidden; scrollbar-gutter: stable; }
 .mmr-nav-link-btn {
   display: block;
   position: relative;

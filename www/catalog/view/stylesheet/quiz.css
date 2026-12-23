@@ -461,7 +461,7 @@ a.imm-quiz-btn--ghost:focus-visible::after,
   position: relative;
   display: block;
   width: fit-content;
-  margin: 36px 0 0 auto;
+  margin: 36px auto 0;
   padding: 8px 4px;
   border: 0;
   border-bottom: 0;
@@ -567,7 +567,8 @@ html[data-theme="dark"] .imm-quiz-restart { color: #f2f1ed; }
 }
 
 .imm-quiz-question__error {
-  margin: 14px 0 0;
+  max-width: 640px;
+  margin: 14px auto 0;
   color: var(--quiz-red);
   font-size: 15px;
   line-height: 1.4;

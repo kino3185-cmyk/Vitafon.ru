@@ -384,3 +384,10 @@ html[data-theme="dark"] .imm-newsletter-check a:hover { color: #ff8b90; }
 @media (max-width: 480px) {
   .imm-newsletter-modal .imm-newsletter-modal__title { padding: 0 28px; font-size: 24px; }
 }
+
+.imm-newsletter-modal .imm-newsletter-modal__title {
+  color: #1a1714;
+  font-family: var(--imm-font-heading);
+  line-height: 1.1;
+}
+html[data-theme="dark"] .imm-newsletter-modal .imm-newsletter-modal__title { color: #f2f0eb; }

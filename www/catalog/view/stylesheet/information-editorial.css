@@ -848,3 +848,5 @@ html[data-theme="dark"] .imm-contact-page__header {
 
 /* карта сайта: список, разбитый на колонки, при переносе колонок идет без пустот */
 .imm-info-page__content.imm-sitemap .imm-sitemap__grid.imm-sitemap__grid--flat { row-gap: 0; }
+
+html[data-theme="dark"] .imm-info-page__content.imm-sitemap .imm-sitemap__section { border-top-color: #3b4148; }

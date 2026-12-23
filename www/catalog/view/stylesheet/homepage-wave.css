@@ -130,6 +130,7 @@
   }
   #imm-homepage.imm-home-mode--wave > #imm-first-editor .imm-ny-editor-choice__title-wrap {
     top: auto; bottom: 36px; left: 32px; right: 32px; width: auto;
+    padding: 0; transform: none;
     text-align: left;
   }
   #imm-homepage.imm-home-mode--wave > #imm-first-editor .imm-ny-editor-choice__meta { justify-content: flex-start; }

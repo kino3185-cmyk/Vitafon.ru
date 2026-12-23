@@ -194,7 +194,7 @@ function search_run($query)
             $score += ($in_title ? 100 : 0) + ($in_desc ? 30 : 0) + min($hits, 20);
         }
         if (strpos($item['title_n'], $phrase) !== false) {
-            $score += 200 + ($item['title_n'] === $phrase ? 300 : 0) + (strpos($item['title_n'], $phrase) === 0 ? 100 : 0);
+            $score += 200 + ($item['title_n'] === $phrase ? 300 : 0) + (strpos($item['title_n'], $phrase) === 0 ? 100 + 3 * max(0, 80 - mb_strlen($item['title_n'], 'UTF-8')) : 0);
         }
         $item['score'] = $score;
         $found[] = $item;

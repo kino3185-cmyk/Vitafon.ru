@@ -449,4 +449,4 @@ html[data-theme="dark"] .imm-result-card .imm-hl-3 a:hover {
   }
 }
 
-html[data-theme="dark"] :is(.imm-search-page__count, .imm-search-page__count span, .imm-result-card__meta, .imm-result-card__meta span) { color: #a8a298; }
+html[data-theme="dark"] :is(.imm-search-page__count, .imm-search-page__count span, .imm-result-group__head span, .imm-result-card__meta, .imm-result-card__meta span) { color: #a8a298; }

@@ -291,7 +291,18 @@
       if (event.target.closest('.imm-newsletter-modal__close, .imm-newsletter-modal__backdrop')) closeModal();
     });
     document.addEventListener('keydown', function (event) {
-      if (event.key === 'Escape' && modal.getAttribute('aria-hidden') === 'false') closeModal();
+      if (modal.getAttribute('aria-hidden') !== 'false') return;
+      if (event.key === 'Escape') closeModal();
+      if (event.key !== 'Tab') return;
+      // Tab ходит по кругу внутри окна
+      var fields = Array.from(dialog.querySelectorAll('a[href], button, input:not([tabindex="-1"])')).filter(function (el) {
+        return !el.disabled && el.getClientRects().length;
+      });
+      var edge = event.shiftKey ? fields[0] : fields[fields.length - 1];
+      if (document.activeElement === edge || !dialog.contains(document.activeElement)) {
+        event.preventDefault();
+        (event.shiftKey ? fields[fields.length - 1] : fields[0]).focus();
+      }
     });
     form.addEventListener('submit', async function (event) {
       event.preventDefault();

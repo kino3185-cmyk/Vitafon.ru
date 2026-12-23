@@ -222,6 +222,7 @@
   });
 
   back.addEventListener('click', () => {
+    if (step < questions.length) answers.set(step, [...stage.querySelectorAll('input:checked')].map((input) => Number(input.value)));
     if (step === questions.length) step = questions.length - 1;
     else step -= 1;
     step < 0 ? renderIntro() : renderQuestion();

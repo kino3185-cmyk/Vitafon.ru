@@ -5418,31 +5418,60 @@ html[data-theme="dark"] .imm-product__select {
   background: #15181c url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8' fill='none' stroke='%23b8b2aa' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m1 1.5 5 5 5-5'/%3E%3C/svg%3E") no-repeat right 15px center;
 }
 
-/* блок "Если возникли вопросы" в описании: на телефоне картинка над текстом, без вылета вправо */
-@media (max-width: 767px) {
-  #product-info.imm-product--editorial #tab-description table:has(.btn-callback),
-  #product-info.imm-product--editorial #tab-description table:has(.btn-callback) :is(tbody, tr, td) {
-    display: block;
-    width: auto !important;
-    min-width: 0 !important;
-    text-align: center;
-  }
-  #tab-description table:has(.btn-callback) img {
-    float: none !important;
-    margin: 0 auto;
-  }
-}
-
 @media (max-width: 359px) {
   .imm-store-article__title { overflow-wrap: anywhere; hyphens: auto; }
 }
 
-/* кнопка "Перезвоните мне!" в описании товара: цвета сайта, как "Заказать звонок" в шапке */
+/* Перепроверка 23.12: товары */
+/* "Отправить отзыв" выглядит кнопкой, как "Заказать" в карточках */
+#product-info.imm-product--editorial #button-review.imm-product-review-submit {
+  min-width: 240px;
+  height: 48px;
+  margin-top: 24px;
+  padding: 0 28px;
+  border: 1px solid #303640;
+  border-radius: 999px;
+  font-size: 14px;
+}
+#product-info.imm-product--editorial #button-review.imm-product-review-submit::after { display: none; }
+#product-info.imm-product--editorial #button-review.imm-product-review-submit:is(:hover, :focus-visible) { background: #303640; color: #fff !important; }
+html[data-theme="dark"] #product-info.imm-product--editorial #button-review.imm-product-review-submit { border: 1px solid #f2f1ed !important; }
+html[data-theme="dark"] #product-info.imm-product--editorial #button-review.imm-product-review-submit:is(:hover, :focus-visible) { background: #f2f1ed !important; color: #171a1f !important; }
+
+/* числа и слова в таблицах параметров не рвутся: таблица листается вбок */
+#product-info.imm-product--editorial #content .imm-product__side-extra :is(th, td),
+#product-info.imm-product--editorial .imm-product__side-extra :is(th, td) { overflow-wrap: normal; word-break: normal; white-space: nowrap; }
+
+/* номер аппарата: цифры, на которые нужно смотреть */
+#product-info .imm-product__description .imm-digits { padding: 0; background: transparent; color: #c0202e; }
+html[data-theme="dark"] #product-info .imm-product__description .imm-digits { color: #ff8b90; }
+
+/* названия дополнений целиком: в конце самое важное (матрац или корсет) */
+#product-info #content .imm-product-related .product-thumb :is(h4, .imm-hl-4) a,
+#product-info.imm-product--editorial .imm-product-related .product-thumb :is(h4, .imm-hl-4) a { display: block !important; overflow: visible !important; -webkit-line-clamp: unset !important; }
+
+html[data-theme="dark"] #product-info .imm-product-related .product-thumb .description > p { color: #a8adb3; }
+.imm-product__error { font-size: 14px; line-height: 1.35; }
+html[data-theme="dark"] .imm-product__error { color: #ff8b90; }
+.imm-store__description > ul li { text-align: left !important; }
+
+/* заявка на звонок в описании товара */
+.imm-product-callback { display: flex; align-items: center; justify-content: center; gap: 32px; margin: 32px 0; }
+.imm-product-callback__body { max-width: 400px; }
+#product-info #tab-description .imm-product-callback img { flex: none; width: 200px !important; height: auto !important; margin: 0 !important; }
+#product-info #tab-description .imm-product-callback__body p { margin: 0 0 14px; text-align: center !important; }
+#product-info #tab-description .imm-product-callback__body p:last-child { margin-bottom: 0; }
 #product-info #tab-description .btn-callback {
-  border-color: #c92335;
+  min-height: 46px;
+  padding: 11px 24px;
+  border: 1px solid #c92335;
+  border-radius: 12px;
   background: transparent;
   color: #1d2228;
+  font: 700 16px/1.3 TildaSans, "Tilda Sans", Arial, sans-serif;
+  cursor: pointer;
 }
-#product-info #tab-description .btn-callback:hover,
-#product-info #tab-description .btn-callback:focus-visible { background: #c92335; color: #fff; }
-html[data-theme="dark"] #product-info #tab-description .btn-callback:not(:hover, :focus-visible) { border-color: #ff8b90; color: #f2f0eb; }
+html[data-theme="dark"] #product-info #tab-description .btn-callback { border-color: #ff8b90; color: #f2f0eb; }
+#product-info #tab-description .btn-callback:is(:hover, :focus-visible),
+html[data-theme="dark"] #product-info #tab-description .btn-callback:is(:hover, :focus-visible) { border-color: #c92335; background: #c92335; color: #fff; }
+@media (max-width: 640px) { .imm-product-callback { flex-direction: column; gap: 20px; } }
