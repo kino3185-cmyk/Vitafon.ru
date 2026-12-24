@@ -118,7 +118,7 @@ function schema_article_authors($meta)
         $list[] = $slug !== null ? schema_person($slug) : array('@type' => 'Person', 'name' => $a['name']);
     }
     if (!$list) {
-        $list[] = array('@type' => 'Organization', '@id' => SITE_URL . '/#organization', 'name' => 'Иммунитет', 'url' => SITE_URL . '/');
+        $list[] = array('@type' => 'Organization', '@id' => SITE_URL . '/#organization', 'name' => 'Иммунитет.орг', 'url' => SITE_URL . '/');
     }
     return $list;
 }
@@ -151,7 +151,7 @@ function schema_article_fix($main, $page, $path)
         }
         $authors = schema_article_authors($page);
         $article['author'] = count($authors) === 1 ? $authors[0] : $authors;
-        $article['publisher'] = array('@type' => 'Organization', '@id' => SITE_URL . '/#organization', 'name' => 'Иммунитет', 'url' => SITE_URL . '/');
+        $article['publisher'] = array('@type' => 'Organization', '@id' => SITE_URL . '/#organization', 'name' => 'Иммунитет.орг', 'url' => SITE_URL . '/');
         return $m[1] . json_encode($article, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . $m[3];
     }, $main, 1);
 }
@@ -209,7 +209,7 @@ function schema_organization()
         '@context' => 'https://schema.org',
         '@type' => 'Organization',
         '@id' => SITE_URL . '/#organization',
-        'name' => 'Иммунитет',
+        'name' => 'Иммунитет.орг',
         'legalName' => 'ООО "НПФ "МикроЭПМ"',
         'taxID' => '7804034933',
         'url' => SITE_URL . '/',
@@ -221,7 +221,7 @@ function schema_organization()
     );
 }
 
-/** Наличие для разметки: то же, что написано у товара в "Обзоре". */
+/** Наличие для разметки: в наличии, если у товара в "Обзоре" не написано другое. */
 function schema_availability($p)
 {
     $text = json_encode($p['details'], JSON_UNESCAPED_UNICODE);
@@ -231,8 +231,8 @@ function schema_availability($p)
     if (strpos($text, 'Предзаказ') !== false) {
         return 'PreOrder';
     }
-    // наличие у товара не указано: в разметку тоже не пишем
-    return strpos($text, 'В наличии') !== false ? 'InStock' : '';
+    // остальные товары в наличии: клиент подтвердил 24.12.2026
+    return 'InStock';
 }
 
 /** Начало текста целыми предложениями, не длиннее $max знаков. */
@@ -284,9 +284,7 @@ function schema_product($p, $path, $reviews_html)
             'itemCondition' => 'https://schema.org/NewCondition',
             'seller' => array('@id' => SITE_URL . '/#organization'),
         );
-        if (schema_availability($p) !== '') {
-            $item['offers']['availability'] = 'https://schema.org/' . schema_availability($p);
-        }
+        $item['offers']['availability'] = 'https://schema.org/' . schema_availability($p);
     }
     // рейтинг и число отзывов — те же, что видит посетитель над ценой
     if (preg_match('#<span>([\d.,]+)</span>#', $p['rating_html'], $r) && preg_match('/(\d+)/', $p['reviews_link'], $n) && (int) $n[1] > 0) {
