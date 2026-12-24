@@ -889,11 +889,11 @@ function author_mark_svg()
     return '<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M5 3v5a4 4 0 0 0 8 0V3M3.5 3h3M11.5 3h3M9 12v3a5 5 0 0 0 10 0v-2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><circle cx="19" cy="10.5" fill="none" r="2.5" stroke="currentColor" stroke-width="1.5"/></svg>';
 }
 
-/** Фото человека или значок вместо него. */
-function author_avatar(array $a, $class)
+/** Фото человека или значок вместо него. $eager: фото в шапке статьи грузится сразу, а не при прокрутке. */
+function author_avatar(array $a, $class, $eager = false)
 {
     if (!empty($a['photo']['src'])) {
-        return '<span class="' . $class . ' ' . $class . '--photo"><img alt="' . e(author_title($a)) . '" height="' . (int) $a['photo']['height'] . '" src="{{B}}' . e($a['photo']['src']) . '" width="' . (int) $a['photo']['width'] . '"/></span>';
+        return '<span class="' . $class . ' ' . $class . '--photo"><img alt="' . e(author_title($a)) . '" height="' . (int) $a['photo']['height'] . '" src="{{B}}' . e($a['photo']['src']) . '" width="' . (int) $a['photo']['width'] . '"' . ($eager ? ' loading="eager"' : '') . '/></span>';
     }
     return '<span class="' . $class . '">' . author_mark_svg() . '</span>';
 }
@@ -1053,7 +1053,7 @@ function article_authors_team($main)
         for ($i = 1; $i < count($parts); $i += 2) {
             $slug = author_slug($parts[$i]);
             $role = trim($parts[$i - 1], " ,;\r\n\t");
-            $rows .= '<li class="imm-article-team__person">' . author_avatar($slug === null ? array() : $all[$slug], 'imm-article-team__avatar')
+            $rows .= '<li class="imm-article-team__person">' . author_avatar($slug === null ? array() : $all[$slug], 'imm-article-team__avatar', true)
                 . '<span class="imm-article-team__info"><span class="imm-article-team__name">'
                 . ($slug === null ? $parts[$i] : author_link_html('/avtory/' . $slug, $parts[$i], 'imm-author-link')) . '</span>'
                 . ($role === '' ? '' : '<span class="imm-article-team__role">' . $role . '</span>') . '</span></li>';
@@ -1068,7 +1068,7 @@ function article_authors_photos($main)
     $photo = function ($name, $class) {
         $slug = preg_match('/[А-ЯЁ][а-яё-]+ [А-ЯЁ]\.\s?[А-ЯЁ]\./u', $name, $m) ? author_slug($m[0]) : null;
         $all = authors_all();
-        return $slug === null || empty($all[$slug]['photo']['src']) ? null : author_avatar($all[$slug], $class);
+        return $slug === null || empty($all[$slug]['photo']['src']) ? null : author_avatar($all[$slug], $class, $class === 'imm-article-byline__mark');
     };
     $main = preg_replace_callback('#<svg[^>]*class="imm-article-byline__mark"[^>]*>.*?</svg>(\s*<span class="imm-article-byline__identity">\s*<span class="imm-article-byline__label">Автор</span>\s*<span class="imm-article-byline__name">([^<]*)</span>)#su', function ($m) use ($photo) {
         $img = $photo($m[2], 'imm-article-byline__mark');
