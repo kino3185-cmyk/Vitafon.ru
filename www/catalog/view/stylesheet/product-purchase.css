@@ -1,7 +1,7 @@
 /* Product purchase actions share the cart's typography, colours and geometry. */
 #product-info :is(.imm-product-purchase,.imm-product__order-actions) {
   --purchase-fill: #153961;
-  --purchase-hover: #304859;
+  --purchase-hover: #c41e3f;
   --purchase-on-fill: #fff;
   --purchase-quiet: #f2f6fb;
   --purchase-ink: #153961;

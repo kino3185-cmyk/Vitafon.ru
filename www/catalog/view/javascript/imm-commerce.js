@@ -289,10 +289,12 @@
           if (current && Number(current.key)) { applyState(current); feedback.textContent = ''; return; }
           const json = await request(button.dataset.url, body);
           if (json.error) {
+            let shown = 0;
             if (typeof json.error === 'object') Object.entries(json.error).forEach(([key,text]) => {
-              const el = document.getElementById('error-' + key.replace(/_/g,'-')); if (el) el.textContent = text;
+              const el = document.getElementById('error-' + key.replace(/_/g,'-')); if (el) { el.textContent = text; shown++; }
             });
-            feedback.textContent = (typeof json.error === 'string' ? [json.error] : Object.values(json.error)).join(' '); return;
+            const texts = typeof json.error === 'string' ? [json.error] : Object.values(json.error);
+            feedback.textContent = shown === texts.length ? '' : texts.join(' '); return;
           }
           if (!json.success) throw new Error('response');
           applyState(json.cart);
