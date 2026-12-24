@@ -36,6 +36,8 @@ body > #container:has(#product-category) { overflow-x: clip; }
   margin: 18px auto 4px;
   background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 28' fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M0 14h112M188 14h112' stroke='%239fb4ca'/%3E%3Cpath d='M118 14h8l4-7 5 14 6-19 6 24 6-19 5 14 4-7h8' stroke='%23c41e3f' stroke-width='2'/%3E%3C/svg%3E") center / contain no-repeat;
 }
+/* воздух между волной и первым блоком под ней: тест подбора, список товаров */
+#product-category .imm-store__hero ~ :is(.imm-store-quiz, .imm-section-index) { margin-top: clamp(20px, 2.4vw, 36px); }
 #product-category .imm-store__description { max-width: 860px; margin-left: auto; margin-right: auto; }
 #product-category .imm-store__description :is(p,span) { text-align: center !important; }
 
