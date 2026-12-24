@@ -210,10 +210,12 @@ function schema_organization()
         '@type' => 'Organization',
         '@id' => SITE_URL . '/#organization',
         'name' => 'Иммунитет',
+        'legalName' => 'ООО "НПФ "МикроЭПМ"',
+        'taxID' => '7804034933',
         'url' => SITE_URL . '/',
         'logo' => array('@type' => 'ImageObject', 'url' => SITE_URL . '/image/data/2immunitet-org-logotype.png'),
         'email' => 'info@immunitet.org',
-        'address' => array('@type' => 'PostalAddress', 'postalCode' => '198097', 'addressLocality' => 'Санкт-Петербург', 'streetAddress' => 'Огородный переулок, д. 23, литера А', 'addressCountry' => 'RU'),
+        'address' => array('@type' => 'PostalAddress', 'postalCode' => '198097', 'addressLocality' => 'Санкт-Петербург', 'streetAddress' => 'пер. Огородный, 23', 'addressCountry' => 'RU'),
         'contactPoint' => array('@type' => 'ContactPoint', 'contactType' => 'customer service', 'email' => 'info@immunitet.org', 'availableLanguage' => 'Russian'),
         'sameAs' => array('https://vk.ru/vitafonvk', 'https://yandex.ru/maps/org/vitafon/1105460459/'),
     );

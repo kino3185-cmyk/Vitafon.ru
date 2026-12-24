@@ -70,7 +70,7 @@ function search_index()
             continue;
         }
         $path = str_replace('\\', '/', substr($meta_file->getPath(), strlen($root)));
-        if ($path === '/404' || $path === '/index' || $path === '/karta-sajta') {
+        if ($path === '/404' || $path === '/index' || $path === '/karta-sajta' || hidden_target($path) !== null) {
             continue;
         }
         $meta = json_decode(file_get_contents($meta_file->getPathname()), true);

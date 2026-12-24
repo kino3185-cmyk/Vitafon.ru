@@ -42,6 +42,60 @@ function e($value)
     return htmlspecialchars((string) $value, ENT_QUOTES, 'UTF-8');
 }
 
+/**
+ * Снятые с сайта товары и разделы: content/products-hidden.json. Слева номер товара или папка
+ * раздела, справа куда ведет старый адрес (301). Данные товара остаются на месте: уберите строку
+ * из файла, и товар вернется в каталог, поиск, карту сайта и корзину.
+ * Возвращает [папка страницы => папка, куда вести].
+ */
+function hidden_pages()
+{
+    static $pages = null;
+    if ($pages === null) {
+        $pages = array();
+        $file = ROOT . '/content/products-hidden.json';
+        $list = is_file($file) ? (array) json_decode(file_get_contents($file), true) : array();
+        $urls = $list ? json_decode(file_get_contents(ROOT . '/content/product-urls.json'), true) : array();
+        foreach ($list as $key => $target) {
+            $path = strpos($key, '/') === 0 ? $key : (isset($urls[$key]) ? $urls[$key] : null);
+            if ($path !== null) {
+                $pages[$path] = $target;
+            }
+        }
+    }
+    return $pages;
+}
+
+/** Куда ведет снятая страница; null, если страница на месте. Адрес можно с {{B}} и без. */
+function hidden_target($href)
+{
+    $path = str_replace('{{B}}', '', (string) $href);
+    $pages = hidden_pages();
+    return isset($pages[$path]) ? $pages[$path] : null;
+}
+
+/**
+ * Ссылки на снятые товары в готовой странице: карточка товара и пункт меню или навигации
+ * убираются целиком, у ссылки внутри текста остаются только слова.
+ */
+function hidden_links($html)
+{
+    $public = array();
+    foreach (hidden_pages() as $path => $target) {
+        $public[B . url_public($path)] = is_file(ROOT . '/content/pages' . $path . '/main.html'); // true: раздел
+    }
+    if (!$public || strpos($html, '<a') === false) {
+        return $html;
+    }
+    $result = preg_replace_callback('#<a\b([^>]*?\shref="([^"?\#]+)[^"]*"[^>]*)>(.*?)</a>#s', function ($m) use ($public) {
+        if (!isset($public[$m[2]])) {
+            return $m[0];
+        }
+        return $public[$m[2]] || preg_match('/class="[^"]*(?:imm-outline-card|__item)/', $m[1]) ? '' : $m[3];
+    }, $html);
+    return $result === null ? $html : $result;
+}
+
 /** Подставляет префикс сайта вместо метки {{B}} в сохранённой разметке. */
 function with_base($html)
 {
@@ -61,9 +115,14 @@ function render($template, array $vars = array())
  */
 function asset_versions($html)
 {
-    return preg_replace_callback('#((?:href|src)=")(' . preg_quote(B, '#') . '/catalog/view/[^"?]+\.(?:css|js))"#', function ($m) {
+    $html = preg_replace_callback('#((?:href|src)=")(' . preg_quote(B, '#') . '/catalog/view/[^"?]+\.(?:css|js))"#', function ($m) {
         $file = ROOT . substr($m[2], strlen(B));
         return $m[1] . $m[2] . (is_file($file) ? '?v=' . filemtime($file) : '') . '"';
+    }, $html);
+    // фото товаров заменены без смены имени: без метки времени браузер месяц показывал бы старые
+    return preg_replace_callback('#(?<=["\s,])(' . preg_quote(B, '#') . '/image/tovary/[^"\s?,]+\.webp)(?=["\s,])#', function ($m) {
+        $file = ROOT . substr($m[1], strlen(B));
+        return $m[1] . (is_file($file) ? '?v=' . filemtime($file) : '');
     }, $html);
 }
 

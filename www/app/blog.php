@@ -256,6 +256,36 @@ function store_chain($path, $product = null)
     return $chain;
 }
 
+/**
+ * Каталог по тому, что продается сейчас: карточки снятых товаров (content/products-hidden.json)
+ * убираются, границы цены в фильтре считаются по оставшимся. Если у всех товаров раздела одна цена
+ * и других условий в фильтре нет, фильтр не выводится: выбирать нечего.
+ */
+function store_catalog_actual($main, array $cards)
+{
+    $prices = array();
+    foreach ($cards as $i => $card) {
+        if (hidden_target($card['href']) !== null) {
+            $main = preg_replace('#<div class="imm-store__grid-item"[^>]*>\s*\{\{card:' . $i . '\}\}\s*</div>\s*#', '', $main, 1);
+        } elseif (($price = (int) preg_replace('/\D/', '', $card['price'])) > 0) {
+            $prices[] = $price;
+        }
+    }
+    if (!$prices || strpos($main, 'data-price-range') === false) {
+        return $main;
+    }
+    $min = min($prices);
+    $max = max($prices);
+    if ($min === $max && strpos($main, '<fieldset') === false && strpos($main, 'data-store-condition') === false) {
+        $main = preg_replace('#<aside aria-label="Фильтр товаров".*?</aside>\s*#su', '', $main, 1);
+        return str_replace('<div class="imm-store__shop">', '<div class="imm-store__shop" style="grid-template-columns:minmax(0,1fr)">', $main);
+    }
+    return preg_replace_callback('#<input[^>]*\sdata-price-(?:input|range)="(min|max)"[^>]*>#', function ($m) use ($min, $max) {
+        return preg_replace(array('/\smin="\d+"/', '/\smax="\d+"/', '/\svalue="\d+"/'),
+            array(' min="' . $min . '"', ' max="' . $max . '"', ' value="' . ($m[1] === 'min' ? $min : $max) . '"'), $m[0]);
+    }, $main);
+}
+
 /* ---------- Структура разделов на главных страницах блога (ТЗ, п. 11, 13) ---------- */
 
 /** Статьи раздела: все страницы, без повторов. [[href, title], ...] */
@@ -547,6 +577,9 @@ function sitemap_html()
     $pages = array();
     foreach (glob(ROOT . '/content/pages/{*,*/*,*/*/*}/meta.json', GLOB_BRACE) as $file) {
         $path = str_replace('\\', '/', substr(dirname($file), strlen(ROOT . '/content/pages')));
+        if (hidden_target($path) !== null) {
+            continue; // товар или раздел снят с сайта
+        }
         $meta = json_decode(file_get_contents($file), true);
         if ($meta['type'] === 'store-category' && $path !== '/tovary_zdorovia') {
             $cats[$path] = page_h1($path);
@@ -994,7 +1027,9 @@ function author_page_html($slug)
         if (!empty($a['bio'])) {
             $html .= '<p class="imm-author__bio">' . e($a['bio']) . '</p>';
             if (!empty($a['bio_source'])) {
-                $html .= '<p class="imm-author__source">' . author_link_html($a['bio_source']['href'], $a['bio_source']['label'], 'imm-author__link') . '</p>';
+                // источник без своей страницы (книга снята с сайта) остается строкой без ссылки
+                $html .= '<p class="imm-author__source">' . (empty($a['bio_source']['href']) || hidden_target($a['bio_source']['href']) !== null
+                    ? e($a['bio_source']['label']) : author_link_html($a['bio_source']['href'], $a['bio_source']['label'], 'imm-author__link')) . '</p>';
             }
         }
         if ($links) {

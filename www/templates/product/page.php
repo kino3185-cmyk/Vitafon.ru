@@ -86,7 +86,7 @@ $name_size = $name_len > 62 ? ' imm-product__title--xs' : ($name_len > 44 ? ' im
 <div aria-live="polite" class="imm-product-purchase__feedback" data-imm-cart-feedback="" role="status"></div>
 <ul class="imm-product-purchase__badges">
 <li class="imm-product-purchase__badge"><img alt="" class="imm-product-purchase__badge-logo" height="36" src="<?= B ?>/image/logos/ozon.svg" width="36"/><span class="imm-product-purchase__badge-body"><span class="imm-product-purchase__badge-title">Оплата через Ozon Pay</span><span class="imm-product-purchase__badge-text">Безопасная оплата на странице Ozon</span></span></li>
-<li class="imm-product-purchase__badge"><span aria-hidden="true" class="imm-product-purchase__badge-icon"><svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 24 24" width="24"><path d="M3 6.5h11v9H3z"></path><path d="M14 9.5h3.6l3.4 3.4v2.6h-7z"></path><circle cx="7" cy="17.5" r="1.8"></circle><circle cx="17" cy="17.5" r="1.8"></circle></svg></span><span class="imm-product-purchase__badge-body"><span class="imm-product-purchase__badge-title"><?= shop_ozon_sku($p['id']) ? 'Доставка Ozon' : 'Доставка' ?></span><span class="imm-product-purchase__badge-text"><?= shop_ozon_sku($p['id']) ? 'В пункт выдачи по всей России' : 'Способ доставки подтвердит оператор' ?></span></span></li>
+<li class="imm-product-purchase__badge"><span aria-hidden="true" class="imm-product-purchase__badge-icon"><svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 24 24" width="24"><path d="M3 6.5h11v9H3z"></path><path d="M14 9.5h3.6l3.4 3.4v2.6h-7z"></path><circle cx="7" cy="17.5" r="1.8"></circle><circle cx="17" cy="17.5" r="1.8"></circle></svg></span><span class="imm-product-purchase__badge-body"><span class="imm-product-purchase__badge-title"><?= shop_ozon_sku($p['id']) ? 'Доставка Ozon' : 'Доставка' ?></span><span class="imm-product-purchase__badge-text"><?= e(shop_ozon_text($p)) ?></span></span></li>
 </ul>
 </div>
 <?php endif; ?>
@@ -395,6 +395,8 @@ $name_size = $name_len > 62 ? ' imm-product__title--xs' : ($name_len > 44 ? ' im
       var active = tab.getAttribute('data-imm-tab') === id;
       tab.classList.toggle('is-active', active);
       tab.setAttribute('aria-selected', active ? 'true' : 'false');
+      var strip = tab.parentElement;
+      if (active && strip.scrollWidth > strip.clientWidth) strip.scrollLeft = tab.offsetLeft - strip.offsetLeft - (strip.clientWidth - tab.offsetWidth) / 2;
     });
     document.querySelectorAll('#product-info .imm-product__panel').forEach(function (panel) {
       var active = panel.id === id;

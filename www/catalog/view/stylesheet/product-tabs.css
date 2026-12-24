@@ -57,6 +57,11 @@ html[data-theme="dark"] #product-info :is(.imm-ptext,.imm-pspec,.imm-pmanuals) {
 #product-info .imm-pspec__row :is(dt,dd) { margin: 0; color: inherit; font: 400 16px/1.45 TildaSans,"Tilda Sans",Arial,sans-serif; overflow-wrap: anywhere; }
 #product-info .imm-pspec__row dd { color: var(--pt-head); font-weight: 600; text-align: left; }
 
+/* семь вкладок в одну строку на компьютере */
+@media (min-width: 992px) {
+  #product-info [role="tablist"] { gap: clamp(18px,2.4vw,40px) !important; justify-content: center; }
+}
+
 #product-info .imm-pmanuals { display: grid; gap: 10px; padding: 0; list-style: none; }
 #product-info .imm-pmanuals__link {
   display: grid;

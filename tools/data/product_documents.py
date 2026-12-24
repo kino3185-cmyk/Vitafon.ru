@@ -34,25 +34,22 @@ def full(pid, n, ext='jpg'):
 # title и note: по тому, что написано на самом документе. crop: какая треть или половина
 # разворота идет в превью (титул инструкции на правой половине листа).
 DOCS = {
-    # удостоверения и декларации на аппараты
-    'ru-vitafon-5': dict(title='Регистрационное удостоверение на аппарат Витафон-5', note='№ ФСР 2009/06506 от 30.12.2009, Росздравнадзор', scans=[full(88, 4)]),
-    'ru-vitafon-2': dict(title='Регистрационное удостоверение на аппарат Витафон-2', note='№ ФСР 2011/11092 от 21.06.2011, Росздравнадзор', scans=[DATA + 'vitafon-2/udostoverenie_vitafon-2_566x800px-800x800.jpg']),
-    'ru-vitafon-t': dict(title='Регистрационное удостоверение на аппарат Витафон-Т', note='№ РЗН 2013/453 от 10.07.2013, Росздравнадзор', scans=[full(66, 9)]),
-    'ru-vitafon-ik': dict(title='Регистрационное удостоверение на аппарат Витафон-ИК', note='№ ФСР 2008/02611 от 30.04.2008, Росздравнадзор', scans=[full(67, 9)]),
-    'ru-vitafon': dict(title='Регистрационное удостоверение на аппарат Витафон', note='№ ФСР 2010/07778 от 21.05.2010, Росздравнадзор', scans=[full(68, 5)]),
-    'deklaraciya-vitafon-5': dict(title='Декларация о соответствии на аппарат Витафон-5', note='№ РОСС RU Д-RU.ИМ02.В.00169/20 от 11.02.2020', scans=[DATA + 'vitafon-5/deklaraciya-2020-Vitafon-5-800x800.jpg']),
-    'deklaraciya-vitafon-2': dict(title='Декларация о соответствии на аппарат Витафон-2', note='№ РОСС RU Д-RU.ИМ02.В.00171/20 от 12.02.2020', scans=[DATA + 'vitafon-2/deklaraciya-2020-Vitafon-2-800x800.jpg']),
+    # удостоверения и сертификаты на аппараты. Файлы с полем img готовит client_documents.py
+    # из сканов клиента от 24.12.2026; декларации ГОСТ Р на Витафон-2 и Витафон-5 сняты как просроченные
+    'ru-vitafon-5': dict(title='Регистрационное удостоверение на аппарат Витафон-5', note='№ ФСР 2009/06506 от 30.12.2009, Росздравнадзор', pdf='download/documents/ru-vitafon-5-cvetnoe.pdf', img='image/dokumenty/ru-vitafon-5-cvetnoe.webp'),
+    'ru-vitafon-2': dict(title='Регистрационное удостоверение на аппарат Витафон-2', note='№ ФСР 2011/11092 от 21.06.2011, Росздравнадзор', pdf='download/documents/ru-vitafon-2-cvetnoe.pdf', img='image/dokumenty/ru-vitafon-2-cvetnoe.webp'),
+    'ru-vitafon-t': dict(title='Регистрационное удостоверение на аппарат Витафон-Т', note='№ РЗН 2013/453 от 10.07.2013, Росздравнадзор', pdf='download/documents/ru-vitafon-t-cvetnoe.pdf', img='image/dokumenty/ru-vitafon-t-cvetnoe.webp'),
+    'ru-vitafon-ik': dict(title='Регистрационное удостоверение на аппарат Витафон-ИК', note='№ ФСР 2008/02611 от 30.04.2008, Росздравнадзор', pdf='download/documents/ru-vitafon-ik-cvetnoe.pdf', img='image/dokumenty/ru-vitafon-ik-cvetnoe.webp'),
+    'ru-vitafon': dict(title='Регистрационное удостоверение на аппарат Витафон', note='№ ФСР 2010/07778 от 21.05.2010, Росздравнадзор', pdf='download/documents/ru-vitafon-cvetnoe.pdf', img='image/dokumenty/ru-vitafon-cvetnoe.webp'),
     'deklaraciya-es-vitafon-5': dict(title='Декларация соответствия ЕС на аппарат Витафон-5', note='EC Declaration of Conformity от 20.01.2025, на английском языке', scans=[full(102, 12)]),
     'deklaraciya-es-vitafon-2': dict(title='Декларация соответствия ЕС на аппарат Витафон-2', note='EC Declaration of Conformity от 20.01.2025, на английском языке', scans=[full(103, 13)]),
     'deklaraciya-es-vitafon-t': dict(title='Декларация соответствия ЕС на аппарат Витафон-Т', note='EC Declaration of Conformity от 20.01.2025, на английском языке', scans=[full(66, 10)]),
-    'sdelano-v-rossii-vitafon-5': dict(title='Сертификат «Сделано в России» на аппарат Витафон-5', note='№ СС.001815 от 23.07.2025, Российский экспортный центр', scans=[full(101, 9)]),
-    'sdelano-v-rossii-vitafon-t': dict(title='Сертификат «Сделано в России» на аппарат Витафон-Т', note='№ СС.001816 от 23.07.2025, Российский экспортный центр', scans=[full(66, 11)]),
+    'sdelano-v-rossii-vitafon-5': dict(title='Сертификат соответствия «Сделано в России» на аппарат Витафон-5', note='№ СС.001815, действует с 23.07.2025 по 22.07.2028, Российский экспортный центр', pdf='download/documents/sertifikat-sdelano-v-rossii-vitafon-5.pdf', img='image/dokumenty/sertifikat-sdelano-v-rossii-vitafon-5.webp'),
+    'sdelano-v-rossii-vitafon-t': dict(title='Сертификат соответствия «Сделано в России» на аппарат Витафон-Т', note='№ СС.001816, действует с 23.07.2025 по 22.07.2028, Российский экспортный центр', pdf='download/documents/sertifikat-sdelano-v-rossii-vitafon-t.pdf', img='image/dokumenty/sertifikat-sdelano-v-rossii-vitafon-t.webp'),
     'svobodnaya-prodazha': dict(title='Сертификат свободной продажи на аппараты Витафон-Т и Витафон-5', note='№ REC 02/7930/2024 от 07.06.2024, Российский экспортный центр, на английском языке', scans=[full(101, 10)]),
     # система качества производителя
-    'iso-13485-iqnet': dict(title='Сертификат IQNET: система качества медицинских изделий, ISO 13485:2016', note='№ SI-M-020 от 28.02.2023, на английском языке', scans=[full(101, 11)]),
-    'iso-13485-siq': dict(title='Сертификат SIQ: система качества медицинских изделий, ISO 13485:2016', note='№ M-020 от 28.02.2023, на английском языке', scans=[full(101, 12)]),
-    'iso-9001-iqnet': dict(title='Сертификат IQNET: система менеджмента качества, ISO 9001:2015', note='№ SI-Q-1188 от 28.02.2023, на английском языке', scans=[full(101, 13)]),
-    'iso-9001-siq': dict(title='Сертификат SIQ: система менеджмента качества, ISO 9001:2015', note='№ Q-1188 от 28.02.2023, на английском языке', scans=[full(101, 14)]),
+    'iso-13485': dict(title='Сертификаты SIQ и IQNET: система качества медицинских изделий, ISO 13485:2016', note='№ M-020 и № SI-M-020 от 27.02.2026, действуют до 28.02.2029, на английском языке', pdf='download/documents/iso-13485-2026.pdf', img='image/dokumenty/iso-13485-2026.webp'),
+    'iso-9001': dict(title='Сертификаты SIQ и IQNET: система менеджмента качества, ISO 9001:2015', note='№ Q-1188 и № SI-Q-1188 от 27.02.2026, действуют до 28.02.2029, на английском языке', pdf='download/documents/iso-9001-2026.pdf', img='image/dokumenty/iso-9001-2026.webp'),
     # санитарные заключения
     'zaklyuchenie-manzhety': dict(title='Экспертное заключение на манжеты фиксирующие', note='№ 78.01.06.815.П.403 от 27.02.2013, Центр гигиены и эпидемиологии в Санкт-Петербурге',
                                   scans=[DATA + f'manzhety/ehkspertnoe_zaklyuchenie_manzhety_fiksiruyushhie_{n}_800x800.jpg'.replace('_800x800', '-800x800') for n in ('1_553x800px', '2_568x800px', '3_549x800px')]),
@@ -76,7 +73,7 @@ DOCS = {
 
 V5 = ['ru-vitafon-5', 'deklaraciya-es-vitafon-5', 'sdelano-v-rossii-vitafon-5', 'svobodnaya-prodazha']
 V2 = ['ru-vitafon-2', 'deklaraciya-es-vitafon-2']
-ISO = ['iso-13485-siq', 'iso-13485-iqnet', 'iso-9001-siq', 'iso-9001-iqnet']
+ISO = ['iso-13485', 'iso-9001']
 AREAS = ['oblasti-vozdejstviya']
 CUFF = ['zaklyuchenie-manzhety']
 
@@ -88,12 +85,12 @@ PRODUCTS = {
     67: (range(9, 14), AREAS + ['ru-vitafon-ik'] + ISO),
     68: (range(5, 10), AREAS + ['ru-vitafon'] + ISO),
     69: (range(8, 16), V5 + ISO),
-    73: (range(2, 7), ['ru-vitafon-5', 'deklaraciya-vitafon-5'] + CUFF),
+    73: (range(2, 7), ['ru-vitafon-5'] + CUFF),
     75: ([4], ['rukovodstvo-ruki-nogi'] + CUFF),
     76: ([5], ['rukovodstvo-poyasnaya'] + CUFF),
     77: ([], ['rukovodstvo-urologicheskaya']),
     81: ([5], ['rukovodstvo-dina-m01-trenazher', 'zaklyuchenie-dina-m', 'zaklyuchenie-dina-am']),
-    85: ([2, 3], ['ru-vitafon-2', 'deklaraciya-vitafon-2']),
+    85: ([2, 3], ['ru-vitafon-2']),
     88: (range(3, 11), V5 + ISO),
     92: ([4], ['rukovodstvo-plechevaya'] + CUFF),
     97: ([3], ['rukovodstvo-koleno'] + CUFF),
@@ -196,7 +193,7 @@ def preview(im, crop, path):
 def build_docs(png_dir):
     out = {}
     for key, d in DOCS.items():
-        img = f'image/dokumenty/{key}.webp'
+        img = d.get('img', f'image/dokumenty/{key}.webp')
         if 'scans' in d:
             pages = [trim(Image.open(os.path.join(ROOT, s)).convert('RGB')) for s in d['scans']]
             pdf = f'download/dokumenty/{key}.pdf'

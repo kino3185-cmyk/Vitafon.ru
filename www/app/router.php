@@ -29,7 +29,7 @@ function route_request()
 
     // Старые адреса страниц в ссылках ответа меняются на новые (ТЗ, п. 54, app/bootstrap.php).
     ob_start(function ($out) {
-        return public_urls($out);
+        return hidden_links(public_urls($out));
     });
 
     // Все переезды адреса за один 301: http, www, слеши, старые адреса, дубли (ТЗ, п. 2, 46-50, 54).
@@ -184,17 +184,24 @@ function final_path($path)
             $loose[url_public($from)] = $to;
         }
     }
+    if (($hidden = hidden_target(isset($redirects[$path]) ? $redirects[$path] : $path)) !== null) {
+        return url_public($hidden); // товар снят с сайта (content/products-hidden.json)
+    }
     if (isset($redirects[$path])) {
         // файлы (PDF) остаются со своим именем, адреса страниц переводятся в новый вид
         return preg_match('/\.[a-z0-9]{2,5}$/i', $redirects[$path]) ? $redirects[$path] : url_public($redirects[$path]);
     }
     $public = url_public($path);
     $internal = url_internal($public);
-    if ($internal !== null) {
-        return $internal === '/' ? '/' : url_public($internal); // короткий адрес → вложенный
+    if ($internal === null && isset($loose[$public])) {
+        // старый адрес, набранный заглавными или с дефисами вместо подчёркиваний
+        $internal = $loose[$public];
     }
-    // старый адрес, набранный заглавными или с дефисами вместо подчёркиваний
-    return isset($loose[$public]) ? url_public($loose[$public]) : $path;
+    if ($internal === null) {
+        return $path;
+    }
+    $hidden = hidden_target($internal);
+    return $internal === '/' ? '/' : url_public($hidden !== null ? $hidden : $internal); // короткий адрес → вложенный
 }
 
 /**
@@ -228,7 +235,8 @@ function templates_mtime()
     foreach (array_merge(glob(ROOT . '/app/*.php'), glob(ROOT . '/catalog/view/stylesheet/*.css'), glob(ROOT . '/catalog/view/javascript/*.js')) as $file) {
         $time = max($time, filemtime($file));
     }
-    return $time;
+    // список снятых товаров меняет меню, каталог и ссылки на всех страницах
+    return max($time, (int) @filemtime(ROOT . '/content/products-hidden.json'));
 }
 
 /** Самая поздняя дата изменения страниц сайта (для разделов блога). */
@@ -262,6 +270,10 @@ function load_page($path, $page_no)
         if (isset($page['product_override'])) {
             $p = array_merge($p, $page['product_override']);
         }
+        // снятые с сайта товары в "Дополнениях" не показываем
+        $p['related'] = array_values(array_filter($p['related'], function ($card) {
+            return hidden_target($card['href']) === null;
+        }));
         $page['mtime'] = max($page['mtime'], filemtime(ROOT . '/content/products/' . (int) $page['product'] . '.json'));
         $page['template'] = 'product/page';
         $page['vars'] = array(
@@ -272,6 +284,7 @@ function load_page($path, $page_no)
         $page['main'] = file_get_contents($dir . '/main' . $suffix . '.html');
         $page['mtime'] = max($page['mtime'], filemtime($dir . '/main' . $suffix . '.html'));
         if ($page['type'] === 'store-category') {
+            $page['main'] = store_catalog_actual($page['main'], isset($page['cards']) ? $page['cards'] : array());
             $page['main'] = preg_replace('#(<header class="imm-store__hero">\s*)#', '$1' . breadcrumbs_html(store_chain($path), 'imm-breadcrumbs--store') . "\n", $page['main'], 1);
             // фильтр по заболеваниям лежит отдельным файлом (п. 78)
             $page['mtime'] = max($page['mtime'], filemtime(ROOT . '/content/apparaty-filter.json'));
@@ -380,6 +393,9 @@ function sitemap()
             continue;
         }
         $path = ($dir === '' || $dir === '/index') ? '/' : $dir;
+        if (hidden_target($path) !== null) {
+            continue;
+        }
         $meta = json_decode(file_get_contents($file->getPathname()), true);
         // у товара содержимое в content/products, у остальных страниц рядом в main.html
         $files = array($file->getPathname(), empty($meta['product'])

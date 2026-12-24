@@ -14,7 +14,7 @@ $gaps = shop_delivery_gaps($items);
 <?php else: ?>
 <div class="imm-co-layout">
   <section class="imm-co-panel imm-co-items" aria-label="Товары в корзине">
-<?php foreach ($items as $i): $ozon = shop_ozon_sku($i['product_id']) > 0; ?>
+<?php foreach ($items as $i): $ozon = $i['ozon_sku'] > 0; ?>
     <article class="imm-co-item" data-imm-cart-item>
       <a class="imm-co-item__image" href="<?= e($i['url']) ?>" tabindex="-1" aria-hidden="true"><img src="<?= e($i['image']) ?>" alt="" width="96" height="96"/></a>
       <div class="imm-co-item__body">

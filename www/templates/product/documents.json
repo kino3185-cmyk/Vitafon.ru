@@ -2,57 +2,41 @@
  "ru-vitafon-5": {
   "title": "Регистрационное удостоверение на аппарат Витафон-5",
   "note": "№ ФСР 2009/06506 от 30.12.2009, Росздравнадзор",
-  "pdf": "{{B}}/download/documents/registracionnoe-udostoverenie-apparat-vitafon-5.pdf",
-  "preview": "{{B}}/image/dokumenty/ru-vitafon-5.webp",
-  "width": 142,
+  "pdf": "{{B}}/download/documents/ru-vitafon-5-cvetnoe.pdf",
+  "preview": "{{B}}/image/dokumenty/ru-vitafon-5-cvetnoe.webp",
+  "width": 144,
   "height": 204
  },
  "ru-vitafon-2": {
   "title": "Регистрационное удостоверение на аппарат Витафон-2",
   "note": "№ ФСР 2011/11092 от 21.06.2011, Росздравнадзор",
-  "pdf": "{{B}}/download/documents/registracionnoe-udostoverenie-apparat-vitafon-2.pdf",
-  "preview": "{{B}}/image/dokumenty/ru-vitafon-2.webp",
-  "width": 142,
+  "pdf": "{{B}}/download/documents/ru-vitafon-2-cvetnoe.pdf",
+  "preview": "{{B}}/image/dokumenty/ru-vitafon-2-cvetnoe.webp",
+  "width": 144,
   "height": 204
  },
  "ru-vitafon-t": {
   "title": "Регистрационное удостоверение на аппарат Витафон-Т",
   "note": "№ РЗН 2013/453 от 10.07.2013, Росздравнадзор",
-  "pdf": "{{B}}/download/documents/registracionnoe-udostoverenie-apparat-vitafon-t.pdf",
-  "preview": "{{B}}/image/dokumenty/ru-vitafon-t.webp",
-  "width": 142,
+  "pdf": "{{B}}/download/documents/ru-vitafon-t-cvetnoe.pdf",
+  "preview": "{{B}}/image/dokumenty/ru-vitafon-t-cvetnoe.webp",
+  "width": 144,
   "height": 204
  },
  "ru-vitafon-ik": {
   "title": "Регистрационное удостоверение на аппарат Витафон-ИК",
   "note": "№ ФСР 2008/02611 от 30.04.2008, Росздравнадзор",
-  "pdf": "{{B}}/download/documents/registracionnoe-udostoverenie-apparat-vitafon-ik.pdf",
-  "preview": "{{B}}/image/dokumenty/ru-vitafon-ik.webp",
-  "width": 143,
+  "pdf": "{{B}}/download/documents/ru-vitafon-ik-cvetnoe.pdf",
+  "preview": "{{B}}/image/dokumenty/ru-vitafon-ik-cvetnoe.webp",
+  "width": 144,
   "height": 204
  },
  "ru-vitafon": {
   "title": "Регистрационное удостоверение на аппарат Витафон",
   "note": "№ ФСР 2010/07778 от 21.05.2010, Росздравнадзор",
-  "pdf": "{{B}}/download/documents/registracionnoe-udostoverenie-apparat-vitafon.pdf",
-  "preview": "{{B}}/image/dokumenty/ru-vitafon.webp",
-  "width": 142,
-  "height": 204
- },
- "deklaraciya-vitafon-5": {
-  "title": "Декларация о соответствии на аппарат Витафон-5",
-  "note": "№ РОСС RU Д-RU.ИМ02.В.00169/20 от 11.02.2020",
-  "pdf": "{{B}}/download/dokumenty/deklaraciya-vitafon-5.pdf",
-  "preview": "{{B}}/image/dokumenty/deklaraciya-vitafon-5.webp",
-  "width": 131,
-  "height": 204
- },
- "deklaraciya-vitafon-2": {
-  "title": "Декларация о соответствии на аппарат Витафон-2",
-  "note": "№ РОСС RU Д-RU.ИМ02.В.00171/20 от 12.02.2020",
-  "pdf": "{{B}}/download/dokumenty/deklaraciya-vitafon-2.pdf",
-  "preview": "{{B}}/image/dokumenty/deklaraciya-vitafon-2.webp",
-  "width": 134,
+  "pdf": "{{B}}/download/documents/ru-vitafon-cvetnoe.pdf",
+  "preview": "{{B}}/image/dokumenty/ru-vitafon-cvetnoe.webp",
+  "width": 144,
   "height": 204
  },
  "deklaraciya-es-vitafon-5": {
@@ -80,18 +64,18 @@
   "height": 204
  },
  "sdelano-v-rossii-vitafon-5": {
-  "title": "Сертификат «Сделано в России» на аппарат Витафон-5",
-  "note": "№ СС.001815 от 23.07.2025, Российский экспортный центр",
-  "pdf": "{{B}}/download/dokumenty/sdelano-v-rossii-vitafon-5.pdf",
-  "preview": "{{B}}/image/dokumenty/sdelano-v-rossii-vitafon-5.webp",
-  "width": 143,
+  "title": "Сертификат соответствия «Сделано в России» на аппарат Витафон-5",
+  "note": "№ СС.001815, действует с 23.07.2025 по 22.07.2028, Российский экспортный центр",
+  "pdf": "{{B}}/download/documents/sertifikat-sdelano-v-rossii-vitafon-5.pdf",
+  "preview": "{{B}}/image/dokumenty/sertifikat-sdelano-v-rossii-vitafon-5.webp",
+  "width": 144,
   "height": 204
  },
  "sdelano-v-rossii-vitafon-t": {
-  "title": "Сертификат «Сделано в России» на аппарат Витафон-Т",
-  "note": "№ СС.001816 от 23.07.2025, Российский экспортный центр",
-  "pdf": "{{B}}/download/dokumenty/sdelano-v-rossii-vitafon-t.pdf",
-  "preview": "{{B}}/image/dokumenty/sdelano-v-rossii-vitafon-t.webp",
+  "title": "Сертификат соответствия «Сделано в России» на аппарат Витафон-Т",
+  "note": "№ СС.001816, действует с 23.07.2025 по 22.07.2028, Российский экспортный центр",
+  "pdf": "{{B}}/download/documents/sertifikat-sdelano-v-rossii-vitafon-t.pdf",
+  "preview": "{{B}}/image/dokumenty/sertifikat-sdelano-v-rossii-vitafon-t.webp",
   "width": 144,
   "height": 204
  },
@@ -103,36 +87,20 @@
   "width": 144,
   "height": 204
  },
- "iso-13485-iqnet": {
-  "title": "Сертификат IQNET: система качества медицинских изделий, ISO 13485:2016",
-  "note": "№ SI-M-020 от 28.02.2023, на английском языке",
-  "pdf": "{{B}}/download/dokumenty/iso-13485-iqnet.pdf",
-  "preview": "{{B}}/image/dokumenty/iso-13485-iqnet.webp",
-  "width": 128,
+ "iso-13485": {
+  "title": "Сертификаты SIQ и IQNET: система качества медицинских изделий, ISO 13485:2016",
+  "note": "№ M-020 и № SI-M-020 от 27.02.2026, действуют до 28.02.2029, на английском языке",
+  "pdf": "{{B}}/download/documents/iso-13485-2026.pdf",
+  "preview": "{{B}}/image/dokumenty/iso-13485-2026.webp",
+  "width": 144,
   "height": 204
  },
- "iso-13485-siq": {
-  "title": "Сертификат SIQ: система качества медицинских изделий, ISO 13485:2016",
-  "note": "№ M-020 от 28.02.2023, на английском языке",
-  "pdf": "{{B}}/download/dokumenty/iso-13485-siq.pdf",
-  "preview": "{{B}}/image/dokumenty/iso-13485-siq.webp",
-  "width": 143,
-  "height": 204
- },
- "iso-9001-iqnet": {
-  "title": "Сертификат IQNET: система менеджмента качества, ISO 9001:2015",
-  "note": "№ SI-Q-1188 от 28.02.2023, на английском языке",
-  "pdf": "{{B}}/download/dokumenty/iso-9001-iqnet.pdf",
-  "preview": "{{B}}/image/dokumenty/iso-9001-iqnet.webp",
-  "width": 128,
-  "height": 204
- },
- "iso-9001-siq": {
-  "title": "Сертификат SIQ: система менеджмента качества, ISO 9001:2015",
-  "note": "№ Q-1188 от 28.02.2023, на английском языке",
-  "pdf": "{{B}}/download/dokumenty/iso-9001-siq.pdf",
-  "preview": "{{B}}/image/dokumenty/iso-9001-siq.webp",
-  "width": 143,
+ "iso-9001": {
+  "title": "Сертификаты SIQ и IQNET: система менеджмента качества, ISO 9001:2015",
+  "note": "№ Q-1188 и № SI-Q-1188 от 27.02.2026, действуют до 28.02.2029, на английском языке",
+  "pdf": "{{B}}/download/documents/iso-9001-2026.pdf",
+  "preview": "{{B}}/image/dokumenty/iso-9001-2026.webp",
+  "width": 144,
   "height": 204
  },
  "zaklyuchenie-manzhety": {
@@ -162,7 +130,7 @@
  "rukovodstvo-korset": {
   "title": "Руководство по эксплуатации: виброакустический корсет",
   "note": "",
-  "pdf": "{{B}}/download/instrukcii/korset.pdf",
+  "pdf": "{{B}}/download/rukovodstva/vibroakusticheskij-korset.pdf",
   "preview": "{{B}}/image/dokumenty/rukovodstvo-korset.webp",
   "width": 144,
   "height": 203

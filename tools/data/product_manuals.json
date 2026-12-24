@@ -1,0 +1,265 @@
+{
+ "files": {
+  "v5": {
+   "title": "Витафон-5. Руководство по эксплуатации и инструкция по применению",
+   "pdf": "download/rukovodstva/vitafon-5-rukovodstvo.pdf",
+   "drive": "16itFxSabvnGm4kQbgc2TIPtRia8wHj8k"
+  },
+  "v5m": {
+   "title": "Витафон-5. Методики фонирования",
+   "pdf": "download/rukovodstva/vitafon-5-metodiki.pdf",
+   "drive": "137hCRNK7fZIhjKH24c4ctSotn3j1yUWo"
+  },
+  "v5d": {
+   "title": "Витафон-5 для детей. Методики фонирования",
+   "pdf": "download/rukovodstva/vitafon-5-metodiki-dlya-detej.pdf",
+   "drive": "1J0eT_OAvHSXkpqvZFohpMMIgdQsF8pln"
+  },
+  "orpo": {
+   "title": "Матрац ОРПО. Руководство по эксплуатации",
+   "pdf": "download/rukovodstva/matrac-orpo.pdf",
+   "drive": "1ZF6VtN6R_ypvntA5ceI4wUedEmVpGtH_"
+  },
+  "korset": {
+   "title": "Виброакустический корсет. Руководство по эксплуатации",
+   "pdf": "download/rukovodstva/vibroakusticheskij-korset.pdf",
+   "drive": "1wxt99lYX3dV7GsDE75dmVV11W5e93qCA"
+  },
+  "v2": {
+   "title": "Витафон-2. Руководство по эксплуатации и инструкция по применению",
+   "pdf": "download/rukovodstva/vitafon-2-rukovodstvo.pdf",
+   "drive": "1AmgKE789MzNp1iYRnjulk2tjh-G6mDsY"
+  },
+  "v2m": {
+   "title": "Витафон-2. Методики фонирования с использованием сдвоенных виброфонов",
+   "pdf": "download/rukovodstva/vitafon-2-metodiki.pdf",
+   "drive": "1bcaUB3WIMQzR2JyFYStc2HEcrR0SoqFB"
+  },
+  "v2ik": {
+   "title": "Витафон-2. Методики ИК-воздействия и фонирования с использованием матраца",
+   "pdf": "download/rukovodstva/vitafon-2-metodiki-ik-i-matrac.pdf",
+   "drive": "1USxCOhIAfsXxQegrMgc9sWbqITDofL4l"
+  },
+  "vt": {
+   "title": "Витафон-Т. Руководство по эксплуатации и инструкция по применению",
+   "pdf": "download/rukovodstva/vitafon-t-rukovodstvo.pdf",
+   "drive": "1nceAEB2VdSK9az-BsiOjYEIMLc1s2fMu"
+  },
+  "vtm": {
+   "title": "Витафон-Т. Методики фонирования",
+   "pdf": "download/rukovodstva/vitafon-t-metodiki.pdf",
+   "drive": "11fF46HMBVTzQA3awz7mZISCvW2od_kah"
+  },
+  "vt2": {
+   "title": "Витафон-Т. Методики фонирования для использования двух аппаратов",
+   "pdf": "download/rukovodstva/vitafon-t-metodiki-dva-apparata.pdf",
+   "drive": "1YyOPHWBoTX_R6OrXJvUTZpL5AvJqqITS"
+  },
+  "ik": {
+   "title": "Витафон-ИК. Руководство по эксплуатации и инструкция по применению",
+   "pdf": "download/rukovodstva/vitafon-ik-rukovodstvo.pdf",
+   "drive": "1JkkKIXg48yQDJXWhIHpWvaJppzuL663f"
+  },
+  "ikm": {
+   "title": "Витафон-ИК. Методики проведения процедур",
+   "pdf": "download/rukovodstva/vitafon-ik-metodiki.pdf",
+   "drive": "1PFh3x5VYabWfVxO81cmjlRuZ0DcMn-Tm"
+  },
+  "v": {
+   "title": "Витафон. Руководство по эксплуатации и рекомендации по применению",
+   "pdf": "download/rukovodstva/vitafon-rukovodstvo.pdf",
+   "drive": "1R084WWRcSUNPC4UPYPxld2FFAvGzSiIw"
+  },
+  "vm1": {
+   "title": "Витафон. Методики фонирования, часть 1",
+   "pdf": "download/rukovodstva/vitafon-metodiki-chast-1.pdf",
+   "drive": "1Y9puzQ8DvftJiwtFyVnr5dzDPxg8wwlf"
+  },
+  "vm2": {
+   "title": "Витафон. Методики фонирования, часть 2",
+   "pdf": "download/rukovodstva/vitafon-metodiki-chast-2.pdf",
+   "drive": "1xoZRhQkg5E8TSR5ZWc11-y39qbVThHIo"
+  },
+  "uro": {
+   "title": "Манжета урологическая. Руководство по эксплуатации",
+   "pdf": "download/rukovodstva/manzheta-urologicheskaya.pdf",
+   "drive": "1zI8pVaBBWP-0DatWHP6XtgRGCa_3lFm-"
+  },
+  "koleno": {
+   "title": "Манжета для коленного сустава. Руководство по эксплуатации",
+   "pdf": "download/rukovodstva/manzheta-dlya-kolennogo-sustava.pdf",
+   "drive": "1ELXG4AMrcYYlt3cb3Kpdp6t11KTmE-FA"
+  },
+  "pozv": {
+   "title": "Манжета позвоночная. Руководство по эксплуатации",
+   "pdf": "download/rukovodstva/manzheta-pozvonochnaya.pdf",
+   "drive": "1GJvFq8FVCLfPS7eeGLEGoZTPzHukKvpa"
+  },
+  "rukinogi": {
+   "title": "Комплект манжет для рук и ног. Руководство по эксплуатации",
+   "pdf": "download/rukovodstva/komplekt-manzhet-dlya-ruk-i-nog.pdf",
+   "drive": "1q2EDIoX6rjX7oE6KCD24mb2gJGQZix0X"
+  },
+  "nogi": {
+   "title": "Комплект манжет для ног. Руководство по эксплуатации",
+   "pdf": "download/rukovodstva/komplekt-manzhet-dlya-nog.pdf",
+   "drive": "1aRVgrVFRNiUYQNBxgw9PlX28-Y8mM0_k"
+  },
+  "poyas": {
+   "title": "Манжета поясная. Руководство по эксплуатации",
+   "pdf": "download/rukovodstva/manzheta-poyasnaya.pdf",
+   "drive": "11TnrUGLn76xSLx4W88PGDIbCD15ELS12"
+  },
+  "plecho": {
+   "title": "Манжета плечевая. Руководство по эксплуатации",
+   "pdf": "download/rukovodstva/manzheta-plechevaya.pdf",
+   "drive": "1oqk-hfOeIEcbCO6P5C6IKKVMOPsRaq2G"
+  },
+  "mnogo": {
+   "title": "Комплект манжет многофункциональный. Руководство по эксплуатации",
+   "pdf": "download/rukovodstva/komplekt-manzhet-mnogofunkcionalnyj.pdf",
+   "drive": "1g_Knv78tofuiI0-I0m-P3-xsBxwhC5RP"
+  },
+  "mini": {
+   "title": "Мини-манжета. Руководство по эксплуатации",
+   "pdf": "download/rukovodstva/mini-manzheta.pdf",
+   "drive": "1FTeu2BJExnRoJDwKZ4bunaZEmOSHkj1H"
+  },
+  "metkoleno": {
+   "title": "Методика фонирования коленного сустава с комплектом Витафон-5",
+   "pdf": "download/instrukcii/metodica-vitafon-5-dlya-kolennogo-sustava.pdf"
+  },
+  "dina": {
+   "title": "Сиденье-накладка Дина-М01. Руководство по эксплуатации",
+   "pdf": "download/instrukcii/Passport-Dina-M01.pdf"
+  },
+  "dinat": {
+   "title": "Сиденье-накладка Дина-М01. Руководство по эксплуатации",
+   "pdf": "download/instrukcii/instrukciya-sidenie-dina-m01.pdf"
+  }
+ },
+ "products": {
+  "49": [
+   "v5",
+   "v5m",
+   "v5d"
+  ],
+  "102": [
+   "v5",
+   "v5m",
+   "v5d"
+  ],
+  "101": [
+   "v5",
+   "v5m",
+   "v5d",
+   "orpo"
+  ],
+  "104": [
+   "v5",
+   "v5m",
+   "v5d",
+   "orpo"
+  ],
+  "106": [
+   "v5",
+   "v5m",
+   "v5d",
+   "korset"
+  ],
+  "112": [
+   "v5",
+   "v5m",
+   "v5d",
+   "korset"
+  ],
+  "108": [
+   "v5",
+   "v5m",
+   "v5d",
+   "pozv"
+  ],
+  "113": [
+   "v5",
+   "metkoleno",
+   "v5m",
+   "v5d",
+   "koleno",
+   "nogi",
+   "poyas"
+  ],
+  "65": [
+   "v2",
+   "v2m",
+   "v2ik"
+  ],
+  "103": [
+   "v2",
+   "v2m",
+   "v2ik"
+  ],
+  "107": [
+   "v2",
+   "v2m"
+  ],
+  "66": [
+   "vt",
+   "vtm",
+   "vt2"
+  ],
+  "67": [
+   "ik",
+   "ikm"
+  ],
+  "68": [
+   "v",
+   "vm1",
+   "vm2"
+  ],
+  "69": [
+   "orpo"
+  ],
+  "105": [
+   "korset"
+  ],
+  "84": [
+   "v2ik"
+  ],
+  "89": [
+   "v2ik"
+  ],
+  "75": [
+   "rukinogi"
+  ],
+  "76": [
+   "poyas"
+  ],
+  "77": [
+   "uro"
+  ],
+  "92": [
+   "plecho"
+  ],
+  "97": [
+   "koleno"
+  ],
+  "98": [
+   "pozv"
+  ],
+  "111": [
+   "mnogo"
+  ],
+  "114": [
+   "mini"
+  ],
+  "115": [
+   "nogi"
+  ],
+  "110": [
+   "dina"
+  ],
+  "81": [
+   "dinat"
+  ]
+ }
+}

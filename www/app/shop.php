@@ -169,7 +169,8 @@ function shop_product($id)
 {
     $id = (int) $id;
     $file = ROOT . '/content/products/' . $id . '.json';
-    if ($id <= 0 || !is_file($file)) {
+    // снятый с сайта товар заказать нельзя, из уже собранной корзины он уходит сам
+    if ($id <= 0 || !is_file($file) || hidden_target(shop_product_url($id, false)) !== null) {
         return null;
     }
     $p = json_decode(file_get_contents($file), true);
@@ -182,15 +183,19 @@ function shop_product($id)
     return $p;
 }
 
-/** Адрес страницы товара: из списка товаров каталога (content/product-urls.json). */
-function shop_product_url($id)
+/** Адрес страницы товара: из списка товаров каталога (content/product-urls.json). Снятый товар ведет на замену. */
+function shop_product_url($id, $follow = true)
 {
     static $urls = null;
     if ($urls === null) {
         $file = ROOT . '/content/product-urls.json';
         $urls = is_file($file) ? json_decode(file_get_contents($file), true) : array();
     }
-    return isset($urls[$id]) ? '{{B}}' . $urls[$id] : '{{B}}/tovary_zdorovia';
+    $path = isset($urls[$id]) ? $urls[$id] : '/tovary_zdorovia';
+    if ($follow && ($target = hidden_target($path)) !== null) {
+        $path = $target;
+    }
+    return '{{B}}' . $path;
 }
 
 /** Варианты товара (размер, цвет) из разметки options_html. */
@@ -288,16 +293,19 @@ function shop_cart_items()
             continue;
         }
         $labels = array();
+        $chosen = array(); // выбранные размер и цвет: от них зависит Ozon SKU
         $options = shop_options($p);
         foreach ($item['option'] as $id => $value) {
             if (isset($options[$id]['values'][$value])) {
                 $labels[] = $options[$id]['name'] . ': ' . $options[$id]['values'][$value];
+                $chosen[] = $options[$id]['values'][$value];
             }
         }
         $items[] = array(
             'key' => $key, 'product_id' => $p['id'], 'name' => $p['name'], 'url' => $p['url'],
             'image' => $p['image'], 'options' => $labels, 'quantity' => $item['quantity'],
             'price' => $p['price_value'], 'total' => $p['price_value'] * $item['quantity'],
+            'ozon_sku' => shop_ozon_sku($p['id'], $chosen), 'ext_id' => $p['id'] . ($item['option'] ? '-' . implode('-', $item['option']) : ''),
         );
     }
     return $items;
@@ -387,26 +395,69 @@ function shop_contact_save()
 
 /* ---------- Заказ и Ozon Pay ---------- */
 
-/** Ozon SKU товаров: без него Ozon не повезет товар в пункт выдачи. */
 /** Позиции корзины, которые Ozon доставить не может (нет SKU в content/ozon-sku.json), п. 30. */
 function shop_delivery_gaps($items)
 {
     $gaps = array();
     foreach ($items as $i) {
-        if (!shop_ozon_sku($i['product_id'])) {
+        if (!$i['ozon_sku']) {
             $gaps[] = $i['name'];
         }
     }
     return array_values(array_unique($gaps));
 }
 
-function shop_ozon_sku($product_id)
+/**
+ * Ozon SKU товара (content/ozon-sku.json): без него Ozon не повезет товар в пункт выдачи.
+ * У товара с размерами или цветами SKU свой у каждого варианта: {"S-M": 856698353, ...}.
+ * $chosen: выбранные варианты; у варианта без SKU вернется 0. Без $chosen (страница товара)
+ * ответ "возит ли Ozon этот товар вообще": SKU первого варианта.
+ */
+function shop_ozon_sku($product_id, $chosen = null)
+{
+    $skus = shop_ozon_skus();
+    if (!isset($skus[$product_id])) {
+        return 0;
+    }
+    if (!is_array($skus[$product_id])) {
+        return (int) $skus[$product_id];
+    }
+    if ($chosen === null) {
+        return (int) reset($skus[$product_id]);
+    }
+    foreach ($chosen as $value) {
+        if (isset($skus[$product_id][$value])) {
+            return (int) $skus[$product_id][$value];
+        }
+    }
+    return 0;
+}
+
+function shop_ozon_skus()
 {
     static $skus = null;
     if ($skus === null) {
         $skus = json_decode(file_get_contents(ROOT . '/content/ozon-sku.json'), true);
     }
-    return isset($skus[$product_id]) ? (int) $skus[$product_id] : 0;
+    return $skus;
+}
+
+/** Подпись к доставке на странице товара: что везет Ozon, а по какому размеру доставку согласуют. */
+function shop_ozon_text($p)
+{
+    if (!shop_ozon_sku($p['id'])) {
+        return 'Способ доставки подтвердит оператор';
+    }
+    $skus = shop_ozon_skus();
+    $missing = array();
+    foreach (is_array($skus[$p['id']]) ? shop_options($p) : array() as $o) {
+        foreach ($o['values'] as $value) {
+            if (!isset($skus[$p['id']][$value])) {
+                $missing[] = mb_strtolower($o['name'], 'UTF-8') . ' ' . $value;
+            }
+        }
+    }
+    return 'В пункт выдачи по всей России' . ($missing ? ', кроме: ' . implode(', ', $missing) : '');
 }
 
 function shop_order_file($id)
@@ -480,16 +531,15 @@ function shop_pay()
     $ozon_items = array();
     foreach ($items as $i) {
         $item = array(
-            'extId' => (string) $i['product_id'],
+            'extId' => (string) $i['ext_id'],
             'name' => $i['name'] . ($i['options'] ? ' (' . implode(', ', $i['options']) . ')' : ''),
             'price' => array('currencyCode' => '643', 'value' => $i['price'] * 100),
             'quantity' => $i['quantity'],
             'type' => 'TYPE_PRODUCT',
             'vat' => shop_config('ozon_vat'),
         );
-        $sku = shop_ozon_sku($i['product_id']);
-        if ($sku) {
-            $item['sku'] = $sku;
+        if ($i['ozon_sku']) {
+            $item['sku'] = $i['ozon_sku'];
         } else {
             $delivery = false;
         }
@@ -864,8 +914,8 @@ function shop_lead_save($type, $subject, array $lines, $reply = '')
  */
 function shop_consent_record(array $documents)
 {
-    $editions = array('policy' => '23.12.2026', 'order-consent' => '14.10.2026', 'purchase-terms' => '14.10.2026',
-        'soglasie-na-obrabotku-personalnyh-dannyh' => '23.12.2026', 'soglasie-na-rassylku' => '23.12.2026');
+    $editions = array('policy' => '24.12.2026', 'order-consent' => '24.12.2026', 'purchase-terms' => '24.12.2026',
+        'soglasie-na-obrabotku-personalnyh-dannyh' => '24.12.2026', 'soglasie-na-rassylku' => '24.12.2026');
     return array(
         'at' => date('c'),
         'documents' => array_intersect_key($editions, array_flip($documents)),
