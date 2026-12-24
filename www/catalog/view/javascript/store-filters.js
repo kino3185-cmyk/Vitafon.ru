@@ -250,8 +250,7 @@
       note.append(p);
     };
     line(item.label, 'imm-store-note__title');
-    line('Показаны аппараты, в описании которых это состояние есть среди показаний.' +
-      (item.best ? ' «Предпочтителен»: так модель названа в описании аппарата.' : ''));
+    line('Показаны аппараты, подходящие при этом состоянии по данным производителя. «Предпочтителен»: его рекомендация.');
     if (item.note) line(item.note);
     (item.remarks || []).forEach((remark) => {
       const names = remark.devices.map(titleOf).filter(Boolean).join(', ');

@@ -68,5 +68,14 @@ html body .imm-breadcrumbs ol li [aria-current="page"] { color: var(--imm-brand-
 html[data-theme="dark"] :is(#product-category,#product-info .imm-product-related) .imm-store-card__order:is(:hover,:focus-visible) { color: #112c4b !important; }
 :is(#product-category,#product-info .imm-product-related) .imm-store-card__order.imm-store-card__details::after { display: none; }
 
+/* статьи на главной: под картинкой помещаются три строки заголовка и две строки описания, нижняя не режется */
+@media (min-width: 1101px) {
+  #imm-homepage .imm-outline-section:not(.imm-outline-section--products) .imm-outline-grid { height: clamp(660px, calc(100svh - 250px), 720px); }
+  #imm-homepage .imm-outline-section:not(.imm-outline-section--products) { --imm-card-title: clamp(15px, 1.28vw, 18px); }
+  #imm-homepage .imm-outline-section:not(.imm-outline-section--products) .imm-outline-card .imm-outline-card__body { flex: 0 0 calc(var(--imm-card-title) * 3.6 + 14px * 3 + 42px); }
+  #imm-homepage .imm-outline-section:not(.imm-outline-section--products) .imm-outline-card:not(.imm-outline-card--lead) .imm-outline-card__title { font-size: var(--imm-card-title); }
+  #imm-homepage .imm-outline-section:not(.imm-outline-section--products) .imm-outline-card:not(.imm-outline-card--lead) .imm-outline-card__text { line-height: 1.5; -webkit-line-clamp: 2; max-height: none; }
+}
+
 /* активная вкладка товара */
 #product-info [role="tab"][aria-selected="true"] { color: var(--imm-brand-red) !important; box-shadow: inset 0 -2px 0 var(--imm-brand-red); }

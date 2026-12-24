@@ -1,6 +1,6 @@
 {
  "id": 108,
- "name": "Комплект Витафон-5 для межпозвонковой грыжи",
+ "name": "Комплект Витафон-5 для позвоночника",
  "category": {
   "name": "Медицинские аппараты Витафон",
   "href": "{{B}}/tovary_zdorovia/apparaty_vitafon"
@@ -16,7 +16,7 @@
   "main": {
    "href": "{{B}}/image/tovary/vitafon-5-gryzha/vitafon-5-gryzha.webp",
    "src": "{{B}}/image/tovary/vitafon-5-gryzha/vitafon-5-gryzha.webp",
-   "title": "Комплект Витафон-5 для межпозвонковой грыжи",
+   "title": "Комплект Витафон-5 для позвоночника",
    "width": 900,
    "height": 900
   },
@@ -100,7 +100,7 @@
   {
    "title": "Обзор",
    "open": true,
-   "html": "<dl>\n<div><dt>Модель:</dt><dd>Комплект Витафон-5 для межпозвонковой грыжи</dd></div> <div><dt>Производитель:</dt><dd>ООО \"Витафон\"</dd></div> </dl>"
+   "html": "<dl>\n<div><dt>Модель:</dt><dd>Комплект Витафон-5 для позвоночника</dd></div> <div><dt>Производитель:</dt><dd>ООО \"Витафон\"</dd></div> </dl>"
   },
   {
    "title": "Характеристики",
