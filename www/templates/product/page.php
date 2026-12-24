@@ -6,33 +6,32 @@
  * Сделан из настоящей страницы снимка (tools/skeleton/gen_product_template.py), дальше правится руками.
  */
 
-// Вкладки как на текущем immunitet.org (ТЗ, п. 23): Описание, Характеристики,
-// Дополнения, вкладки товара (Комплектация, Параметры и др.), Отзывы.
+// Вкладки по правке клиента от 24.12: Описание, Показания, Противопоказания, Характеристики,
+// Комплектация, Руководства, Отзывы. Пустых вкладок нет. Данные: content/product-tabs.json.
 // В боковой колонке остаются только "Обзор" и "Заказ и доставка".
 $side = array();
-$spec = null;
-$extra = array();
+$old = array();
 foreach ($p['details'] as $d) {
     if (in_array($d['title'], array('Обзор', 'Заказ и доставка'), true)) {
         $side[] = $d;
-    } elseif ($d['title'] === 'Характеристики') {
-        $spec = $d;
     } else {
-        $extra[] = $d;
+        $old[$d['title']] = $d['html'];
     }
 }
+$all_tabs = json_decode((string) @file_get_contents(ROOT . '/content/product-tabs.json'), true);
+$data = isset($all_tabs[$p['id']]) ? $all_tabs[$p['id']] : array();
+$spec = !empty($data['spec']) ? $data['spec'] : array();
+$spec_old = $spec ? '' : (isset($old['Характеристики']) ? $old['Характеристики'] : '') . (isset($old['Параметры']) ? $old['Параметры'] : '');
+$package = !empty($data['package']) ? $data['package'] : (isset($old['Комплектация']) ? $old['Комплектация'] : '');
+$manuals = !empty($data['manuals']) ? $data['manuals'] : array();
 require_once __DIR__ . '/photos.php';
 $review_tab = end($p['tabs']);
 $tabs = array(array('tab-description', 'Описание'));
-if ($spec) {
-    $tabs[] = array('tab-specification', 'Характеристики');
-}
-if ($p['related']) {
-    $tabs[] = array('tab-dop', 'Дополнения');
-}
-foreach ($extra as $i => $d) {
-    $tabs[] = array('tab-extra-' . $i, $d['title']);
-}
+if (!empty($data['indications'])) $tabs[] = array('tab-indications', 'Показания');
+if (!empty($data['contraindications'])) $tabs[] = array('tab-contraindications', 'Противопоказания');
+if ($spec || $spec_old !== '') $tabs[] = array('tab-specification', 'Характеристики');
+if ($package !== '') $tabs[] = array('tab-package', 'Комплектация');
+if ($manuals) $tabs[] = array('tab-manuals', 'Руководства');
 $tabs[] = array('tab-review', $review_tab[1]);
 ?>
 <main class="content-container">
@@ -73,16 +72,17 @@ $name_size = $name_len > 62 ? ' imm-product__title--xs' : ($name_len > 44 ? ' im
 <div class="imm-product-purchase">
 <div class="imm-product-purchase__controls">
 <input name="product_id" type="hidden" value="<?= (int) $p['id'] ?>"/>
-<button class="imm-commerce-button" data-add-label="В корзину" data-cart-label="В корзине" data-cart-url="<?= B ?>/?route=checkout/cart" data-edit-url="<?= B ?>/?route=checkout/cart.edit" data-imm-add-to-cart="" data-state-url="<?= B ?>/?route=checkout/cart.selection" data-url="<?= B ?>/?route=checkout/cart.add" type="button">
+<button class="imm-commerce-button" data-add-label="В корзину" data-cart-label="Товар добавлен в корзину" data-cart-url="<?= B ?>/?route=checkout/cart" data-edit-url="<?= B ?>/?route=checkout/cart.edit" data-imm-add-to-cart="" data-state-url="<?= B ?>/?route=checkout/cart.selection" data-url="<?= B ?>/?route=checkout/cart.add" type="button">
 <span class="imm-product-purchase__caption"><span data-imm-purchase-label="">В корзину</span></span>
 <span aria-hidden="true" class="imm-product-purchase__arrow"><svg class="imm-product-purchase__icon--bag" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" width="20"><path d="M6 7h12l1 13H5L6 7Z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg><svg class="imm-product-purchase__icon--go" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" width="20"><path d="M5 12h14m-5-5 5 5-5 5"></path></svg></span>
 </button>
-<div class="imm-stepper" data-imm-stepper="">
+<div class="imm-stepper" data-imm-stepper="" hidden="">
 <button aria-label="Уменьшить количество" data-imm-step="-1" type="button">−</button>
 <input aria-label="Количество" inputmode="numeric" max="999" min="1" name="quantity" step="1" type="number" value="1"/>
 <button aria-label="Увеличить количество" data-imm-step="1" type="button">+</button>
 </div>
 </div>
+<a class="imm-product-purchase__cart-link" data-imm-cart-link="" hidden="" href="<?= B ?>/?route=checkout/cart">Перейти в корзину</a>
 <div aria-live="polite" class="imm-product-purchase__feedback" data-imm-cart-feedback="" role="status"></div>
 <ul class="imm-product-purchase__badges">
 <li class="imm-product-purchase__badge"><img alt="" class="imm-product-purchase__badge-logo" height="36" src="<?= B ?>/image/logos/ozon.svg" width="36"/><span class="imm-product-purchase__badge-body"><span class="imm-product-purchase__badge-title">Оплата через Ozon Pay</span><span class="imm-product-purchase__badge-text">Безопасная оплата на странице Ozon</span></span></li>
@@ -129,29 +129,45 @@ $name_size = $name_len > 62 ? ' imm-product__title--xs' : ($name_len > 44 ? ' im
 </div>
 <div class="imm-product__tab-panels">
 <div class="imm-product__panel is-active" id="tab-description" role="tabpanel">
-<div class="imm-product__description"><?= preg_replace('/text-align:\s*justify;?/i', '', $p['description']) ?></div>
+<div class="imm-ptext"><?= preg_replace('/text-align:\s*justify;?/i', '', $p['description']) ?></div>
 </div>
-<?php if ($spec): ?>
+<?php foreach (array('indications', 'contraindications') as $key): if (empty($data[$key])) continue; ?>
+<div class="imm-product__panel" hidden="" id="tab-<?= $key ?>" role="tabpanel">
+<div class="imm-ptext"><?= $data[$key] ?></div>
+</div>
+<?php endforeach; ?>
+<?php if ($spec || $spec_old !== ''): ?>
 <div class="imm-product__panel" hidden="" id="tab-specification" role="tabpanel">
-<?= $spec['html'] ?>
-</div>
-<?php endif; ?>
-<?php if ($p['related']): ?>
-<div class="imm-product__panel" hidden="" id="tab-dop" role="tabpanel">
-<div class="imm-product-related">
-<div class="imm-product-related__grid">
-<?php foreach ($p['related'] as $card): ?>
-<div class="imm-product-related__item"><?php render('product/card', array('card' => $card)); ?></div>
+<div class="imm-pspec"><?= $spec_old ?>
+<?php foreach ($spec as $group): ?>
+<?php if (count($spec) > 1): ?><h3 class="imm-pspec__title"><?= e($group['title']) ?></h3><?php endif; ?>
+<dl class="imm-pspec__list">
+<?php foreach ($group['rows'] as $row): ?>
+<div class="imm-pspec__row"><dt><?= e($row[0]) ?></dt><dd><?= e($row[1]) ?></dd></div>
+<?php endforeach; ?>
+</dl>
 <?php endforeach; ?>
 </div>
 </div>
+<?php endif; ?>
+<?php if ($package !== ''): ?>
+<div class="imm-product__panel" hidden="" id="tab-package" role="tabpanel">
+<div class="imm-ptext"><?= preg_replace('/text-align:\s*justify;?/i', '', $package) ?></div>
 </div>
 <?php endif; ?>
-<?php foreach ($extra as $i => $d): ?>
-<div class="imm-product__panel" hidden="" id="tab-extra-<?= $i ?>" role="tabpanel">
-<div class="imm-product__description"><?= preg_replace('/text-align:\s*justify;?/i', '', $d['html']) ?></div>
-</div>
+<?php if ($manuals): ?>
+<div class="imm-product__panel" hidden="" id="tab-manuals" role="tabpanel">
+<ul class="imm-pmanuals">
+<?php foreach ($manuals as $m): $mb = $m['size'] < 1000000 ? round($m['size'] / 1024) . ' КБ' : str_replace('.', ',', round($m['size'] / 1048576, 1)) . ' МБ'; ?>
+<li><a class="imm-pmanuals__link" href="<?= e(with_base($m['pdf'])) ?>" rel="noopener" target="_blank">
+<svg aria-hidden="true" fill="none" height="28" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 24 24" width="28"><path d="M6 3h8l4 4v14H6z"></path><path d="M14 3v4h4M9 12h6M9 16h6"></path></svg>
+<span class="imm-pmanuals__name"><?= e($m['title']) ?></span>
+<span class="imm-pmanuals__size">PDF, <?= $mb ?></span>
+</a></li>
 <?php endforeach; ?>
+</ul>
+</div>
+<?php endif; ?>
 <div class="imm-product__panel" hidden="" id="tab-review" role="tabpanel">
 <div class="imm-product-reviews" data-notice-error-title="Не удалось отправить" data-notice-network="Проверьте соединение и попробуйте ещё раз." data-notice-success-title="Спасибо!" id="imm-product-reviews">
 <div class="imm-product-reviews__layout">

@@ -1,12 +1,12 @@
 /* Product purchase actions share the cart's typography, colours and geometry. */
 #product-info :is(.imm-product-purchase,.imm-product__order-actions) {
-  --purchase-fill: #223342;
+  --purchase-fill: #153961;
   --purchase-hover: #304859;
   --purchase-on-fill: #fff;
-  --purchase-quiet: #f6f7f7;
-  --purchase-ink: #223342;
-  --purchase-line: #b8c1c8;
-  --purchase-muted: #67737d;
+  --purchase-quiet: #f2f6fb;
+  --purchase-ink: #153961;
+  --purchase-line: #b3c4d8;
+  --purchase-muted: #5d6e82;
 }
 html[data-theme="dark"] #product-info :is(.imm-product-purchase,.imm-product__order-actions) {
   --purchase-fill: #f1f0ed;
@@ -100,7 +100,7 @@ html[data-theme="dark"] #product-info .imm-product__order-actions .imm-product__
 #product-info .imm-product__order-actions .imm-product__order-title { display: block; margin: 0; color: inherit !important; font: 600 14px/1.3 TildaSans,"Tilda Sans",Arial,sans-serif !important; letter-spacing: .06em !important; text-transform: uppercase !important; }
 #product-info .imm-product__order-actions :is(.imm-product__order-icon,.imm-product__order-text) { display: none !important; }
 #product-info .imm-product__order-actions .imm-product__order-arrow { grid-column: 3; display: grid !important; place-items: center; position: static !important; transform: none !important; width: 20px; height: 20px; margin: 0; padding: 0; border: 0; background: transparent; color: inherit !important; }
-#product-info .imm-product__order-actions .imm-product__order:focus-visible { outline: 2px solid #c92335; outline-offset: 4px; }
+#product-info .imm-product__order-actions .imm-product__order:focus-visible { outline: 2px solid #c41e3f; outline-offset: 4px; }
 @media (max-width: 479px) {
   #product-info .imm-product-purchase.is-in-cart .imm-product-purchase__controls { grid-template-columns: minmax(0,1fr) 118px; }
   #product-info .imm-product-purchase__controls .imm-stepper { grid-template-columns: 44px 30px 44px; }
@@ -124,11 +124,10 @@ html[data-theme="dark"] #product-info .imm-product__order-actions .imm-product__
   #product-info .imm-product-purchase__controls > .imm-commerce-button { padding: 0 6px; font-size: 12px; letter-spacing: .015em; }
 }
 
-/* п. 24: блок покупки по макету клиента: счётчик слева от "В корзину" виден всегда,
-   под ними плашки "Оплата через Ozon Pay" и "Доставка Ozon". */
+/* Правка клиента 24.12: счётчика рядом с кнопкой нет, "В корзину" на всю ширину,
+   под ней плашки "Оплата через Ozon Pay" и "Доставка Ozon". */
 #product-info .imm-product-purchase__controls,
-#product-info .imm-product-purchase.is-in-cart .imm-product-purchase__controls { grid-template-columns: 120px minmax(0,1fr); }
-#product-info .imm-product-purchase__controls .imm-stepper { order: -1; border-left: 0 !important; border-right: 1px solid var(--shop-border) !important; }
+#product-info .imm-product-purchase.is-in-cart .imm-product-purchase__controls { grid-template-columns: minmax(0,1fr); }
 #product-info .imm-product-purchase__badges {
   display: grid;
   grid-template-columns: minmax(0,1fr);
@@ -163,7 +162,7 @@ html[data-theme="dark"] #product-info .imm-product__order-actions .imm-product__
 #product-info .imm-product-purchase__badge-text { color: var(--purchase-muted); font: 400 14px/1.35 TildaSans,"Tilda Sans",Arial,sans-serif; }
 @media (max-width: 479px) {
   #product-info .imm-product-purchase__controls,
-  #product-info .imm-product-purchase.is-in-cart .imm-product-purchase__controls { grid-template-columns: 118px minmax(0,1fr); }
+  #product-info .imm-product-purchase.is-in-cart .imm-product-purchase__controls { grid-template-columns: minmax(0,1fr); }
 }
 
 /* отзывы сверх первых пяти открываются кнопкой */
@@ -181,7 +180,7 @@ html[data-theme="dark"] #product-info .imm-product__order-actions .imm-product__
   cursor: pointer;
 }
 .imm-product-review-more:hover,
-.imm-product-review-more:focus-visible { color: var(--imm-red, #b62532); }
+.imm-product-review-more:focus-visible { color: var(--imm-red, #c41e3f); }
 /* планшет: описание товара стоит по левому краю, кнопки заказа по той же линии */
 @media (min-width: 480px) and (max-width: 990px) {
   #product-info :is(.imm-product-purchase,.imm-product__order-actions) { margin-left: 0 !important; }

@@ -1,0 +1,70 @@
+/* Правки клиента 24.12: синий и малиновый вместо черного, звезда контуром,
+   шапка раздела товаров, главная в пределах контейнера. Подключается последним. */
+:root { --imm-brand-blue: #0f2f5a; --imm-brand-red: #c41e3f; }
+html[data-theme="dark"] { --imm-brand-blue: #f2f1ed; --imm-brand-red: #ff8b90; }
+
+html:not([data-theme="dark"]) body :is(h1,h2) { color: var(--imm-brand-blue); }
+.imm-accent { color: var(--imm-brand-red); }
+
+/* одиночная звезда рейтинга: контур, как в примере клиента */
+#product-category .product-thumb .rating i.fa-star,
+#product-info .imm-product__stars i.fa-star { font-weight: 400; color: var(--imm-brand-red) !important; }
+
+/* шапка раздела товаров: линия-пульс и мягкая волна */
+#product-category .imm-store__hero { position: relative; isolation: isolate; padding-bottom: 72px; }
+#product-category .imm-store__hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: -40px;
+  bottom: 0;
+  left: 50%;
+  width: 100vw;
+  transform: translateX(-50%);
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 120' preserveAspectRatio='none'%3E%3Cpath d='M0 46C260 120 520 112 780 72S1240 4 1440 30V120H0Z' fill='%23dfeaf6'/%3E%3Cpath d='M0 72C280 128 560 122 820 88S1260 30 1440 52V120H0Z' fill='%23fff'/%3E%3Cpath d='M0 46C260 120 520 112 780 72S1240 4 1440 30' fill='none' stroke='%230f2f5a' stroke-opacity='.35' stroke-width='1.5' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") bottom / 100% 90px no-repeat,
+    linear-gradient(#fff, #f3f8fd);
+}
+html[data-theme="dark"] #product-category .imm-store__hero::before { display: none; }
+body > #container:has(#product-category) { overflow-x: clip; }
+#product-info.imm-product--editorial .imm-product__title { font-weight: 700; }
+#product-category .imm-store__hero h1::after {
+  content: "";
+  display: block;
+  width: min(300px,80%);
+  height: 28px;
+  margin: 18px auto 4px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 28' fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M0 14h112M188 14h112' stroke='%239fb4ca'/%3E%3Cpath d='M118 14h8l4-7 5 14 6-19 6 24 6-19 5 14 4-7h8' stroke='%23c41e3f' stroke-width='2'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+#product-category .imm-store__description { max-width: 860px; margin-left: auto; margin-right: auto; }
+#product-category .imm-store__description :is(p,span) { text-align: center !important; }
+
+/* главная: содержимое в контейнере, размеры не растут вместе с экраном и при Ctrl минус */
+#imm-homepage .imm-outline-head h2 { font-weight: 700; line-height: 1.08; }
+@media (min-width: 901px) {
+  #imm-homepage .imm-wave-hero { height: min(100svh, 760px); }
+  #imm-homepage h1.imm-wave-hero__title { font-size: clamp(46px, 5.2vw, 76px); line-height: 1.04; }
+  #imm-homepage .imm-wave-hero__art { height: min(340px, 40svh); }
+  #imm-homepage .imm-outline-head h2 { font-size: clamp(36px, 3.9vw, 52px); }
+  #imm-homepage .imm-home-inner.imm-home-editorial { width: calc(100% - 64px); max-width: 1240px; margin-left: auto; margin-right: auto; padding-left: 0; padding-right: 0; gap: 96px; }
+  #imm-homepage .imm-outline-section .imm-outline-grid { width: 100%; max-width: 100%; margin-left: 0; margin-right: 0; padding-inline: 0; }
+  #imm-homepage .imm-home-editorial > .imm-ny-section { width: 100%; max-width: none; margin: 0; }
+  #imm-homepage.imm-home-mode--wave :is(#imm-first-editor, .imm-ny-section) .imm-ny-inner { max-width: 1304px; padding: 0 32px; }
+  #imm-homepage.imm-home-mode--wave .imm-home-editorial > .imm-ny-section .imm-ny-inner { max-width: none; padding: 0; }
+  #imm-homepage.imm-home-mode--wave :is(#imm-first-editor, .imm-ny-section) .imm-ny-editor-choice { height: clamp(380px, 36vw, 480px); }
+  #imm-homepage .imm-ny-editor-choice h2.imm-ny-editor-choice__title { font-size: clamp(32px, 3.4vw, 46px); line-height: 1.1; }
+  #imm-homepage.imm-home-mode--wave .imm-ny-section .imm-ny-editor-choice__media { left: 0 !important; }
+  #imm-homepage .imm-outline-section .imm-outline-card--lead .imm-outline-card__title { font-size: 22px; line-height: 1.2; }
+}
+@media (max-width: 900px) {
+  #product-category.imm-store, #product-category :is(.imm-store__layout,.imm-store__content) { overflow: visible; }
+  main.content-container:has(> #product-category) { overflow: visible; }
+}
+html body .imm-breadcrumbs ol li [aria-current="page"] { color: var(--imm-brand-red) !important; }
+
+/* кнопка "Заказать": надпись видна при наведении в обеих темах */
+html[data-theme="dark"] :is(#product-category,#product-info .imm-product-related) .imm-store-card__order:is(:hover,:focus-visible) { color: #112c4b !important; }
+:is(#product-category,#product-info .imm-product-related) .imm-store-card__order.imm-store-card__details::after { display: none; }
+
+/* активная вкладка товара */
+#product-info [role="tab"][aria-selected="true"] { color: var(--imm-brand-red) !important; box-shadow: inset 0 -2px 0 var(--imm-brand-red); }

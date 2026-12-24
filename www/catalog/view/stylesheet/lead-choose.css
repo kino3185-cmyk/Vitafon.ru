@@ -2,16 +2,16 @@
    Та же система, что в корзине и блоге: светлая подложка, белые поля, акцент сайта.
    Значения через переменные, тёмная тема меняет только их. */
 .imm-choose {
-  --ch-panel: #f5f3f0;
+  --ch-panel: #ecf2f9;
   --ch-field: #fff;
-  --ch-ink: #1f2328;
-  --ch-muted: #5a5450;
-  --ch-line: #c9c4bb;
-  --ch-accent: #b62532;
-  --ch-btn: #c92335;
-  --ch-btn-hover: #ad1e2e;
+  --ch-ink: #133256;
+  --ch-muted: #445260;
+  --ch-line: #b5c7d9;
+  --ch-accent: #c41e3f;
+  --ch-btn: #c41e3f;
+  --ch-btn-hover: #a3173a;
   --ch-btn-text: #fff;
-  --ch-error: #a51f2d;
+  --ch-error: #c41e3f;
   --ch-ok: #2f6a3d;
   --ch-font: TildaSans, "Tilda Sans", "Segoe UI", system-ui, sans-serif;
   --ch-radius-panel: 24px;
@@ -53,7 +53,7 @@ html[data-theme="dark"] main.content-container:has(#imm-homepage) ~ #footer { ba
   color: var(--ch-ink);
   font-family: var(--imm-font-heading);
   font-size: clamp(28px, 3.2vw, 42px);
-  font-weight: 500;
+  font-weight: 700;
   letter-spacing: var(--imm-heading-tracking);
   line-height: 1.12;
   text-wrap: balance;

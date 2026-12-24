@@ -3,12 +3,12 @@
    Список статей лежит в разметке сразу за своим подразделом: на компьютере он
    встает в соседнюю колонку, на телефоне раскрывается под нажатой строкой. */
 #menu .imm-menu {
-  --menu-ink: #1a1714;
-  --menu-soft: #6f6960;
-  --menu-line: #e3ddd0;
-  --menu-accent: #b62532;
-  --menu-tile: #f5f1e8;
-  --menu-thumb: #e9e4d9;
+  --menu-ink: #112c4b;
+  --menu-soft: #546476;
+  --menu-line: #d4dee9;
+  --menu-accent: #c41e3f;
+  --menu-tile: #ecf1f5;
+  --menu-thumb: #dee6ee;
   --menu-font: var(--imm-font-heading, Manrope, "Segoe UI", Arial, sans-serif);
 }
 html[data-theme="dark"] #menu .imm-menu {

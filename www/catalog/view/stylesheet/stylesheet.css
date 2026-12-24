@@ -7,12 +7,12 @@ h1, h2, h3, h4, h5, h6,
 .imm-hl-4,
 .imm-hl-5,
 .imm-hl-6 {
-  color: #444;
+  color: #194270;
 }
 legend {
   padding: 7px 0;
   margin-bottom: 20px;
-  border-bottom: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e3eaf1;
 }
 label {
   font-size: 14px;
@@ -136,7 +136,7 @@ button:focus {
   font-size: 15px;
   line-height: 18px;
   padding: 0.57rem 35px;
-  text-shadow: 0 1px 0 #FFF;
+  text-shadow: 0 1px 0 #fff;
 }
 /* cart */
 #cart {
@@ -151,7 +151,7 @@ button:focus {
   padding: 14px 35px;
 }
 #cart .dropdown-menu {
-  background: #eee;
+  background: #ecf1f5;
 }
 #cart .dropdown-menu li {
   min-width: 300px;
@@ -233,7 +233,7 @@ button:focus {
 /* default boostrap changes */
 div.required .col-form-label:before, div.required .form-label:before {
   content: "* ";
-  color: #F00;
+  color: #f00;
   font-weight: bold;
 }
 .form-switch-lg {
@@ -254,21 +254,21 @@ div.required .col-form-label:before, div.required .form-label:before {
 }
 /* footer */
 footer {
-  border: 1px solid #000000;
+  border: 1px solid #0c2138;
   position: absolute;
   bottom: -1px;
   width: 100%;
   padding-top: 30px;
-  background-color: #303030;
-  border-top: 1px solid #ddd;
-  color: #e2e2e2;
+  background-color: #153860;
+  border-top: 1px solid #d9e2eb;
+  color: #dfe7ef;
 }
 footer hr {
   border-top: none;
-  border-bottom: 1px solid #666;
+  border-bottom: 1px solid #536274;
 }
 footer a {
-  color: #ccc;
+  color: #c2d1e0;
   text-decoration: none;
 }
 footer a:hover {
@@ -295,7 +295,7 @@ footer .imm-hl-5 {
   font-size: 15px;
 }
 .breadcrumb > li.breadcrumb-item {
-  text-shadow: 0 1px 0 #FFF;
+  text-shadow: 0 1px 0 #fff;
   padding: 0 20px;
   position: relative;
   white-space: nowrap;
@@ -320,7 +320,7 @@ footer .imm-hl-5 {
   padding: 0;
 }
 .product-thumb {
-  border: 1px solid #ddd;
+  border: 1px solid #d9e2eb;
   position: relative;
   height: 100%;
 }
@@ -355,7 +355,7 @@ footer .imm-hl-5 {
 }
 .product-thumb .button button:hover {
   color: var(--bs-gray-600);
-  background-color: #ddd;
+  background-color: #d9e2eb;
   text-decoration: none;
   cursor: pointer;
 }
@@ -376,7 +376,7 @@ footer .imm-hl-5 {
     position: relative;
   }
   .product-list .product-thumb .button {
-    border-left: 1px solid #ddd;
+    border-left: 1px solid #d9e2eb;
     width: calc(100% -  15px);
     margin-left: 15px;
   }
@@ -385,19 +385,19 @@ footer .imm-hl-5 {
   width: 20px;
 }
 .rating .fa-star {
-  color: #999;
+  color: #8595a8;
   font-size: 15px;
 }
 .rating .fa-star {
-  color: #FC0;
+  color: #fc0;
   font-size: 15px;
 }
 .rating .fa-star + .fa-star {
-  color: #E69500;
+  color: #e69500;
 }
 /* product list */
 .price {
-  color: #444;
+  color: #194270;
 }
 .price-new {
   font-weight: 600;
@@ -407,13 +407,13 @@ footer .imm-hl-5 {
   text-decoration: line-through;
 }
 .price-tax {
-  color: #999;
+  color: #8595a8;
   font-size: 12px;
   display: block;
 }
 /* blog */
 .blog-thumb {
-  border: 1px solid #ddd;
+  border: 1px solid #d9e2eb;
   margin-bottom: 15px;
 }
 .blog-thumb h4,
@@ -455,10 +455,10 @@ footer .imm-hl-5 {
   width: fit-content;
   max-width: min(100%, 860px);
   padding: 18px 20px;
-  border: 1px solid #e4dfd7;
+  border: 1px solid #dae2ec;
   border-radius: 0;
   background: #fff;
-  color: #1a1714;
+  color: #112c4b;
   box-shadow: none;
   pointer-events: auto;
 }
@@ -469,23 +469,23 @@ footer .imm-hl-5 {
 .imm-cookie__inner p {
   margin: 0;
   max-width: 48ch;
-  color: #33302c;
+  color: #15385f;
   font-family: TildaSans, "Tilda Sans", Arial, sans-serif;
   font-size: 14px;
   font-weight: 400;
   line-height: 1.55;
 }
 .imm-cookie__inner a {
-  color: #1a1714;
+  color: #112c4b;
   text-decoration: underline;
-  text-decoration-color: #c9c4bb;
+  text-decoration-color: #b5c7d9;
   text-underline-offset: 3px;
   transition: color .18s ease, text-decoration-color .18s ease;
 }
 .imm-cookie__inner a:hover,
 .imm-cookie__inner a:focus-visible {
-  color: #b62532;
-  text-decoration-color: #b62532;
+  color: #c41e3f;
+  text-decoration-color: #c41e3f;
 }
 .imm-cookie__button {
   flex: 0 0 auto;
@@ -495,11 +495,11 @@ footer .imm-hl-5 {
   height: 36px;
   min-height: 36px;
   padding: 0 22px;
-  border: 1px solid #1a1714;
+  border: 1px solid #112c4b;
   border-radius: 50%;
   background: transparent;
   box-shadow: none;
-  color: #1a1714;
+  color: #112c4b;
   font-family: TildaSans, "Tilda Sans", Arial, sans-serif;
   font-size: 14px;
   font-weight: 600;
@@ -513,8 +513,8 @@ footer .imm-hl-5 {
 .imm-cookie__button:hover,
 .imm-cookie__button:focus-visible {
   background: transparent;
-  border-color: #1a1714;
-  color: #1a1714;
+  border-color: #112c4b;
+  color: #112c4b;
   outline: none;
 }
 html[data-theme="dark"] .imm-cookie__inner {

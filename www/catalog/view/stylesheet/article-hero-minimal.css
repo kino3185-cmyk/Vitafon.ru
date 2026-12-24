@@ -3,7 +3,7 @@
   --imm-meta-surface: transparent;
   --imm-meta-ink: #1c354a;
   --imm-meta-muted: #60758a;
-  --imm-meta-accent: #c92335;
+  --imm-meta-accent: #c41e3f;
   display: grid !important;
   grid-template-columns: repeat(var(--imm-meta-count,4),minmax(0,1fr)) !important;
   grid-template-rows: auto !important;
@@ -158,7 +158,7 @@ html[data-theme="dark"] #cms-blog .imm-article-reading-layout .imm-article-hero.
     max-width: none;
     margin: 0 !important;
     background: var(--imm-surface,#fff) !important;
-    box-shadow: 0 12px 30px rgba(15,18,22,.2) !important;
+    box-shadow: 0 12px 30px rgba(16, 42, 72,.2) !important;
   }
 }
 

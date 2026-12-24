@@ -5,8 +5,8 @@
   #cms-blog .imm-article-reading-rail > .imm-article-device-promo {
     --imm-device-ink: #1c354a;
     --imm-device-muted: #60758a;
-    --imm-device-line: #e0e5e8;
-    --imm-device-accent: #c92335;
+    --imm-device-line: #e2e9f0;
+    --imm-device-accent: #c41e3f;
     box-sizing: border-box;
     display: flex;
     order: 2;

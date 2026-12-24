@@ -3,16 +3,16 @@
 
 .imm-contact-page,
 .imm-docs {
-  --pi-ink: #1a1714;
-  --pi-text: #33302c;
-  --pi-muted: #5a5450;
-  --pi-line: #e4dfd7;
-  --pi-link-line: #c9c4bb;
-  --pi-accent: #b62532;
-  --pi-btn-border: #c92335;
-  --pi-icon: #c92335;
-  --pi-btn-text: #303640;
-  --pi-card-bg: #faf8f5;
+  --pi-ink: #112c4b;
+  --pi-text: #15385f;
+  --pi-muted: #445260;
+  --pi-line: #dae2ec;
+  --pi-link-line: #b5c7d9;
+  --pi-accent: #c41e3f;
+  --pi-btn-border: #c41e3f;
+  --pi-icon: #c41e3f;
+  --pi-btn-text: #163c66;
+  --pi-card-bg: #f4f8fb;
   --pi-paper: #fff;
   --pi-font-text: TildaSans, "Tilda Sans", "Segoe UI", system-ui, sans-serif;
   --pi-font-heading: var(--imm-font-heading);
@@ -111,7 +111,7 @@ html[data-theme="dark"] .imm-docs {
 
 /* Форма "Написать нам": ошибки у полей и итог. Рамка поля с ошибкой задана через
    outline: у .form-control рамка в information-editorial.css закрыта !important. */
-.imm-contact-page { --pi-error: #a51f2d; }
+.imm-contact-page { --pi-error: #c41e3f; }
 html[data-theme="dark"] .imm-contact-page { --pi-error: #ff9ba0; }
 .imm-contact-page .imm-contact-form__error {
   color: var(--pi-error);
@@ -159,7 +159,7 @@ html[data-theme="dark"] .imm-contact-form__result .alert-danger { color: var(--p
   color: var(--pi-ink);
   font-family: var(--pi-font-heading);
   font-size: clamp(30px, 3.6vw, 40px);
-  font-weight: 500;
+  font-weight: 700;
   letter-spacing: var(--pi-tracking-heading);
   line-height: 1.1;
 }

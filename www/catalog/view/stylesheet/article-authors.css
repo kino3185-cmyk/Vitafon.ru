@@ -7,15 +7,15 @@
  * к #information-information и сюда не попадают.
  */
 #authors-page {
-  --imm-au-ink: #1a1714;
-  --imm-au-text: #33302c;
-  --imm-au-muted: #5a5450;
-  --imm-au-soft: #736d64;
-  --imm-au-line: #e4dfd7;
-  --imm-au-surface: #fafafa;
-  --imm-au-accent: #b62532;
+  --imm-au-ink: #112c4b;
+  --imm-au-text: #15385f;
+  --imm-au-muted: #445260;
+  --imm-au-soft: #57687b;
+  --imm-au-line: #dae2ec;
+  --imm-au-surface: #f7fafc;
+  --imm-au-accent: #c41e3f;
   --imm-au-accent-soft: #fcebed;
-  --imm-au-focus: #8d3945;
+  --imm-au-focus: #c41e3f;
   --imm-au-radius: 6px;
   --imm-au-gap: 16px;
   --imm-au-pad: 24px;
@@ -121,7 +121,7 @@ html[data-theme="dark"] #authors-page {
   color: var(--imm-au-ink);
   font-family: var(--imm-font-heading);
   font-size: 22px;
-  font-weight: 500;
+  font-weight: 700;
   letter-spacing: var(--imm-heading-tracking);
   line-height: 1.25;
   transition: color .2s ease;
@@ -271,7 +271,7 @@ html[data-theme="dark"] #authors-page {
   margin: 0 0 24px;
   font-family: var(--imm-font-heading);
   font-size: clamp(28px, 3vw, 38px);
-  font-weight: 500;
+  font-weight: 700;
   letter-spacing: var(--imm-heading-tracking);
   line-height: 1.1;
   text-align: left;

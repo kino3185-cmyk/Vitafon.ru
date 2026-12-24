@@ -1,12 +1,12 @@
 /* Страница товара: "Документы и сертификаты" (ТЗ, п. 26) и "Статьи по теме" (п. 77).
    Ширина и линии как у описания товара; темная тема здесь же, через переменные. */
 #product-info :is(.imm-product-docs,.imm-product-articles,.imm-product-docs-link) {
-  --docs-ink: #1a1714;
-  --docs-muted: #625d56;
-  --docs-line: #d9d5ce;
-  --docs-control: #b8c1c8;
-  --docs-hover: #f6f7f7;
-  --docs-accent: #b62532;
+  --docs-ink: #112c4b;
+  --docs-muted: #4a5869;
+  --docs-line: #ccd8e5;
+  --docs-control: #b3c4d8;
+  --docs-hover: #f2f6fb;
+  --docs-accent: #c41e3f;
   --docs-font: TildaSans, "Tilda Sans", Arial, sans-serif;
 }
 html[data-theme="dark"] #product-info :is(.imm-product-docs,.imm-product-articles,.imm-product-docs-link) {
@@ -44,7 +44,7 @@ html[data-theme="dark"] #product-info :is(.imm-product-docs,.imm-product-article
   color: var(--docs-ink);
   font-family: var(--imm-font-heading);
   font-size: clamp(30px,3.6vw,40px);
-  font-weight: 500;
+  font-weight: 700;
   line-height: 1.12;
   letter-spacing: var(--imm-heading-tracking);
   text-align: left;

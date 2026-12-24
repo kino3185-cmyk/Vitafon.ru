@@ -1,12 +1,12 @@
 /* Quiz page — editorial language (Cormorant + TildaSans, hairlines, no cards) */
 
 .imm-quiz-page {
-  --quiz-red: #b62532;
-  --quiz-red-hover: #961d28;
-  --quiz-ink: #1a1714;
-  --quiz-muted: #5a5450;
-  --quiz-line: #e4dfd7;
-  --quiz-soft: #f7f5f1;
+  --quiz-red: #c41e3f;
+  --quiz-red-hover: #a3173a;
+  --quiz-ink: #112c4b;
+  --quiz-muted: #445260;
+  --quiz-line: #dae2ec;
+  --quiz-soft: #eef4fa;
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
@@ -26,7 +26,7 @@
   align-items: center;
   justify-content: center;
   margin: 0 0 28px;
-  color: #736d64;
+  color: #57687b;
   font-size: 12px;
   font-weight: 600;
   letter-spacing: .06em;
@@ -59,7 +59,7 @@
 .imm-quiz-page .imm-quiz-result .imm-hl-3 {
   color: var(--quiz-ink) !important;
   font-family: var(--imm-font-heading) !important;
-  font-weight: 500 !important;
+  font-weight: 700 !important;
   font-style: normal !important;
   letter-spacing: var(--imm-heading-tracking);
 }
@@ -115,7 +115,7 @@
 
 .imm-quiz-stepmeta {
   margin: 0;
-  color: #736d64;
+  color: #57687b;
   font-size: 14px;
   font-weight: 600;
   letter-spacing: .06em;
@@ -181,7 +181,7 @@
   border-radius: 0;
   background: transparent;
   box-shadow: none;
-  color: #303640 !important;
+  color: #163c66 !important;
   font-family: TildaSans, "Tilda Sans", Arial, sans-serif;
   font-size: 14px;
   font-weight: 600;
@@ -213,9 +213,9 @@ a.imm-quiz-btn--ghost::after,
   min-height: 48px;
   margin-left: 0;
   padding: 12px 28px;
-  border: 1px solid #1a1714;
+  border: 1px solid #112c4b;
   border-radius: 2px;
-  background: #1a1714;
+  background: #112c4b;
   color: #fff !important;
   letter-spacing: .06em;
   font-size: 14px;
@@ -235,7 +235,7 @@ a.imm-quiz-btn--ghost,
   border: 0;
   border-radius: 0;
   background: transparent;
-  color: #303640 !important;
+  color: #163c66 !important;
 }
 .imm-quiz-btn--ghost:hover,
 .imm-quiz-btn--ghost:focus-visible,
@@ -244,7 +244,7 @@ a.imm-quiz-btn--ghost:focus-visible,
 .imm-quiz-result a.imm-quiz-btn:hover {
   border: 0;
   background: transparent;
-  color: #1a1714 !important;
+  color: #112c4b !important;
   outline: 0;
   box-shadow: none;
 }
@@ -256,7 +256,7 @@ a.imm-quiz-btn--ghost:focus-visible::after,
   transform: scaleX(1);
 }
 .imm-quiz-option:has(input:focus-visible) {
-  outline: 2px solid rgba(182, 37, 50, .28);
+  outline: 2px solid rgba(196, 30, 63, .28);
   outline-offset: 3px;
 }
 
@@ -328,7 +328,7 @@ a.imm-quiz-btn--ghost:focus-visible::after,
 .imm-quiz-option__marker {
   width: 16px;
   height: 16px;
-  border: 1.5px solid #c9c4bb;
+  border: 1.5px solid #b5c7d9;
   border-radius: 50%;
   background: transparent;
   box-shadow: none;

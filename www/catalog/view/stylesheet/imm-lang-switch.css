@@ -8,7 +8,7 @@
   padding: 0 4px;
   border: 0;
   background: transparent;
-  color: #28323e;
+  color: #163962;
   font-family: TildaSans, Arial, sans-serif;
   font-size: 20px; /* match theme/search icon size */
   font-weight: 700;
@@ -22,7 +22,7 @@
 
 .imm-lang-link:hover,
 .imm-lang-link:focus-visible {
-  color: #28323e;
+  color: #163962;
   text-decoration: none;
   outline: none;
 }

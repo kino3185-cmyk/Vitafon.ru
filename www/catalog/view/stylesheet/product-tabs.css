@@ -1,0 +1,86 @@
+/* Вкладки товара (правка клиента 24.12): один шрифт, один интервал, узкая таблица характеристик. */
+#product-info :is(.imm-ptext,.imm-pspec,.imm-pmanuals) {
+  --pt-ink: #24405f;
+  --pt-head: #0f2f5a;
+  --pt-line: #d5e0eb;
+  --pt-quiet: #f3f7fb;
+  --pt-accent: #c41e3f;
+  width: min(760px,100%);
+  margin: 0 auto;
+  color: var(--pt-ink);
+  font: 400 17px/1.65 TildaSans,"Tilda Sans",Arial,sans-serif;
+  text-align: left;
+}
+html[data-theme="dark"] #product-info :is(.imm-ptext,.imm-pspec,.imm-pmanuals) {
+  --pt-ink: #d9dde2;
+  --pt-head: #f2f1ed;
+  --pt-line: #343a42;
+  --pt-quiet: #1b1e22;
+  --pt-accent: #ff8b90;
+}
+#product-info .imm-ptext { display: flow-root; overflow-wrap: anywhere; }
+#product-info .imm-ptext > :first-child { margin-top: 0; }
+#product-info .imm-ptext > :last-child { margin-bottom: 0; }
+#product-info .imm-ptext :is(p,ul,ol) { margin: 0 0 16px; color: inherit; font: inherit; }
+#product-info .imm-ptext :is(ul,ol) { padding-left: 22px; }
+#product-info .imm-ptext ul { list-style: disc; }
+#product-info .imm-ptext li { margin: 0 0 8px; padding: 0; color: inherit; font: inherit; }
+#product-info .imm-ptext li::marker { color: var(--pt-accent); }
+#product-info .imm-ptext :is(h2,h3,h4,h5,h6),
+#product-info .imm-pspec__title {
+  margin: 32px 0 12px;
+  color: var(--pt-head);
+  font: 700 22px/1.3 var(--imm-font-heading);
+  letter-spacing: var(--imm-heading-tracking);
+  text-align: left;
+  text-transform: none;
+}
+#product-info .imm-pspec__title:first-child { margin-top: 0; }
+#product-info .imm-ptext a { color: var(--pt-accent); text-decoration: underline; text-underline-offset: 3px; }
+#product-info .imm-ptext img { display: block; max-width: 100%; height: auto; margin: 24px auto; border-radius: 12px; }
+#product-info .imm-ptext iframe { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; margin: 24px 0; border: 0; border-radius: 12px; }
+#product-info .imm-ptext .imm-video-embed { position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 24px 0; border-radius: 12px; overflow: hidden; }
+#product-info .imm-ptext .imm-video-embed iframe { position: absolute; inset: 0; height: 100%; margin: 0; }
+#product-info .imm-ptext p:empty { display: none; }
+#product-info .imm-ptext table { width: 100%; margin: 0 0 16px; border-collapse: collapse; }
+#product-info .imm-ptext :is(td,th) { padding: 10px 12px; border: 1px solid var(--pt-line); text-align: left; }
+
+#product-info .imm-pspec__list { margin: 0; }
+#product-info .imm-pspec__row {
+  display: grid;
+  grid-template-columns: minmax(0,1.5fr) minmax(0,1fr);
+  gap: 24px;
+  margin: 0;
+  padding: 11px 14px;
+}
+#product-info .imm-pspec__row:nth-child(odd) { background: var(--pt-quiet); border-radius: 8px; }
+#product-info .imm-pspec__row :is(dt,dd) { margin: 0; color: inherit; font: 400 16px/1.45 TildaSans,"Tilda Sans",Arial,sans-serif; overflow-wrap: anywhere; }
+#product-info .imm-pspec__row dd { color: var(--pt-head); font-weight: 600; text-align: left; }
+
+#product-info .imm-pmanuals { display: grid; gap: 10px; padding: 0; list-style: none; }
+#product-info .imm-pmanuals__link {
+  display: grid;
+  grid-template-columns: 28px minmax(0,1fr) auto;
+  align-items: center;
+  gap: 16px;
+  min-height: 64px;
+  padding: 14px 18px;
+  border: 1px solid var(--pt-line);
+  border-radius: 12px;
+  color: var(--pt-head);
+  text-decoration: none;
+  transition: border-color .18s ease, background-color .18s ease;
+}
+#product-info .imm-pmanuals__link:is(:hover,:focus-visible) { border-color: var(--pt-accent); background: var(--pt-quiet); color: var(--pt-head); }
+#product-info .imm-pmanuals__link svg { display: block; color: var(--pt-accent); }
+#product-info .imm-pmanuals__name { font-weight: 600; line-height: 1.35; }
+#product-info .imm-pmanuals__size { color: var(--pt-ink); font-size: 14px; white-space: nowrap; }
+
+#product-info .imm-product-purchase__cart-link { display: flex; align-items: center; justify-content: center; min-height: 44px; margin: 4px 0 0; color: var(--purchase-ink); font: 600 15px/1.3 TildaSans,"Tilda Sans",Arial,sans-serif; text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 575px) {
+  #product-info :is(.imm-ptext,.imm-pspec,.imm-pmanuals) { font-size: 16px; }
+  #product-info .imm-pspec__row { gap: 14px; padding: 10px; }
+  #product-info .imm-pspec__row :is(dt,dd) { font-size: 15px; }
+  #product-info .imm-pmanuals__link { grid-template-columns: 28px minmax(0,1fr); }
+  #product-info .imm-pmanuals__size { grid-column: 2; }
+}

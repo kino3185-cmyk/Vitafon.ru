@@ -11,7 +11,7 @@
 <span aria-hidden="true" class="mmr-menu-toggle__icon"><i class="fa-solid fa-bars"></i><i class="fa-solid fa-xmark"></i></span>
 </button>
 <button aria-label="Включить тёмную тему" aria-pressed="false" class="imm-theme-toggle imm-theme-toggle--rail" data-label-dark="Включить тёмную тему" data-label-light="Включить светлую тему" data-title-dark="Тёмная тема" data-title-light="Светлая тема" type="button">
-<i aria-hidden="true" class="fa-regular fa-moon imm-theme-toggle__moon"></i>
+<i aria-hidden="true" class="fa-solid fa-circle-half-stroke imm-theme-toggle__moon"></i>
 <i aria-hidden="true" class="fa-regular fa-sun imm-theme-toggle__sun"></i>
 </button>
 </div>
@@ -33,7 +33,7 @@
 </button>
 <button class="mmr-head-newsletter imm-newsletter-trigger" type="button">Подписаться</button>
 <button aria-label="Включить тёмную тему" aria-pressed="false" class="imm-theme-toggle imm-theme-toggle--bar" data-label-dark="Включить тёмную тему" data-label-light="Включить светлую тему" data-title-dark="Тёмная тема" data-title-light="Светлая тема" type="button">
-<i aria-hidden="true" class="fa-regular fa-moon imm-theme-toggle__moon"></i>
+<i aria-hidden="true" class="fa-solid fa-circle-half-stroke imm-theme-toggle__moon"></i>
 <i aria-hidden="true" class="fa-regular fa-sun imm-theme-toggle__sun"></i>
 </button>
 <button aria-expanded="false" aria-label="Открыть поиск" class="mmr-search-toggle" type="button">

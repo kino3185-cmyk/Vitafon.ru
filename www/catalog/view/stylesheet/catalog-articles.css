@@ -2,11 +2,11 @@
    Каталог статей — homepage / outline editorial language
 ═══════════════════════════════════════════════════ */
 #imm-catalog {
-  --imm-cat-line: #e4dfd7;
-  --imm-cat-ink: #1a1714;
-  --imm-cat-muted: #5a5450;
-  --imm-cat-soft: #736d64;
-  --imm-cat-accent: #b62532;
+  --imm-cat-line: #dae2ec;
+  --imm-cat-ink: #112c4b;
+  --imm-cat-muted: #445260;
+  --imm-cat-soft: #57687b;
+  --imm-cat-accent: #c41e3f;
   background: #fff;
 }
 main.content-container:has(#imm-catalog) {
@@ -38,7 +38,7 @@ main.content-container:has(#imm-catalog) {
   color: var(--imm-cat-ink);
   font-family: var(--imm-font-heading);
   font-size: clamp(46px, 7vw, 84px);
-  font-weight: 500;
+  font-weight: 700;
   font-style: normal;
   letter-spacing: var(--imm-heading-tracking);
   line-height: .96;
@@ -130,7 +130,7 @@ main.content-container:has(#imm-catalog) {
   height: 42px;
   margin: 0;
   overflow: hidden;
-  border: 1px solid #c9c4bb;
+  border: 1px solid #b5c7d9;
   border-radius: 12px;
   background: transparent;
   box-sizing: border-box;
@@ -248,7 +248,7 @@ main.content-container:has(#imm-catalog) {
   overflow: hidden;
   margin-bottom: 0;
   border-radius: 8px;
-  background: #ece6dc;
+  background: #e2e9f0;
 }
 .imm-catalog__card-media::after {
   content: "";
@@ -424,7 +424,7 @@ main.content-container:has(#imm-catalog) {
   color: var(--imm-cat-ink);
   font-family: var(--imm-font-heading);
   font-size: clamp(26px, 3vw, 36px);
-  font-weight: 500;
+  font-weight: 700;
   font-style: normal;
   letter-spacing: var(--imm-heading-tracking);
   line-height: 1.1;
@@ -451,7 +451,7 @@ main.content-container:has(#imm-catalog) {
   color: var(--imm-cat-accent);
 }
 #imm-catalog .imm-section-index__summary:focus-visible {
-  outline: 2px solid rgba(182, 37, 50, .28);
+  outline: 2px solid rgba(196, 30, 63, .28);
   outline-offset: 4px;
 }
 #imm-catalog .imm-section-index__body {
@@ -499,7 +499,7 @@ main.content-container:has(#imm-catalog) {
   font-weight: 500;
 }
 #imm-catalog .imm-section-index__item:focus-visible {
-  outline: 2px solid rgba(182, 37, 50, .28);
+  outline: 2px solid rgba(196, 30, 63, .28);
   outline-offset: 3px;
 }
 
@@ -645,7 +645,7 @@ html[data-theme="dark"] #imm-catalog .imm-section-index__item.is-active {
   color: var(--imm-cat-ink);
   font-family: var(--imm-font-heading);
   font-size: clamp(32px, 4.2vw, 52px);
-  font-weight: 500;
+  font-weight: 700;
   line-height: 1.08;
   letter-spacing: var(--imm-heading-tracking);
   text-align: center;
@@ -686,7 +686,7 @@ html[data-theme="dark"] .imm-catalog__more-button:hover, html[data-theme="dark"]
    Одна светлая подложка во всю ширину строки поиска, без линий.
    "Статьи": подразделы белыми тегами. Корневой раздел: пункты в две колонки,
    раскрытый пункт становится белой карточкой со списком статей. */
-#imm-catalog { --imm-cat-panel: #f5f3f0; --imm-cat-tile: #fff; }
+#imm-catalog { --imm-cat-panel: #ecf2f9; --imm-cat-tile: #fff; }
 html[data-theme="dark"] #imm-catalog { --imm-cat-panel: #1a1e23; --imm-cat-tile: #242a31; }
 #imm-catalog .imm-blog-dir, #imm-catalog .imm-blog-tree { margin-top: 8px; margin-bottom: 48px; }
 #imm-catalog .imm-blog-dir__panel, #imm-catalog .imm-blog-tree__panel { padding: 28px 32px; border-radius: 24px; background: var(--imm-cat-panel); }
@@ -694,7 +694,7 @@ html[data-theme="dark"] #imm-catalog { --imm-cat-panel: #1a1e23; --imm-cat-tile:
 /* /stati */
 #imm-catalog .imm-blog-dir__panel { display: grid; gap: 28px; }
 #imm-catalog .imm-blog-dir__row { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 24px; align-items: start; }
-#imm-catalog .imm-blog-dir__title { margin: 6px 0 6px; white-space: nowrap; color: var(--imm-cat-ink); font-family: var(--imm-font-heading); font-size: 22px; font-weight: 500; letter-spacing: var(--imm-heading-tracking); line-height: 1.2; }
+#imm-catalog .imm-blog-dir__title { margin: 6px 0 6px; white-space: nowrap; color: var(--imm-cat-ink); font-family: var(--imm-font-heading); font-size: 22px; font-weight: 700; letter-spacing: var(--imm-heading-tracking); line-height: 1.2; }
 #imm-catalog .imm-blog-dir__all { display: inline-flex; align-items: baseline; gap: 6px; color: var(--imm-cat-accent); font-size: 14px; font-weight: 600; text-decoration: none; }
 #imm-catalog .imm-blog-dir__all:hover, #imm-catalog .imm-blog-dir__all:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
 #imm-catalog .imm-blog-dir__grid { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }

@@ -213,8 +213,10 @@
         savedQuantity = Number(cart && cart.quantity) || 0;
         const added = cartKey > 0 && savedQuantity > 0;
         purchase.classList.toggle('is-in-cart', added);
+        const cartLink = purchase.querySelector('[data-imm-cart-link]');
+        if (cartLink) cartLink.hidden = !added;
         label.textContent = added ? button.dataset.cartLabel : button.dataset.addLabel;
-        // п. 24: счётчик виден всегда; до добавления он выбирает количество, после меняет его в корзине.
+        // правка клиента 24.12: счётчика у кнопки нет, количество меняют в корзине.
         quantity.min = added ? '0' : String(minimum);
         quantity.value = added ? savedQuantity : minimum;
         button.setAttribute('aria-label', added ? (english ? 'Open shopping cart' : 'Перейти в корзину') : button.dataset.addLabel);
