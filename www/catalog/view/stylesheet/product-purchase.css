@@ -185,3 +185,4 @@ html[data-theme="dark"] #product-info .imm-product__order-actions .imm-product__
 @media (min-width: 480px) and (max-width: 990px) {
   #product-info :is(.imm-product-purchase,.imm-product__order-actions) { margin-left: 0 !important; }
 }
+#product-info .imm-product-purchase .imm-product-purchase__controls:has(.imm-commerce-button:hover) { border-color: var(--purchase-hover); }
