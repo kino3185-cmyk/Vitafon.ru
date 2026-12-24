@@ -9,8 +9,8 @@
  "options_html": "<div class=\"imm-product__options\">\n<h2 class=\"imm-product__options-title\">Доступные варианты</h2>\n<div class=\"imm-product__option required\">\n<label for=\"input-option-237\">Размер</label>\n<select class=\"imm-product__select\" id=\"input-option-237\" name=\"option[237]\">\n<option value=\"\">Выберите вариант</option>\n<option value=\"47\">M</option>\n<option value=\"48\">L</option>\n<option value=\"49\">XL</option>\n</select>\n<div class=\"imm-product__error\" id=\"error-option-237\"></div>\n</div>\n</div>",
  "market_reviews": "",
  "reviews_link": "0 отзывов",
- "price": "17 500₽",
- "price_block": "<span class=\"imm-product__price\">17 500₽</span>",
+ "price": "18 500₽",
+ "price_block": "<span class=\"imm-product__price\">18 500₽</span>",
  "intro": "<p>Блок управления аппарата Витафон-5 + виброакустический корсет – это комплект для тех, кто хочет выполнять процедуры в любом положении тела, а не только лёжа! Использование корсета с 12 встроенными виброфонами позволяет в автоматическом режиме воздействовать на жизненно важные органы (почки, печень и пояснично-крестцовый отдел позвоночник). Эти органы испы…</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
  "gallery": {
   "main": {
@@ -76,7 +76,7 @@
   {
    "title": "Обзор",
    "open": true,
-   "html": "<dl>\n<div><dt>Модель:</dt><dd>Виброакустический корсет с блоком управления Витафон-5</dd></div> <div><dt>Производитель:</dt><dd>ООО \"Витафон\"</dd></div> <div><dt>Наличие:</dt><dd>Предзаказ</dd></div> </dl>"
+   "html": "<dl>\n<div><dt>Модель:</dt><dd>Виброакустический корсет с блоком управления Витафон-5</dd></div> <div><dt>Производитель:</dt><dd>ООО \"Витафон\"</dd></div> </dl>"
   },
   {
    "title": "Характеристики",
@@ -117,7 +117,7 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-5-standart-orpo-250x250.webp",
    "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
    "rating_html": "<div aria-label=\"Рейтинг 4.8 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>4.8</span>\n</div>",
-   "price": "29 500₽",
+   "price": "30 750₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_5_standartnaya_komplektatsiya_matrats_orpo/"
   },
   {
@@ -126,7 +126,7 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/mr-vitafon-250x250.webp",
    "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
    "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
-   "price": "31 540₽",
+   "price": "33 250₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_5_rasshirennaya_komplektatsiya_matrats_orpo/"
   },
   {
@@ -135,7 +135,7 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/vitafon5-vibroacoustic-corset-250x250.webp",
    "text": "О том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице: \"Как в..",
    "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
-   "price": "23 650₽",
+   "price": "25 500₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_5_standartnaya_komplektatsiya_vibroakusticheskiy_korset_/"
   },
   {
@@ -144,13 +144,13 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/complekt-vitafon5-gryzha-250x250.webp",
    "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
    "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
-   "price": "18 990₽",
+   "price": "20 500₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/komplekt_vitafon_5_dlya_pozvonochnika_mezhpozvonkovaya_gryzha_osteokhondroz_gryzhi/"
   }
  ],
  "related_title": "С этим товаром также смотрят",
  "modal_image": "{{B}}/image/tovary/korset-i-blok-vitafon-5/korset-i-blok-vitafon-5-500.webp",
- "modal_price_html": "<p class=\"imm-product-order-dialog__price\">17 500₽</p>",
+ "modal_price_html": "<p class=\"imm-product-order-dialog__price\">18 500₽</p>",
  "reviews_pages": {
   "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",
   "2": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n"

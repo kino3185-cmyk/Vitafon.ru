@@ -9,8 +9,8 @@
  "options_html": "<div class=\"imm-product__options\">\n<h2 class=\"imm-product__options-title\">Доступные варианты</h2>\n<div class=\"imm-product__option required\">\n<label for=\"input-option-233\">Размер</label>\n<select class=\"imm-product__select\" id=\"input-option-233\" name=\"option[233]\">\n<option value=\"\">Выберите вариант</option>\n<option value=\"37\">M</option>\n<option value=\"38\">L</option>\n<option value=\"39\">XL</option>\n</select>\n<div class=\"imm-product__error\" id=\"error-option-233\"></div>\n</div>\n</div>",
  "market_reviews": "",
  "reviews_link": "1 отзыв",
- "price": "23 650₽",
- "price_block": "<span class=\"imm-product__price\">23 650₽</span>",
+ "price": "25 500₽",
+ "price_block": "<span class=\"imm-product__price\">25 500₽</span>",
  "intro": "<p>О том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице: \"Как выбрать аппарат?\". Аппарат виброакустического воздействия Витафон-5 является изделием медицинской техники и предназначен для применения в лечебных учреждениях и в домашних условиях. Зарегистрирован в РФ и внесен в государственный реестр изделий медицинского назна…</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
  "gallery": {
   "main": {
@@ -76,7 +76,7 @@
   {
    "title": "Обзор",
    "open": true,
-   "html": "<dl>\n<div><dt>Модель:</dt><dd>Витафон-5 (стандартная комплектация) + Корсет</dd></div> <div><dt>Производитель:</dt><dd>ООО \"Витафон\"</dd></div> <div><dt>Наличие:</dt><dd>Предзаказ</dd></div> </dl>"
+   "html": "<dl>\n<div><dt>Модель:</dt><dd>Витафон-5 (стандартная комплектация) + Корсет</dd></div> <div><dt>Производитель:</dt><dd>ООО \"Витафон\"</dd></div> </dl>"
   },
   {
    "title": "Характеристики",
@@ -117,7 +117,7 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/vitafon2-250x250.webp",
    "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
    "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
-   "price": "18 150₽",
+   "price": "18 300₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_2_kod_tovara_2587/"
   },
   {
@@ -126,7 +126,7 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-t-250x250.webp",
    "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
    "rating_html": "<div aria-label=\"Рейтинг 4.8 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>4.8</span>\n</div>",
-   "price": "7 990₽",
+   "price": "8 700₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_t/"
   },
   {
@@ -135,7 +135,7 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-product-68-01-800x800-250x250.webp",
    "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
    "rating_html": "<div aria-label=\"Рейтинг 4.9 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>4.9</span>\n</div>",
-   "price": "7 200₽",
+   "price": "7 300₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon/"
   },
   {
@@ -144,13 +144,13 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-5-standart-orpo-250x250.webp",
    "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
    "rating_html": "<div aria-label=\"Рейтинг 4.8 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>4.8</span>\n</div>",
-   "price": "29 500₽",
+   "price": "30 750₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_5_standartnaya_komplektatsiya_matrats_orpo/"
   }
  ],
  "related_title": "С этим товаром также смотрят",
  "modal_image": "{{B}}/image/tovary/vitafon-5-standart-polumatrac-orpo/vitafon-5-standart-polumatrac-orpo-500.webp",
- "modal_price_html": "<p class=\"imm-product-order-dialog__price\">23 650₽</p>",
+ "modal_price_html": "<p class=\"imm-product-order-dialog__price\">25 500₽</p>",
  "reviews_pages": {
   "2": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",
   "0": " <div class=\"imm-product-review-list\">\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">В</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Валерий</span>\n<time class=\"imm-product-review__date\" datetime=\"12.09.2020\">12.09.2020</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Появилась острая боль седалищного нерва, левая ного стала \"деревянной\". Спать не мог, т.к. лежать в любой позе невозможно. Спал по 1,5 - 2 часа. После жгучей боли в левой ягодице - просыпался. Минут 10-15 ходил. массажировал, после чего ложился. находил положение тела, при котором боль наименьшая и снова 1-1,5 часа спал. После приобретения Витафон-5 с корсетом - за 7-12 дней -спокойно сплю, регулярно делаю процедуры фонирования. Врач рекомендовал в течение 3-х месяцев делать ежедневно 3-4 процедуры. Спасибо за быструю доставку и такой удачный аппарат. Другие функции аппарата ещё не пробовал.</div>\n</article>\n</div>\n"

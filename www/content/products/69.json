@@ -9,8 +9,8 @@
  "options_html": "<div class=\"imm-product__options\">\n<h2 class=\"imm-product__options-title\">Доступные варианты</h2>\n<div class=\"imm-product__option required\">\n<label for=\"input-option-227\">Размер</label>\n<select class=\"imm-product__select\" id=\"input-option-227\" name=\"option[227]\">\n<option value=\"\">Выберите вариант</option>\n<option value=\"17\">S-M</option>\n<option value=\"18\">M-L</option>\n<option value=\"19\">L-XL</option>\n</select>\n<div class=\"imm-product__error\" id=\"error-option-227\"></div>\n</div>\n</div>",
  "market_reviews": "",
  "reviews_link": "1 отзыв",
- "price": "15 250₽",
- "price_block": "<span class=\"imm-product__price\">15 250₽</span>",
+ "price": "15 500₽",
+ "price_block": "<span class=\"imm-product__price\">15 500₽</span>",
  "intro": "<p>Матрац ОРПО является дополнением к аппарату Витафон-5, так как использует блок управления аппарата. Матрац является эффективным средством поддержания здоровья, повышения работоспособности, улучшения самочувствия и качества жизни. Используется для выполнения программы по методике ОРПО (Общая ресурсная поддержка организма) - основной части большинства метод…</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
  "gallery": {
   "main": {
@@ -70,7 +70,7 @@
   {
    "title": "Обзор",
    "open": true,
-   "html": "<dl>\n<div><dt>Модель:</dt><dd>Матрац ОРПО</dd></div> <div><dt>Производитель:</dt><dd>ООО \"Витафон\"</dd></div> <div><dt>Наличие:</dt><dd>Предзаказ</dd></div> </dl>"
+   "html": "<dl>\n<div><dt>Модель:</dt><dd>Матрац ОРПО</dd></div> <div><dt>Производитель:</dt><dd>ООО \"Витафон\"</dd></div> </dl>"
   },
   {
    "title": "Характеристики",
@@ -110,7 +110,7 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/many-straps-250x250.webp",
    "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей.\n\n\n\nКомплект состоит:\n\n\n\n\n\n\t..",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
-   "price": "850₽",
+   "price": "880₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/manzhety_fiksiruyushchie_nabor_dlya_ruk_i_nog/"
   },
   {
@@ -119,7 +119,7 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/strap-250x250.webp",
    "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей.\n\n\n\nМанжета состоит из ремня..",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
-   "price": "850₽",
+   "price": "880₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/manzheta_fiksiruyushchaya_poyasnaya/"
   },
   {
@@ -128,13 +128,13 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/butt-250x250.webp",
    "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей.\n\n\n\nМанжета состоит из трех ..",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
-   "price": "850₽",
+   "price": "880₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/manzheta_urologicheskaya/"
   }
  ],
  "related_title": "С этим товаром также смотрят",
  "modal_image": "{{B}}/image/tovary/matrac-orpo/matrac-orpo-500.webp",
- "modal_price_html": "<p class=\"imm-product-order-dialog__price\">15 250₽</p>",
+ "modal_price_html": "<p class=\"imm-product-order-dialog__price\">15 500₽</p>",
  "reviews_pages": {
   "0": " <div class=\"imm-product-review-list\">\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">М</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Мария</span>\n<time class=\"imm-product-review__date\" datetime=\"28.03.2021\">28.03.2021</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Отличный матрац, помог справится с моей проблемой</div>\n</article>\n</div>\n",
   "2": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n"

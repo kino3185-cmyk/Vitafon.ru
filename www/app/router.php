@@ -189,8 +189,9 @@ function final_path($path)
         return preg_match('/\.[a-z0-9]{2,5}$/i', $redirects[$path]) ? $redirects[$path] : url_public($redirects[$path]);
     }
     $public = url_public($path);
-    if (url_internal($public) !== null) {
-        return $public;
+    $internal = url_internal($public);
+    if ($internal !== null) {
+        return $internal === '/' ? '/' : url_public($internal); // короткий адрес → вложенный
     }
     // старый адрес, набранный заглавными или с дефисами вместо подчёркиваний
     return isset($loose[$public]) ? url_public($loose[$public]) : $path;
@@ -271,6 +272,7 @@ function load_page($path, $page_no)
         $page['main'] = file_get_contents($dir . '/main' . $suffix . '.html');
         $page['mtime'] = max($page['mtime'], filemtime($dir . '/main' . $suffix . '.html'));
         if ($page['type'] === 'store-category') {
+            $page['main'] = preg_replace('#(<header class="imm-store__hero">\s*)#', '$1' . breadcrumbs_html(store_chain($path), 'imm-breadcrumbs--store') . "\n", $page['main'], 1);
             // фильтр по заболеваниям лежит отдельным файлом (п. 78)
             $page['mtime'] = max($page['mtime'], filemtime(ROOT . '/content/apparaty-filter.json'));
         }
@@ -278,6 +280,11 @@ function load_page($path, $page_no)
         $page['main'] = preg_replace_callback('/\{\{part:([a-z0-9\/-]+)\}\}\n?/', function ($m) {
             return file_get_contents(ROOT . '/templates/parts/' . $m[1] . '.html');
         }, $page['main']);
+        if (strpos($page['main'], '{{yandex-rating}}') !== false) {
+            // значок рейтинга из Яндекс Карт (п. 81)
+            $page['main'] = str_replace('{{yandex-rating}}', yandex_rating_badge(), $page['main']);
+            $page['mtime'] = max($page['mtime'], (int) @filemtime(YANDEX_RATING_FILE));
+        }
         if (strpos($page['main'], '{{author') !== false) {
             // страницы авторов собираются из статей и меняются вместе с любой из них (п. 35)
             $page['main'] = authors_fill($page['main']);

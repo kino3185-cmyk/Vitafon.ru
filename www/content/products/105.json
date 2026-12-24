@@ -9,8 +9,8 @@
  "options_html": "<div class=\"imm-product__options\">\n<h2 class=\"imm-product__options-title\">Доступные варианты</h2>\n<div class=\"imm-product__option required\">\n<label for=\"input-option-232\">Размер</label>\n<select class=\"imm-product__select\" id=\"input-option-232\" name=\"option[232]\">\n<option value=\"\">Выберите вариант</option>\n<option value=\"33\">M</option>\n<option value=\"34\">L</option>\n<option value=\"36\">XL</option>\n</select>\n<div class=\"imm-product__error\" id=\"error-option-232\"></div>\n</div>\n</div>",
  "market_reviews": "",
  "reviews_link": "0 отзывов",
- "price": "9 400₽",
- "price_block": "<span class=\"imm-product__price\">9 400₽</span>",
+ "price": "9 800₽",
+ "price_block": "<span class=\"imm-product__price\">9 800₽</span>",
  "intro": "<p>Виброакустический корсет является дополнением к аппарату Витафон-5, так как использует блок управления аппарата. Корсет является эффективным средством лечения, улучшения результатов лечения, повышения работоспособности, улучшения самочувствия и качества жизни. Используется как при лечении различных заболеваний, так и для выполнения программы по методике О…</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
  "gallery": {
   "main": {
@@ -64,7 +64,7 @@
   {
    "title": "Обзор",
    "open": true,
-   "html": "<dl>\n<div><dt>Модель:</dt><dd>Виброакустический корсет</dd></div> <div><dt>Производитель:</dt><dd>ООО \"Витафон\"</dd></div> <div><dt>Наличие:</dt><dd>Предзаказ</dd></div> </dl>"
+   "html": "<dl>\n<div><dt>Модель:</dt><dd>Виброакустический корсет</dd></div> <div><dt>Производитель:</dt><dd>ООО \"Витафон\"</dd></div> </dl>"
   },
   {
    "title": "Характеристики",
@@ -105,7 +105,7 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/orpo-matras-250x250.webp",
    "text": "Матрац ОРПО является дополнением к аппарату Витафон-5, так как использует блок управления аппарата.\n..",
    "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
-   "price": "15 250₽",
+   "price": "15 500₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/dopolnitelnaya_komplektatsiya/dopolnitelnaya_komplektatsiya_k_apparatu_vitafon_5/matrats_orpo_dlya_vitafon_5/"
   },
   {
@@ -123,7 +123,7 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/many-straps-250x250.webp",
    "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей.\n\n\n\nКомплект состоит:\n\n\n\n\n\n\t..",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
-   "price": "850₽",
+   "price": "880₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/manzhety_fiksiruyushchie_nabor_dlya_ruk_i_nog/"
   },
   {
@@ -132,13 +132,13 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/strap-250x250.webp",
    "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей.\n\n\n\nМанжета состоит из ремня..",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
-   "price": "850₽",
+   "price": "880₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/manzheta_fiksiruyushchaya_poyasnaya/"
   }
  ],
  "related_title": "С этим товаром также смотрят",
  "modal_image": "{{B}}/image/tovary/polumatrac-orpo/polumatrac-orpo-500.webp",
- "modal_price_html": "<p class=\"imm-product-order-dialog__price\">9 400₽</p>",
+ "modal_price_html": "<p class=\"imm-product-order-dialog__price\">9 800₽</p>",
  "reviews_pages": {
   "2": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",
   "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n"

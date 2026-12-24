@@ -9,8 +9,8 @@
  "options_html": "",
  "market_reviews": "",
  "reviews_link": "0 отзывов",
- "price": "920₽",
- "price_block": "<span class=\"imm-product__price\">920₽</span>",
+ "price": "950₽",
+ "price_block": "<span class=\"imm-product__price\">950₽</span>",
  "intro": "<p>Гарантийный срок - 1 год (подробнее о гарантийном обслуживании). Срок службы - не менее 5 лет.</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
  "gallery": {
   "main": {
@@ -46,7 +46,7 @@
   {
    "title": "Обзор",
    "open": true,
-   "html": "<dl>\n<div><dt>Модель:</dt><dd>Сумка для хранения аппарата Витафон-Т</dd></div> <div><dt>Производитель:</dt><dd>ООО \"Витафон\"</dd></div> <div><dt>Наличие:</dt><dd>Предзаказ</dd></div> </dl>"
+   "html": "<dl>\n<div><dt>Модель:</dt><dd>Сумка для хранения аппарата Витафон-Т</dd></div> <div><dt>Производитель:</dt><dd>ООО \"Витафон\"</dd></div> </dl>"
   },
   {
    "title": "Заказ и доставка",
@@ -72,7 +72,7 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-product-68-01-800x800-250x250.webp",
    "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
    "rating_html": "<div aria-label=\"Рейтинг 4.9 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>4.9</span>\n</div>",
-   "price": "7 200₽",
+   "price": "7 300₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon/"
   },
   {
@@ -81,7 +81,7 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-t-250x250.webp",
    "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
    "rating_html": "<div aria-label=\"Рейтинг 4.8 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>4.8</span>\n</div>",
-   "price": "7 990₽",
+   "price": "8 700₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_t/"
   },
   {
@@ -90,7 +90,7 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-ik-250x250.webp",
    "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
    "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
-   "price": "7 400₽",
+   "price": "7 990₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_ik/"
   },
   {
@@ -99,13 +99,13 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-5-250x250.webp",
    "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
    "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
-   "price": "16 750₽",
+   "price": "17 730₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_5_kod_2588/"
   }
  ],
  "related_title": "С этим товаром также смотрят",
  "modal_image": "{{B}}/image/tovary/sumka-dlya-hraneniya-apparata-vitafon-t/sumka-dlya-hraneniya-apparata-vitafon-t-500.webp",
- "modal_price_html": "<p class=\"imm-product-order-dialog__price\">920₽</p>",
+ "modal_price_html": "<p class=\"imm-product-order-dialog__price\">950₽</p>",
  "reviews_pages": {
   "4": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",
   "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n"

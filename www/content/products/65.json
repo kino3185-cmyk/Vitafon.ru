@@ -9,8 +9,8 @@
  "options_html": "",
  "market_reviews": "",
  "reviews_link": "3 отзыва",
- "price": "18 150₽",
- "price_block": "<span class=\"imm-product__price\">18 150₽</span>",
+ "price": "18 300₽",
+ "price_block": "<span class=\"imm-product__price\">18 300₽</span>",
  "intro": "<p>О том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице: \"Как выбрать аппарат?\". Аппарат виброакустического и инфракрасного воздействия Витафон-2 является изделием медицинской техники и предназначен для применения в лечебных учреждениях и в домашних условиях. Зарегистрирован в РФ и внесен в государственный реестр изделий ме…</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
  "gallery": {
   "main": {
@@ -76,7 +76,7 @@
   {
    "title": "Обзор",
    "open": true,
-   "html": "<dl>\n<div><dt>Модель:</dt><dd>Витафон-2 (стандартная комплектация)</dd></div> <div><dt>Производитель:</dt><dd>ООО \"Витафон\"</dd></div> <div><dt>Наличие:</dt><dd>Предзаказ</dd></div> </dl>"
+   "html": "<dl>\n<div><dt>Модель:</dt><dd>Витафон-2 (стандартная комплектация)</dd></div> <div><dt>Производитель:</dt><dd>ООО \"Витафон\"</dd></div> </dl>"
   },
   {
    "title": "Характеристики",
@@ -117,7 +117,7 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-5-250x250.webp",
    "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
    "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
-   "price": "16 750₽",
+   "price": "17 730₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_5_kod_2588/"
   },
   {
@@ -126,7 +126,7 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-t-250x250.webp",
    "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
    "rating_html": "<div aria-label=\"Рейтинг 4.8 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>4.8</span>\n</div>",
-   "price": "7 990₽",
+   "price": "8 700₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_t/"
   },
   {
@@ -135,7 +135,7 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-ik-250x250.webp",
    "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
    "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
-   "price": "7 400₽",
+   "price": "7 990₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_ik/"
   },
   {
@@ -144,13 +144,13 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-product-68-01-800x800-250x250.webp",
    "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
    "rating_html": "<div aria-label=\"Рейтинг 4.9 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>4.9</span>\n</div>",
-   "price": "7 200₽",
+   "price": "7 300₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon/"
   }
  ],
  "related_title": "С этим товаром также смотрят",
  "modal_image": "{{B}}/image/tovary/vitafon-2/vitafon-2-500.webp",
- "modal_price_html": "<p class=\"imm-product-order-dialog__price\">18 150₽</p>",
+ "modal_price_html": "<p class=\"imm-product-order-dialog__price\">18 300₽</p>",
  "reviews_pages": {
   "0": " <div class=\"imm-product-review-list\">\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">В</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Владимир</span>\n<time class=\"imm-product-review__date\" datetime=\"14.12.2020\">14.12.2020</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">витафоном 5 я вылечил за 4 месяца тазобедренный сустав а сейчас лечу аденому и межпозвоночную грыжу я очень доволен витафоном</div>\n</article>\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">Е</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Елена</span>\n<time class=\"imm-product-review__date\" datetime=\"29.10.2018\">29.10.2018</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Пользуюсь аппаратом уже неделю. Боли были в пятке. Чувствую значительное облегчение. Мужу на ногу упала доска и травмировала ногу. Вечером на свой страх использовала витафон,утром отёчности не было совсем. ОЧЕНЬ поверила в этот аппарат и вспомнила,что видела его давно в физиокабинетах,куда водила своих маленьких детей.</div>\n</article>\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">Г</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Галя</span>\n<time class=\"imm-product-review__date\" datetime=\"06.10.2018\">06.10.2018</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Оказался очень полезный прибор, так как за 2 месяца вылечила грыжу. До этого ни какие лекарства и мануальная терапия не помогали. Совсем замучилась, еле высиживала день на работе, а теперь боль прошла и жизнь наладилась. Только нужно сразу настраиваться на то, что лечение витафоном - это работа. Каждый день, по 2-3 раза, по 45-60 минут. Но это все же лучше, чем с болью жить. Всем рекомендую! Правда, если бы снова покупала аппарат, то наверное нужно было бы брать Витафон-5, похоже он по удобнее.</div>\n</article>\n</div>\n",
   "1": " <div class=\"imm-product-review-list\">\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">В</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Владимир</span>\n<time class=\"imm-product-review__date\" datetime=\"14.12.2020\">14.12.2020</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">витафоном 5 я вылечил за 4 месяца тазобедренный сустав а сейчас лечу аденому и межпозвоночную грыжу я очень доволен витафоном</div>\n</article>\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">Е</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Елена</span>\n<time class=\"imm-product-review__date\" datetime=\"29.10.2018\">29.10.2018</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Пользуюсь аппаратом уже неделю. Боли были в пятке. Чувствую значительное облегчение. Мужу на ногу упала доска и травмировала ногу. Вечером на свой страх использовала витафон,утром отёчности не было совсем. ОЧЕНЬ поверила в этот аппарат и вспомнила,что видела его давно в физиокабинетах,куда водила своих маленьких детей.</div>\n</article>\n<article class=\"imm-product-review\">\n<header class=\"imm-product-review__head\">\n<span aria-hidden=\"true\" class=\"imm-product-review__avatar\">Г</span>\n<div class=\"imm-product-review__meta\">\n<span class=\"imm-product-review__author\">Галя</span>\n<time class=\"imm-product-review__date\" datetime=\"06.10.2018\">06.10.2018</time>\n</div>\n<div aria-label=\"Оценка 5 из 5\" class=\"imm-product-review__stars\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>\n</header>\n<div class=\"imm-product-review__body\">Оказался очень полезный прибор, так как за 2 месяца вылечила грыжу. До этого ни какие лекарства и мануальная терапия не помогали. Совсем замучилась, еле высиживала день на работе, а теперь боль прошла и жизнь наладилась. Только нужно сразу настраиваться на то, что лечение витафоном - это работа. Каждый день, по 2-3 раза, по 45-60 минут. Но это все же лучше, чем с болью жить. Всем рекомендую! Правда, если бы снова покупала аппарат, то наверное нужно было бы брать Витафон-5, похоже он по удобнее.</div>\n</article>\n</div>\n"

@@ -286,3 +286,8 @@ html[data-theme="dark"] .imm-contact-form__result .alert-danger { color: var(--p
   }
   .imm-docs .imm-doc-card__title { font-size: 16px; }
 }
+
+/* Рейтинг из Яндекс Карт в контактах (п. 81) */
+.imm-contact-card h2 + h2 { margin-top: 8px; }
+.imm-contact-rating { display: inline-block; margin-top: 16px; border-radius: 4px; }
+.imm-contact-rating img { display: block; width: 150px; height: 50px; }

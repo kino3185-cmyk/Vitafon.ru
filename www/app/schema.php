@@ -202,7 +202,7 @@ function meta_with_image($page, $path)
     return $image === null ? $page['meta'] : str_replace(SITE_URL . '/image/data/2immunitet-org-logotype.png', e($image), $page['meta']);
 }
 
-/** Organization на главной (п. 63). Телефон и соцсети добавим, когда пришлет клиент. */
+/** Organization на главной (п. 63). Телефон добавим, когда пришлет клиент. */
 function schema_organization()
 {
     return array(
@@ -215,6 +215,7 @@ function schema_organization()
         'email' => 'info@immunitet.org',
         'address' => array('@type' => 'PostalAddress', 'postalCode' => '198097', 'addressLocality' => 'Санкт-Петербург', 'streetAddress' => 'Огородный переулок, д. 23, литера А', 'addressCountry' => 'RU'),
         'contactPoint' => array('@type' => 'ContactPoint', 'contactType' => 'customer service', 'email' => 'info@immunitet.org', 'availableLanguage' => 'Russian'),
+        'sameAs' => array('https://vk.ru/vitafonvk', 'https://yandex.ru/maps/org/vitafon/1105460459/'),
     );
 }
 
@@ -225,7 +226,24 @@ function schema_availability($p)
     if (strpos($text, 'Нет в наличии') !== false) {
         return 'OutOfStock';
     }
-    return strpos($text, 'Предзаказ') !== false ? 'PreOrder' : 'InStock';
+    if (strpos($text, 'Предзаказ') !== false) {
+        return 'PreOrder';
+    }
+    // наличие у товара не указано: в разметку тоже не пишем
+    return strpos($text, 'В наличии') !== false ? 'InStock' : '';
+}
+
+/** Начало текста целыми предложениями, не длиннее $max знаков. */
+function schema_sentences($text, $max)
+{
+    if (mb_strlen($text) <= $max) {
+        return $text;
+    }
+    $head = mb_substr($text, 0, $max);
+    if (preg_match('/^.{60,}[.!?](?=\s+[«"А-ЯЁA-Z0-9])/us', $head, $m)) {
+        return $m[0];
+    }
+    return rtrim(mb_substr($head, 0, mb_strrpos($head, ' ')), ' ,;:-–—') . '…';
 }
 
 /** Product и Offer на странице товара (п. 59). */
@@ -235,12 +253,11 @@ function schema_product($p, $path, $reviews_html)
         return str_replace('{{B}}', SITE_URL, $url);
     };
     $price = preg_replace('/\D/', '', $p['price']);
-    $desc = trim(preg_replace('/\s+/u', ' ', html_entity_decode(strip_tags($p['intro']), ENT_QUOTES, 'UTF-8')));
+    // из полного описания, целыми предложениями: краткий текст обрывается и кончается ссылкой "Описание"
+    $desc = trim(preg_replace('/\s+/u', ' ', html_entity_decode(strip_tags(preg_replace('#</(p|li|h\d|div)>#i', '$0 ', $p['description'])), ENT_QUOTES, 'UTF-8')));
     // у аппаратов текст начинается подсказкой про выбор, к описанию товара она не относится
     $desc = preg_replace('/^О том, как выбрать аппарат[^?]*\?["»”]?\.?\s*/u', '', $desc);
-    if (mb_strlen($desc) > 300) {
-        $desc = rtrim(mb_substr($desc, 0, mb_strrpos(mb_substr($desc, 0, 300), ' '))) . '…';
-    }
+    $desc = schema_sentences($desc, 400);
     $item = array(
         '@context' => 'https://schema.org',
         '@type' => 'Product',
@@ -262,10 +279,12 @@ function schema_product($p, $path, $reviews_html)
             'url' => SITE_URL . $path,
             'price' => $price,
             'priceCurrency' => 'RUB',
-            'availability' => 'https://schema.org/' . schema_availability($p),
             'itemCondition' => 'https://schema.org/NewCondition',
             'seller' => array('@id' => SITE_URL . '/#organization'),
         );
+        if (schema_availability($p) !== '') {
+            $item['offers']['availability'] = 'https://schema.org/' . schema_availability($p);
+        }
     }
     // рейтинг и число отзывов — те же, что видит посетитель над ценой
     if (preg_match('#<span>([\d.,]+)</span>#', $p['rating_html'], $r) && preg_match('/(\d+)/', $p['reviews_link'], $n) && (int) $n[1] > 0) {

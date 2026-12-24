@@ -9,8 +9,8 @@
  "options_html": "",
  "market_reviews": "",
  "reviews_link": "0 отзывов",
- "price": "950₽",
- "price_block": "<span class=\"imm-product__price\">950₽</span>",
+ "price": "980₽",
+ "price_block": "<span class=\"imm-product__price\">980₽</span>",
  "intro": "<p>Комплект манжет подойдет для фиксации преобразователей на руках, ногах, а также над такими точками, как M4, M3, M2, M1 (со стороны живота), К, F, E3, E4 (со стороны спины). Манжеты надеваются непосредственно на тело. Манжеты легко комбинировать между собой для получения необходимых размеров. Кармашки можно расположить на одном из ремней или на разных ремн…</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
  "gallery": {
   "main": {
@@ -76,7 +76,7 @@
   {
    "title": "Обзор",
    "open": true,
-   "html": "<dl>\n<div><dt>Модель:</dt><dd>Многофункциональный комплект фиксирующих манжет</dd></div> <div><dt>Производитель:</dt><dd>ООО \"Витафон\"</dd></div> <div><dt>Наличие:</dt><dd>Предзаказ</dd></div> </dl>"
+   "html": "<dl>\n<div><dt>Модель:</dt><dd>Многофункциональный комплект фиксирующих манжет</dd></div> <div><dt>Производитель:</dt><dd>ООО \"Витафон\"</dd></div> </dl>"
   },
   {
    "title": "Заказ и доставка",
@@ -102,7 +102,7 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/orpo-matras-250x250.webp",
    "text": "Матрац ОРПО является дополнением к аппарату Витафон-5, так как использует блок управления аппарата.\n..",
    "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
-   "price": "15 250₽",
+   "price": "15 500₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/dopolnitelnaya_komplektatsiya/dopolnitelnaya_komplektatsiya_k_apparatu_vitafon_5/matrats_orpo_dlya_vitafon_5/"
   },
   {
@@ -111,7 +111,7 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/many-straps-250x250.webp",
    "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей.\n\n\n\nКомплект состоит:\n\n\n\n\n\n\t..",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
-   "price": "850₽",
+   "price": "880₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/manzhety_fiksiruyushchie_nabor_dlya_ruk_i_nog/"
   },
   {
@@ -120,7 +120,7 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/strap-250x250.webp",
    "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей.\n\n\n\nМанжета состоит из ремня..",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
-   "price": "850₽",
+   "price": "880₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/manzheta_fiksiruyushchaya_poyasnaya/"
   },
   {
@@ -129,13 +129,13 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/butt-250x250.webp",
    "text": "Манжета одевается на тело под одежду или поверх одежды из тонких тканей.\n\n\n\nМанжета состоит из трех ..",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
-   "price": "850₽",
+   "price": "880₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/manzhety/manzheta_urologicheskaya/"
   }
  ],
  "related_title": "С этим товаром также смотрят",
  "modal_image": "{{B}}/image/tovary/mnogofunkcionalnyj-komplekt-manzhet/mnogofunkcionalnyj-komplekt-manzhet-500.webp",
- "modal_price_html": "<p class=\"imm-product-order-dialog__price\">950₽</p>",
+ "modal_price_html": "<p class=\"imm-product-order-dialog__price\">980₽</p>",
  "reviews_pages": {
   "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",
   "3": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n"

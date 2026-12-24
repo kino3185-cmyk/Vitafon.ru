@@ -1,8 +1,8 @@
 /**
  * Яндекс Метрика и цели (ТЗ, п. 33).
  *
- * Код счётчиков тот же, что стоял на immunitet.org до переноса: два счётчика,
- * грузятся при первом действии посетителя или через 15 секунд, но только после
+ * Код счётчиков тот же, что стоял на immunitet.org до переноса: счётчик
+ * 86695380 (второй, 48782735, снят по решению заказчика 23.12.2026), грузится при первом действии посетителя или через 15 секунд, но только после
  * "Принять" в плашке cookie (imm-consent.js). Работает только на immunitet.org,
  * со стенда в Метрику ничего не уходит.
  *
@@ -19,11 +19,11 @@
 (function () {
   'use strict';
 
-  var COUNTERS = [48782735, 86695380];
+  var COUNTERS = [86695380];
   var OLD_GOALS = {
-    lead_callback: { 48782735: 'callback_done', 86695380: 'zayavka-formaim' },
-    lead_question: { 48782735: 'question', 86695380: 'zayavka-formaim' },
-    lead_product: { 48782735: 'buy_one_click_product', 86695380: 'zayavka-formaim' },
+    lead_callback: { 86695380: 'zayavka-formaim' },
+    lead_question: { 86695380: 'zayavka-formaim' },
+    lead_product: { 86695380: 'zayavka-formaim' },
     go_manufacturer: { 86695380: 'manufacturer_order_click' }
   };
   var LIVE = location.hostname.replace(/^www\./, '') === 'immunitet.org';
@@ -48,9 +48,6 @@
     window.ym(86695380, 'init', {
       clickmap: true, trackLinks: true, accurateTrackBounce: true, webvisor: true, ecommerce: 'dataLayer'
     });
-    window.ym(48782735, 'init', {
-      clickmap: true, trackLinks: true, accurateTrackBounce: true, webvisor: true, trackHash: true, ecommerce: 'dataLayer'
-    });
   }
 
   function goal(name, params) {
@@ -73,9 +70,9 @@
   /*
    * Ссылки в статьях и описаниях товаров вызывают цели прямо в onclick:
    * ga(...); yaCounter29549115.reachGoal(...); yaCounter48782735.reachGoal(...).
-   * Google Analytics, Top.Mail.Ru и счётчика 29549115 на сайте уже нет, и первая же
-   * строка роняла весь обработчик. Пустышки убирают ошибку, а цели счётчика 48782735
-   * идут в Метрику; после загрузки она сама заменит объект на настоящий.
+   * Google Analytics, Top.Mail.Ru и этих счётчиков на сайте уже нет, и первая же
+   * строка роняла весь обработчик. Пустышки убирают ошибку, цели из ссылок идут
+   * в действующий счётчик 86695380.
    */
   window.ga = window.ga || function () {};
   window._tmr = window._tmr || [];
@@ -84,7 +81,7 @@
     reachGoal: function (name) {
       if (!canTrack()) return;
       loadMetrika();
-      window.ym(48782735, 'reachGoal', name);
+      window.ym(COUNTERS[0], 'reachGoal', name);
     }
   };
 

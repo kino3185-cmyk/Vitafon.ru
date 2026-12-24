@@ -168,6 +168,13 @@ function breadcrumbs_html(array $chain, $class = '')
  */
 function article_breadcrumbs($path, $title)
 {
+    $chain = article_chain($path, e($title));
+    return $chain ? breadcrumbs_html($chain, 'imm-breadcrumbs--article') : '';
+}
+
+/** Цепочка крошек статьи: [[адрес, название], ...]; пустая, если статьи нет ни в одном разделе. */
+function article_chain($path, $title)
+{
     static $index = null;
     if ($index === null) {
         $index = array();
@@ -188,14 +195,65 @@ function article_breadcrumbs($path, $title)
         }
     }
     if (!isset($index[$path])) {
-        return '';
+        return array();
     }
     $cat = $index[$path];
     $main = file_get_contents(ROOT . '/content/pages' . $cat . '/main.html');
     $cat_title = preg_match('#<div class="container imm-catalog__hero-inner">\s*<h1>(.*?)</h1>#s', $main, $m) ? $m[1] : '';
     $chain = blog_chain($main, $cat, $cat_title);
-    $chain[] = array($path, e($title));
-    return breadcrumbs_html($chain, 'imm-breadcrumbs--article');
+    $chain[] = array($path, $title);
+    return $chain;
+}
+
+define('YANDEX_RATING_FILE', ROOT . '/storage/yandex-rating.svg');
+
+/**
+ * Официальный значок рейтинга компании из Яндекс Карт (п. 81). Картинку раз в сутки берет сервер,
+ * поэтому посетитель к Яндексу не обращается и чужих cookie не получает. Не ответил Яндекс:
+ * показываем прошлый значок, а пока его нет, ничего.
+ */
+function yandex_rating_badge()
+{
+    $file = YANDEX_RATING_FILE;
+    if (!is_file($file) || time() - filemtime($file) > 86400) {
+        $ch = curl_init('https://yandex.ru/sprav/widget/rating-badge/1105460459?type=rating');
+        curl_setopt_array($ch, array(CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 4, CURLOPT_FOLLOWLOCATION => true));
+        $html = (string) curl_exec($ch);
+        curl_close($ch);
+        if (preg_match('#data:image/svg\+xml;utf8,([^\']+)\'#', $html, $m) && strpos($svg = rawurldecode($m[1]), '<svg') === 0) {
+            if (!is_dir(dirname($file))) {
+                mkdir(dirname($file), 0750, true);
+            }
+            file_put_contents($file, $svg, LOCK_EX);
+        } elseif (is_file($file)) {
+            touch($file);
+        }
+    }
+    $svg = is_file($file) ? (string) file_get_contents($file) : '';
+    if ($svg === '') {
+        return '';
+    }
+    $rating = preg_match('#<text[^>]*>\s*(\d(?:[.,]\d)?)\s*</text>#', $svg, $m) ? $m[1] : '';
+    return '<a class="imm-contact-rating" href="https://yandex.ru/maps/org/1105460459/reviews" rel="noopener" target="_blank"><img alt="Рейтинг компании Витафон в Яндекс Картах' . ($rating === '' ? '' : ': ' . $rating) . '" height="50" src="data:image/svg+xml;base64,' . base64_encode($svg) . '" width="150"/></a>';
+}
+
+/** Крошки каталога: Главная → Товары для здоровья → Категория → Товар (правка от 23.12). */
+function store_chain($path, $product = null)
+{
+    $root = '/tovary_zdorovia';
+    $chain = array(array('/', 'Главная'), array($root, 'Товары для здоровья'));
+    if ($product !== null) {
+        if (!empty($product['category'])) {
+            $href = str_replace('{{B}}', '', $product['category']['href']);
+            if ($href !== $root) {
+                $chain[] = array($href, e($product['category']['name']));
+            }
+        }
+        $chain[] = array($path, e($product['name']));
+    } elseif ($path !== $root) {
+        $chain[] = array($path, page_h1($path));
+    }
+    return $chain;
 }
 
 /* ---------- Структура разделов на главных страницах блога (ТЗ, п. 11, 13) ---------- */
@@ -640,7 +698,7 @@ function article_teaser($href, $fallback = null, $max = 230, $fit = false)
         if ($short === null) {
             $short = json_decode(file_get_contents(ROOT . '/content/article-teasers.json'), true);
         }
-        $key = url_public($target ?: $path);
+        $key = strtolower(strtr($target ?: $path, '_', '-'));
         if (isset($short[$key])) {
             return $short[$key];
         }
@@ -979,6 +1037,50 @@ function authors_fill($main)
 }
 
 /**
+ * Два автора и больше в шапке статьи: каждый отдельной строкой с фото, именем и званием
+ * (правка от 23.12). Звания берём из самой статьи: текст перед именем.
+ */
+function article_authors_team($main)
+{
+    $re = '#<div class="imm-article-person imm-article-person--author">\s*<svg.*?</svg>\s*<span class="imm-article-byline__identity">\s*<span class="imm-article-byline__label">[^<]*</span>\s*<span class="imm-article-byline__name">([^<]*)</span>\s*</span>\s*</div>#su';
+    return preg_replace_callback($re, function ($m) {
+        $parts = preg_split('/([А-ЯЁ][а-яё-]+ [А-ЯЁ]\.\s?[А-ЯЁ]\.)/u', $m[1], -1, PREG_SPLIT_DELIM_CAPTURE);
+        if (count($parts) < 5) {
+            return $m[0];
+        }
+        $rows = '';
+        $all = authors_all();
+        for ($i = 1; $i < count($parts); $i += 2) {
+            $slug = author_slug($parts[$i]);
+            $role = trim($parts[$i - 1], " ,;\r\n\t");
+            $rows .= '<li class="imm-article-team__person">' . author_avatar($slug === null ? array() : $all[$slug], 'imm-article-team__avatar')
+                . '<span class="imm-article-team__info"><span class="imm-article-team__name">'
+                . ($slug === null ? $parts[$i] : author_link_html('/avtory/' . $slug, $parts[$i], 'imm-author-link')) . '</span>'
+                . ($role === '' ? '' : '<span class="imm-article-team__role">' . $role . '</span>') . '</span></li>';
+        }
+        return '<div class="imm-article-person imm-article-person--team"><p class="imm-article-byline__label">Авторы</p><ul class="imm-article-team">' . $rows . '</ul></div>';
+    }, $main, 1);
+}
+
+/** Фото автора вместо значка: в шапке у одного автора и в блоке "Об авторе", если фото есть. */
+function article_authors_photos($main)
+{
+    $photo = function ($name, $class) {
+        $slug = preg_match('/[А-ЯЁ][а-яё-]+ [А-ЯЁ]\.\s?[А-ЯЁ]\./u', $name, $m) ? author_slug($m[0]) : null;
+        $all = authors_all();
+        return $slug === null || empty($all[$slug]['photo']['src']) ? null : author_avatar($all[$slug], $class);
+    };
+    $main = preg_replace_callback('#<svg[^>]*class="imm-article-byline__mark"[^>]*>.*?</svg>(\s*<span class="imm-article-byline__identity">\s*<span class="imm-article-byline__label">Автор</span>\s*<span class="imm-article-byline__name">([^<]*)</span>)#su', function ($m) use ($photo) {
+        $img = $photo($m[2], 'imm-article-byline__mark');
+        return $img === null ? $m[0] : $img . $m[1];
+    }, $main, 1);
+    return preg_replace_callback('#<span aria-hidden="true" class="imm-article-author__mark"><svg.*?</svg></span>(\s*<div class="imm-article-author__info">\s*<p class="imm-article-author__name">([^<]*)</p>)#su', function ($m) use ($photo) {
+        $img = $photo($m[2], 'imm-article-author__mark');
+        return $img === null ? $m[0] : $img . $m[1];
+    }, $main);
+}
+
+/**
  * Имена авторов в статье становятся ссылками на их страницы: в шапке статьи,
  * в блоке "Автор статьи" и в строке "Проверил".
  */
@@ -991,6 +1093,8 @@ function article_author_links($main)
             return $slug === null ? $m[0] : '<a class="imm-author-link" href="{{B}}/avtory/' . $slug . '">' . $m[1] . '</a>';
         }, $text);
     };
+    $main = article_authors_team($main);
+    $main = article_authors_photos($main);
     $main = preg_replace_callback('#(<span class="imm-article-byline__name">)([^<]*)(</span>)#u', function ($m) use ($wrap) {
         return $m[1] . $wrap($m[2]) . $m[3];
     }, $main, 1);

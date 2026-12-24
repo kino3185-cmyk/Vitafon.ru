@@ -340,7 +340,7 @@ html[data-theme="dark"] .mmr-head-right > .mmr-head-newsletter:focus-visible {
 .mmr-head-row > #menu .navbar-nav > li > a,
   .mmr-head-row > #menu .mmr-newsletter-nav > .imm-newsletter-trigger {
   padding: 38px clamp(5px, .55vw, 10px) 35px;
-  font-family: Arial, sans-serif;
+  font-family: TildaSans, Arial, sans-serif;
   font-size: 14px;
   font-weight: 600;
   line-height: 18px;
@@ -1027,7 +1027,7 @@ footer,
 .imm-footer__column h2 {
   margin: 0 0 18px;
   color: #76726b;
-  font: 700 14px/1.2 Arial, sans-serif;
+  font: 700 14px/1.2 TildaSans, Arial, sans-serif;
   letter-spacing: .08em;
   text-transform: uppercase;
 }
@@ -1301,7 +1301,7 @@ html:has(> body:is(.mmr-modal-open, .imm-newsletter-open)) { overflow: hidden; s
   background: transparent;
   box-shadow: none;
   color: #303640;
-  font-family: TildaSans, "Tilda Sans", Arial, sans-serif;
+  font-family: TildaSans, "Tilda Sans", TildaSans, Arial, sans-serif;
   font-size: 15px;
   font-weight: 600;
   letter-spacing: .05em;
@@ -1346,7 +1346,7 @@ html:has(> body:is(.mmr-modal-open, .imm-newsletter-open)) { overflow: hidden; s
 .imm-feedback-submit:disabled::after { display: none; }
 .imm-feedback-catalog {
   color: #736d64 !important;
-  font-family: TildaSans, "Tilda Sans", Arial, sans-serif;
+  font-family: TildaSans, "Tilda Sans", TildaSans, Arial, sans-serif;
   font-size: 14px;
   font-weight: 500;
   text-decoration: none !important;
@@ -2352,7 +2352,7 @@ html body #container #menu.navbar .nav.navbar-nav > li {
   border: 0;
   background: transparent !important;
   color: #303640 !important;
-  font-family: Arial, sans-serif;
+  font-family: TildaSans, Arial, sans-serif;
   font-size: 14px;
   font-weight: 600;
   line-height: 1.35;
@@ -2422,7 +2422,7 @@ html body #container #menu.navbar .mmr-newsletter-nav > .imm-newsletter-trigger:
 #menu .mmr-mobile-nav-action {
   gap: 10px;
   padding: 15px 52px;
-  font-family: TildaSans, "Tilda Sans", Arial, sans-serif;
+  font-family: TildaSans, "Tilda Sans", TildaSans, Arial, sans-serif;
   letter-spacing: .04em;
   text-transform: uppercase;
   cursor: pointer;
@@ -3961,7 +3961,7 @@ html[data-theme="dark"] #cms-blog .imm-article-newsletter__btn:focus-visible {
 .imm-cookie__inner p {
   max-width: 48ch !important;
   color: #33302c !important;
-  font-family: TildaSans, "Tilda Sans", Arial, sans-serif !important;
+  font-family: TildaSans, "Tilda Sans", TildaSans, Arial, sans-serif !important;
   font-size: 14px !important;
   font-weight: 400 !important;
   line-height: 1.55 !important;
@@ -3990,7 +3990,7 @@ html[data-theme="dark"] #cms-blog .imm-article-newsletter__btn:focus-visible {
   background: transparent !important;
   box-shadow: none !important;
   color: #1a1714 !important;
-  font-family: TildaSans, "Tilda Sans", Arial, sans-serif !important;
+  font-family: TildaSans, "Tilda Sans", TildaSans, Arial, sans-serif !important;
   font-size: 14px !important;
   font-weight: 600 !important;
   letter-spacing: .04em !important;
@@ -4181,7 +4181,7 @@ html[data-theme="dark"] .imm-cookie__button:focus-visible {
     height: 78px;
     padding: 0 4px !important;
     color: #303640 !important;
-    font-family: Arial, sans-serif;
+    font-family: TildaSans, Arial, sans-serif;
     font-size: 14px !important;
     font-weight: 600 !important;
     line-height: 1 !important;

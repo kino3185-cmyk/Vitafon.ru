@@ -38,6 +38,8 @@ $tabs[] = array('tab-review', $review_tab[1]);
 <main class="content-container">
 <div class="container imm-product imm-product--editorial" id="product-info">
 <div class="imm-product__content" id="content">
+<?= breadcrumbs_html(store_chain($path, $p), 'imm-breadcrumbs--store') ?>
+
 <section class="imm-product__hero">
 <div class="imm-product__gallery">
 <div class="imm-product__gallery-main magnific-popup">

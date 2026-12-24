@@ -228,6 +228,22 @@ function fix_images($html)
 }
 
 /**
+ * Адреса разделов и статей с вложенностью, как в хлебных крошках (правка от 23.12):
+ * /gipertonija → /lechenie-zabolevanij/serdce-i-sosudy/gipertonija. Файл content/nested-urls.json,
+ * слева папка страницы, справа адрес на сайте. Новой статье добавьте строку сюда
+ * (tools/data/nested_urls.php печатает цепочки разделов), без строки адрес останется коротким.
+ */
+function nested_urls()
+{
+    static $urls = null;
+    if ($urls === null) {
+        $file = ROOT . '/content/nested-urls.json';
+        $urls = is_file($file) ? (array) json_decode(file_get_contents($file), true) : array();
+    }
+    return $urls;
+}
+
+/**
  * Человекопонятные адреса (ТЗ, п. 54): латиница, строчные, слова через дефис.
  * Папки страниц в content/pages остались со старыми именами (o_nas, tovary_zdorovia),
  * код читает файлы по ним. Наружу сайт показывает адрес с дефисами: /o-nas.
@@ -236,6 +252,10 @@ function fix_images($html)
  */
 function url_public($path)
 {
+    $nested = nested_urls();
+    if (isset($nested[$path])) {
+        return $nested[$path];
+    }
     return strtolower(strtr($path, '_', '-'));
 }
 
@@ -244,6 +264,13 @@ function url_internal($path)
 {
     if ($path === '/') {
         return '/';
+    }
+    static $by_public = null;
+    if ($by_public === null) {
+        $by_public = array_flip(nested_urls());
+    }
+    if (isset($by_public[$path])) {
+        return $by_public[$path];
     }
     if (strpos($path, "\0") !== false) {
         return null;
@@ -286,8 +313,14 @@ function public_url_map()
     foreach ($it as $file) {
         if ($file->isDir()) {
             $path = str_replace('\\', '/', substr($file->getPathname(), strlen($root)));
-            if (url_public($path) !== $path) {
-                $map[$path] = url_public($path);
+            $public = url_public($path);
+            if ($public !== $path) {
+                $map[$path] = $public;
+                // та же страница, записанная с дефисами, но без вложенных разделов
+                $flat = strtolower(strtr($path, '_', '-'));
+                if ($flat !== $public) {
+                    $map[$flat] = $public;
+                }
             }
         }
     }

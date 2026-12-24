@@ -9,8 +9,8 @@
  "options_html": "",
  "market_reviews": "",
  "reviews_link": "0 отзывов",
- "price": "1 120₽",
- "price_block": "<span class=\"imm-product__price\">1 120₽</span>",
+ "price": "1 300₽",
+ "price_block": "<span class=\"imm-product__price\">1 300₽</span>",
  "intro": "<p>Гарантийный срок - 1 год. Срок службы - не менее 5 лет.</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
  "gallery": {
   "main": {
@@ -34,7 +34,7 @@
   {
    "title": "Обзор",
    "open": true,
-   "html": "<dl>\n<div><dt>Модель:</dt><dd>Виброфоны В3</dd></div> <div><dt>Производитель:</dt><dd>ООО \"Витафон\"</dd></div> <div><dt>Наличие:</dt><dd>Предзаказ</dd></div> </dl>"
+   "html": "<dl>\n<div><dt>Модель:</dt><dd>Виброфоны В3</dd></div> <div><dt>Производитель:</dt><dd>ООО \"Витафон\"</dd></div> </dl>"
   },
   {
    "title": "Характеристики",
@@ -65,7 +65,7 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/vibrofon-v2-250x250.webp",
    "text": "#hr2 hr {\n\n    border: 0;\n\n    height: 1px;\n\n    background-image: -webkit-linear-gradient(left, rgb..",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
-   "price": "890₽",
+   "price": "990₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vibrofony_v2/"
   },
   {
@@ -74,7 +74,7 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/vibrofon-v1-250x250.webp",
    "text": "#hr2 hr {\n\n    border: 0;\n\n    height: 1px;\n\n    background-image: -webkit-linear-gradient(left, rgb..",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
-   "price": "890₽",
+   "price": "990₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vibrofony_v1/"
   },
   {
@@ -83,7 +83,7 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/vibrofoni-para-v1-250x250.webp",
    "text": "#hr2 hr {\n\n    border: 0;\n\n    height: 1px;\n\n    background-image: -webkit-linear-gradient(left, rgb..",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
-   "price": "1 120₽",
+   "price": "1 300₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vibrofony_v1_v1/"
   },
   {
@@ -92,13 +92,13 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/vibrofon-v2-parochka-250x250.webp",
    "text": "#hr2 hr {\n\n    border: 0;\n\n    height: 1px;\n\n    background-image: -webkit-linear-gradient(left, rgb..",
    "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
-   "price": "1 120₽",
+   "price": "1 300₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vibrofony_v2_v2/"
   }
  ],
  "related_title": "С этим товаром также смотрят",
  "modal_image": "{{B}}/image/tovary/vibrofony-v3/vibrofony-v3-500.webp",
- "modal_price_html": "<p class=\"imm-product-order-dialog__price\">1 120₽</p>",
+ "modal_price_html": "<p class=\"imm-product-order-dialog__price\">1 300₽</p>",
  "reviews_pages": {
   "4": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",
   "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n"

@@ -9,8 +9,8 @@
  "options_html": "<div class=\"imm-product__options\">\n<h2 class=\"imm-product__options-title\">Доступные варианты</h2>\n<div class=\"imm-product__option required\">\n<label for=\"input-option-235\">Размер</label>\n<select class=\"imm-product__select\" id=\"input-option-235\" name=\"option[235]\">\n<option value=\"\">Выберите вариант</option>\n<option value=\"42\">M</option>\n<option value=\"43\">L</option>\n<option value=\"44\">XL</option>\n</select>\n<div class=\"imm-product__error\" id=\"error-option-235\"></div>\n</div>\n</div>",
  "market_reviews": "",
  "reviews_link": "0 отзывов",
- "price": "25 690₽",
- "price_block": "<span class=\"imm-product__price\">25 690₽</span>",
+ "price": "28 000₽",
+ "price_block": "<span class=\"imm-product__price\">28 000₽</span>",
  "intro": "<p>О том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице: \"Как выбрать аппарат?\". Аппарат виброакустического воздействия Витафон-5 является изделием медицинской техники и предназначен для применения в лечебных учреждениях и в домашних условиях. Зарегистрирован в РФ и внесен в государственный реестр изделий медицинского назна…</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
  "gallery": {
   "main": {
@@ -82,7 +82,7 @@
   {
    "title": "Обзор",
    "open": true,
-   "html": "<dl>\n<div><dt>Модель:</dt><dd>Витафон-5 (расширенная комплектация) + Корсет</dd></div> <div><dt>Производитель:</dt><dd>ООО \"Витафон\"</dd></div> <div><dt>Наличие:</dt><dd>Предзаказ</dd></div> </dl>"
+   "html": "<dl>\n<div><dt>Модель:</dt><dd>Витафон-5 (расширенная комплектация) + Корсет</dd></div> <div><dt>Производитель:</dt><dd>ООО \"Витафон\"</dd></div> </dl>"
   },
   {
    "title": "Характеристики",
@@ -123,7 +123,7 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-5-250x250.webp",
    "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
    "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
-   "price": "16 750₽",
+   "price": "17 730₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_5_kod_2588/"
   },
   {
@@ -132,7 +132,7 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-t-250x250.webp",
    "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
    "rating_html": "<div aria-label=\"Рейтинг 4.8 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>4.8</span>\n</div>",
-   "price": "7 990₽",
+   "price": "8 700₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_t/"
   },
   {
@@ -141,7 +141,7 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-ik-250x250.webp",
    "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
    "rating_html": "<div aria-label=\"Рейтинг 5.0 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>5.0</span>\n</div>",
-   "price": "7 400₽",
+   "price": "7 990₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_ik/"
   },
   {
@@ -150,13 +150,13 @@
    "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-product-68-01-800x800-250x250.webp",
    "text": " \n\n\n\nО том, как выбрать аппарат, который лучше подойдет именно Вам, можно узнать на странице:&amp;n..",
    "rating_html": "<div aria-label=\"Рейтинг 4.9 из 5\" class=\"rating\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n<span>4.9</span>\n</div>",
-   "price": "7 200₽",
+   "price": "7 300₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon/"
   }
  ],
  "related_title": "С этим товаром также смотрят",
  "modal_image": "{{B}}/image/tovary/vitafon-5-full-polumatrac-orpo/vitafon-5-full-polumatrac-orpo-500.webp",
- "modal_price_html": "<p class=\"imm-product-order-dialog__price\">25 690₽</p>",
+ "modal_price_html": "<p class=\"imm-product-order-dialog__price\">28 000₽</p>",
  "reviews_pages": {
   "2": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",
   "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n"

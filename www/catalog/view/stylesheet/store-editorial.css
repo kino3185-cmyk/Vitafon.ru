@@ -5475,3 +5475,18 @@ html[data-theme="dark"] #product-info #tab-description .btn-callback { border-co
 #product-info #tab-description .btn-callback:is(:hover, :focus-visible),
 html[data-theme="dark"] #product-info #tab-description .btn-callback:is(:hover, :focus-visible) { border-color: #c92335; background: #c92335; color: #fff; }
 @media (max-width: 640px) { .imm-product-callback { flex-direction: column; gap: 20px; } }
+
+/* Хлебные крошки каталога и товара (правка от 23.12) */
+.imm-breadcrumbs.imm-breadcrumbs--store { margin: 0 0 20px; }
+.imm-breadcrumbs.imm-breadcrumbs--store ol { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 4px 0; margin: 0; padding: 0; list-style: none; color: #6b7178; font-family: TildaSans, Arial, sans-serif; font-size: 14px; line-height: 1.5; }
+.imm-breadcrumbs.imm-breadcrumbs--store li { display: inline; min-width: 0; }
+.imm-breadcrumbs.imm-breadcrumbs--store li::before { content: none; }
+.imm-breadcrumbs.imm-breadcrumbs--store li:not(:last-child)::after { content: ""; display: inline-block; width: 6px; height: 6px; margin: 0 12px 2px 8px; border-top: 1px solid currentColor; border-right: 1px solid currentColor; transform: rotate(45deg); }
+.imm-breadcrumbs.imm-breadcrumbs--store a { color: inherit; text-decoration: none; }
+.imm-breadcrumbs.imm-breadcrumbs--store a:hover, .imm-breadcrumbs.imm-breadcrumbs--store a:focus-visible { color: #c92335; text-decoration: underline; text-underline-offset: 3px; }
+.imm-breadcrumbs.imm-breadcrumbs--store [aria-current] { color: #283744; }
+html[data-theme="dark"] .imm-breadcrumbs.imm-breadcrumbs--store ol { color: #aab2b9; }
+html[data-theme="dark"] body .imm-breadcrumbs.imm-breadcrumbs--store a:is(:link, :visited) { color: #aab2b9 !important; }
+html[data-theme="dark"] body .imm-breadcrumbs.imm-breadcrumbs--store a:is(:hover, :focus-visible) { color: #ff8b90 !important; }
+html[data-theme="dark"] .imm-breadcrumbs.imm-breadcrumbs--store [aria-current] { color: #e5e7e8; }
+@media (max-width: 575px) { .imm-breadcrumbs.imm-breadcrumbs--store { margin-bottom: 14px; } }
