@@ -111,9 +111,14 @@
    "drive": "11TnrUGLn76xSLx4W88PGDIbCD15ELS12"
   },
   "plecho": {
-   "title": "Манжета плечевая. Руководство по эксплуатации",
+   "title": "Манжета плечевая, крепление на плече. Руководство по эксплуатации",
    "pdf": "download/rukovodstva/manzheta-plechevaya.pdf",
    "drive": "1oqk-hfOeIEcbCO6P5C6IKKVMOPsRaq2G"
+  },
+  "bedro": {
+   "title": "Манжета плечевая, крепление на бедре. Руководство по эксплуатации",
+   "pdf": "download/rukovodstva/manzheta-plechevaya-na-bedre.pdf",
+   "drive": "1LgthF36YV9XYsnZtZzUycGzCnSO4Dqw9"
   },
   "mnogo": {
    "title": "Комплект манжет многофункциональный. Руководство по эксплуатации",
@@ -238,7 +243,8 @@
    "uro"
   ],
   "92": [
-   "plecho"
+   "plecho",
+   "bedro"
   ],
   "97": [
    "koleno"
