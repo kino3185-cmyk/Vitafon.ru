@@ -282,7 +282,7 @@ function schema_product($p, $path, $reviews_html)
             'price' => $price,
             'priceCurrency' => 'RUB',
             'itemCondition' => 'https://schema.org/NewCondition',
-            'seller' => array('@id' => SITE_URL . '/#organization'),
+            'seller' => array('@type' => 'Organization', 'name' => 'ООО "Витафон"'),
         );
         $item['offers']['availability'] = 'https://schema.org/' . schema_availability($p);
     }
