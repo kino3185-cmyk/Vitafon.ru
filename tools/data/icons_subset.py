@@ -54,7 +54,9 @@ def font(name, weight):
 
 
 head = "/* Font Awesome Free 6.7.1, https://fontawesome.com/license/free. Только нужные значки: tools/data/icons_subset.py */\n"
-body = head + common.strip() + "".join(rules) + "\n" + font("fa-solid-900", 900) + "\n" + font("fa-regular-400", 400) + "\n"
+# толщина значков в исходном файле записана в самом конце, отдельно от общей части
+weights = ".fa-regular,.far{font-weight:400}.fa-solid,.fas{font-weight:900}"
+body = head + common.strip() + weights + "".join(rules) + "\n" + font("fa-solid-900", 900) + "\n" + font("fa-regular-400", 400) + "\n"
 OUT.write_text(body, encoding="utf8", newline="\n")
 missing = sorted(n for n in used if not re.search(r"\." + n + r"[{,]", body))
 if missing:
