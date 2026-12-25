@@ -80,7 +80,7 @@
    "name": "Витафон-2 (виброакустический комплект)",
    "image": "{{B}}/image/cache/catalog/products-transparant/vitafon2-vibroacoustic-complekt-250x250.webp",
    "text": "Специализированная многофункциональная модель Витафон-2 без инфракрасных излучателей (термофонов).",
-   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "rating_html": "<div role=\"img\" aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>",
    "price": "16 350₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_2_vibroakusticheskiy_komplekt/",
    "_tpl": "product/card"
@@ -120,7 +120,7 @@
    "name": "Витафон-5 (расширенная комплектация) + виброакустический корсет",
    "image": "{{B}}/image/cache/catalog/products-transparant/vitafon-5-extended-with-vibroacoustic-corset-250x250.webp",
    "text": "Новинка!!!  Витафон-5 (расширенная комплектация) + виброакустический корсет – это комплект для тех, кто хочет выполнять процедуры в любом положении тела, а не только лёжа!",
-   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "rating_html": "<div role=\"img\" aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>",
    "price": "28 000₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vitafon_5_rasshirennaya_komplektatsiya_vibroakusticheskiy_korset/",
    "_tpl": "product/card"

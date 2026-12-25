@@ -10,7 +10,7 @@
    "name": "Сиденье накладка-тренажер Дина М01 (цвет кофейный, велюр)",
    "image": "{{B}}/image/cache/catalog/products-transparant/grizzly_bear-250x250.webp",
    "text": "Сиденье накладка Дина М01 – это изобретение российских ученых биофизиков (патент РФ), не имеющее аналогов в мире, и как все гениальное – просто!",
-   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "rating_html": "<div role=\"img\" aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>",
    "price": "4 990₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/tovary_dlya_zdorovya/tovary_dlya_zdorovya_pozvonochnika/nakladka_dina_m01_sidene_tsvet_kofeynyy/",
    "_tpl": "product/card"
@@ -40,7 +40,7 @@
    "name": "Накладка на спинку Дина-М01",
    "image": "{{B}}/image/cache/catalog/products-transparant/deformed-memory2-250x250.webp",
    "text": "В основе конструкции комплекта – изобретение биофизиков (патент РФ №2229277).",
-   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "rating_html": "<div role=\"img\" aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>",
    "price": "2 820₽",
    "manufacturer_url": "https://www.vitafon-market.ru/index.php?route=product/search&search=%D0%9D%D0%B0%D0%BA%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0%20%D0%BD%D0%B0%20%D1%81%D0%BF%D0%B8%D0%BD%D0%BA%D1%83%20%D0%94%D0%B8%D0%BD%D0%B0-%D0%9C01",
    "_tpl": "product/card"

@@ -5,7 +5,7 @@
   "name": "Дополнения к медицинским аппаратам Витафон",
   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon"
  },
- "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"imm-product__stars imm-product__stars--empty\">\n<span>Пока нет оценок</span>\n</div>",
+ "rating_html": "<div role=\"img\" aria-label=\"У товара пока нет оценок\" class=\"imm-product__stars imm-product__stars--empty\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>",
  "options_html": "",
  "market_reviews": "",
  "reviews_link": "0 отзывов",
@@ -59,7 +59,7 @@
    "name": "Одиночный виброфон с повышенной амплитудой микровибрации",
    "image": "{{B}}/image/cache/catalog/products-transparant/nosferatu-250x250.webp",
    "text": "#hr2 hr {\n\n    border: 0;\n\n    height: 1px;\n\n    background-image: -webkit-linear-gradient(left, rgb..",
-   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "rating_html": "<div role=\"img\" aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>",
    "price": "390₽",
    "manufacturer_url": "https://www.vitafon-market.ru/index.php?route=product/search&search=%D0%9E%D0%B4%D0%B8%D0%BD%D0%BE%D1%87%D0%BD%D1%8B%D0%B9%20%D0%B2%D0%B8%D0%B1%D1%80%D0%BE%D1%84%D0%BE%D0%BD%20%D1%81%20%D0%BF%D0%BE%D0%B2%D1%8B%D1%88%D0%B5%D0%BD%D0%BD%D0%BE%D0%B9%20%D0%B0%D0%BC%D0%BF%D0%BB%D0%B8%D1%82%D1%83%D0%B4%D0%BE%D0%B9%20%D0%BC%D0%B8%D0%BA%D1%80%D0%BE%D0%B2%D0%B8%D0%B1%D1%80%D0%B0%D1%86%D0%B8%D0%B8"
   },
@@ -68,7 +68,7 @@
    "name": "Сдвоенные виброфоны",
    "image": "{{B}}/image/cache/catalog/products-transparant/vortex-250x250.webp",
    "text": "#hr2 hr {\n\n    border: 0;\n\n    height: 1px;\n\n    background-image: -webkit-linear-gradient(left, rgb..",
-   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "rating_html": "<div role=\"img\" aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>",
    "price": "920₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/vibrofon_sdvoennyy_k_apparatu_vitafon_2/"
   },

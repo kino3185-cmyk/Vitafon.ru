@@ -65,7 +65,7 @@ $name_size = $name_len > 62 ? ' imm-product__title--xs' : ($name_len > 44 ? ' im
 <?= $p['rating_html'] ?>
 <button class="imm-product__reviews-link" data-imm-tab="tab-review" type="button"><?= e($p['reviews_link']) ?></button>
 </div>
-<div class="imm-product__price-block"><?= $p['price_block'] ?></div>
+<div class="imm-product__price-block"><?= $p['price_block'] ?><?= product_old_price_html($p['id'], $p['price'], 'imm-product__price-old', 'imm-product__price-off') ?></div>
 <div class="imm-product__actions" id="product">
 <form id="form-product"><?= $p['options_html'] ?>
 <?php $sold_out = schema_availability($p) === 'OutOfStock'; if (!$sold_out): ?>
@@ -118,7 +118,7 @@ $name_size = $name_len > 62 ? ' imm-product__title--xs' : ($name_len > 44 ? ' im
 </details>
 <?php endforeach; ?>
 </div>
-<?php if ($p['documents']): ?><a class="imm-product-docs-link" href="#dokumenty">Документы и сертификаты<svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 20 20" width="20"><path d="M10 4v12m-5-5 5 5 5-5"></path></svg></a><?php endif; ?>
+<a class="imm-product-docs-link" href="<?= B ?>/razreshitelnaya-dokumentatsiya">Документы и сертификаты<svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 20 20" width="20"><path d="M4 10h12m-5-5 5 5-5 5"></path></svg></a>
 </div>
 </section>
 <section class="imm-product__panels">
@@ -158,12 +158,26 @@ $name_size = $name_len > 62 ? ' imm-product__title--xs' : ($name_len > 44 ? ' im
 <?php if ($manuals): ?>
 <div class="imm-product__panel" hidden="" id="tab-manuals" role="tabpanel">
 <ul class="imm-pmanuals">
-<?php foreach ($manuals as $m): $mb = $m['size'] < 1000000 ? round($m['size'] / 1024) . ' КБ' : str_replace('.', ',', round($m['size'] / 1048576, 1)) . ' МБ'; ?>
-<li><a class="imm-pmanuals__link" href="<?= e(with_base($m['pdf'])) ?>" rel="noopener" target="_blank">
-<svg aria-hidden="true" fill="none" height="28" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 24 24" width="28"><path d="M6 3h8l4 4v14H6z"></path><path d="M14 3v4h4M9 12h6M9 16h6"></path></svg>
-<span class="imm-pmanuals__name"><?= e($m['title']) ?></span>
-<span class="imm-pmanuals__size">PDF, <?= $mb ?></span>
-</a></li>
+<?php // правка клиента от 24.12: первая страница руководства и две кнопки, "Открыть" и "Скачать".
+// Картинки: image/rukovodstva/<имя файла>.webp, делает tools/data/product_previews.py
+foreach ($manuals as $m):
+    $mb = $m['size'] < 1000000 ? round($m['size'] / 1024) . ' КБ' : str_replace('.', ',', round($m['size'] / 1048576, 1)) . ' МБ';
+    $pdf = e(with_base($m['pdf']));
+    $cover = '/image/rukovodstva/' . basename($m['pdf'], '.pdf') . '.webp';
+    $cover_size = @getimagesize(ROOT . $cover);
+    $file = trim(preg_replace('/[\\\\\/:*?"<>|«»]+/u', '', $m['title'])) . '.pdf';
+?>
+<li class="imm-pmanuals__item">
+<?php if ($cover_size): ?><a aria-hidden="true" class="imm-pmanuals__cover" href="<?= $pdf ?>" rel="noopener" tabindex="-1" target="_blank"><img alt="" <?= $cover_size[3] ?> loading="lazy" src="<?= B . $cover ?>"/></a><?php endif; ?>
+<div class="imm-pmanuals__body">
+<p class="imm-pmanuals__name"><?= e($m['title']) ?></p>
+<p class="imm-pmanuals__size">PDF, <?= $mb ?></p>
+<div class="imm-pmanuals__actions">
+<a class="imm-pmanuals__button" href="<?= $pdf ?>" rel="noopener" target="_blank"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 18 18" width="18"><path d="M5 13 13 5M6.5 5H13v6.5"></path></svg><span>Открыть PDF</span><span class="visually-hidden">: <?= e($m['title']) ?></span></a>
+<a class="imm-pmanuals__button" download="<?= e($file) ?>" href="<?= $pdf ?>"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 18 18" width="18"><path d="M9 3v8M5.5 7.8 9 11.2l3.5-3.4M3.5 15h11"></path></svg><span>Скачать PDF</span><span class="visually-hidden">: <?= e($m['title']) ?></span></a>
+</div>
+</div>
+</li>
 <?php endforeach; ?>
 </ul>
 </div>

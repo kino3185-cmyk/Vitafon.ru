@@ -79,3 +79,98 @@ html[data-theme="dark"] :is(#product-category,#product-info .imm-product-related
 
 /* активная вкладка товара */
 #product-info [role="tab"][aria-selected="true"] { color: var(--imm-brand-red) !important; box-shadow: inset 0 -2px 0 var(--imm-brand-red); }
+
+/* ---- правки клиента и Данила от 24-25.12 ---- */
+/* единые кнопки: контурная как "Заказать звонок" в шапке, главная малиновая */
+:root { --imm-btn-radius: 10px; --imm-btn-line: #c41e3f; --imm-btn-fill: #c41e3f; --imm-btn-fill-hover: #a3173a; --imm-btn-on-fill: #fff; }
+html[data-theme="dark"] { --imm-btn-line: #ff8b90; --imm-btn-fill: #ff8b90; --imm-btn-fill-hover: #ffa7ab; --imm-btn-on-fill: #171a1e; }
+
+:is(#product-category, #product-info .imm-product-related) .imm-store-card__order,
+.imm-catalog__more-button,
+#footer .imm-footer__callback { border: 1px solid var(--imm-btn-line) !important; border-radius: var(--imm-btn-radius) !important; font-weight: 600; letter-spacing: .04em; }
+:is(#product-category, #product-info .imm-product-related) .imm-store-card__order:is(:hover, :focus-visible),
+html[data-theme="dark"] :is(#product-category, #product-info .imm-product-related) .imm-store-card__order:is(:hover, :focus-visible),
+.imm-catalog__more-button:is(:hover, :focus-visible),
+html[data-theme="dark"] .imm-catalog__more-button:is(:hover, :focus-visible),
+#footer .imm-footer__callback:is(:hover, :focus-visible) { background: var(--imm-btn-fill) !important; color: var(--imm-btn-on-fill) !important; }
+
+#product-info .imm-product-purchase__controls { border-radius: var(--imm-btn-radius); }
+#product-info .imm-product__order-actions .imm-product__order,
+html[data-theme="dark"] #product-info .imm-product__order-actions .imm-product__order { border-color: var(--imm-btn-line) !important; border-radius: var(--imm-btn-radius) !important; }
+#product-info #tab-description .btn-callback,
+.imm-commerce .imm-commerce-button,
+.imm-order-summary #checkout-payment .imm-commerce-button { border-radius: var(--imm-btn-radius); }
+
+/* окна "Обратный звонок", "Задать вопрос", "Заказ через оператора": кнопка видна сразу */
+.imm-feedback-submit,
+html[data-theme="dark"] .imm-feedback-submit {
+  min-height: 52px;
+  height: auto;
+  padding: 12px 32px;
+  border: 0 !important;
+  border-radius: var(--imm-btn-radius);
+  background: var(--imm-btn-fill) !important;
+  color: var(--imm-btn-on-fill) !important;
+  font-size: 16px;
+  letter-spacing: .02em;
+  text-transform: none;
+  transition: background-color .18s ease;
+}
+.imm-feedback-submit:is(:hover, :focus-visible),
+html[data-theme="dark"] .imm-feedback-submit:is(:hover, :focus-visible) { background: var(--imm-btn-fill-hover) !important; color: var(--imm-btn-on-fill) !important; }
+.imm-feedback-submit:focus-visible { box-shadow: 0 0 0 3px #fff, 0 0 0 5px var(--imm-btn-fill); }
+html[data-theme="dark"] .imm-feedback-submit:focus-visible { box-shadow: 0 0 0 3px #1c1f24, 0 0 0 5px var(--imm-btn-fill); }
+.imm-feedback-submit::after { display: none; }
+
+/* старая цена и скидка */
+:is(.price-off, .imm-product__price-off) {
+  align-self: center;
+  padding: 3px 7px;
+  border-radius: 6px;
+  background: #c41e3f;
+  color: #fff;
+  font: 600 13px/1.2 TildaSans, "Tilda Sans", Arial, sans-serif;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+.imm-product__price-off { font-size: 15px; }
+#product-info.imm-product--editorial .imm-product__price-block { flex-wrap: wrap; row-gap: 6px; }
+#product-info.imm-product--editorial .imm-product__price-old { font-size: 20px; }
+html[data-theme="dark"] #product-info.imm-product--editorial .imm-product__price-old { color: #a9b0b5; }
+
+/* заголовки разделов в статьях и документах спокойнее */
+html body #cms-blog .imm-article-body h2:not(:has([style*="font-size:1"], [style*="font-size: 1"])) { margin-top: 1.9em; font-size: clamp(27px, 2.2vw, 32px) !important; line-height: 1.18 !important; }
+html body #cms-blog .imm-article-body :is(h3, .imm-hl-3):not(:has([style*="font-size:1"], [style*="font-size: 1"])) { margin-top: 1.7em; font-size: clamp(22px, 1.75vw, 25px) !important; line-height: 1.24 !important; }
+html body #cms-blog .imm-article-body :is(h4, .imm-hl-4):not(:has([style*="font-size:1"], [style*="font-size: 1"])) { font-size: 20px !important; line-height: 1.3 !important; }
+html body #cms-blog :is(.imm-related-articles__head, .imm-comments__intro) h2 { font-size: clamp(30px, 2.7vw, 38px) !important; line-height: 1.14 !important; }
+html body .imm-info-page .imm-info-page__content h2 { margin-top: 1.7em; font-size: clamp(24px, 2vw, 28px) !important; line-height: 1.22 !important; }
+html body .imm-info-page .imm-info-page__content h3 { font-size: clamp(20px, 1.6vw, 22px) !important; line-height: 1.28 !important; }
+@media (max-width: 767px) {
+  html body #cms-blog .imm-article-body h2:not(:has([style*="font-size:1"], [style*="font-size: 1"])) { font-size: 24px !important; }
+  html body #cms-blog .imm-article-body :is(h3, .imm-hl-3):not(:has([style*="font-size:1"], [style*="font-size: 1"])) { font-size: 21px !important; }
+  html body #cms-blog .imm-article-body :is(h4, .imm-hl-4):not(:has([style*="font-size:1"], [style*="font-size: 1"])) { font-size: 18px !important; }
+  html body #cms-blog :is(.imm-related-articles__head, .imm-comments__intro) h2 { font-size: 26px !important; }
+  html body .imm-info-page .imm-info-page__content h2 { font-size: 22px !important; }
+  html body .imm-info-page .imm-info-page__content h3 { font-size: 19px !important; }
+}
+
+/* первый экран на невысоком телефоне: блок растет под текст, заголовок не уходит под шапку */
+@media (max-width: 900px) {
+  #imm-homepage .imm-wave-hero { height: auto; min-height: calc(100svh - 76px); display: flex; }
+  #imm-homepage .imm-wave-hero__inner { flex: 1 1 auto; width: 100%; height: auto; }
+}
+@media (max-width: 600px) {
+  #imm-homepage .imm-wave-hero__inner { padding: clamp(28px, 7svh, 54px) 22px clamp(120px, 26svh, 190px); }
+}
+
+.imm-co-optional { margin-left: 4px; color: #57687b; font-size: 14px; font-weight: 400; }
+html[data-theme="dark"] .imm-co-optional { color: #a9b0b5; }
+
+/* тот же радиус и цвет у "Пройти тест" и плашек Ozon */
+html body #product-category .imm-store-quiz__link:is(:link, :visited) { border-color: var(--imm-btn-line); border-radius: var(--imm-btn-radius); }
+#product-info .imm-product-purchase__badge { border-radius: var(--imm-btn-radius); }
+
+/* телефон: воздух между вводкой статьи и датами */
+@media (max-width: 767px) {
+  html body #cms-blog .imm-article-reading-layout .imm-article-hero.imm-article-hero--minimal > .imm-article-meta.imm-article-meta { margin-top: 20px !important; }
+}

@@ -1,16 +1,16 @@
 <?php
 /**
  * Оформление заказа: сначала проверка доставки Ozon по корзине (п. 30),
- * затем контакты покупателя (обязательные поля со звездочкой, п. 31) и переход на оплату Ozon.
+ * затем контакты покупателя (имя и телефон обязательны, фамилия и почта по желанию, п. 31) и переход на оплату Ozon.
  */
 require_once ROOT . '/templates/commerce/icons.php';
 $c = $contact;
 $gaps = shop_delivery_gaps($items);
 $fields = array(
     array('firstname', 'Имя', 'text', 'given-name', 32, 'Иван'),
-    array('lastname', 'Фамилия', 'text', 'family-name', 32, 'Петров'),
+    array('lastname', 'Фамилия', 'text', 'family-name', 32, 'Петров', true),
     array('telephone', 'Телефон', 'tel', 'tel', 32, '+7 900 000-00-00'),
-    array('email', 'Электронная почта', 'email', 'email', 96, 'name@mail.ru'),
+    array('email', 'Электронная почта', 'email', 'email', 96, 'name@mail.ru', true),
 );
 $star = '<span class="imm-co-req" aria-hidden="true">*</span>';
 ?>
@@ -40,7 +40,7 @@ $star = '<span class="imm-co-req" aria-hidden="true">*</span>';
   <input type="hidden" name="token" value="<?= e($token) ?>"/>
   <div class="imm-co-fields">
 <?php foreach ($fields as $f): ?>
-    <div class="imm-co-field"><label for="imm-<?= $f[0] ?>"><?= $f[1] ?> <?= $star ?></label><input id="imm-<?= $f[0] ?>" name="<?= $f[0] ?>" type="<?= $f[2] ?>" autocomplete="<?= $f[3] ?>" value="<?= e($c[$f[0]]) ?>" placeholder="<?= e($f[5]) ?>" required aria-required="true" maxlength="<?= $f[4] ?>" aria-describedby="imm-error-<?= $f[0] ?>"<?= $f[0] === 'telephone' ? ' inputmode="tel"' : '' ?><?= $f[0] === 'email' ? ' spellcheck="false" autocapitalize="off"' : '' ?>/><span class="imm-co-error" id="imm-error-<?= $f[0] ?>" data-imm-error="<?= $f[0] ?>"></span></div>
+    <div class="imm-co-field"><label for="imm-<?= $f[0] ?>"><?= $f[1] ?> <?= empty($f[6]) ? $star : '<span class="imm-co-optional">по желанию</span>' ?></label><input id="imm-<?= $f[0] ?>" name="<?= $f[0] ?>" type="<?= $f[2] ?>" autocomplete="<?= $f[3] ?>" value="<?= e($c[$f[0]]) ?>" placeholder="<?= e($f[5]) ?>"<?= empty($f[6]) ? ' required aria-required="true"' : '' ?> maxlength="<?= $f[4] ?>" aria-describedby="imm-error-<?= $f[0] ?>"<?= $f[0] === 'telephone' ? ' inputmode="tel"' : '' ?><?= $f[0] === 'email' ? ' spellcheck="false" autocapitalize="off"' : '' ?>/><span class="imm-co-error" id="imm-error-<?= $f[0] ?>" data-imm-error="<?= $f[0] ?>"></span></div>
 <?php endforeach; ?>
   </div>
   <details class="imm-co-comment"<?= $c['comment'] !== '' ? ' open' : '' ?>><summary><span>Добавить комментарий к заказу</span></summary><label class="visually-hidden" for="imm-comment">Комментарий к заказу</label><textarea id="imm-comment" name="comment" maxlength="2000" rows="3" placeholder="Например, удобное время для звонка"><?= e($c['comment']) ?></textarea><span class="imm-co-error" data-imm-error="comment"></span></details>

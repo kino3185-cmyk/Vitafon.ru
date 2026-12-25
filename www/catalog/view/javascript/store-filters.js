@@ -1,5 +1,6 @@
 /*
- * Фильтр каталога (ТЗ, п. 78 и 79): цена, заболевание, воздействие, таймер, аккумулятор.
+ * Фильтр каталога (ТЗ, п. 78 и 79): цена, заболевание, воздействие, таймер, аккумулятор,
+ * у дополнений аппарат (правка клиента от 24.12).
  * Сами товары прячет и сортирует store-local.js, он подключается раньше.
  * Связь аппаратов с заболеваниями лежит в content/apparaty-filter.json и приходит
  * на страницу в <script id="imm-store-filter-data">. Выбор хранится в адресе страницы.
@@ -26,6 +27,9 @@
   const note = document.querySelector('[data-store-condition-note]');
   const dataNode = document.getElementById('imm-store-filter-data');
   const data = dataNode ? JSON.parse(dataNode.textContent) : { groups: [], features: {} };
+  // дополнения: к какому аппарату подходит товар (content/dopolneniya-filter.json)
+  const devices = data.devices || {};
+  const devicesAll = Object.values(devices).flat();
   const conditions = new Map();
 
   const lowerBound = Number.parseInt(rangeMin.min, 10) || 0;
@@ -272,6 +276,7 @@
     const item = condition ? conditions.get(condition.value) : null;
     const need = ['vibro', 'infrared'].filter((name) => checked(`effect_${name}`));
     const yesNo = ['timer', 'battery'].filter((name) => checked(name));
+    const device = devices[checked('apparat')] ? checked('apparat') : '';
 
     window.ImmStoreParams({
       price_min: min !== lowerBound ? min : null,
@@ -280,10 +285,11 @@
       effect_vibro: checked('effect_vibro'),
       effect_infrared: checked('effect_infrared'),
       timer: checked('timer'),
-      battery: checked('battery')
+      battery: checked('battery'),
+      apparat: device
     });
 
-    const active = (min !== lowerBound || max !== upperBound ? 1 : 0) + (item ? 1 : 0) + need.length + yesNo.length;
+    const active = (min !== lowerBound || max !== upperBound ? 1 : 0) + (item ? 1 : 0) + need.length + yesNo.length + (device ? 1 : 0);
     form.classList.toggle('is-active', active > 0);
     if (toggleCount) {
       toggleCount.textContent = active || '';
@@ -297,6 +303,8 @@
       max: max !== upperBound ? max : null,
       first: item && item.best ? item.best : [],
       test: ({ slug }) => (!item || item.devices.includes(slug))
+        // манжет в списках нет, они видны при любом аппарате
+        && (!device || devices[device].includes(slug) || !devicesAll.includes(slug))
         && need.every((name) => hasFeature(slug, name))
         && yesNo.every((name) => hasFeature(slug, name) === (checked(name) === 'yes'))
     });

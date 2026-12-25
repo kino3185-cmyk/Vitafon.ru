@@ -38,6 +38,6 @@ if (isset($page['template'])) {
 ?>
 <?php if ($choose) { render('partials/lead-choose'); } ?>
 <?php render('partials/footer'); ?>
-<script src="<?= B ?>/catalog/view/javascript/imm-analytics.js"<?= shop_order_paid($order) ? ' data-order="' . e($order['id']) . '" data-total="' . (int) $order['total'] . '"' : '' ?>></script>
+<script src="<?= B ?>/catalog/view/javascript/imm-analytics.js"<?= shop_order_paid($order) && !shop_metrika_ready($order) ? ' data-order="' . e($order['id']) . '" data-total="' . (int) $order['total'] . '"' : '' ?>></script>
 </body></html>
 <?php echo asset_versions(defer_scripts(consent_frames(fix_iframes(fix_images(fix_heading_levels(ob_get_clean())))))); ?>

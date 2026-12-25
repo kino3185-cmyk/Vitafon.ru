@@ -16,7 +16,8 @@ $text = product_card_text($card['href'], $card['text']);
 <div class="imm-store-card__meta">
 <?= $card['rating_html'] ?>
 <div class="price">
-<span class="price-new"><?= e($card['price']) ?></span>
+<span class="price-new"><?= e($card['price']) ?></span><?= product_old_price_html(product_id_by_href($card['href']), $card['price'], 'price-old', 'price-off') ?>
+
 </div>
 </div>
 </div>

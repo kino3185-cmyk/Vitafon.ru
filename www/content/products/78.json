@@ -5,7 +5,7 @@
   "name": "Дополнения к медицинским аппаратам Витафон",
   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon"
  },
- "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"imm-product__stars imm-product__stars--empty\">\n<span>Пока нет оценок</span>\n</div>",
+ "rating_html": "<div role=\"img\" aria-label=\"У товара пока нет оценок\" class=\"imm-product__stars imm-product__stars--empty\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>",
  "options_html": "",
  "market_reviews": "",
  "reviews_link": "0 отзывов",

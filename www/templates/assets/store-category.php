@@ -28,4 +28,13 @@ if (basename((string) parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH)) === 'app
             . "</script>\n";
     }
 }
+// фильтр дополнений по аппарату (правка клиента от 24.12)
+if (basename((string) parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH)) === 'dopolnenia-vitafon') {
+    $filter = json_decode((string) file_get_contents(ROOT . '/content/dopolneniya-filter.json'), true);
+    if ($filter) {
+        echo '<script id="imm-store-filter-data" type="application/json">'
+            . json_encode(array('groups' => array(), 'features' => new stdClass(), 'devices' => $filter['devices']), JSON_UNESCAPED_UNICODE | JSON_HEX_TAG)
+            . "</script>\n";
+    }
+}
 ?>

@@ -363,10 +363,11 @@ function shop_contact_save()
     if ($v['firstname'] === '' || mb_strlen($v['firstname'], 'UTF-8') > 32) {
         $errors['firstname'] = 'Введите имя.';
     }
-    if ($v['lastname'] === '' || mb_strlen($v['lastname'], 'UTF-8') > 32) {
-        $errors['lastname'] = 'Введите фамилию.';
+    // фамилия и почта по желанию (правка Данила от 24.12)
+    if (mb_strlen($v['lastname'], 'UTF-8') > 32) {
+        $errors['lastname'] = 'Не более 32 символов.';
     }
-    if (!filter_var($v['email'], FILTER_VALIDATE_EMAIL) || strlen($v['email']) > 96) {
+    if ($v['email'] !== '' && (!filter_var($v['email'], FILTER_VALIDATE_EMAIL) || strlen($v['email']) > 96)) {
         $errors['email'] = 'Введите корректную электронную почту.';
     }
     $digits = preg_replace('/\D/', '', $v['telephone']);
@@ -516,12 +517,17 @@ function shop_pay()
 {
     shop_session();
     $items = shop_cart_items();
+    // imm-commerce.js отправляет форму сам и ждет ответа, чтобы поставить цель order-create
+    // только после созданного заказа. Без него форма уходит обычным переходом.
+    $ajax = isset($_POST['ajax']);
     if (!isset($_POST['imm_ozonpay_token']) || !hash_equals(shop_token(), (string) $_POST['imm_ozonpay_token']) || !$items || !shop_contact_ready()) {
-        redirect(B . '/?route=checkout/checkout', 302);
+        $back = B . '/?route=checkout/checkout';
+        $ajax ? shop_json(array('redirect' => $back)) : redirect($back, 302);
         return;
     }
     if (!shop_config('ozon_access_key')) {
-        shop_result_page(false, 'Оплата на сайте пока не подключена. Заказ не создан.');
+        $text = 'Оплата на сайте пока не подключена. Заказ не создан.';
+        $ajax ? shop_json(array('error' => $text)) : shop_result_page(false, $text);
         return;
     }
     $contact = shop_contact();
@@ -550,20 +556,23 @@ function shop_pay()
         'accessKey' => shop_config('ozon_access_key'),
         'amount' => array('currencyCode' => '643', 'value' => $total * 100),
         'enableFiscalization' => (bool) shop_config('ozon_fiscalization'),
-        'extData' => array('email' => $contact['email']),
         'items' => $ozon_items,
         'extId' => $id,
         'expiresAt' => gmdate('Y-m-d\TH:i:s\Z', strtotime('+24 hours')),
         'fiscalizationPhone' => $contact['telephone'],
         'fiscalizationType' => shop_config('ozon_fiscalization_type'),
         'paymentAlgorithm' => shop_config('ozon_pay_type'),
-        'receiptEmail' => $contact['email'],
         'successUrl' => $base . '/?route=checkout/success&order=' . $id,
         'failUrl' => $base . '/?route=checkout/fail&order=' . $id,
         'notificationUrl' => $base . '/?route=checkout/ozon_callback',
     );
     if ($delivery) {
         $req['deliverySettings'] = array('isEnabled' => true);
+    }
+    // без почты чек уходит на телефон покупателя (fiscalizationPhone)
+    if ($contact['email'] !== '') {
+        $req['extData'] = array('email' => $contact['email']);
+        $req['receiptEmail'] = $contact['email'];
     }
     $req['requestSign'] = shop_sign(array($req['accessKey'], $req['expiresAt'], $req['extId'], $req['fiscalizationType'],
         $req['paymentAlgorithm'], $req['amount']['currencyCode'], $req['amount']['value']));
@@ -573,13 +582,15 @@ function shop_pay()
     $host = strtolower((string) parse_url($link, PHP_URL_HOST));
     if (empty($res['order']['id']) || parse_url($link, PHP_URL_SCHEME) !== 'https' || ($host !== 'ozon.ru' && substr($host, -8) !== '.ozon.ru')) {
         shop_log('createOrder ' . $id . ': ' . json_encode(isset($res['error']) ? $res['error'] : $res, JSON_UNESCAPED_UNICODE));
-        shop_result_page(false, 'Не удалось перейти к оплате. Попробуйте еще раз чуть позже или позвоните нам.');
+        $text = 'Не удалось перейти к оплате. Попробуйте еще раз чуть позже или позвоните нам.';
+        $ajax ? shop_json(array('error' => $text)) : shop_result_page(false, $text);
         return;
     }
     $order = array(
         'id' => $id, 'ozon_id' => (string) $res['order']['id'], 'created' => date('c'), 'status' => 'STATUS_PAYMENT_PENDING',
         'delivery_ozon' => $delivery, 'contact' => $contact, 'items' => $items, 'total' => $total, 'pay_link' => $link,
         'utm' => shop_utm(), 'consent' => isset($_SESSION['consent']) ? $_SESSION['consent'] : null,
+        'ym_client' => shop_metrika_client(),
     );
     shop_order_save($order);
     $_SESSION['orders'][] = $id;
@@ -587,7 +598,7 @@ function shop_pay()
     $_SESSION['cart'] = array();
     $_SESSION['contact_ok'] = false;
     shop_cart_flag();
-    redirect($link, 302);
+    $ajax ? shop_json(array('redirect' => $link, 'order' => $id, 'total' => $total)) : redirect($link, 302);
 }
 
 /** Уведомление Ozon об оплате: проверка подписи, затем статус спрашиваем у Ozon сами. */
@@ -631,6 +642,10 @@ function shop_order_update($order, $status)
     $order['status'] = $status;
     $order['history'][] = array('at' => date('c'), 'status' => $status);
     shop_order_save($order);
+    if (shop_order_paid($order) && empty($order['metrika_sent']) && shop_metrika_ready($order)) {
+        $order['metrika_sent'] = shop_metrika_paid($order);
+        shop_order_save($order);
+    }
     $names = array('STATUS_PAID' => 'оплачен', 'STATUS_CANCELLED' => 'отменен', 'STATUS_PAYMENT_FAILED' => 'не оплачен, ошибка оплаты', 'STATUS_EXPIRED' => 'не оплачен, ссылка истекла',
         'STATUS_REFUNDED' => 'возвращен', 'STATUS_PARTIALLY_REFUNDED' => 'частично возвращен');
     if (isset($names[$status])) {
@@ -646,10 +661,50 @@ function shop_order_paid($order)
 }
 
 /** Уведомление менеджеру о заказе. */
+/** Номер посетителя в Метрике. Есть только у тех, кто принял cookie и у кого счетчик загрузился. */
+function shop_metrika_client()
+{
+    $id = isset($_COOKIE['_ym_uid']) ? (string) $_COOKIE['_ym_uid'] : '';
+    return preg_match('/^\d{10,25}$/', $id) ? $id : '';
+}
+
+/** Оплату в Метрику отправляет сервер: нужны токен в config/secrets.php, боевой сайт и номер посетителя. */
+function shop_metrika_ready($order)
+{
+    return shop_is_live() && shop_config('metrika_token') && shop_config('metrika_counter') && !empty($order['ym_client']);
+}
+
+/**
+ * Цель order-paid через "Офлайн-конверсии" Метрики: сервер не может вызвать обычную JS-цель,
+ * поэтому передает файл с номером посетителя, временем и суммой. Срабатывает по ответу Ozon
+ * об оплате, даже если покупатель не вернулся на сайт. Тогда страница "Спасибо" цель не повторяет.
+ */
+function shop_metrika_paid($order)
+{
+    $csv = "ClientId,Target,DateTime,Price,Currency\n" . $order['ym_client'] . ',order-paid,' . time() . ',' . (int) $order['total'] . ",RUB\n";
+    $ch = curl_init('https://api-metrika.yandex.net/management/v1/counter/' . (int) shop_config('metrika_counter') . '/offline_conversions/upload');
+    curl_setopt_array($ch, array(CURLOPT_RETURNTRANSFER => true, CURLOPT_POST => true, CURLOPT_TIMEOUT => 10,
+        CURLOPT_HTTPHEADER => array('Authorization: OAuth ' . shop_config('metrika_token')),
+        CURLOPT_POSTFIELDS => array('file' => new CURLStringFile($csv, 'order.csv', 'text/csv'))));
+    $answer = curl_exec($ch);
+    $code = (int) curl_getinfo($ch, CURLINFO_HTTP_CODE);
+    curl_close($ch);
+    if ($code !== 200) {
+        shop_log('metrika ' . $order['id'] . ': ' . $code . ' ' . mb_substr((string) $answer, 0, 300, 'UTF-8'));
+    }
+    return $code === 200;
+}
+
+/** Боевой сайт, а не стенд. */
+function shop_is_live()
+{
+    return preg_replace('/^www\./', '', strtolower((string) $_SERVER['HTTP_HOST'])) === 'immunitet.org';
+}
+
 function shop_notify($order, $subject)
 {
     $c = $order['contact'];
-    $lines = array('Покупатель: ' . $c['firstname'] . ' ' . $c['lastname'], 'Телефон: ' . $c['telephone'], 'Почта: ' . $c['email']);
+    $lines = array('Покупатель: ' . trim($c['firstname'] . ' ' . $c['lastname']), 'Телефон: ' . $c['telephone'], 'Почта: ' . ($c['email'] !== '' ? $c['email'] : 'не указана'));
     if ($c['comment'] !== '') {
         $lines[] = 'Комментарий: ' . $c['comment'];
     }
@@ -674,7 +729,8 @@ function shop_send($subject, array $lines, $reply = '')
 {
     shop_log($subject);
     $text = $subject . "\n\n" . implode("\n", $lines);
-    $to = shop_config('order_email');
+    // на стенде заявки уходят на тестовый ящик Данила, на боевом сайте клиенту сами собой
+    $to = shop_is_live() || !shop_config('order_email_test') ? shop_config('order_email') : shop_config('order_email_test');
     if ($to) {
         $from = 'noreply@' . preg_replace('/^www\./', '', $_SERVER['HTTP_HOST']);
         $headers = "From: =?UTF-8?B?" . base64_encode('Иммунитет.орг') . "?= <$from>\r\nContent-Type: text/plain; charset=UTF-8";
@@ -914,7 +970,7 @@ function shop_lead_save($type, $subject, array $lines, $reply = '')
  */
 function shop_consent_record(array $documents)
 {
-    $editions = array('policy' => '24.12.2026', 'order-consent' => '24.12.2026', 'purchase-terms' => '24.12.2026',
+    $editions = array('policy' => '25.12.2026', 'order-consent' => '25.12.2026', 'purchase-terms' => '25.12.2026',
         'soglasie-na-obrabotku-personalnyh-dannyh' => '24.12.2026', 'soglasie-na-rassylku' => '24.12.2026');
     return array(
         'at' => date('c'),

@@ -766,17 +766,13 @@ function product_card_text($href, $text, $max = 72, $fit = true)
         $file = ROOT . '/content/card-text.json';
         $texts = is_file($file) ? json_decode(file_get_contents($file), true) : array();
     }
-    static $ids = null;
-    if ($ids === null) {
-        $file = ROOT . '/content/product-urls.json';
-        $ids = is_file($file) ? array_flip(json_decode(file_get_contents($file), true)) : array();
-    }
     $path = preg_replace('#^(\{\{B\}\}|' . preg_quote(B, '#') . ')#', '', (string) $href);
     if (isset($texts[$path])) {
         return (string) teaser_text($texts[$path], $max, $fit);
     }
     // нет короткого описания: начало описания со страницы товара, целыми предложениями
-    if (isset($ids[$path]) && is_file($file = ROOT . '/content/products/' . $ids[$path] . '.json')) {
+    $id = product_id_by_href($href);
+    if ($id && is_file($file = ROOT . '/content/products/' . $id . '.json')) {
         $product = json_decode(file_get_contents($file), true);
         foreach (array('intro', 'description') as $key) {
             if (!empty($product[$key]) && preg_match('#<p[^>]*>(.*?)</p>#s', $product[$key], $m)
@@ -1148,4 +1144,38 @@ function article_audio($html)
         $file = '/audio/' . $m[1] . '.ogg';
         return is_file(ROOT . $file) ? str_replace('src="{{B}}/index.php"', 'src="{{B}}' . $file . '"', $m[0]) : '';
     }, $html);
+}
+
+/** Номер товара по адресу карточки, 0 если такого нет. */
+function product_id_by_href($href)
+{
+    static $ids = null;
+    if ($ids === null) {
+        $file = ROOT . '/content/product-urls.json';
+        $ids = is_file($file) ? array_flip(json_decode(file_get_contents($file), true)) : array();
+    }
+    $path = preg_replace('#^(\{\{B\}\}|' . preg_quote(B, '#') . ')#', '', (string) $href);
+    return isset($ids[$path]) ? (int) $ids[$path] : 0;
+}
+
+/**
+ * Старая цена зачеркнута и скидка в процентах, как в магазине производителя.
+ * Старые цены: content/old-prices.json, {"номер товара": цена}. Чтобы снять скидку,
+ * достаточно убрать строку. Старая цена не выше текущей не показывается.
+ */
+function product_old_price_html($id, $price, $class, $badge)
+{
+    static $old = null;
+    if ($old === null) {
+        $file = ROOT . '/content/old-prices.json';
+        $old = is_file($file) ? json_decode(file_get_contents($file), true) : array();
+    }
+    $now = (int) preg_replace('/\D/', '', $price);
+    $was = isset($old[$id]) ? (int) $old[$id] : 0;
+    if ($now <= 0 || $was <= $now) {
+        return '';
+    }
+    $text = number_format($was, 0, '', ' ') . '₽';
+    return ' <del class="' . $class . '"><span class="visually-hidden">Старая цена: </span>' . $text . '</del>'
+        . ' <span class="' . $badge . '"><span class="visually-hidden">Скидка </span><span aria-hidden="true">−</span>' . round(($was - $now) / $was * 100) . '%</span>';
 }

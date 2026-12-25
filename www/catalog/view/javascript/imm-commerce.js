@@ -92,13 +92,13 @@
         const phone = contact.elements.namedItem('telephone');
         const digits = phone.value.replace(/\D/g, '');
         phone.setCustomValidity(digits.length >= 10 && digits.length <= 15 && /^[0-9+()\s.\-]+$/.test(phone.value) ? '' : (english ? 'Enter a phone number with country code.' : 'Введите телефон с кодом страны.'));
-        return [...contact.querySelectorAll('input[required],textarea')].every(input => input.validity.valid);
+        return [...contact.querySelectorAll('input:not([type=hidden]),textarea')].every(input => input.validity.valid);
       }
       contact.addEventListener('focusout', function (event) {
         const input = event.target;
         if (!['firstname','lastname','email','telephone','comment'].includes(input.name)) return;
         ready();
-        const messages = english ? {firstname:'Enter your first name.',lastname:'Enter your last name.',email:'Enter a valid email.',telephone:'Enter a phone number with country code.',comment:'Use no more than 2,000 characters.'} : {firstname:'Введите имя.',lastname:'Введите фамилию.',email:'Введите корректную электронную почту.',telephone:'Введите телефон с кодом страны.',comment:'Не более 2000 символов.'};
+        const messages = english ? {firstname:'Enter your first name.',lastname:'Use no more than 32 characters.',email:'Enter a valid email.',telephone:'Enter a phone number with country code.',comment:'Use no more than 2,000 characters.'} : {firstname:'Введите имя.',lastname:'Не более 32 символов.',email:'Введите корректную электронную почту.',telephone:'Введите телефон с кодом страны.',comment:'Не более 2000 символов.'};
         const error = contact.querySelector('[data-imm-error="' + input.name + '"]');
         if (error) error.textContent = input.validity.valid ? '' : messages[input.name];
         if (input.validity.valid) input.removeAttribute('aria-invalid'); else input.setAttribute('aria-invalid','true');
@@ -171,6 +171,35 @@
           if (sentRevision !== revision) {clearTimeout(timer);timer=setTimeout(verify, 250);}
         }
       }
+      // Оплата: ждем, пока сервер создаст заказ, ставим цель order-create и только потом уходим на Ozon.
+      // Кнопка блокируется, второй заказ двойным нажатием не создать.
+      document.getElementById('checkout-confirm').addEventListener('submit', async function (event) {
+        const pay = event.target;
+        if (!(pay.getAttribute('action') || '').includes('route=checkout/pay')) return;
+        event.preventDefault();
+        const submit = pay.querySelector('button[type=submit]');
+        if (submit.disabled) return;
+        const hint = document.querySelector('[data-imm-payment-hint]');
+        const body = new URLSearchParams(new FormData(pay));
+        body.set('ajax', '1');
+        submit.disabled = true; pay.setAttribute('aria-busy', 'true');
+        hint.setAttribute('role', 'status');
+        hint.textContent = english ? 'Opening the Ozon payment page…' : 'Открываем страницу оплаты Ozon…';
+        try {
+          const response = await fetch(pay.action, {method:'POST', credentials:'same-origin', body, cache:'no-store'});
+          const json = await response.json();
+          if (json.redirect) {
+            const go = () => window.location.assign(json.redirect);
+            if (json.order && window.immGoal) window.immGoal('order_create', {order_price: Number(json.total), currency: 'RUB'}, go);
+            else go();
+            return;
+          }
+          hint.textContent = json.error || (english ? 'Could not open the payment page.' : 'Не удалось перейти к оплате.');
+        } catch (_) {
+          hint.textContent = english ? 'No connection. Please try again.' : 'Нет связи. Проверьте интернет и нажмите еще раз.';
+        }
+        submit.disabled = false; pay.removeAttribute('aria-busy');
+      });
       disablePayment(); timer = setTimeout(verify, 100);
     }
     const button = document.querySelector('[data-imm-add-to-cart]');

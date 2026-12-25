@@ -5,7 +5,7 @@
   "name": "Дополнения к медицинским аппаратам Витафон",
   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon"
  },
- "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"imm-product__stars imm-product__stars--empty\">\n<span>Пока нет оценок</span>\n</div>",
+ "rating_html": "<div role=\"img\" aria-label=\"У товара пока нет оценок\" class=\"imm-product__stars imm-product__stars--empty\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>",
  "options_html": "",
  "market_reviews": "",
  "reviews_link": "0 отзывов",
@@ -65,7 +65,7 @@
    "name": "Блок питания для медицинского аппарата Витафон-Т",
    "image": "{{B}}/image/cache/catalog/products-transparant/asphalt-250x250.webp",
    "text": "Внимание! При заказе блока питания для аппарата Витафон-Т необходимо учитывать, что блок питания под..",
-   "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<span>Пока нет оценок</span>\n</div>",
+   "rating_html": "<div role=\"img\" aria-label=\"У товара пока нет оценок\" class=\"rating rating--empty\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>",
    "price": "405₽",
    "manufacturer_url": "https://www.vitafon-market.ru/catalog/apparaty_vitafon/blok_pitaniya_dlya_apparata_vitafon_t/"
   },

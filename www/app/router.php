@@ -287,7 +287,7 @@ function load_page($path, $page_no)
             $page['main'] = store_catalog_actual($page['main'], isset($page['cards']) ? $page['cards'] : array());
             $page['main'] = preg_replace('#(<header class="imm-store__hero">\s*)#', '$1' . breadcrumbs_html(store_chain($path), 'imm-breadcrumbs--store') . "\n", $page['main'], 1);
             // фильтр по заболеваниям лежит отдельным файлом (п. 78)
-            $page['mtime'] = max($page['mtime'], filemtime(ROOT . '/content/apparaty-filter.json'));
+            $page['mtime'] = max($page['mtime'], filemtime(ROOT . '/content/apparaty-filter.json'), filemtime(ROOT . '/content/dopolneniya-filter.json'), (int) @filemtime(ROOT . '/content/old-prices.json'));
         }
         // {{part:тип/имя}} — кусок, одинаковый у всех страниц этого типа (templates/parts)
         $page['main'] = preg_replace_callback('/\{\{part:([a-z0-9\/-]+)\}\}\n?/', function ($m) {

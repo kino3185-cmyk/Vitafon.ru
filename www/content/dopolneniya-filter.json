@@ -1,0 +1,8 @@
+{
+ "_": "К какому аппарату подходит дополнение. Чего нет в списке (манжеты), показывается при любом выборе.",
+ "devices": {
+  "vitafon-5": ["matrac-orpo", "polumatrac-orpo", "blok-upravleniya-vitafon-5", "korset-i-blok-vitafon-5", "vibrofony-v1", "vibrofony-v2", "vibrofony-v3", "vibrofony-v1-v1", "vibrofony-v2-v2", "razvetvitel-dlya-vibrofonov", "blok-pitaniya-dlya-vitafon-5"],
+  "vitafon-2": ["vibroakusticheskij-matrac-dlya-vitafon-2", "sdvoennye-vibrofony", "odinochnyj-vibrofon-s-povyshennoj-amplitudoj-mikrovibracii", "termofon"],
+  "vitafon-t": ["sumka-dlya-hraneniya-apparata-vitafon-t", "blok-pitaniya-dlya-vitafon-t"]
+ }
+}

@@ -5,7 +5,7 @@
   "name": "Дополнения к медицинским аппаратам Витафон",
   "href": "{{B}}/tovary_zdorovia/dopolnenia_vitafon"
  },
- "rating_html": "<div aria-label=\"У товара пока нет оценок\" class=\"imm-product__stars imm-product__stars--empty\">\n<span>Пока нет оценок</span>\n</div>",
+ "rating_html": "<div role=\"img\" aria-label=\"У товара пока нет оценок\" class=\"imm-product__stars imm-product__stars--empty\">\n<i aria-hidden=\"true\" class=\"fa-solid fa-star\"></i>\n</div>",
  "options_html": "<div class=\"imm-product__options\">\n<h2 class=\"imm-product__options-title\">Доступные варианты</h2>\n<div class=\"imm-product__option required\">\n<label for=\"input-option-237\">Размер</label>\n<select class=\"imm-product__select\" id=\"input-option-237\" name=\"option[237]\">\n<option value=\"\">Выберите вариант</option>\n<option value=\"47\">M</option>\n<option value=\"48\">L</option>\n<option value=\"49\">XL</option>\n</select>\n<div class=\"imm-product__error\" id=\"error-option-237\"></div>\n</div>\n</div>",
  "market_reviews": "",
  "reviews_link": "0 отзывов",
