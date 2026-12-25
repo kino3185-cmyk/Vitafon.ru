@@ -1,6 +1,6 @@
 <script src="<?= B ?>/catalog/view/javascript/jquery/jquery-3.7.1.min.js" type="text/javascript"></script>
 <link href="<?= B ?>/catalog/view/stylesheet/bootstrap.css" rel="stylesheet" type="text/css"/>
-<link href="<?= B ?>/catalog/view/stylesheet/fonts/fontawesome/css/all.min.css" rel="stylesheet" type="text/css"/>
+<link href="<?= B ?>/catalog/view/stylesheet/fonts/imm-icons.css" rel="stylesheet" type="text/css"/>
 <link href="<?= B ?>/catalog/view/stylesheet/fonts/imm-fonts.css" rel="stylesheet"/>
 <link href="<?= B ?>/catalog/view/stylesheet/stylesheet.css" rel="stylesheet" type="text/css"/>
 <link href="<?= B ?>/catalog/view/theme/moneymaker/stylesheet/moneymaker.css" rel="stylesheet"/>
