@@ -4,6 +4,15 @@ AddDefaultCharset UTF-8
 DirectoryIndex index.php
 Options -Indexes
 
+# те же заголовки, что отдавал старый сайт. frame-ancestors нужен для /mango.html:
+# магазин vitafon-market.ru открывает его у себя, чтобы считать звонки Манго
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set Content-Security-Policy "frame-ancestors 'self' https://vitafon-market.ru https://www.vitafon-market.ru"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+</IfModule>
+
 <IfModule mod_rewrite.c>
 RewriteEngine On
 # проверочные файлы сертификата SSL открываются без условий
