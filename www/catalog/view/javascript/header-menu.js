@@ -140,10 +140,10 @@
 
     /** Телефон: открыт один список, нажатый подраздел остается на месте под пальцем. */
     function toggle(item) {
-      var panel = menu.closest('.mmr-mega-panel');
       var before = item.link.getBoundingClientRect().top;
       select(current === item ? null : item);
-      if (panel) panel.scrollTop += item.link.getBoundingClientRect().top - before;
+      var drawer = menu.closest('.navbar-nav');
+      if (drawer) drawer.scrollTop += item.link.getBoundingClientRect().top - before;
     }
 
     function fill(data) {

@@ -9,6 +9,10 @@
   if (!lines.length) return;
 
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  // Телефон и планшет: волны стоят на месте. Перерисовка десятков линий 30 раз в секунду
+  // забивала Safari на iPhone, и меню не успевало раскрыться (клиент, 25.12.2026).
+  var touch = window.matchMedia('(max-width: 1023px), (hover: none)');
+  function still() { return reduced.matches || touch.matches; }
   var visible = true;
   var frame = 0;
   var last = 0;
@@ -31,8 +35,8 @@
   }
 
   function draw() {
-    var t = reduced.matches ? 0 : time;
-    var interaction = reduced.matches ? 0 : current.strength;
+    var t = still() ? 0 : time;
+    var interaction = still() ? 0 : current.strength;
     var front = [];
     var back = [];
     var samples = [];
@@ -79,7 +83,7 @@
   }
 
   function tick(timestamp) {
-    if (!visible || document.hidden || reduced.matches) { stop(); return; }
+    if (!visible || document.hidden || still()) { stop(); return; }
     if (!last) last = timestamp;
     var dt = (timestamp - last) / 1000;
     if (dt >= 1 / 30) {
@@ -93,11 +97,11 @@
   }
 
   function start() {
-    if (!frame && visible && !document.hidden && !reduced.matches) frame = window.requestAnimationFrame(tick);
+    if (!frame && visible && !document.hidden && !still()) frame = window.requestAnimationFrame(tick);
   }
 
   hero.addEventListener('pointermove', function (event) {
-    if (reduced.matches || event.pointerType === 'touch') return;
+    if (still() || event.pointerType === 'touch') return;
     var bounds = art.getBoundingClientRect();
     target.x = Math.max(0, Math.min(1, (event.clientX - bounds.left) / bounds.width));
     target.y = Math.max(0, Math.min(1, (event.clientY - bounds.top) / bounds.height));
@@ -116,10 +120,11 @@
   });
   function onMotionChange() {
     stop();
-    if (reduced.matches) draw(); else start();
+    if (still()) draw(); else start();
   }
   if (reduced.addEventListener) reduced.addEventListener('change', onMotionChange);
   else if (reduced.addListener) reduced.addListener(onMotionChange);
+  if (touch.addEventListener) touch.addEventListener('change', onMotionChange);
   draw();
   start();
 })();

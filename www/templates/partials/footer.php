@@ -552,27 +552,6 @@ document.addEventListener('DOMContentLoaded', function () {
     if (!isDesktopNav() && activeDropdown) closeActiveDropdown();
   });
 
-  // ── Mobile: expand the selected section directly below its navigation
-  // item. Tapping the same control again collapses it with the same motion.
-  document.querySelectorAll('.mmr-mega-toggle').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      if (isDesktopNav()) return;
-      const dropdown = btn.closest('li.dropdown');
-      const panel = dropdown ? dropdown.querySelector(':scope > .dropdown-menu') : null;
-      if (!panel) return;
-      const wasOpen = panel.classList.contains('show');
-      menuBar?.classList.remove('mmr-nav-hidden');
-      setMobileNavTop();
-      closeAllMobilePanels();
-      if (!wasOpen) {
-        window.requestAnimationFrame(function () {
-          panel.classList.add('show');
-          btn.setAttribute('aria-expanded', 'true');
-          btn.classList.add('is-open');
-          panel.scrollTop = 0;
-        });
-      }
-    });
-  });
+  // Телефон: разделы меню раскрывает скрипт в header.php, он работает сразу, до загрузки страницы.
 });
 </script>

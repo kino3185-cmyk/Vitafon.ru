@@ -174,3 +174,16 @@ html body #product-category .imm-store-quiz__link:is(:link, :visited) { border-c
 @media (max-width: 767px) {
   html body #cms-blog .imm-article-reading-layout .imm-article-hero.imm-article-hero--minimal > .imm-article-meta.imm-article-meta { margin-top: 20px !important; }
 }
+
+/* меню на телефоне: раздел раскрывается сразу, без анимации высоты и второй прокрутки внутри */
+@media (max-width: 1439px) {
+  html body #menu#menu.navbar .navbar-nav > li.dropdown > .dropdown-menu.mmr-mega-panel:not(.show) { display: none !important; }
+  html body #menu#menu.navbar .navbar-nav > li.dropdown > .dropdown-menu.mmr-mega-panel.show {
+    display: block !important;
+    max-height: none !important;
+    overflow: visible !important;
+    clip-path: none !important;
+    transition: none !important;
+  }
+  html body #menu#menu .navbar-nav { -webkit-overflow-scrolling: auto; overscroll-behavior: contain; }
+}

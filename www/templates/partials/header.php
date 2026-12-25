@@ -234,10 +234,38 @@
       if (menu) menu.classList.remove('mmr-nav-hidden');
       var header = document.querySelector('.header-container');
       if (header) {
-        window.requestAnimationFrame(function () {
-          document.documentElement.style.setProperty('--imm-mobile-nav-top', Math.round(header.getBoundingClientRect().height || header.offsetHeight || 76) + 'px');
-        });
+        document.documentElement.style.setProperty('--imm-mobile-nav-top', Math.round(header.getBoundingClientRect().height || header.offsetHeight || 76) + 'px');
       }
+      if (!open) closeSections();
+    });
+
+    // Разделы меню на телефоне. Скрипт стоит здесь, а не в подвале: на слабом интернете
+    // стрелки должны работать сразу, не дожидаясь остальных файлов страницы.
+    function closeSections() {
+      nav.querySelectorAll('.mmr-mega-panel.show').forEach(function (panel) {
+        panel.classList.remove('show');
+        var button = panel.parentNode.querySelector('.mmr-mega-toggle');
+        if (!button) return;
+        button.classList.remove('is-open');
+        button.setAttribute('aria-expanded', 'false');
+      });
+    }
+    nav.addEventListener('click', function (event) {
+      var button = event.target.closest('.mmr-mega-toggle');
+      if (!button || window.innerWidth >= 1440) return;
+      event.preventDefault();
+      var panel = button.closest('li.dropdown').querySelector('.mmr-mega-panel');
+      if (!panel) return;
+      var wasOpen = panel.classList.contains('show');
+      var before = button.getBoundingClientRect().top;
+      closeSections();
+      if (!wasOpen) {
+        panel.classList.add('show');
+        button.classList.add('is-open');
+        button.setAttribute('aria-expanded', 'true');
+      }
+      // нажатая стрелка остается под пальцем, даже если выше закрылся длинный раздел
+      nav.scrollTop += button.getBoundingClientRect().top - before;
     });
   })();
   </script>
