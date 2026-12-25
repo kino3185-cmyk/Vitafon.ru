@@ -187,3 +187,61 @@ html body #product-category .imm-store-quiz__link:is(:link, :visited) { border-c
   }
   html body #menu#menu .navbar-nav { -webkit-overflow-scrolling: auto; overscroll-behavior: contain; }
 }
+
+/* ---- замечания Данила от 25.12, 15:04 ---- */
+/* ширина страницы была жестко 1366px: с полосой прокрутки страница ездила вбок */
+.content-container { max-width: 100%; }
+
+/* открытое меню на телефоне не сдвигает страницу вверх */
+body.mmr-nav-drawer-open { padding-top: var(--imm-nav-gap, 0px); }
+
+/* увеличенное фото товара выше шапки */
+.mfp-bg { z-index: 11000; }
+.mfp-wrap { z-index: 11001; touch-action: pan-y pinch-zoom; }
+.mfp-counter { font: 500 14px/1.3 TildaSans, "Tilda Sans", Arial, sans-serif; color: #fff; }
+
+/* товар добавляется: кнопка заметно ждет */
+#product-info .imm-product-purchase__controls[aria-busy=true] .imm-commerce-button { cursor: progress; }
+
+/* кнопки теста подбора и окна рассылки в общем стиле */
+.imm-quiz-page .imm-quiz-btn,
+.imm-quiz-page .imm-quiz-result a.imm-quiz-btn,
+html[data-theme="dark"] .imm-quiz-page .imm-quiz-btn,
+html[data-theme="dark"] .imm-quiz-page .imm-quiz-result a.imm-quiz-btn {
+  height: auto;
+  min-height: 48px;
+  padding: 12px 28px;
+  border: 1px solid var(--imm-btn-line);
+  border-radius: var(--imm-btn-radius);
+  background: transparent;
+  color: var(--imm-brand-blue) !important;
+  letter-spacing: .04em;
+}
+.imm-quiz-page .imm-quiz-btn--primary,
+html[data-theme="dark"] .imm-quiz-page .imm-quiz-btn--primary,
+.imm-quiz-page .imm-quiz-btn:is(:hover, :focus-visible),
+.imm-quiz-page .imm-quiz-result a.imm-quiz-btn:is(:hover, :focus-visible),
+html[data-theme="dark"] .imm-quiz-page .imm-quiz-btn:is(:hover, :focus-visible),
+html[data-theme="dark"] .imm-quiz-page .imm-quiz-result a.imm-quiz-btn:is(:hover, :focus-visible) {
+  border-color: var(--imm-btn-fill);
+  background: var(--imm-btn-fill);
+  color: var(--imm-btn-on-fill) !important;
+}
+.imm-quiz-page .imm-quiz-btn--primary:is(:hover, :focus-visible),
+html[data-theme="dark"] .imm-quiz-page .imm-quiz-btn--primary:is(:hover, :focus-visible) { border-color: var(--imm-btn-fill-hover); background: var(--imm-btn-fill-hover); }
+.imm-quiz-page .imm-quiz-btn::after,
+.imm-quiz-page .imm-quiz-result a.imm-quiz-btn::after { display: none; }
+.imm-quiz-page .imm-quiz-btn:focus-visible { outline: 2px solid var(--imm-btn-fill); outline-offset: 3px; }
+
+.imm-newsletter-modal .imm-newsletter-submit,
+html[data-theme="dark"] .imm-newsletter-modal .imm-newsletter-submit {
+  padding: 12px 32px;
+  border-radius: var(--imm-btn-radius);
+  background: var(--imm-btn-fill);
+  color: var(--imm-btn-on-fill);
+  transition: background-color .18s ease;
+}
+.imm-newsletter-modal .imm-newsletter-submit:is(:hover, :focus-visible),
+html[data-theme="dark"] .imm-newsletter-modal .imm-newsletter-submit:is(:hover, :focus-visible) { background: var(--imm-btn-fill-hover); color: var(--imm-btn-on-fill); }
+.imm-newsletter-modal .imm-newsletter-submit:focus-visible { outline: 2px solid var(--imm-btn-fill); outline-offset: 3px; }
+.imm-newsletter-modal .imm-newsletter-submit::after { display: none; }

@@ -226,6 +226,11 @@
       if (window.innerWidth >= 1440) return;
       event.preventDefault();
       event.stopImmediatePropagation();
+      // открытое меню закрепляет шапку, она выпадает из потока: держим ее место, чтобы страница не прыгала
+      var bar = document.querySelector('.header-container');
+      if (bar && !nav.classList.contains('mmr-open')) {
+        document.documentElement.style.setProperty('--imm-nav-gap', (getComputedStyle(bar).position === 'fixed' ? 0 : bar.offsetHeight) + 'px');
+      }
       var open = nav.classList.toggle('mmr-open');
       toggle.classList.toggle('is-open', open);
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');

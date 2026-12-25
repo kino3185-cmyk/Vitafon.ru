@@ -48,7 +48,7 @@
     var rest = list.length - shown;
     if (more) {
       more.hidden = rest <= 0;
-      more.textContent = 'Показать еще' + (rest > 0 ? ' (' + Math.min(rest, PAGE) + ' из ' + rest + ')' : '');
+      more.textContent = 'Показать еще (показаны ' + Math.min(shown, list.length) + ' из ' + list.length + ')';
     }
     if (empty) empty.hidden = list.length > 0;
   }
@@ -67,7 +67,34 @@
     search.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); shown = PAGE; apply(); } });
   }
   if (searchButton) searchButton.addEventListener('click', function () { shown = PAGE; apply(); });
+
+  // Возврат из статьи кнопкой "Назад": список, сортировка, поиск и место на странице как были
+  var KEY = 'imm-blog:' + location.pathname;
+  window.addEventListener('pagehide', function () {
+    try {
+      sessionStorage.setItem(KEY, JSON.stringify({ shown: shown, sort: sort ? sort.value : '', search: search ? search.value : '', y: window.scrollY }));
+    } catch (e) { /* без хранилища список просто откроется с начала */ }
+  });
+  var nav = window.performance && performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+  var saved = null;
+  if (nav && (nav.type === 'back_forward' || nav.type === 'reload')) {
+    try { saved = JSON.parse(sessionStorage.getItem(KEY)); } catch (e) { saved = null; }
+  }
+  if (saved) {
+    shown = Math.max(PAGE, Number(saved.shown) || PAGE);
+    if (sort && saved.sort) sort.value = saved.sort;
+    if (search) search.value = saved.search || '';
+  }
   apply();
+  if (saved && saved.y) {
+    var moved = false;
+    ['wheel', 'touchstart', 'keydown', 'pointerdown'].forEach(function (type) {
+      window.addEventListener(type, function () { moved = true; }, { once: true, passive: true });
+    });
+    var restore = function () { if (!moved) window.scrollTo({ top: saved.y, behavior: 'instant' }); };
+    restore();
+    window.addEventListener('load', function () { restore(); setTimeout(restore, 60); });
+  }
 })();
 
 /**

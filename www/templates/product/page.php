@@ -534,7 +534,27 @@ $(document).ready(function() {
     $('.magnific-popup').magnificPopup({
         type: 'image',
         delegate: 'a',
-        gallery: { enabled: true }
+        tClose: 'Закрыть (Esc)',
+        tLoading: 'Загружаем фото',
+        image: { tError: 'Фото не загрузилось' },
+        gallery: { enabled: true, tPrev: 'Предыдущее фото', tNext: 'Следующее фото', tCounter: '%curr% из %total%' },
+        callbacks: {
+            open: function () {
+                // телефон: фото листаются пальцем
+                var popup = this, start = null;
+                popup.wrap.on('touchstart.immSwipe', function (event) {
+                    var t = event.originalEvent.touches;
+                    start = t.length === 1 ? { x: t[0].clientX, y: t[0].clientY } : null;
+                }).on('touchend.immSwipe', function (event) {
+                    if (!start) return;
+                    var t = event.originalEvent.changedTouches[0], dx = t.clientX - start.x, dy = t.clientY - start.y;
+                    start = null;
+                    if (Math.abs(dx) < 45 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+                    if (dx < 0) popup.next(); else popup.prev();
+                });
+            },
+            close: function () { if (this.wrap) this.wrap.off('.immSwipe'); }
+        }
     });
 });
 //--></script>

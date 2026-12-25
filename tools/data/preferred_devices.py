@@ -1,4 +1,5 @@
-"""Метка "Предпочтителен" в фильтре каталога: список клиента от 24.12.2026 (вопрос 11 в документе с ответами).
+"""Метка "Предпочтителен" в фильтре каталога: список клиента от 24.12.2026 (вопрос 11 в документе с ответами)
+и поправки Данила от 25.12.2026 (аллергия, пролежни, радикулит, гепатит, ДЦП).
 
 Запуск из корня проекта: python -X utf8 tools/data/preferred_devices.py
 Запускать после build_apparaty_filter.py: он собирает связь аппаратов с заболеваниями
@@ -18,7 +19,12 @@ EXTRA = [
     (["boleznennye-menstruacii", "narushenie-cikla", "seroznyj-mastit", "laktostaz", "laktaciya", "besplodie-u-zhenshchin"], [V5F]),
     (["adenoma-prostaty", "prostatit", "potenciya", "prezhdevremennaya-eyakulyaciya", "besplodie-u-muzhchin"], [V5F]),
     (["nederzhanie-mochi", "enurez", "gastrit"], [V5F]),
-    (["cistit", "saharnyj-diabet", "limfostaz", "diabeticheskaya-angiopatiya", "gepatit", "otit"], [IK, V2, V5F]),
+    (["cistit", "saharnyj-diabet", "limfostaz", "diabeticheskaya-angiopatiya", "otit"], [IK, V2, V5F]),
+    (["gepatit"], [IK, V2]),
+    (["allergiya"], [V5F]),
+    (["prolezhni"], [V2F]),
+    (["radikulit"], [V5F, V2F, "vitafon-5-gryzha", "vitafon-5-bazovyj-matrac-orpo"]),
+    (["dcp"], [V5F, V2F]),
     (["gajmorit", "rinit", "frontit", "tonzillit", "bronhit", "traheit"], [IK, V2]),
 ]
 
@@ -31,6 +37,17 @@ lor = next(g for g in data["groups"] if g["title"] == "Простуда, ОРВ�
 if not any(i["id"] == "frontit" for i in lor):
     at = next(n for n, i in enumerate(lor) if i["id"] == "gajmorit")
     lor.insert(at + 1, {"id": "frontit", "label": "Фронтит", "devices": list(lor[at]["devices"])})
+
+# радикулит отдельным пунктом: у него свой предпочтительный аппарат, показываем те же аппараты, что при остеохондрозе
+spine = next(g for g in data["groups"] if g["title"] == "Позвоночник и суставы")["items"]
+if not any(i["id"] == "radikulit" for i in spine):
+    at = next(n for n, i in enumerate(spine) if i["id"] == "osteohondroz")
+    spine[at]["label"] = "Остеохондроз"
+    spine.insert(at + 1, {"id": "radikulit", "label": "Радикулит", "devices": list(spine[at]["devices"])})
+# ДЦП в описаниях товаров нет, поэтому только аппараты из списка Данила
+other = next(g for g in data["groups"] if g["title"] == "Другие заболевания")["items"]
+if not any(i["id"] == "dcp" for i in other):
+    other.append({"id": "dcp", "label": "ДЦП", "devices": []})
 
 extra = {}
 for ids, slugs in EXTRA:

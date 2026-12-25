@@ -10,6 +10,16 @@
       document.querySelectorAll('[data-imm-cart-count]').forEach(el => { el.textContent = json.count; el.hidden = !json.count; });
     } catch (_) { /* The basket remains accessible even when a badge refresh fails. */ }
   }
+  // Медленный интернет: "В корзину" нажали раньше, чем страница догрузилась. Нажатие запоминаем
+  // и выполняем, как только кнопка готова (замечание Данила от 25.12).
+  let purchaseReady = false, earlyAdd = false;
+  document.addEventListener('click', function (event) {
+    if (purchaseReady) return;
+    const early = event.target.closest && event.target.closest('[data-imm-add-to-cart]');
+    if (!early) return;
+    earlyAdd = true;
+    early.querySelector('[data-imm-purchase-label]').textContent = language() === 'en-gb' ? 'Adding…' : 'Добавляем…';
+  }, true);
   document.addEventListener('DOMContentLoaded', function () {
     if (/(?:^|; )imm_cart=1/.test(document.cookie)) refreshCount();
     function updateStepper(stepper) {
@@ -212,7 +222,7 @@
       const stepper = quantity.closest('[data-imm-stepper]');
       const label = button.querySelector('[data-imm-purchase-label]');
       const english = language() === 'en-gb';
-      let cartKey = 0, savedQuantity = 0, busy = false;
+      let cartKey = 0, savedQuantity = 0, busy = false, selectionCheck = 0;
       const minimum = Math.max(1, Number(quantity.min) || 1);
       quantity.dataset.immPurchaseMinimum = String(minimum);
       quantity.required = true;
@@ -252,6 +262,7 @@
         updatePurchaseControls();
       }
       function lock() {
+        selectionCheck++; // ответ начатой раньше проверки уже не нужен
         busy = true; controls.setAttribute('aria-busy','true');
         const states = [...form.querySelectorAll('input,button,select,textarea')].map(el => [el,el.disabled]);
         states.forEach(([el]) => el.disabled = true);
@@ -259,11 +270,14 @@
       }
       async function syncSelection() {
         if (busy) return;
+        // Кнопку и выбор размера не блокируем: добавление само еще раз сверяется с корзиной
+        const check = ++selectionCheck;
         const body = new URLSearchParams(new FormData(form));
-        const unlock = lock();
-        try { applyState((await request(button.dataset.stateUrl, body)).cart); }
+        try {
+          const cart = (await request(button.dataset.stateUrl, body)).cart;
+          if (check === selectionCheck && !busy) applyState(cart);
+        }
         catch (_) { /* Keep the last known state; the add action rechecks it before writing. */ }
-        finally { unlock(); }
       }
       async function updateQuantity() {
         if (busy || !cartKey) return;
@@ -296,7 +310,9 @@
           updateQuantity();
         }
         else if (event.target.name && (event.target.name.startsWith('option[') || event.target.name === 'subscription_plan_id')) {
-          feedback.textContent = ''; syncSelection();
+          feedback.textContent = '';
+          if (cartKey) applyState(null); // другой вариант: пока сервер не ответил, это новый товар
+          syncSelection();
         }
       });
       button.addEventListener('click', async function () {
@@ -312,6 +328,7 @@
         const body = new URLSearchParams(new FormData(form));
         const unlock = lock();
         feedback.textContent = '';
+        label.textContent = english ? 'Adding…' : 'Добавляем…';
         form.querySelectorAll('.imm-product__error').forEach(el => { el.textContent = ''; });
         try {
           const current = (await request(button.dataset.stateUrl, body)).cart;
@@ -331,13 +348,18 @@
           await refreshCount();
         } catch (_) {
           feedback.textContent = english ? 'Could not add the item. Please try again.' : 'Не удалось добавить товар. Попробуйте ещё раз.';
-        } finally { unlock(); }
+        } finally {
+          label.textContent = cartKey ? button.dataset.cartLabel : button.dataset.addLabel;
+          unlock();
+        }
       });
       form.addEventListener('submit', function (event) { event.preventDefault(); button.click(); });
       window.addEventListener('pageshow', syncSelection);
       window.addEventListener('focus', syncSelection);
       document.addEventListener('visibilitychange', function () { if (!document.hidden) syncSelection(); });
-      syncSelection();
+      purchaseReady = true;
+      if (earlyAdd) { label.textContent = button.dataset.addLabel; button.click(); }
+      else syncSelection();
     }
     if (window.jQuery) {
       let countTimer;

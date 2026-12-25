@@ -131,7 +131,7 @@
    "items": [
     {
      "id": "osteohondroz",
-     "label": "Остеохондроз, радикулит",
+     "label": "Остеохондроз",
      "devices": [
       "vitafon",
       "vitafon-t",
@@ -164,6 +164,34 @@
        ],
        "text": "лечение распространенного остеохондроза осуществляется с использованием виброакустического матраца, поставляется в расширенной комплектации аппарата либо дополнительно"
       }
+     ]
+    },
+    {
+     "id": "radikulit",
+     "label": "Радикулит",
+     "devices": [
+      "vitafon",
+      "vitafon-t",
+      "vitafon-ik",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-koleno",
+      "vitafon-5-full",
+      "vitafon-2-vibro",
+      "vitafon-2",
+      "vitafon-2-full",
+      "vitafon-5-standart-polumatrac-orpo",
+      "vitafon-5-full-polumatrac-orpo",
+      "vitafon-5-bazovyj-matrac-orpo",
+      "vitafon-5-rasshir-matrac-orpo"
+     ],
+     "best": [
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-gryzha",
+      "vitafon-5-full",
+      "vitafon-2-full",
+      "vitafon-5-bazovyj-matrac-orpo"
      ]
     },
     {
@@ -1702,7 +1730,6 @@
       "vitafon-t",
       "vitafon-ik",
       "vitafon-5",
-      "vitafon-5-full",
       "vitafon-2"
      ]
     },
@@ -1726,7 +1753,8 @@
      ],
      "best": [
       "vitafon-t",
-      "vitafon-5"
+      "vitafon-5",
+      "vitafon-5-full"
      ]
     },
     {
@@ -1748,7 +1776,8 @@
      ],
      "best": [
       "vitafon-t",
-      "vitafon-5"
+      "vitafon-5",
+      "vitafon-2-full"
      ],
      "remarks": [
       {
@@ -1758,6 +1787,22 @@
        ],
        "text": "лечение с использованием виброакустического матраца, поставляется в расширенной комплектации аппарата либо дополнительно"
       }
+     ]
+    },
+    {
+     "id": "dcp",
+     "label": "ДЦП",
+     "devices": [
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-full",
+      "vitafon-2-full"
+     ],
+     "best": [
+      "vitafon-t",
+      "vitafon-5",
+      "vitafon-5-full",
+      "vitafon-2-full"
      ]
     }
    ]
