@@ -634,29 +634,50 @@ function shop_order_request($id, $items, $contact, $ajax)
     $ajax ? shop_json(array('redirect' => $done, 'order' => $id, 'total' => $total)) : redirect($done, 302);
 }
 
-/** Уведомление Ozon об оплате: проверка подписи, затем статус спрашиваем у Ozon сами. */
+/**
+ * Уведомление Ozon об оплате. Это только сигнал: самому сообщению не верим, статус заказа всегда
+ * спрашиваем у Ozon подписанным запросом. 28.12.2026 Ozon прислал уведомление о настоящей оплате
+ * в незнакомом виде, и сайт его отклонил, поэтому без верной подписи ищем в нем номер заказа.
+ */
 function shop_ozon_callback()
 {
-    $n = json_decode((string) file_get_contents('php://input'), true);
-    if (!is_array($n) || empty($n['requestSign']) || !shop_config('ozon_notification_secret_key')) {
+    $raw = preg_replace('/^\xEF\xBB\xBF/', '', (string) file_get_contents('php://input', false, null, 0, 65536));
+    $n = json_decode($raw, true);
+    if (!is_array($n)) {
+        $n = $_POST;
+    }
+    $values = $names = array();
+    array_walk_recursive($n, function ($value, $name) use (&$values, &$names) {
+        $names[] = preg_replace('/\W/', '', (string) $name);
+        if (is_scalar($value)) {
+            $values[] = (string) $value;
+        }
+    });
+    if (!$values) {
         http_response_code(400);
         exit('Bad request');
     }
-    $fields = array('orderID', 'transactionID', 'extOrderID', 'amount', 'currencyCode');
-    $parts = array(shop_config('ozon_access_key'));
-    foreach ($fields as $f) {
-        $parts[] = isset($n[$f]) && is_scalar($n[$f]) ? (string) $n[$f] : '';
+    $signed = !empty($n['requestSign']) && shop_ozon_signature_ok($n);
+    $order = null;
+    foreach ($values as $value) {
+        if (preg_match('/^\d{14}$/', $value) && ($order = shop_order_load($value))) {
+            break;
+        }
     }
-    $parts[] = shop_config('ozon_notification_secret_key');
-    if (!hash_equals(hash('sha256', implode('|', $parts)), (string) $n['requestSign'])) {
-        shop_log('callback: bad signature');
-        http_response_code(403);
-        exit('Bad signature');
-    }
-    $order = shop_order_load(isset($n['extOrderID']) ? $n['extOrderID'] : '');
-    if (!$order || $order['ozon_id'] !== (string) $n['orderID']) {
+    if (!$order || ($signed && !in_array((string) $order['ozon_id'], $values, true))) {
         http_response_code(404);
         exit('Order not found');
+    }
+    if (!$signed) {
+        // Пишем только названия полей, без значений: по ним видно, какой вид прислал Ozon.
+        shop_log('callback: без верной подписи, заказ ' . $order['id'] . ', поля: ' . substr(implode(',', array_slice(array_unique($names), 0, 30)), 0, 400));
+        $asked = shop_order_lock_file($order['id'], 'asked');
+        clearstatcache();
+        if (is_file($asked) && time() - filemtime($asked) < 5) {
+            http_response_code(429);
+            exit('Too many requests');
+        }
+        touch($asked);
     }
     $status = shop_ozon_status($order);
     if ($status === '') {
@@ -667,7 +688,49 @@ function shop_ozon_callback()
     exit('OK');
 }
 
+/** Подпись уведомления: accessKey|orderID|transactionID|extOrderID|amount|currencyCode|ключ уведомлений. */
+function shop_ozon_signature_ok(array $n)
+{
+    $secret = shop_config('ozon_notification_secret_key');
+    if (!$secret || !is_string($n['requestSign'])) {
+        return false;
+    }
+    $parts = array(shop_config('ozon_access_key'));
+    foreach (array('orderID', 'transactionID', 'extOrderID', 'amount', 'currencyCode') as $f) {
+        $parts[] = isset($n[$f]) && is_scalar($n[$f]) ? (string) $n[$f] : '';
+    }
+    $parts[] = $secret;
+    return hash_equals(hash('sha256', implode('|', $parts)), $n['requestSign']);
+}
+
+function shop_order_lock_file($id, $kind)
+{
+    $dir = ROOT . '/storage/rate';
+    if (!is_dir($dir)) {
+        mkdir($dir, 0750, true);
+    }
+    return $dir . '/order-' . preg_replace('/\D/', '', $id) . '.' . $kind;
+}
+
+/**
+ * Новый статус заказа: запись, письмо, цель. Уведомление Ozon и возврат покупателя приходят в одну
+ * секунду, поэтому по очереди и со свежей копией заказа: письмо и цель уходят один раз.
+ */
 function shop_order_update($order, $status)
+{
+    $lock = fopen(shop_order_lock_file($order['id'], 'lock'), 'c');
+    if ($lock) {
+        flock($lock, LOCK_EX);
+    }
+    $order = shop_order_update_locked(shop_order_load($order['id']) ?: $order, $status);
+    if ($lock) {
+        flock($lock, LOCK_UN);
+        fclose($lock);
+    }
+    return $order;
+}
+
+function shop_order_update_locked($order, $status)
 {
     if ($order['status'] === $status) {
         return $order;
