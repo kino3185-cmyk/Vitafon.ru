@@ -275,6 +275,7 @@ function load_page($path, $page_no)
             return hidden_target($card['href']) === null;
         }));
         $page['mtime'] = max($page['mtime'], filemtime(ROOT . '/content/products/' . (int) $page['product'] . '.json'));
+        $page['mtime'] = max($page['mtime'], (int) @filemtime(ROOT . '/config/secrets.php')); // включение оплаты меняет подписи
         $page['template'] = 'product/page';
         $page['vars'] = array(
             'p' => $p,
@@ -293,6 +294,12 @@ function load_page($path, $page_no)
         $page['main'] = preg_replace_callback('/\{\{part:([a-z0-9\/-]+)\}\}\n?/', function ($m) {
             return file_get_contents(ROOT . '/templates/parts/' . $m[1] . '.html');
         }, $page['main']);
+        if ($path === '/purchase-terms' && !shop_pay_online()) {
+            $page['main'] = str_replace('<h2>Доставка и оплата</h2>', '<h2>Доставка и оплата</h2><p>Сейчас оплата на сайте не подключена. Заказ из корзины подтверждает оператор: он звонит покупателю и согласует доставку и способ оплаты. Условия об оплате на странице Ozon начнут действовать, когда она появится.</p>', $page['main']);
+        }
+        if ($path === '/purchase-terms') {
+            $page['mtime'] = max($page['mtime'], (int) @filemtime(ROOT . '/config/secrets.php'));
+        }
         if (strpos($page['main'], '{{yandex-rating}}') !== false) {
             // значок рейтинга из Яндекс Карт (п. 81)
             $page['main'] = str_replace('{{yandex-rating}}', yandex_rating_badge(), $page['main']);

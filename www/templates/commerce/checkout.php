@@ -20,11 +20,13 @@ $star = '<span class="imm-co-req" aria-hidden="true">*</span>';
     <div class="imm-co-head"><h1>Оформление заказа</h1></div>
     <ol class="imm-co-steps" aria-label="Шаги оформления">
       <li class="is-current" aria-current="step"><span class="imm-co-steps__num">1</span><span>Контакты</span></li>
-      <li><span class="imm-co-steps__num">2</span><span><?= $gaps ? 'Оплата на Ozon' : 'Пункт выдачи и оплата на Ozon' ?></span></li>
+      <li><span class="imm-co-steps__num">2</span><span><?= !shop_pay_online() ? 'Звонок оператора' : ($gaps ? 'Оплата на Ozon' : 'Пункт выдачи и оплата на Ozon') ?></span></li>
     </ol>
     <div class="imm-co-layout">
       <div class="imm-co-main">
-<?php if (!$gaps): ?>
+<?php if (!shop_pay_online()): ?>
+        <div class="imm-co-note imm-co-note--ok" role="status"><?= co_icon('phone', 22) ?><div><p class="imm-co-note__title">Заказ подтвердит оператор</p><p>Оставьте контакты, оператор позвонит вам и согласует доставку и оплату.</p></div></div>
+<?php elseif (!$gaps): ?>
         <div class="imm-co-note imm-co-note--ok" role="status"><?= co_icon('check', 22) ?><div><p class="imm-co-note__title">Доставка Ozon доступна для всего заказа</p><p>Пункт выдачи выберете на странице оплаты, там же увидите стоимость доставки.</p></div></div>
 <?php else: ?>
         <div class="imm-co-note imm-co-note--warn" role="alert"><?= co_icon('alert', 22) ?><div>
@@ -51,7 +53,7 @@ $star = '<span class="imm-co-req" aria-hidden="true">*</span>';
   </div>
   <p class="imm-co-error" data-imm-error="warning" role="alert"></p>
   <div class="imm-co-status"><span class="imm-contact-status" data-imm-contact-status role="status" aria-live="polite"></span><button class="imm-co-retry" type="button" data-imm-contact-retry hidden>Повторить проверку</button></div>
-  <noscript><p class="imm-co-muted">Включите JavaScript для проверки контактов и перехода к доставке и оплате.</p></noscript>
+  <noscript><p class="imm-co-muted">Включите JavaScript для проверки контактов и отправки заказа.</p></noscript>
 </form>
         </section>
       </div>

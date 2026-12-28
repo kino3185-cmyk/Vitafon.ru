@@ -7,6 +7,11 @@ if ($message !== '') {
     $state = 'fail';
     $title = 'Не получилось';
     $text = $message;
+} elseif ($order && $order['status'] === 'REQUEST') {
+    $state = 'ok';
+    $title = 'Спасибо, заказ принят';
+    $number = $order['id'];
+    $text = 'Оператор позвонит вам, подтвердит заказ и согласует доставку и оплату.';
 } elseif ($paid) {
     $state = 'ok';
     $title = 'Спасибо, заказ оплачен';

@@ -396,6 +396,15 @@ function shop_contact_save()
 
 /* ---------- Заказ и Ozon Pay ---------- */
 
+/**
+ * Работает ли оплата на сайте. Пока рабочего ключа Ozon нет, в config/secrets.php стоит
+ * 'ozon_off' => true: заказ из корзины уходит оператору заявкой, об оплате договариваются по телефону.
+ */
+function shop_pay_online()
+{
+    return shop_config('ozon_access_key') && !shop_config('ozon_off');
+}
+
 /** Позиции корзины, которые Ozon доставить не может (нет SKU в content/ozon-sku.json), п. 30. */
 function shop_delivery_gaps($items)
 {
@@ -446,7 +455,7 @@ function shop_ozon_skus()
 /** Подпись к доставке на странице товара: что везет Ozon, а по какому размеру доставку согласуют. */
 function shop_ozon_text($p)
 {
-    if (!shop_ozon_sku($p['id'])) {
+    if (!shop_pay_online() || !shop_ozon_sku($p['id'])) {
         return 'Способ доставки подтвердит оператор';
     }
     $skus = shop_ozon_skus();
@@ -525,13 +534,12 @@ function shop_pay()
         $ajax ? shop_json(array('redirect' => $back)) : redirect($back, 302);
         return;
     }
-    if (!shop_config('ozon_access_key')) {
-        $text = 'Оплата на сайте пока не подключена. Заказ не создан.';
-        $ajax ? shop_json(array('error' => $text)) : shop_result_page(false, $text);
-        return;
-    }
     $contact = shop_contact();
     $id = date('ymdHis') . random_int(10, 99);
+    if (!shop_pay_online()) {
+        shop_order_request($id, $items, $contact, $ajax);
+        return;
+    }
     $base = (shop_https() ? 'https://' : 'http://') . $_SERVER['HTTP_HOST'] . B;
     $delivery = true;
     $ozon_items = array();
@@ -599,6 +607,31 @@ function shop_pay()
     $_SESSION['contact_ok'] = false;
     shop_cart_flag();
     $ajax ? shop_json(array('redirect' => $link, 'order' => $id, 'total' => $total)) : redirect($link, 302);
+}
+
+/** Заказ без оплаты на сайте: сохраняется и уходит оператору, он звонит покупателю. */
+function shop_order_request($id, $items, $contact, $ajax)
+{
+    if (!shop_lead_rate_ok()) {
+        $text = 'Слишком много заказов подряд. Попробуйте через 10 минут или позвоните нам.';
+        $ajax ? shop_json(array('error' => $text)) : shop_result_page(false, $text);
+        return;
+    }
+    $total = shop_total($items);
+    $order = array(
+        'id' => $id, 'ozon_id' => '', 'created' => date('c'), 'status' => 'REQUEST',
+        'delivery_ozon' => false, 'contact' => $contact, 'items' => $items, 'total' => $total, 'pay_link' => '',
+        'utm' => shop_utm(), 'consent' => isset($_SESSION['consent']) ? $_SESSION['consent'] : null,
+        'ym_client' => shop_metrika_client(),
+    );
+    shop_order_save($order);
+    $_SESSION['orders'][] = $id;
+    shop_notify($order, 'Новый заказ ' . $id . ' на ' . shop_money($total) . ', позвоните покупателю');
+    $_SESSION['cart'] = array();
+    $_SESSION['contact_ok'] = false;
+    shop_cart_flag();
+    $done = B . '/?route=checkout/success&order=' . $id;
+    $ajax ? shop_json(array('redirect' => $done, 'order' => $id, 'total' => $total)) : redirect($done, 302);
 }
 
 /** Уведомление Ozon об оплате: проверка подписи, затем статус спрашиваем у Ozon сами. */
@@ -713,8 +746,12 @@ function shop_notify($order, $subject)
         $lines[] = $i['name'] . ($i['options'] ? ' (' . implode(', ', $i['options']) . ')' : '') . ' x ' . $i['quantity'] . ' = ' . shop_money($i['total']);
     }
     $lines[] = 'Итого за товары: ' . shop_money($order['total']);
-    $lines[] = $order['delivery_ozon'] ? 'Доставка: пункт выдачи Ozon, выбирает покупатель при оплате.' : 'Доставка: не через Ozon, нужно связаться с покупателем.';
-    $lines[] = 'Статус в Ozon: ' . $order['status'];
+    if ($order['status'] === 'REQUEST') {
+        $lines[] = 'Заказ не оплачен: оплата на сайте выключена. Позвоните покупателю и согласуйте доставку и способ оплаты.';
+    } else {
+        $lines[] = $order['delivery_ozon'] ? 'Доставка: пункт выдачи Ozon, выбирает покупатель при оплате.' : 'Доставка: не через Ozon, нужно связаться с покупателем.';
+        $lines[] = 'Статус в Ozon: ' . $order['status'];
+    }
     if (!empty($order['utm'])) {
         $lines[] = shop_utm_line($order['utm']);
     }
@@ -1082,7 +1119,7 @@ function shop_result_page($success, $message = '')
 {
     shop_session();
     $order = shop_order_load(isset($_GET['order']) ? $_GET['order'] : '');
-    if ($order && $message === '') {
+    if ($order && $message === '' && $order['ozon_id'] !== '') {
         $status = shop_ozon_status($order);
         if ($status !== '') {
             $order = shop_order_update($order, $status);

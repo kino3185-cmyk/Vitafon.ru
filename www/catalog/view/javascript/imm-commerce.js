@@ -194,7 +194,9 @@
         body.set('ajax', '1');
         submit.disabled = true; pay.setAttribute('aria-busy', 'true');
         hint.setAttribute('role', 'status');
-        hint.textContent = english ? 'Opening the Ozon payment page…' : 'Открываем страницу оплаты Ozon…';
+        // data-imm-request: оплаты на сайте нет, заказ уходит оператору
+        const request = pay.hasAttribute('data-imm-request');
+        hint.textContent = request ? (english ? 'Sending your order…' : 'Отправляем заказ…') : (english ? 'Opening the Ozon payment page…' : 'Открываем страницу оплаты Ozon…');
         try {
           const response = await fetch(pay.action, {method:'POST', credentials:'same-origin', body, cache:'no-store'});
           const json = await response.json();
@@ -204,7 +206,7 @@
             else go();
             return;
           }
-          hint.textContent = json.error || (english ? 'Could not open the payment page.' : 'Не удалось перейти к оплате.');
+          hint.textContent = json.error || (request ? (english ? 'Could not send your order.' : 'Не удалось отправить заказ.') : (english ? 'Could not open the payment page.' : 'Не удалось перейти к оплате.'));
         } catch (_) {
           hint.textContent = english ? 'No connection. Please try again.' : 'Нет связи. Проверьте интернет и нажмите еще раз.';
         }
