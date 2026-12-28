@@ -9,8 +9,8 @@
  "options_html": "",
  "market_reviews": "",
  "reviews_link": "0 отзывов",
- "price": "430₽",
- "price_block": "<span class=\"imm-product__price\">430₽</span>",
+ "price": "445₽",
+ "price_block": "<span class=\"imm-product__price\">445₽</span>",
  "intro": "<p>Мини-манжета состоит из двух съемных небольших карманов, в которые вставляются виброфоны, а также элемента, который позволяет зафиксировать карманы. Благодаря такой фиксации виброфоны внутри мини-манжеты располагаются на расстоянии 2 см друг от друга. Съемные карманы можно использовать отдельно от фиксирующего элемента: виброфон в таком кармане можно прик…</p><button class=\"imm-product__read-more\" data-imm-tab=\"tab-description\" type=\"button\">Описание →</button>",
  "gallery": {
   "main": {
@@ -105,7 +105,7 @@
  ],
  "related_title": "С этим товаром также смотрят",
  "modal_image": "{{B}}/image/tovary/mini-manzheta/mini-manzheta-500.webp",
- "modal_price_html": "<p class=\"imm-product-order-dialog__price\">430₽</p>",
+ "modal_price_html": "<p class=\"imm-product-order-dialog__price\">445₽</p>",
  "reviews_pages": {
   "0": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n",
   "3": " <p class=\"imm-product-review-empty\">У этого товара пока нет отзывов — будьте первым.</p>\n"
