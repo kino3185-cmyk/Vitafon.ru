@@ -603,6 +603,7 @@ function shop_pay()
     shop_order_save($order);
     $_SESSION['orders'][] = $id;
     shop_notify($order, 'Новый заказ ' . $id . ' на ' . shop_money($total) . ', ждет оплаты');
+    shop_roistat_order($order);
     $_SESSION['cart'] = array();
     $_SESSION['contact_ok'] = false;
     shop_cart_flag();
@@ -627,6 +628,7 @@ function shop_order_request($id, $items, $contact, $ajax)
     shop_order_save($order);
     $_SESSION['orders'][] = $id;
     shop_notify($order, 'Новый заказ ' . $id . ' на ' . shop_money($total) . ', позвоните покупателю');
+    shop_roistat_order($order);
     $_SESSION['cart'] = array();
     $_SESSION['contact_ok'] = false;
     shop_cart_flag();
@@ -1037,6 +1039,7 @@ function shop_lead_text($field, $max)
 /** Записывает заявку в storage/leads и сообщает менеджеру. false, если записать не удалось. */
 function shop_lead_save($type, $subject, array $lines, $reply = '')
 {
+    $fields = $lines;
     $page = isset($_POST['page_url']) ? mb_substr((string) $_POST['page_url'], 0, 500, 'UTF-8') : '';
     if ($page !== '') {
         $lines[] = 'Страница: ' . $page;
@@ -1060,7 +1063,68 @@ function shop_lead_save($type, $subject, array $lines, $reply = '')
         return false;
     }
     shop_send($subject, $lines, $reply);
+    shop_roistat_lead($type, $fields);
     return true;
+}
+
+/**
+ * Заявка с формы в Roistat, как на старом сайте. Названия форм прежние: по ним в Roistat настроены
+ * отчеты. Подписка, комментарии и отзывы не передаются.
+ */
+function shop_roistat_lead($type, array $fields)
+{
+    $titles = array('callback' => 'Обратный звонок immunitet.org', 'question' => 'Новый вопрос immunitet.org',
+        'product' => 'Заказать у производителя', 'contact' => 'Написать нам immunitet.org', 'choose' => 'Поможем выбрать аппарат immunitet.org');
+    if (!isset($titles[$type])) {
+        return;
+    }
+    $data = array('title' => $titles[$type], 'name' => '', 'phone' => '', 'email' => '', 'comment' => '');
+    $keys = array('Имя' => 'name', 'Телефон' => 'phone', 'Email' => 'email', 'Вопрос' => 'comment', 'Товар' => 'comment');
+    foreach ($fields as $line) {
+        $part = explode(': ', $line, 2);
+        if (count($part) === 2 && isset($keys[$part[0]])) {
+            $data[$keys[$part[0]]] = $part[1];
+        }
+    }
+    shop_roistat_send($data);
+}
+
+/** Заказ из корзины в Roistat: старый сайт их не передавал, включается отдельно (roistat_orders). */
+function shop_roistat_order($order)
+{
+    if (!shop_config('roistat_orders')) {
+        return;
+    }
+    $items = array();
+    foreach ($order['items'] as $i) {
+        $items[] = $i['name'] . ' x ' . $i['quantity'];
+    }
+    $c = $order['contact'];
+    shop_roistat_send(array('title' => 'Заказ из корзины immunitet.org', 'name' => trim($c['firstname'] . ' ' . $c['lastname']),
+        'phone' => $c['telephone'], 'email' => $c['email'], 'comment' => 'Заказ ' . $order['id'] . ' на ' . $order['total'] . ' руб.: ' . implode(', ', $items)));
+}
+
+/**
+ * Только с рабочего сайта и только если в config/secrets.php есть roistat_key. Номер визита есть
+ * лишь у тех, кто принял cookie. Письмо и файл заявки к этому времени уже готовы: сбой Roistat
+ * покупателю не мешает и только попадает в журнал.
+ */
+function shop_roistat_send(array $data)
+{
+    if (!shop_config('roistat_key') || !shop_is_live()) {
+        return;
+    }
+    $visit = isset($_COOKIE['roistat_visit']) ? preg_replace('/\D/', '', (string) $_COOKIE['roistat_visit']) : '';
+    $ch = curl_init(shop_config('roistat_url') ?: 'https://cloud.roistat.com/api/proxy/1.0/leads/add');
+    curl_setopt_array($ch, array(CURLOPT_RETURNTRANSFER => true, CURLOPT_POST => true, CURLOPT_CONNECTTIMEOUT => 3, CURLOPT_TIMEOUT => 5,
+        CURLOPT_POSTFIELDS => http_build_query(array('roistat' => $visit !== '' ? $visit : 'nocookie', 'key' => shop_config('roistat_key')) + $data)));
+    $response = curl_exec($ch);
+    $code = curl_getinfo($ch, CURLINFO_HTTP_CODE);
+    curl_close($ch);
+    $json = json_decode((string) $response, true);
+    if ($code !== 200 || (isset($json['status']) && $json['status'] !== 'success')) {
+        shop_log('roistat: заявка не принята, код ' . $code);
+    }
 }
 
 /**
