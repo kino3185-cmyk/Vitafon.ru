@@ -1140,7 +1140,9 @@ function shop_roistat_send(array $data)
     curl_close($ch);
     $json = json_decode((string) $response, true);
     if ($code !== 200 || (isset($json['status']) && $json['status'] !== 'success')) {
-        shop_log('roistat: заявка не принята, код ' . $code);
+        // причина отказа без данных посетителя: только служебные поля ответа
+        $why = array_intersect_key(is_array($json) ? $json : array(), array_flip(array('status', 'error', 'code')));
+        shop_log('roistat: заявка не принята, код ' . $code . ', ответ: ' . mb_substr((string) json_encode($why, JSON_UNESCAPED_UNICODE), 0, 200, 'UTF-8'));
     }
 }
 
@@ -1151,8 +1153,8 @@ function shop_roistat_send(array $data)
  */
 function shop_consent_record(array $documents)
 {
-    $editions = array('policy' => '25.12.2026', 'order-consent' => '25.12.2026', 'purchase-terms' => '25.12.2026',
-        'soglasie-na-obrabotku-personalnyh-dannyh' => '24.12.2026', 'soglasie-na-rassylku' => '24.12.2026');
+    $editions = array('policy' => '29.12.2026', 'order-consent' => '25.12.2026', 'purchase-terms' => '25.12.2026',
+        'soglasie-na-obrabotku-personalnyh-dannyh' => '29.12.2026', 'soglasie-na-rassylku' => '24.12.2026');
     return array(
         'at' => date('c'),
         'documents' => array_intersect_key($editions, array_flip($documents)),
