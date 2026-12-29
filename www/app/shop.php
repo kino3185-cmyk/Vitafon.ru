@@ -1063,8 +1063,25 @@ function shop_lead_save($type, $subject, array $lines, $reply = '')
         return false;
     }
     shop_send($subject, $lines, $reply);
+    shop_lead_copy($type, $subject, $lines);
     shop_roistat_lead($type, $fields);
     return true;
+}
+
+/**
+ * Копия заявки подрядчику по рекламе (lead_copy_email в config/secrets.php), только с боевого сайта.
+ * Отдельным письмом: сбой копии не мешает письму менеджерам. Заказы, подписка, комментарии и отзывы не копируются.
+ */
+function shop_lead_copy($type, $subject, array $lines)
+{
+    $to = shop_config('lead_copy_email');
+    if (!$to || !shop_is_live() || !in_array($type, array('callback', 'question', 'product', 'contact', 'choose'), true)) {
+        return;
+    }
+    $headers = 'From: =?UTF-8?B?' . base64_encode('Иммунитет.орг') . "?= <noreply@immunitet.org>\r\nContent-Type: text/plain; charset=UTF-8";
+    if (!mail($to, '=?UTF-8?B?' . base64_encode($subject) . '?=', $subject . "\n\n" . implode("\n", $lines), $headers)) {
+        shop_log('lead copy failed: ' . $subject);
+    }
 }
 
 /**
