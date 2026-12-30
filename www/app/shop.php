@@ -1153,8 +1153,8 @@ function shop_roistat_send(array $data)
  */
 function shop_consent_record(array $documents)
 {
-    $editions = array('policy' => '29.12.2026', 'order-consent' => '25.12.2026', 'purchase-terms' => '25.12.2026',
-        'soglasie-na-obrabotku-personalnyh-dannyh' => '29.12.2026', 'soglasie-na-rassylku' => '24.12.2026');
+    $editions = array('policy' => '29.12.2026', 'order-consent' => '30.12.2026', 'purchase-terms' => '25.12.2026',
+        'soglasie-na-obrabotku-personalnyh-dannyh' => '30.12.2026', 'soglasie-na-rassylku' => '24.12.2026');
     return array(
         'at' => date('c'),
         'documents' => array_intersect_key($editions, array_flip($documents)),
