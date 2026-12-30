@@ -821,6 +821,7 @@ function shop_notify($order, $subject)
         $lines[] = shop_utm_line($order['utm']);
     }
     shop_send($subject, $lines, $c['email']);
+    shop_lead_copy($subject, $lines);
 }
 
 /**
@@ -1063,19 +1064,21 @@ function shop_lead_save($type, $subject, array $lines, $reply = '')
         return false;
     }
     shop_send($subject, $lines, $reply);
-    shop_lead_copy($type, $subject, $lines);
+    if (in_array($type, array('callback', 'question', 'product', 'contact', 'choose'), true)) {
+        shop_lead_copy($subject, $lines);
+    }
     shop_roistat_lead($type, $fields);
     return true;
 }
 
 /**
- * Копия заявки подрядчику по рекламе (lead_copy_email в config/secrets.php), только с боевого сайта.
- * Отдельным письмом: сбой копии не мешает письму менеджерам. Заказы, подписка, комментарии и отзывы не копируются.
+ * Копия заявки или заказа подрядчику по рекламе (lead_copy_email в config/secrets.php), только с боевого
+ * сайта. Отдельным письмом: сбой копии не мешает письму менеджерам. Подписка, комментарии и отзывы не копируются.
  */
-function shop_lead_copy($type, $subject, array $lines)
+function shop_lead_copy($subject, array $lines)
 {
     $to = shop_config('lead_copy_email');
-    if (!$to || !shop_is_live() || !in_array($type, array('callback', 'question', 'product', 'contact', 'choose'), true)) {
+    if (!$to || !shop_is_live()) {
         return;
     }
     $headers = 'From: =?UTF-8?B?' . base64_encode('Иммунитет.орг') . "?= <noreply@immunitet.org>\r\nContent-Type: text/plain; charset=UTF-8";
@@ -1153,7 +1156,7 @@ function shop_roistat_send(array $data)
  */
 function shop_consent_record(array $documents)
 {
-    $editions = array('policy' => '29.12.2026', 'order-consent' => '30.12.2026', 'purchase-terms' => '25.12.2026',
+    $editions = array('policy' => '30.12.2026', 'order-consent' => '30.12.2026', 'purchase-terms' => '25.12.2026',
         'soglasie-na-obrabotku-personalnyh-dannyh' => '30.12.2026', 'soglasie-na-rassylku' => '24.12.2026');
     return array(
         'at' => date('c'),
@@ -1195,7 +1198,8 @@ function shop_utm_remember()
     if (headers_sent()) {
         return;
     }
-    $allowed = isset($_COOKIE['imm_consent']) && $_COOKIE['imm_consent'] === 'all';
+    // счетчики и метки работают, пока посетитель не нажал "Отказаться" (просьба Данила 30.12.2026)
+    $allowed = !isset($_COOKIE['imm_consent']) || $_COOKIE['imm_consent'] !== 'necessary';
     if (!$allowed && isset($_COOKIE['imm_utm'])) {
         setcookie('imm_utm', '', time() - 3600, B === '' ? '/' : B . '/');
     }

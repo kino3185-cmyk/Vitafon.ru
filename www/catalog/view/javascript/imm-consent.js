@@ -2,9 +2,11 @@
  * Согласие на cookie и все сторонние счетчики сайта, кроме Метрики (она в imm-analytics.js).
  *
  * Выбор посетителя лежит в cookie imm_consent год: all (принял) или necessary (отказался).
- * Пока выбора нет или выбран отказ, Метрика, Roistat, Jivo, Mango и плееры чужих
- * видеоплощадок не загружаются. Ту же cookie читает сервер (shop_utm_remember в app/shop.php).
+ * Метрика, Roistat, Jivo, Mango и метки рекламы работают сразу, пока посетитель не нажал
+ * "Отказаться" (с 30.12.2026). Плееры чужих видеоплощадок сами загружаются только после "Принять".
+ * Ту же cookie читает сервер (shop_utm_remember в app/shop.php).
  *
+ * immConsent.counting()  true, если счетчики разрешены: посетитель не отказался
  * immConsent.allowed()   true, если посетитель принял
  * immConsent.onAllow(fn) вызвать fn сейчас, если согласие есть, или сразу после "Принять"
  * immConsent.open()      показать плашку еще раз: любая кнопка с атрибутом data-cookie-settings
@@ -23,6 +25,7 @@
   var notice = document.getElementById('imm-cookie-consent');
   var waiting = [];
   var opener = null;
+  var started = false; // хотя бы один счетчик уже загружен на этой странице
 
   function cookie(name) {
     var found = document.cookie.split('; ').filter(function (pair) { return pair.indexOf(name + '=') === 0; })[0];
@@ -34,13 +37,14 @@
   }
 
   function allowed() { return cookie(NAME) === 'all'; }
+  function counting() { return cookie(NAME) !== 'necessary'; }
 
   function onAllow(fn) {
     if (allowed()) fn();
     else waiting.push(fn);
   }
 
-  // Метки рекламы с адреса, по которому посетитель пришел: до согласия они не сохраняются.
+  // Метки рекламы с адреса, по которому посетитель пришел: после отказа они не сохраняются.
   function rememberUtm() {
     if (cookie('imm_utm')) return;
     var query = location.search;
@@ -86,7 +90,6 @@
   }
 
   function choose(value) {
-    var before = allowed();
     setCookie(NAME, value, YEAR);
     hide();
     if (value === 'all') {
@@ -96,10 +99,10 @@
     }
     try { forgetForeign(); } catch (e) {}
     // уже запущенные счетчики из страницы не выгрузить, нужна перезагрузка
-    if (before) location.reload();
+    if (started) location.reload();
   }
 
-  window.immConsent = { allowed: allowed, onAllow: onAllow, open: open };
+  window.immConsent = { allowed: allowed, counting: counting, onAllow: onAllow, open: open };
 
   document.addEventListener('click', function (event) {
     var choice = event.target.closest('[data-cookie-choice]');
@@ -115,6 +118,8 @@
   });
 
   if (!cookie(NAME)) notice.hidden = false;
+  // счетчик мог успеть записать свои cookie, пока страница перезагружалась после отказа
+  if (!counting()) { try { forgetForeign(); } catch (e) {} }
 
   /* ---------- Видео чужих площадок (разметка: consent_frames в app/consent.php) ---------- */
 
@@ -139,7 +144,7 @@
     document.querySelectorAll('[data-imm-frame]').forEach(function (button) { showFrame(button, false); });
   });
 
-  /* ---------- Roistat, Jivo, коллтрекинг Mango: только immunitet.org и только с согласия ---------- */
+  /* ---------- Roistat, Jivo, коллтрекинг Mango: только immunitet.org, пока посетитель не отказался ---------- */
 
   if (!LIVE) return;
 
@@ -192,6 +197,8 @@
     function run() {
       if (done) return;
       done = true;
+      if (!counting()) return;
+      started = true;
       fn();
     }
     function wait() { window.setTimeout(run, delay); }
@@ -203,9 +210,11 @@
   }
   window.immConsent.whenIdle = whenIdle;
 
-  onAllow(function () {
+  function startCounters() {
     whenIdle(loadRoistat, 4500);
     whenIdle(loadMango, 5000);
     whenIdle(loadJivo, 6000);
-  });
+  }
+  if (counting()) startCounters();
+  else onAllow(startCounters); // передумал после отказа
 })();

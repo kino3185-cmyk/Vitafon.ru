@@ -106,7 +106,7 @@
 <div aria-label="Уведомление об использовании cookie" class="imm-cookie" hidden="" id="imm-cookie-consent" role="region">
 <div class="imm-cookie__inner">
 <div class="imm-cookie__copy">
-<p>Необходимые cookie нужны для работы сайта. С вашего согласия мы подключим аналитику и сервисы связи: Яндекс Метрику, Roistat, Jivo и Mango Office. Подробнее в <a href="<?= B ?>/plavila-ispolzovaniya-cookie">политике использования cookie</a>.</p>
+<p>Сайт использует cookie: для работы корзины, аналитики, рекламы и чата. Продолжая пользоваться сайтом, вы соглашаетесь с этим. Кнопка «Отказаться» отключает аналитику, рекламу и чат. Подробнее в <a href="<?= B ?>/plavila-ispolzovaniya-cookie">политике использования cookie</a>.</p>
 </div>
 <div class="imm-cookie__actions">
 <button class="imm-cookie__button" data-cookie-choice="necessary" type="button">Отказаться</button>

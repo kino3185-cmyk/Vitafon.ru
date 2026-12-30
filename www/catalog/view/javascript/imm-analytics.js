@@ -2,8 +2,8 @@
  * Яндекс Метрика и цели (ТЗ, п. 33).
  *
  * Код счётчиков тот же, что стоял на immunitet.org до переноса: счётчик
- * 86695380 (второй, 48782735, снят по решению заказчика 23.12.2026), грузится при первом действии посетителя или через 15 секунд, но только после
- * "Принять" в плашке cookie (imm-consent.js). Работает только на immunitet.org,
+ * 86695380 (второй, 48782735, снят по решению заказчика 23.12.2026), грузится при первом действии посетителя или через 15 секунд, пока посетитель
+ * не нажал "Отказаться" в плашке cookie (imm-consent.js). Работает только на immunitet.org,
  * со стенда в Метрику ничего не уходит.
  *
  * Цель ставится одной функцией: immGoal('lead_callback'). Название внутри сайта слева,
@@ -39,8 +39,8 @@
   var LIVE = location.hostname.replace(/^www\./, '') === 'immunitet.org';
   var script = document.currentScript;
 
-  // Метрика разрешена: боевой сайт и посетитель принял cookie.
-  function canTrack() { return LIVE && window.immConsent.allowed(); }
+  // Метрика разрешена: боевой сайт и посетитель не отказался от cookie.
+  function canTrack() { return LIVE && window.immConsent.counting(); }
 
   function loadMetrika() {
     if (!canTrack() || window.mmrMetrikaLoaded) return;
@@ -76,7 +76,9 @@
   window.immGoal = goal;
 
   if (LIVE) {
-    window.immConsent.onAllow(function () { window.immConsent.whenIdle(loadMetrika, 15000); });
+    var startMetrika = function () { window.immConsent.whenIdle(loadMetrika, 15000); };
+    if (window.immConsent.counting()) startMetrika();
+    else window.immConsent.onAllow(startMetrika);
   }
 
   /*
@@ -106,7 +108,7 @@
   if (script && script.dataset.order) {
     var key = 'imm_goal_order_' + script.dataset.order;
     var sent = false;
-    if (window.immConsent.allowed()) {
+    if (window.immConsent.counting()) {
       try { sent = localStorage.getItem(key) === '1'; localStorage.setItem(key, '1'); } catch (e) {}
     }
     if (!sent) goal('order_paid', { order_price: Number(script.dataset.total), currency: 'RUB' });
